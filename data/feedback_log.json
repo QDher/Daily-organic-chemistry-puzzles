@@ -131,16 +131,17 @@
     "nature2026-acetal-hydrolysis-pyridine-rupestine-d",
     "nature2026-pd-decarboxylative-ring-expansion-rupestine-d",
     "jacs2026-rh-hydrosilylation-protonation-narbomycin",
-    "jacs2026-ketone-autoxidation-diosphenol-saponification-halenaquinone"
+    "jacs2026-ketone-autoxidation-diosphenol-saponification-halenaquinone",
+    "jacs2026-nitrile-anion-cyclization-k-crown-decyanation-triquinane"
    ],
    "evidence": {
-    "ratings": 4,
-    "distinctProblems": 4,
-    "meanStars": 2.5,
-    "results": 5
+    "ratings": 5,
+    "distinctProblems": 5,
+    "meanStars": 2.6,
+    "results": 6
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-11-26",
+   "lastSeen": "2026-11-28",
    "status": "proposed",
    "proposal": "For the advanced level, require that specialized steps and uncommon reagents provide at least two thirds of the difficulty score (undergraduate steps contributing at most one third), so that advanced problems rest on the specialized chemistry that was rated well (4 stars for the Pd-catalysed ring expansion).",
    "proposedOn": "2026-11-10"
@@ -609,6 +610,24 @@
     "skipped": 0
    },
    "note": "One new rating since the previous run: the graduate Favorskii problem (2026-11-26 set), 5 stars, no remark; it is added to graduate-level-low-ratings (now 10 ratings on 8 listed problems, mean 3.7). Level counts over all problems: undergraduate 13 ratings mean 3.62, graduate 11 mean 3.73, advanced 4 mean 2.5; 93 results on problems in data/problems.json, at most 4 per problem, so no kind of problem stands out on results alone. Other observations: no new ratings or remarks on their problems; evidence unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is not in data/problems.json (test rows and a removed problem) are ignored. check_clusters returned no cluster qualifying for Tier A."
+  },
+  {
+   "date": "2026-11-28",
+   "targetDate": "2026-11-30",
+   "store": "ok",
+   "results": 97,
+   "ratings": 30,
+   "remarks": 23,
+   "newObservations": [],
+   "updated": [
+    "advanced-level-low-ratings"
+   ],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "note": "Two new ratings since the previous run, both on the 2026-11-27 set and both 3 stars with a remark: the advanced problem (nitrile anion cyclization/decyanation) was judged closer to graduate level; it is added to advanced-level-low-ratings (now 5 ratings on 5 problems, mean 2.6). The undergraduate chromone problem drew a remark on the order of the first mechanistic events; a single rating, so no observation. Level counts over problems in data/problems.json: undergraduate 14 ratings mean 3.57, graduate 11 mean 3.73, advanced 5 mean 2.6; 97 results, at most 4 per problem, so no kind of problem stands out on results alone. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is not in data/problems.json are ignored. check_clusters returned no cluster (Tier A: nothing to apply)."
   }
  ]
 }

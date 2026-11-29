@@ -9,6 +9,14 @@
    },
    "examples": []
   },
+  "anie2026-claisen-condensation-cyclodehydration-chromone-chaetosemin": {
+   "rejected": 4,
+   "visitors": 4,
+   "categories": {
+    "fragment_difference": 4
+   },
+   "examples": []
+  },
   "anie2026-photoredox-ring-expansion-aldol-melicodenone": {
    "rejected": 2,
    "visitors": 2,
@@ -19,10 +27,11 @@
    "examples": []
   },
   "jacs1946-huang-minlon-wolff-kishner-phenoxyphenylbutyric": {
-   "rejected": 1,
-   "visitors": 1,
+   "rejected": 4,
+   "visitors": 4,
    "categories": {
-    "fragment_difference": 1
+    "other": 2,
+    "fragment_difference": 2
    },
    "examples": []
   },
@@ -275,6 +284,15 @@
      "similarity": 0.45
     }
    ]
+  },
+  "rscadv2024-johnson-claisen-arylcyclohexenol-mesembranol": {
+   "rejected": 4,
+   "visitors": 4,
+   "categories": {
+    "fragment_difference": 3,
+    "other": 1
+   },
+   "examples": []
   }
  }
 }

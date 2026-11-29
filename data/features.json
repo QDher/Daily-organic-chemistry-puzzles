@@ -3846,6 +3846,135 @@
    "heavyAtomChange": 5,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "anie2026-pyrrolidine-formaldehyde-alpha-methylenation-diplodiatoxin",
+   "date": "2026-11-30",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "α-Methylenation of a ketone by a Mannich reaction and elimination (amine/acid-mediated methylenation). Pyrrolidine condenses with the ketone (pyrrolidinium trifluoroacetate as the acid/base pair) to the iminium ion / enamine (C–N formed, C–O broken); pyrrolidine and formaldehyde (from paraformaldehyde) give the methylene iminium ion CH₂=N⁺, which the enamine attacks at its α-carbon (C–C formed). Hydrolysis of the resulting iminium (C–N broken, C=O formed) gives the β-amino ketone (Mannich base), and elimination of pyrrolidine through the enol/enamine (C–N broken) gives the exocyclic α-methylene ketone (enone 35). The α-carbon used is the CH₂ next to the lactone-bearing CH; the other α-carbon is a ring-fusion CH.",
+   "source": "anie",
+   "sourceYear": 2026,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 3,
+   "stepLevels": [
+    "graduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 5.5,
+   "sigmaBondEvents": 7,
+   "substrate": {
+    "heavyAtoms": 18,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 6,
+    "fsp3": 0.87,
+    "mw": 250.2
+   },
+   "product": {
+    "heavyAtoms": 19,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 6,
+    "fsp3": 0.75,
+    "mw": 262.2
+   },
+   "heavyAtomChange": 1,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-ir-resorcinol-boronate-para-allylation-merocyclophane",
+   "date": "2026-11-30",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "One-pot iridium-catalysed para-allylation of a resorcinol boronate with 1,2-boronate migration, then oxidative rearomatization. (1) 3,5-Dimethoxyphenyllithium adds to the boron of the secondary pinacol boronic ester (B–C formed), giving the aryl boronate complex. (2) The chiral iridium catalyst ionizes the Boc carbonate to a π-allyl iridium complex (C–O broken; CO₂ and t-BuO⁻ released); the electron-rich arene attacks it at the carbon para to boron, between the two OMe groups (C–C formed, dearomatization; concerted with, or followed via an oxonium ion by, the migration), and the secondary alkyl group migrates from boron to the ipso carbon with retention (B–C broken, C–C formed), giving the 1-boryl-1-alkyl cyclohexa-2,5-diene (isolable for the model substrate, 4a). (3) Basic H₂O₂ adds to boron (O–B formed); the C1–B bond is oxidized (C–B broken, C–O formed) and the resulting bis-allylic alkoxide/alcohol is lost together with the C4 hydrogen, restoring the arene. Both stereocentres (from the boronic ester, with retention, and from the catalyst) end up 1,6 to each other.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 3,
+   "intermediates": 3,
+   "forms": 3,
+   "stepLevels": [
+    "graduate",
+    "specialized",
+    "graduate"
+   ],
+   "reagents": 6,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 2,
+   "hints": 7,
+   "difficultyScore": 15.5,
+   "sigmaBondEvents": 11,
+   "substrate": {
+    "heavyAtoms": 15,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 4,
+    "stereocentres": 1,
+    "fsp3": 0.82,
+    "mw": 274.1
+   },
+   "product": {
+    "heavyAtoms": 24,
+    "rings": 2,
+    "aromaticRings": 2,
+    "heteroatoms": 4,
+    "stereocentres": 2,
+    "fsp3": 0.3,
+    "mw": 406.1
+   },
+   "heavyAtomChange": 9,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol",
+   "date": "2026-11-30",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Bromoetherification followed by acid hydrolysis of the ketal and of the TBS ether. NBS delivers Br to the cyclopentene C=C to give a bromonium ion; the tertiary cyclobutanol oxygen opens it at the nearer alkene carbon (C–O formed, C–Br bond to the other carbon kept, anti), closing a tetrahydrofuran (5-exo) and giving the trans bromo ether. Aqueous HCl then hydrolyses the dioxolane (protonation, ring opening to the oxocarbenium ion, addition of water to the hemiketal, loss of ethylene glycol) to the methyl ketone and cleaves the secondary TBS ether to the alcohol: bromohydrin 20.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 5,
+   "forms": 6,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 8,
+   "substrate": {
+    "heavyAtoms": 28,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 4,
+    "fsp3": 0.91,
+    "mw": 410.3
+   },
+   "product": {
+    "heavyAtoms": 19,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 4,
+    "stereocentres": 6,
+    "fsp3": 0.93,
+    "mw": 330.1
+   },
+   "heavyAtomChange": -9,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }

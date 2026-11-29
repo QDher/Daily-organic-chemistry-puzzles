@@ -10257,6 +10257,367 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "problems": [
+        {
+          "id": "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Bromoetherification followed by acid hydrolysis of the ketal and of the TBS ether. NBS delivers Br to the cyclopentene C=C to give a bromonium ion; the tertiary cyclobutanol oxygen opens it at the nearer alkene carbon (C–O formed, C–Br bond to the other carbon kept, anti), closing a tetrahydrofuran (5-exo) and giving the trans bromo ether. Aqueous HCl then hydrolyses the dioxolane (protonation, ring opening to the oxocarbenium ion, addition of water to the hemiketal, loss of ethylene glycol) to the methyl ketone and cleaves the secondary TBS ether to the alcohol: bromohydrin 20.",
+          "source": {
+            "citation": "J. Park, L. F. Porras-Santos, M. Owa, J. L. Wood. Divergent Bioinspired Total Syntheses of Caryophyllene Sesquiterpenoids: Nigrosporinol Sulfoxide B, Punctaporonins C and U, and Desuccinoylpunctaporonin C. J. Am. Chem. Soc. 2026, 148, 46045–46050.",
+            "doi": "10.1021/jacs.6c15184",
+            "context": "Scheme 3 (tetracyclic core): Grignard adduct 19 is treated with NBS in CH₂Cl₂ at 0 °C, then 37% HCl is added to the same flask, giving bromohydrin 20 (77%); 20 is oxidized with DMP to α-bromo ketone 13, whose Et₃B/Bu₃SnH-mediated cyclization gives tetracycle 12 on the way to nigrosporinol sulfoxide B."
+          },
+          "verified": false,
+          "verificationNote": "Full text (PMC13721174), the scheme image (Scheme 3) and the SI procedure ('Preparation of bromohydrin 20') were read. Formulas agree with the SI HRMS data (19 C23H42O4Si, 20 C15H23BrO3). The order of ketal hydrolysis and TBS cleavage in step 2 is not specified in the paper; the intermediates of step 2 (oxocarbenium ion, hemiketal, TBS-protected bromo ketone) follow the textbook mechanism and should be checked by a chemist, as should the bromonium/anti-opening regiochemistry. PubChem (InChIKey connectivity layer, RDKit vs PubChem): NBS CID 67184 and HCl CID 313 match; 19 and 20 have no PubChem entry.",
+          "substrate": {
+            "label": "Cyclobutanol 19 (TBS-protected cyclopentenol, dioxolane-protected methyl ketone; C₂₃H₄₂O₄Si)",
+            "smiles": "OC1(CCC2(C)OCCO2)C(C)(C)CC1C1CC(O[Si](C)(C)C(C)(C)C)C=C1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "N-Bromosuccinimide (NBS, 1.1 equiv)",
+                  "smiles": "O=C1CCC(=O)N1Br"
+                }
+              ],
+              "conditions": "CH₂Cl₂ (0.1 M), 0 °C, 3 h",
+              "intermediates": [
+                {
+                  "label": "Bromonium ion on the cyclopentene C=C (C–Br bonds formed)",
+                  "forms": [
+                    "OC1(CCC2(C)OCCO2)C(C)(C)CC1C1CC(O[Si](C)(C)C(C)(C)C)C2[Br+]C12"
+                  ]
+                },
+                {
+                  "label": "Bromo ether: the cyclobutanol O has opened the bromonium ion (C–O formed, one C–Br broken), closing the tetrahydrofuran; ketal and TBS ether still present",
+                  "forms": [
+                    "CC1(CCC23OC4C(Br)C(O[Si](C)(C)C(C)(C)C)CC4C2CC3(C)C)OCCO1"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "37% aqueous HCl (10 equiv)",
+                  "smiles": "Cl"
+                }
+              ],
+              "conditions": "added dropwise at 0 °C, then 11 h with slow warming to 23 °C; quench with saturated aqueous NaHCO₃",
+              "intermediates": [
+                {
+                  "label": "Oxocarbenium ion after protonation and opening of the dioxolane (C–O broken)",
+                  "forms": [
+                    "CC(=[O+]CCO)CCC12OC3C(Br)C(O[Si](C)(C)C(C)(C)C)CC3C1CC2(C)C",
+                    "C[C+](OCCO)CCC12OC3C(Br)C(O[Si](C)(C)C(C)(C)C)CC3C1CC2(C)C"
+                  ]
+                },
+                {
+                  "label": "Hemiketal after addition of water (C–O formed)",
+                  "forms": [
+                    "CC(O)(OCCO)CCC12OC3C(Br)C(O[Si](C)(C)C(C)(C)C)CC3C1CC2(C)C"
+                  ]
+                },
+                {
+                  "label": "Methyl ketone after loss of ethylene glycol; TBS ether not yet cleaved",
+                  "forms": [
+                    "CC(=O)CCC12OC3C(Br)C(O[Si](C)(C)C(C)(C)C)CC3C1CC2(C)C"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Bromohydrin 20 (77%)",
+            "smiles": "CC(=O)CCC12OC3C(Br)C(O)CC3C1CC2(C)C"
+          },
+          "byproducts": "succinimide; ethylene glycol; TBSCl / TBSOH",
+          "mechanismRefs": [
+            "J. Park et al., J. Am. Chem. Soc. 2026, 148, 46045–46050 (Scheme 3 and SI).",
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 19 (bromonium ions, halohydrins) and ch. 11 (acetal hydrolysis)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 26
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "product",
+              "mol": "substrate",
+              "atom": 19
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 5,
+            "sigmaBondEvents": 8,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 2
+          }
+        },
+        {
+          "id": "anie2026-pyrrolidine-formaldehyde-alpha-methylenation-diplodiatoxin",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "Kürti–Czakó, Strategic Applications of Named Reactions in Organic Synthesis (2005), entry \"Mannich reaction\"; Carey–Sundberg, Advanced Organic Chemistry, Part B, 5th ed., ch. 2.2.4 (Mannich reaction; α-methylenation of ketones via Mannich bases)",
+          "reaction": "α-Methylenation of a ketone by a Mannich reaction and elimination (amine/acid-mediated methylenation). Pyrrolidine condenses with the ketone (pyrrolidinium trifluoroacetate as the acid/base pair) to the iminium ion / enamine (C–N formed, C–O broken); pyrrolidine and formaldehyde (from paraformaldehyde) give the methylene iminium ion CH₂=N⁺, which the enamine attacks at its α-carbon (C–C formed). Hydrolysis of the resulting iminium (C–N broken, C=O formed) gives the β-amino ketone (Mannich base), and elimination of pyrrolidine through the enol/enamine (C–N broken) gives the exocyclic α-methylene ketone (enone 35). The α-carbon used is the CH₂ next to the lactone-bearing CH; the other α-carbon is a ring-fusion CH.",
+          "source": {
+            "citation": "E. Smith, L. Govani, A. Mazeikaite, C. S. Yeung, T. J. Donohoe. A Modular Diels–Alder Platform for the Total Synthesis of Diplodiatoxin and Four Tanzawaic Acids. Angew. Chem. Int. Ed. 2026, 65, e6282262.",
+            "doi": "10.1002/anie.6282262",
+            "context": "Scheme 5B (diplodiatoxin): lactone 32, from the exo Diels–Alder adduct 31 after TBAF, is heated with paraformaldehyde, pyrrolidine and TFA in THF; conditions optimized by design of experiments (higher dilution, more amine/acid) give enone 35 (58%) with only traces of dimer 36. 35 is then reduced to the trisubstituted alkene 37 and converted into (+)-diplodiatoxin."
+          },
+          "verified": false,
+          "verificationNote": "Full text (PMC13795091), the scheme image (Scheme 5) and the SI procedure for 35 were read. Formulas agree with the SI HRMS data (32 C15H22O3, 35 C16H22O3). The paper cites the Connell α-methylenation protocol but does not draw a mechanism; the intermediates (enamine/iminium of 32, Mannich adduct iminium; the Mannich base formed on hydrolysis is not listed) follow the standard Mannich/elimination mechanism and should be checked by a chemist, as should the structure of 32 drawn from Scheme 5 (γ-lactone fused at C1/C2 of the decalone, ketone at C4). PubChem (InChIKey connectivity layer, RDKit vs PubChem): pyrrolidine CID 31268 and formaldehyde CID 712 match; 32 and 35 have no PubChem entry.",
+          "substrate": {
+            "label": "Lactone 32 (decalone-fused γ-butyrolactone, C₁₅H₂₂O₃)",
+            "smiles": "O=C1OCC2CC(=O)C3CC(C)CC(C)C3C12C"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Paraformaldehyde ((HCHO)ₙ, 25 equiv)",
+                  "smiles": "C=O"
+                },
+                {
+                  "text": "Pyrrolidine (10 equiv)",
+                  "smiles": "C1CCNC1"
+                },
+                {
+                  "text": "Trifluoroacetic acid (TFA, 12 equiv)"
+                }
+              ],
+              "conditions": "THF (0.02 M), sealed vial, 70 °C, 24 h; filtered through silica (CH₂Cl₂)",
+              "intermediates": [
+                {
+                  "label": "Enamine of the ketone with pyrrolidine, toward the CH₂ α-carbon (C–N formed, C–O broken); in equilibrium with its iminium ion",
+                  "forms": [
+                    "O=C1OCC2C=C(N4CCCC4)C3CC(C)CC(C)C3C12C",
+                    "O=C1OCC2CC(=[N+]4CCCC4)C3CC(C)CC(C)C3C12C"
+                  ]
+                },
+                {
+                  "label": "Mannich adduct: the enamine has added to CH₂=N⁺(CH₂)₄ (from formaldehyde and pyrrolidine) at the α-carbon (C–C formed), giving the iminium ion of the β-(pyrrolidin-1-ylmethyl) ketone",
+                  "forms": [
+                    "O=C1OCC2C(CN4CCCC4)C(=[N+]4CCCC4)C3CC(C)CC(C)C3C12C"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "α-Methylene ketone 35 (58%)",
+            "smiles": "O=C1OCC2C(=C)C(=O)C3CC(C)CC(C)C3C12C"
+          },
+          "byproducts": "H₂O; pyrrolidinium trifluoroacetate",
+          "mechanismRefs": [
+            "E. Smith et al., Angew. Chem. Int. Ed. 2026, 65, e6282262 (Scheme 5B and SI).",
+            "A. Bugarin, K. D. Jones, B. T. Connell, Chem. Commun. 2010, 46, 1715–1717 (α-methylenation of carbonyls with paraformaldehyde and an ammonium trifluoroacetate).",
+            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, entry \"Mannich reaction\"."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 5
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 6
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 7,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              5.5
+            ],
+            "uncommonReagents": 0,
+            "score": 5.5
+          }
+        },
+        {
+          "id": "jacs2026-ir-resorcinol-boronate-para-allylation-merocyclophane",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "One-pot iridium-catalysed para-allylation of a resorcinol boronate with 1,2-boronate migration, then oxidative rearomatization. (1) 3,5-Dimethoxyphenyllithium adds to the boron of the secondary pinacol boronic ester (B–C formed), giving the aryl boronate complex. (2) The chiral iridium catalyst ionizes the Boc carbonate to a π-allyl iridium complex (C–O broken; CO₂ and t-BuO⁻ released); the electron-rich arene attacks it at the carbon para to boron, between the two OMe groups (C–C formed, dearomatization; concerted with, or followed via an oxonium ion by, the migration), and the secondary alkyl group migrates from boron to the ipso carbon with retention (B–C broken, C–C formed), giving the 1-boryl-1-alkyl cyclohexa-2,5-diene (isolable for the model substrate, 4a). (3) Basic H₂O₂ adds to boron (O–B formed); the C1–B bond is oxidized (C–B broken, C–O formed) and the resulting bis-allylic alkoxide/alcohol is lost together with the C4 hydrogen, restoring the arene. Both stereocentres (from the boronic ester, with retention, and from the catalyst) end up 1,6 to each other.",
+          "source": {
+            "citation": "Z.-S. Wang, J. D. Mitchell, J. L. Tyler, L. J. McCormick McPherson, S. J. Coles, V. K. Aggarwal. Simultaneous Installation of 1,6-Stereocenters by Asymmetric Allylation of Resorcinol Boronates: Application to the Synthesis of Merocyclophane A. J. Am. Chem. Soc. 2026, 148, 46485–46493.",
+            "doi": "10.1021/jacs.6c14045",
+            "context": "Figure 3a (route to merocyclophane A): Z-vinyl bromide boronic ester 12c is combined with 3,5-dimethoxyphenyllithium (2a), then with the iridium catalyst and thienyl allyl carbonate 3j in 1,4-dioxane, and finally oxidized with H₂O₂/NaOH (General Procedure A; the crude mixture is filtered through silica and concentrated before the oxidation), giving Z-11c (60%, 97.5:2.5 dr); 11c is dimerized by hydroboration/double Suzuki–Miyaura coupling to macrocycle 10 and converted into merocyclophane A."
+          },
+          "verified": false,
+          "verificationNote": "Full text (Europe PMC/PMC13741844), Figures 1–3 and the SI (General Procedure A, isolation of cyclohexadiene 4a, preparation of 11c) were read. One-pot sequence of three operations from the same scheme (the crude allylation mixture is filtered through silica and concentrated before the oxidation). The paper proposes the dearomatization/1,2-migration either concerted or via an oxonium intermediate; only the cyclohexadiene is listed. Tetracoordinate borate anions cannot be read by the page's structure key (src/chemkey.js returns no key for [B-] without an adjacent cation), so the boronate complex is stored with Li bonded to a pinacolate oxygen; the usual drawing (borate anion with Li⁺) will not be recognized, and the peroxyborate of step 3 is not listed. The paper does not detail the oxidative rearomatization ('[O]'); the bis-allylic alcohol of step 3 is a proposed intermediate and must be checked by a chemist. The ligand L is not drawn in the paper (10.1 mg per 20 μmol, i.e. M ≈ 505; commercially available) and is given here only as 'chiral phosphoramidite–olefin ligand (R)-L'; its identity should be checked. 11c formula agrees with the SI HRMS (C20H23BrO2S). PubChem (InChIKey connectivity layer, RDKit vs PubChem): 1-bromo-3,5-dimethoxybenzene CID 639187 matches; 12c, 3j and 11c have no PubChem entry.",
+          "substrate": {
+            "label": "(Z)-2-(5-Bromopent-4-en-2-yl)-4,4,5,5-tetramethyl-1,3,2-dioxaborolane (12c, 1.00 equiv)",
+            "smiles": "CC(C/C=C\\Br)B1OC(C)(C)C(C)(C)O1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "3,5-Dimethoxyphenyllithium (1.1 equiv; prepared from 1-bromo-3,5-dimethoxybenzene and t-BuLi (2.2 equiv), THF, −78 °C, 1 h)",
+                  "smiles": "[Li]c1cc(OC)cc(OC)c1"
+                }
+              ],
+              "conditions": "THF, −78 °C, 5 min, then room temperature, 30 min",
+              "intermediates": [
+                {
+                  "label": "Aryl boronate complex (B–C(aryl) formed), drawn with the Li⁺ counterion on a pinacolate oxygen",
+                  "forms": [
+                    "CC(C/C=C\\Br)[B-]1(c2cc(OC)cc(OC)c2)OC(C)(C)C(C)(C)[O+]1[Li]"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "[Ir(cod)Cl]₂ (2.5 mol%)",
+                  "uncommon": true
+                },
+                {
+                  "text": "(R)-L, chiral phosphoramidite–olefin ligand (10 mol%), premixed with [Ir(cod)Cl]₂ in 1,4-dioxane for 30 min",
+                  "uncommon": true
+                },
+                {
+                  "text": "tert-Butyl 1-(thiophen-2-yl)allyl carbonate (3j, 2.0 equiv), added to the catalyst solution 1 min before use",
+                  "smiles": "CC(C)(C)OC(=O)OC(C=C)c1cccs1"
+                }
+              ],
+              "conditions": "1,4-dioxane/THF, room temperature, 2 h; filtered through silica gel and concentrated",
+              "intermediates": [
+                {
+                  "label": "1-Boryl cyclohexa-2,5-diene: the arene carbon para to boron has attacked the π-allyl iridium complex (C–C formed) and the secondary alkyl group has migrated from boron to the ipso carbon (B–C broken, C–C formed); cf. isolated 4a",
+                  "forms": [
+                    "CC(C/C=C\\Br)C1(B2OC(C)(C)C(C)(C)O2)C=C(OC)C(C(C=C)c2cccs2)C(OC)=C1"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "3 N aqueous NaOH (3.0 equiv)"
+                },
+                {
+                  "text": "30% aqueous H₂O₂ (5 equiv)",
+                  "smiles": "OO"
+                }
+              ],
+              "conditions": "THF, 0 °C, then room temperature, 1 h; quench with aqueous Na₂S₂O₃",
+              "intermediates": [
+                {
+                  "label": "Bis-allylic tertiary alcohol after oxidation of the C–B bond (HOO⁻ adds to boron, C–B broken, C–O formed); loss of water with the C4–H then restores the arene",
+                  "forms": [
+                    "CC(C/C=C\\Br)C1(O)C=C(OC)C(C(C=C)c2cccs2)C(OC)=C1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Aryl vinyl bromide Z-11c (60%, 97.5:2.5 dr)",
+            "smiles": "COc1cc(C(C)C/C=C\\Br)cc(OC)c1C(C=C)c1cccs1"
+          },
+          "byproducts": "LiBr and t-BuBr/isobutene (from the lithiation); CO₂, t-BuOH; pinacol borate; H₂O",
+          "mechanismRefs": [
+            "Z.-S. Wang et al., J. Am. Chem. Soc. 2026, 148, 46485–46493 (Figure 1d, Table 1, SI General Procedure A).",
+            "A. Bonet, M. Odachowski, D. Leonori, S. Essafi, V. K. Aggarwal, Nat. Chem. 2014, 6, 584–589 (coupling of boronate complexes of electron-rich aromatics by electrophile-induced 1,2-migration)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "3,5-Dimethoxyphenyllithium (1.1 equiv; prepared from 1-bromo-3,5-dimethoxybenzene and t-BuLi (2.2 equiv), THF, −78 °C, 1 h)",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "3,5-Dimethoxyphenyllithium (1.1 equiv; prepared from 1-bromo-3,5-dimethoxybenzene and t-BuLi (2.2 equiv), THF, −78 °C, 1 h)",
+              "atom": 1
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "3,5-Dimethoxyphenyllithium (1.1 equiv; prepared from 1-bromo-3,5-dimethoxybenzene and t-BuLi (2.2 equiv), THF, −78 °C, 1 h)",
+              "atom": 6
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "tert-Butyl 1-(thiophen-2-yl)allyl carbonate (3j, 2.0 equiv), added to the catalyst solution 1 min before use",
+              "atom": 7
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "tert-Butyl 1-(thiophen-2-yl)allyl carbonate (3j, 2.0 equiv), added to the catalyst solution 1 min before use",
+              "atom": 8
+            }
+          ],
+          "difficulty": {
+            "steps": 3,
+            "intermediates": 3,
+            "sigmaBondEvents": 11,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              3.5,
+              6.5,
+              3.5
+            ],
+            "uncommonReagents": 2,
+            "score": 15.5
+          }
+        }
+      ]
     }
   ]
 }
