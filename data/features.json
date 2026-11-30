@@ -3975,6 +3975,135 @@
    "heavyAtomChange": -9,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "jacs2026-ses-sulfonylation-tms-ebx-ynamide-cc1065",
+   "date": "2026-12-01",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two consecutive operations of the route to the PDE-I subunit. 1) Sulfonylation: the amine of aminoacetaldehyde dimethyl acetal attacks the sulfonyl chloride (S–N formed, S–Cl broken; Et₃N removes the proton), giving the SES sulfonamide. 2) N-Alkynylation with a hypervalent iodine reagent: the sulfonamide anion (Cs₂CO₃) adds to the β-carbon (the TMS-bearing carbon) of TMS-EBX (C–N formed, vinyl-λ³-iodane anion); α-elimination of 2-iodobenzoate (C–I broken) gives an alkylidene carbene, which undergoes a 1,2-silyl shift (Fritsch–Buttenberg–Wiechell-type) to the 2-TMS ynamide; the C(sp)–Si bond is then cleaved by n-propoxide/carbonate in n-propanol, giving the terminal ynamide.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 4,
+   "forms": 6,
+   "stepLevels": [
+    "undergraduate",
+    "specialized"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 1,
+   "hints": 6,
+   "difficultyScore": 10.5,
+   "sigmaBondEvents": 7,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 0,
+    "fsp3": 1,
+    "mw": 105.1
+   },
+   "product": {
+    "heavyAtoms": 18,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 7,
+    "stereocentres": 0,
+    "fsp3": 0.82,
+    "mw": 293.1
+   },
+   "heavyAtomChange": 11,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "os1927-acetoacetic-ester-ketonic-cleavage-methyl-amyl-ketone",
+   "date": "2026-12-01",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Ketonic cleavage of an alkylated acetoacetic ester (last stage of the acetoacetic ester synthesis): hydroxide adds to the ester carbonyl (tetrahedral intermediate, C–O formed), ethoxide is expelled (C–O broken) to give the β-keto carboxylate; on acidification the β-keto acid loses CO₂ through a cyclic six-membered transition state (C–C broken), giving the enol of 2-heptanone, which tautomerizes to the ketone",
+   "source": "os",
+   "sourceYear": 1927,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 4,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 13,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 1,
+    "fsp3": 0.8,
+    "mw": 186.1
+   },
+   "product": {
+    "heavyAtoms": 8,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.86,
+    "mw": 114.1
+   },
+   "heavyAtomChange": -5,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "os1986-schreiber-ozonolysis-cyclohexene-methyl-oxohexanoate",
+   "date": "2026-12-01",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Ozonolysis with in situ trapping of the carbonyl oxide (Schreiber's terminally differentiating ozonolysis). Ozone adds to the C=C of cyclohexene (1,3-dipolar cycloaddition: primary ozonide, two C–O formed); the primary ozonide fragments (C–C and O–O broken) to an aldehyde and a carbonyl oxide at the two ends of the chain; methanol adds to the carbonyl oxide (C–O formed) to give the α-methoxy hydroperoxide. Acetic anhydride/Et₃N acylates the hydroperoxide (O–C(acyl) formed, peroxyacetate), and base-promoted elimination of acetate (O–O broken, C–H broken) turns the α-methoxy carbon into the ester carbonyl: methyl 6-oxohexanoate",
+   "source": "os",
+   "sourceYear": 1986,
+   "steps": 2,
+   "intermediates": 4,
+   "forms": 5,
+   "stepLevels": [
+    "graduate",
+    "graduate"
+   ],
+   "reagents": 5,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 8,
+   "sigmaBondEvents": 8,
+   "substrate": {
+    "heavyAtoms": 6,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 0,
+    "stereocentres": 0,
+    "fsp3": 0.67,
+    "mw": 82.1
+   },
+   "product": {
+    "heavyAtoms": 10,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 0,
+    "fsp3": 0.71,
+    "mw": 144.1
+   },
+   "heavyAtomChange": 4,
+   "ringChange": -1,
+   "verified": false
   }
  ]
 }
