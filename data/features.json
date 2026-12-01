@@ -4080,7 +4080,7 @@
    "reagents": 5,
    "reagentsWithSmiles": 3,
    "uncommonReagents": 0,
-   "hints": 5,
+   "hints": 4,
    "difficultyScore": 8,
    "sigmaBondEvents": 8,
    "substrate": {
