@@ -26,6 +26,14 @@
    },
    "examples": []
   },
+  "anie2026-pyrrolidine-formaldehyde-alpha-methylenation-diplodiatoxin": {
+   "rejected": 2,
+   "visitors": 2,
+   "categories": {
+    "fragment_difference": 2
+   },
+   "examples": []
+  },
   "jacs1946-huang-minlon-wolff-kishner-phenoxyphenylbutyric": {
    "rejected": 4,
    "visitors": 4,
@@ -142,6 +150,15 @@
    "visitors": 1,
    "categories": {
     "fragment_difference": 1
+   },
+   "examples": []
+  },
+  "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol": {
+   "rejected": 7,
+   "visitors": 7,
+   "categories": {
+    "fragment_difference": 6,
+    "other": 1
    },
    "examples": []
   },

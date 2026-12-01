@@ -11,24 +11,26 @@
     "oprd1999-haloform-veratric-acid",
     "jacs2026-chloroformate-dmap-ethyl-ester-rhabdobranin",
     "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane",
-    "jacs2026-grignard-vinylogous-ester-acid-transposition-arnicenone"
+    "jacs2026-grignard-vinylogous-ester-acid-transposition-arnicenone",
+    "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol"
    ],
    "evidence": {
-    "ratings": 8,
-    "distinctProblems": 6,
-    "meanStars": 2.88,
-    "results": 17,
+    "ratings": 9,
+    "distinctProblems": 7,
+    "meanStars": 2.89,
+    "results": 19,
     "medianScore": {
-     "jacs1969-corey-saponification-iodolactonization": 2,
-     "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane": 1,
-     "oprd1999-haloform-veratric-acid": 4,
      "jlac1850-strecker-alanine": 2,
+     "jacs1969-corey-saponification-iodolactonization": 2,
+     "oprd1999-haloform-veratric-acid": 4,
      "jacs2026-chloroformate-dmap-ethyl-ester-rhabdobranin": 1.5,
-     "jacs2026-grignard-vinylogous-ester-acid-transposition-arnicenone": 1
+     "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane": 1,
+     "jacs2026-grignard-vinylogous-ester-acid-transposition-arnicenone": 1,
+     "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol": 4.5
     }
    },
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-11-26",
+   "lastSeen": "2026-11-30",
    "status": "proposed",
    "proposal": "Add a rule for the undergraduate level: the problem covers one textbook transformation; a preliminary or follow-up operation (e.g. a saponification before the key step, or hydrolysis of the product of the key step) is left out unless it is part of the same named textbook reaction.",
    "proposedOn": "2026-11-06"
@@ -44,11 +46,11 @@
    "evidence": {
     "ratings": 2,
     "distinctProblems": 2,
-    "meanStars": 3,
+    "meanStars": 3.0,
     "results": 3,
     "medianScore": {
-     "nature2026-pd-decarboxylative-ring-expansion-rupestine-d": 17,
-     "nature2026-acetal-hydrolysis-pyridine-rupestine-d": 10
+     "nature2026-acetal-hydrolysis-pyridine-rupestine-d": 10,
+     "nature2026-pd-decarboxylative-ring-expansion-rupestine-d": 17
     }
    },
    "firstSeen": "2026-11-06",
@@ -67,7 +69,7 @@
    "evidence": {
     "ratings": 2,
     "distinctProblems": 1,
-    "meanStars": 2,
+    "meanStars": 2.0,
     "results": 2,
     "medianScore": {
      "jacs2026-danheiser-benzannulation-pde-i": 16
@@ -87,7 +89,7 @@
    "evidence": {
     "ratings": 1,
     "distinctProblems": 1,
-    "meanStars": 1,
+    "meanStars": 1.0,
     "results": 1,
     "medianScore": {
      "jacs2026-rh-hydrosilylation-protonation-narbomycin": 2
@@ -110,11 +112,11 @@
    "evidence": {
     "ratings": 2,
     "distinctProblems": 2,
-    "meanStars": 3,
+    "meanStars": 3.0,
     "results": 3,
     "medianScore": {
-     "nature2026-pd-decarboxylative-ring-expansion-rupestine-d": 17,
-     "nature2026-acetal-hydrolysis-pyridine-rupestine-d": 10
+     "nature2026-acetal-hydrolysis-pyridine-rupestine-d": 10,
+     "nature2026-pd-decarboxylative-ring-expansion-rupestine-d": 17
     }
    },
    "firstSeen": "2026-11-10",
@@ -179,7 +181,8 @@
    "problemIds": [
     "hca1950-lialh4-sclareolide-ambradiol",
     "ber1903-komppa-claisen-condensation-camphoric",
-    "os1933-friedel-crafts-succinic-anhydride-benzoylpropionic"
+    "os1933-friedel-crafts-succinic-anhydride-benzoylpropionic",
+    "os1948-performic-acid-trans-cyclohexanediol"
    ],
    "evidence": {
     "ratings": 5,
@@ -189,8 +192,8 @@
     "medianScore": {
      "hca1950-lialh4-sclareolide-ambradiol": 1,
      "ber1903-komppa-claisen-condensation-camphoric": 2,
-     "os1948-performic-acid-trans-cyclohexanediol": 2,
-     "os1933-friedel-crafts-succinic-anhydride-benzoylpropionic": 2
+     "os1933-friedel-crafts-succinic-anhydride-benzoylpropionic": 2,
+     "os1948-performic-acid-trans-cyclohexanediol": 2
     }
    },
    "firstSeen": "2026-11-12",
@@ -213,8 +216,8 @@
     "meanStars": 3.5,
     "results": 3,
     "medianScore": {
-     "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane": 1,
-     "jacs2026-ticl4-allenylsilane-annulation-arnicenone": 12.5
+     "jacs2026-ticl4-allenylsilane-annulation-arnicenone": 12.5,
+     "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane": 1
     }
    },
    "firstSeen": "2026-11-26",
@@ -644,6 +647,25 @@
     "skipped": 0
    },
    "note": "No new results, ratings, remarks, difficulty answers or votes since the previous run (97 results, 30 ratings, 23 remarks over problems in data/problems.json); the evidence of every observation was recounted from the current export and is unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no cluster (Tier A: nothing to apply). Rows whose problem_id is not in data/problems.json are ignored."
+  },
+  {
+   "date": "2026-11-30",
+   "targetDate": "2026-12-02",
+   "store": "ok",
+   "results": 100,
+   "ratings": 31,
+   "remarks": 24,
+   "newObservations": [],
+   "updated": [
+    "undergraduate-problems-include-extra-steps",
+    "undergraduate-single-transformation-rated-highly"
+   ],
+   "newProposals": [],
+   "tierA": {
+    "applied": [],
+    "skipped": 0
+   },
+   "note": "One new rating since the previous run (3 stars, with a remark) on the 2026-11-30 undergraduate problem (NBS bromoetherification then aqueous HCl): the remark says undergraduates may not know that aqueous acid also removes the TBS group in the second step. It is merged into undergraduate-problems-include-extra-steps (now 9 ratings on 7 problems, mean 2.89); that observation was already proposed on an earlier run and is not presented again. undergraduate-single-transformation-rated-highly: os1948-performic-acid-trans-cyclohexanediol added to problemIds, as it was already counted in its evidence. Level counts over problems in data/problems.json and the archive: advanced 5 ratings mean 2.60; graduate 11 ratings mean 3.73; undergraduate 15 ratings mean 3.53; 100 results, at most 4 per problem, so no kind of problem stands out on results alone. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is in neither data/problems.json nor the archive are ignored. check_clusters returned no cluster that tier_a.py applied (Tier A: nothing to apply)."
   }
  ]
 }

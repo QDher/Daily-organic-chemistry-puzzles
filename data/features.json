@@ -4104,6 +4104,135 @@
    "heavyAtomChange": 4,
    "ringChange": -1,
    "verified": false
+  },
+  {
+   "id": "anie2026-mn-oac3-transannular-hat-cyclization-dmp-pestalustaine",
+   "date": "2026-12-02",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Mn(III)-mediated transannular radical cyclization through 1,5-hydrogen atom transfer, then Dess–Martin oxidation. (1) Mn(OAc)₃ oxidizes the 1,3-ketoester (via its Mn(III) enolate) to the radical on the carbon between the two carbonyls (C–H broken). Instead of adding to the ring alkene, this radical abstracts an allylic hydrogen five atoms away across the bicycle (1,5-HAT: C–H broken at the allylic CH₂ next to the quaternary carbon, C–H formed at the ketoester carbon), giving an allylic radical and the ketoester (as its enol). The allylic radical adds to the enol carbon (C–C formed), forming the new six-membered ring and an α-hydroxy radical, which Mn(III) oxidizes to the ketone: the tricyclic allylic alcohol with the octahydro-1,5-methanonaphthalene skeleton (C–C bond between the ketoester carbon and C1, not C2 as first intended). (2) Dess–Martin periodinane exchanges an acetate for the primary alcohol (O–I formed, I–OAc broken); removal of the α-C–H with loss of the iodinane (C–H broken, O–I broken) gives the α,β-unsaturated aldehyde.",
+   "source": "anie",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 4,
+   "forms": 8,
+   "stepLevels": [
+    "specialized",
+    "undergraduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 1,
+   "hints": 2,
+   "difficultyScore": 8.5,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 19,
+    "rings": 2,
+    "aromaticRings": 0,
+    "heteroatoms": 4,
+    "stereocentres": 3,
+    "fsp3": 0.73,
+    "mw": 266.2
+   },
+   "product": {
+    "heavyAtoms": 19,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 4,
+    "stereocentres": 4,
+    "fsp3": 0.67,
+    "mw": 262.1
+   },
+   "heavyAtomChange": 0,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "os1923-diazotization-sandmeyer-o-chlorotoluene",
+   "date": "2026-12-02",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Diazotization and Sandmeyer reaction. In cold aqueous HCl, nitrite gives nitrous acid and the nitrosonium ion; the amine nitrogen attacks NO⁺ (N–N formed) to give the N-nitrosamine, which tautomerizes to the diazohydroxide; protonation and loss of water (N–O broken) give the arenediazonium ion. Copper(I) chloride transfers an electron to the diazonium ion, which loses N₂ (C–N broken) to give the aryl radical; the radical takes a chlorine atom from copper(II) chloride (C–Cl formed), regenerating Cu(I): 2-chlorotoluene.",
+   "source": "os",
+   "sourceYear": 1923,
+   "steps": 2,
+   "intermediates": 3,
+   "forms": 4,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 8,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.14,
+    "mw": 107.1
+   },
+   "product": {
+    "heavyAtoms": 8,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.14,
+    "mw": 126
+   },
+   "heavyAtomChange": 0,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "os1950-stobbe-condensation-benzophenone-diethyl-succinate",
+   "date": "2026-12-02",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Stobbe condensation. tert-Butoxide forms the enolate of diethyl succinate, which adds to the benzophenone carbonyl carbon (C–C formed) to give a tertiary alkoxide; the alkoxide attacks the second (distal) ester carbonyl (C–O formed, tetrahedral intermediate) and ethoxide leaves (C–OEt broken), giving the γ-lactone (paraconic ester). Deprotonation α to the remaining ester and E1cB opening of the lactone (C–O broken, C=C formed) give the alkene conjugated with the ester and the potassium carboxylate of the half-ester; acidification gives β-carbethoxy-γ,γ-diphenylvinylacetic acid.",
+   "source": "os",
+   "sourceYear": 1950,
+   "steps": 2,
+   "intermediates": 3,
+   "forms": 5,
+   "stepLevels": [
+    "graduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 4,
+   "difficultyScore": 4.5,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 14,
+    "rings": 2,
+    "aromaticRings": 2,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 182.1
+   },
+   "product": {
+    "heavyAtoms": 23,
+    "rings": 2,
+    "aromaticRings": 2,
+    "heteroatoms": 4,
+    "stereocentres": 0,
+    "fsp3": 0.16,
+    "mw": 310.1
+   },
+   "heavyAtomChange": 9,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }

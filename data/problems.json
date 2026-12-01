@@ -6,328 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-10-28",
-      "problems": [
-        {
-          "id": "jacs2026-nitrile-anion-acylation-nabh4",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Acylation of lithioacetonitrile by a methyl ester, then NaBH₄ reduction (one pot)",
-          "source": {
-            "citation": "J. Bernard, Z. Zhang, M. Dai. Seven-Step Total Synthesis of Conidiogenone B Enabled by Radical Cyclizations. J. Am. Chem. Soc. 2026, 148, 17190–17196.",
-            "doi": "10.1021/jacs.6c02334",
-            "context": "Step 6 of the 7-step route: LiCH₂CN addition, MeOH quench, then NaBH₄ in the same flask."
-          },
-          "verified": false,
-          "verificationNote": "Ester reconstructed from the article text (Johnson–Claisen product with trimethyl orthopropionate); check against the paper's scheme.",
-          "substrate": {
-            "label": "methyl ester",
-            "smiles": "C=C1CCC2C3C(C)(C)CCC3(C)CC12C(C)C(=O)OC"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "MeCN",
-                  "smiles": "CC#N"
-                },
-                {
-                  "text": "n-BuLi"
-                }
-              ],
-              "conditions": "THF, then MeOH quench",
-              "intermediates": [
-                {
-                  "label": "Tetrahedral alkoxide (C–C formed)",
-                  "forms": [
-                    "C=C1CCC2C3C(C)(C)CCC3(C)CC12C(C)C([O-])(OC)CC#N"
-                  ]
-                },
-                {
-                  "label": "β-Ketonitrile (C–OMe broken; deprotonated by excess base until the quench)",
-                  "forms": [
-                    "C=C1CCC2C3C(C)(C)CCC3(C)CC12C(C)C(=O)CC#N",
-                    "C=C1CCC2C3C(C)(C)CCC3(C)CC12C(C)C(=O)[CH-]C#N"
-                  ]
-                }
-              ],
-              "stepLevel": "undergraduate"
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "NaBH₄"
-                }
-              ],
-              "conditions": "MeOH",
-              "intermediates": [],
-              "stepLevel": "undergraduate"
-            }
-          ],
-          "product": {
-            "label": "β-hydroxy nitrile",
-            "smiles": "C=C1CCC2C3C(C)(C)CCC3(C)CC12C(C)C(O)CC#N"
-          },
-          "byproducts": "MeOLi, borates",
-          "mechanismRefs": [
-            "Nucleophilic acyl substitution of esters by stabilized carbanions and NaBH₄ reduction of ketones (e.g. J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., OUP, 2012, ch. 10 and 26)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 17
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "MeCN",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 19
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 2,
-            "sigmaBondEvents": 2,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 2
-          }
-        },
-        {
-          "id": "nc2024-eschenmoser-tanabe",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "reaction": "Eschenmoser–Tanabe fragmentation",
-          "source": {
-            "citation": "T. Li, S. Jiang, Y. Dai, … H.-D. Hao. Total synthesis and target identification of marine cyclopiane diterpenes. Nat. Commun. 2024, 15, 10851.",
-            "doi": "10.1038/s41467-024-55189-8",
-            "context": "Route from Wieland–Miescher ketone to the 1,6-enyne (ketone protection, Weitz–Scheffer epoxidation, Eschenmoser–Tanabe fragmentation, Wittig olefination)."
-          },
-          "verified": false,
-          "verificationNote": "Structures reconstructed from the article text (WMK ethylene ketal assumed); check against the paper's scheme and SI pp. S15–S17.",
-          "substrate": {
-            "label": "α,β-epoxy ketone",
-            "smiles": "CC12CCC(=O)C3OC31CCCC24OCCO4"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "TsNHNH₂",
-                  "smiles": "Cc1ccc(cc1)S(=O)(=O)NN"
-                }
-              ],
-              "conditions": "see SI",
-              "intermediates": [
-                {
-                  "label": "Carbinolamine (C–N bond formed)",
-                  "forms": [
-                    "CC12CCC(O)(NNS(=O)(=O)c5ccc(C)cc5)C3OC31CCCC24OCCO4"
-                  ]
-                },
-                {
-                  "label": "Tosylhydrazone (C–O bond broken)",
-                  "forms": [
-                    "CC12CCC(=NNS(=O)(=O)c5ccc(C)cc5)C3OC31CCCC24OCCO4"
-                  ]
-                },
-                {
-                  "label": "Alkoxide / vinyl diazene (epoxide C–O bond broken, N=N formed)",
-                  "forms": [
-                    "CC12CCC(N=NS(=O)(=O)c5ccc(C)cc5)=CC1([O-])CCCC24OCCO4"
-                  ]
-                }
-              ],
-              "stepLevel": "graduate"
-            }
-          ],
-          "product": {
-            "label": "alkynyl ketone",
-            "smiles": "CC1(CCC#C)C(=O)CCCC12OCCO2"
-          },
-          "byproducts": "N₂, TsH (sulfinate), H₂O",
-          "mechanismRefs": [
-            "A. Eschenmoser, D. Felix, G. Ohloff, Helv. Chim. Acta 1967, 50, 708.",
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Eschenmoser–Tanabe fragmentation)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 4
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 6
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 7
-            },
-            {
-              "transition": "product",
-              "mol": "substrate",
-              "atom": 8
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 3,
-            "sigmaBondEvents": 5,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              4.5
-            ],
-            "uncommonReagents": 0,
-            "score": 4.5
-          },
-          "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Eschenmoser–Tanabe fragmentation"
-        },
-        {
-          "id": "jacs2026-mhat-nitrile-hydrolysis",
-          "level": "advanced",
-          "textbookLevel": "specialized",
-          "reaction": "MHAT-initiated olefin–nitrile radical cyclization, then acid-promoted imine hydrolysis and dehydration",
-          "source": {
-            "citation": "J. Bernard, Z. Zhang, M. Dai. Seven-Step Total Synthesis of Conidiogenone B Enabled by Radical Cyclizations. J. Am. Chem. Soc. 2026, 148, 17190–17196.",
-            "doi": "10.1021/jacs.6c02334",
-            "context": "Final step: Shenvi MHAT conditions close the A ring; one-pot acid treatment gives (±)-conidiogenone B."
-          },
-          "verified": false,
-          "verificationNote": "Substrate reconstructed from the article text; product is conidiogenone B (structure from the EMNPD database). Check against the paper's scheme.",
-          "substrate": {
-            "label": "β-hydroxy nitrile",
-            "smiles": "C=C1CCC2C3C(C)(C)CCC3(C)CC12C(C)C(O)CC#N"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "Mn(dpm)₃",
-                  "uncommon": true
-                },
-                {
-                  "text": "PhSiH₃",
-                  "smiles": "[SiH3]c1ccccc1",
-                  "uncommon": true
-                },
-                {
-                  "text": "TBHP",
-                  "smiles": "CC(C)(C)OO"
-                }
-              ],
-              "conditions": "see SI",
-              "intermediates": [
-                {
-                  "label": "Tertiary radical (H• added to the 1,1-disubstituted alkene)",
-                  "forms": [
-                    "C[C]1CCC2C3C(C)(C)CCC3(C)CC12C(C)C(O)CC#N"
-                  ]
-                },
-                {
-                  "label": "Iminyl radical (C–C formed, 6-exo-dig)",
-                  "forms": [
-                    "CC1C(O)CC(=[N])C2(C)CCC3C4C(C)(C)CCC4(C)CC312"
-                  ]
-                },
-                {
-                  "label": "N–H imine (iminyl radical reduced)",
-                  "forms": [
-                    "CC1C(O)CC(=N)C2(C)CCC3C4C(C)(C)CCC4(C)CC312"
-                  ]
-                }
-              ],
-              "stepLevel": "specialized"
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "H₃O⁺"
-                }
-              ],
-              "conditions": "see SI",
-              "intermediates": [
-                {
-                  "label": "Carbinolamine (C–O formed)",
-                  "forms": [
-                    "CC1C(O)CC(O)(N)C2(C)CCC3C4C(C)(C)CCC4(C)CC312"
-                  ]
-                },
-                {
-                  "label": "β-Hydroxy ketone (C–N broken)",
-                  "forms": [
-                    "CC1C(O)CC(=O)C2(C)CCC3C4C(C)(C)CCC4(C)CC312"
-                  ]
-                }
-              ],
-              "stepLevel": "undergraduate"
-            }
-          ],
-          "product": {
-            "label": "(±)-conidiogenone B",
-            "smiles": "CC1C=CC(=O)C2(C)CCC3C4C(C)(C)CCC4(C)CC312"
-          },
-          "byproducts": "NH₄⁺, H₂O, silanes, t-BuOH",
-          "mechanismRefs": [
-            "S. W. M. Crossley, C. Obradors, R. M. Martinez, R. A. Shenvi, Chem. Rev. 2016, 116, 8912 (MHAT hydrofunctionalization).",
-            "Imine hydrolysis via carbinolamine; acid-catalysed β-hydroxy ketone dehydration via the enol (standard textbook mechanisms)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 20
-            },
-            {
-              "transition": "product",
-              "mol": "substrate",
-              "atom": 17
-            },
-            {
-              "transition": "product",
-              "mol": "substrate",
-              "atom": 18
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 5,
-            "sigmaBondEvents": 4,
-            "textbookLevel": "specialized",
-            "stepScores": [
-              6.5,
-              1
-            ],
-            "uncommonReagents": 2,
-            "score": 9.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-10-29",
       "problems": [
         {
@@ -674,11 +352,11 @@
             "sigmaBondEvents": 7,
             "textbookLevel": "specialized",
             "stepScores": [
-              9.0,
+              9,
               1
             ],
             "uncommonReagents": 1,
-            "score": 11.0
+            "score": 11
           }
         }
       ]
@@ -858,10 +536,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Bischler–Napieralski isoquinoline synthesis"
         },
@@ -975,7 +653,7 @@
               7.5
             ],
             "uncommonReagents": 0,
-            "score": 11.0
+            "score": 11
           }
         }
       ]
@@ -1325,7 +1003,7 @@
               3.5
             ],
             "uncommonReagents": 1,
-            "score": 14.0
+            "score": 14
           }
         }
       ]
@@ -1636,10 +1314,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              4.0
+              4
             ],
             "uncommonReagents": 2,
-            "score": 7.0
+            "score": 7
           }
         }
       ]
@@ -1813,10 +1491,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Fischer indole synthesis"
         },
@@ -1918,10 +1596,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         }
       ]
@@ -2095,10 +1773,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Horner–Wadsworth–Emmons olefination"
         },
@@ -2233,7 +1911,7 @@
               5.5
             ],
             "uncommonReagents": 1,
-            "score": 15.0
+            "score": 15
           }
         }
       ]
@@ -2472,11 +2150,11 @@
             "sigmaBondEvents": 7,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0,
+              4,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Staudinger reaction"
         },
@@ -2631,10 +2309,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              12.0
+              12
             ],
             "uncommonReagents": 2,
-            "score": 15.0
+            "score": 15
           }
         }
       ]
@@ -2850,11 +2528,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3.0,
+              3,
               1
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Hofmann–Löffler–Freytag reaction"
         },
@@ -2992,7 +2670,7 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "specialized",
             "stepScores": [
-              4.0,
+              4,
               5.5
             ],
             "uncommonReagents": 0,
@@ -3247,7 +2925,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               4.5,
-              3.0,
+              3,
               1
             ],
             "uncommonReagents": 1,
@@ -3394,10 +3072,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -3952,10 +3630,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -4759,7 +4437,7 @@
               1
             ],
             "uncommonReagents": 1,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -4983,7 +4661,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               2.5,
-              3.0
+              3
             ],
             "uncommonReagents": 0,
             "score": 5.5
@@ -5298,10 +4976,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -5474,12 +5152,12 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "graduate",
             "stepScores": [
-              5.0,
+              5,
               1,
               1
             ],
             "uncommonReagents": 1,
-            "score": 8.0
+            "score": 8
           }
         }
       ]
@@ -5668,10 +5346,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -5835,7 +5513,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              3.0,
+              3,
               1,
               5.5
             ],
@@ -6164,7 +5842,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 12.0
+            "score": 12
           }
         }
       ]
@@ -6336,10 +6014,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -6472,7 +6150,7 @@
               7.5
             ],
             "uncommonReagents": 1,
-            "score": 13.0
+            "score": 13
           }
         }
       ]
@@ -7016,10 +6694,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              3.0
+              3
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -7181,7 +6859,7 @@
             "sigmaBondEvents": 11,
             "textbookLevel": "specialized",
             "stepScores": [
-              7.0,
+              7,
               5.5
             ],
             "uncommonReagents": 1,
@@ -7518,10 +7196,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              7.0
+              7
             ],
             "uncommonReagents": 1,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -7874,13 +7552,13 @@
             "sigmaBondEvents": 12,
             "textbookLevel": "specialized",
             "stepScores": [
-              2.0,
+              2,
               1,
               1,
-              11.0
+              11
             ],
             "uncommonReagents": 1,
-            "score": 16.0
+            "score": 16
           }
         }
       ]
@@ -8092,11 +7770,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0,
+              4,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -8229,11 +7907,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              6.0,
-              6.0
+              6,
+              6
             ],
             "uncommonReagents": 1,
-            "score": 13.0
+            "score": 13
           }
         }
       ]
@@ -8424,11 +8102,11 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0,
+              4,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -8547,7 +8225,7 @@
               1
             ],
             "uncommonReagents": 0,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -8843,7 +8521,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               5.5,
-              3.0
+              3
             ],
             "uncommonReagents": 3,
             "score": 10.5
@@ -9094,10 +8772,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              5.0
+              5
             ],
             "uncommonReagents": 0,
-            "score": 6.0
+            "score": 6
           }
         },
         {
@@ -9224,11 +8902,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              8.0,
+              8,
               1
             ],
             "uncommonReagents": 0,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -9424,10 +9102,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -9539,7 +9217,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 11.0
+            "score": 11
           }
         }
       ]
@@ -9728,10 +9406,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -9881,12 +9559,12 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              7.0,
-              2.0,
-              5.0
+              7,
+              2,
+              5
             ],
             "uncommonReagents": 3,
-            "score": 16.0
+            "score": 16
           }
         }
       ]
@@ -10845,7 +10523,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 8.0
+            "score": 8
           }
         },
         {
@@ -10989,6 +10667,335 @@
             ],
             "uncommonReagents": 1,
             "score": 10.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "problems": [
+        {
+          "id": "os1923-diazotization-sandmeyer-o-chlorotoluene",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Diazotization and Sandmeyer reaction. In cold aqueous HCl, nitrite gives nitrous acid and the nitrosonium ion; the amine nitrogen attacks NO⁺ (N–N formed) to give the N-nitrosamine, which tautomerizes to the diazohydroxide; protonation and loss of water (N–O broken) give the arenediazonium ion. Copper(I) chloride transfers an electron to the diazonium ion, which loses N₂ (C–N broken) to give the aryl radical; the radical takes a chlorine atom from copper(II) chloride (C–Cl formed), regenerating Cu(I): 2-chlorotoluene.",
+          "source": {
+            "citation": "C. S. Marvel, S. M. McElvain. o-Chlorotoluene and p-Chlorotoluene. Org. Synth. 1923, 3, 33 (Coll. Vol. 1, 170).",
+            "doi": "10.15227/orgsyn.003.0033",
+            "context": "Organic Syntheses procedure (o-chlorotoluene): o-toluidine is diazotized with sodium nitrite in hydrochloric acid at 0–5 °C, and the cold diazonium solution is added to a solution of copper(I) chloride in hydrochloric acid (prepared from copper sulfate, sodium chloride and sodium bisulfite); the mixture is warmed and the chlorotoluene is steam-distilled."
+          },
+          "verified": false,
+          "verificationNote": "Procedure not read in this run (orgsyn.org is not reachable from the run's network); title, volume and page were checked on Crossref (DOI 10.15227/orgsyn.003.0033, 'o-Chlorotoluene and p-Chlorotoluene', Org. Synth. 1923, 3, 33; authors C. S. Marvel and S. M. McElvain from the Wiley reprint record 10.1002/0471264180.os003.10). Conditions (o-toluidine in concentrated HCl/water, NaNO₂ solution at 0–5 °C; diazonium solution poured into cold CuCl in HCl, then warmed to about 60 °C and steam-distilled) are as remembered: a chemist should check amounts, temperatures and work-up. Intermediates follow the textbook mechanisms of diazotization (Clayden ch. 22; Klein) and the radical (Kochi) mechanism of the Sandmeyer reaction; the diazohydroxide is not listed because the comparison key treats it as a tautomer of the N-nitrosamine. PubChem (InChIKey connectivity layer, RDKit vs PubChem): o-toluidine CID 7242, 2-chlorotoluene CID 7238, sodium nitrite CID 23668193 and copper(I) chloride CID 62652 match.",
+          "substrate": {
+            "label": "o-Toluidine (2-methylaniline)",
+            "smiles": "Cc1ccccc1N"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Sodium nitrite (1 equiv) in water",
+                  "smiles": "O=N[O-].[Na+]"
+                },
+                {
+                  "text": "Concentrated HCl (about 3 equiv), water"
+                }
+              ],
+              "conditions": "H₂O, 0–5 °C (ice), NaNO₂ solution added slowly",
+              "intermediates": [
+                {
+                  "label": "N-Nitrosamine after attack of the amine nitrogen on the nitrosonium ion (N–N formed)",
+                  "forms": [
+                    "Cc1ccccc1NN=O",
+                    "Cc1ccccc1N=NO"
+                  ]
+                },
+                {
+                  "label": "2-Methylbenzenediazonium ion after protonation of the diazohydroxide and loss of water (N–O broken)",
+                  "forms": [
+                    "Cc1ccccc1[N+]#N"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Copper(I) chloride in concentrated HCl",
+                  "smiles": "Cl[Cu]"
+                }
+              ],
+              "conditions": "Cold diazonium solution added to the CuCl solution, then warmed (about 60 °C) until gas evolution stops; steam distillation",
+              "intermediates": [
+                {
+                  "label": "2-Methylphenyl radical after electron transfer from Cu(I) and loss of N₂ (C–N broken)",
+                  "forms": [
+                    "Cc1cccc[c]1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "o-Chlorotoluene (1-chloro-2-methylbenzene)",
+            "smiles": "Cc1ccccc1Cl"
+          },
+          "byproducts": "N₂, H₂O, NaCl",
+          "mechanismRefs": [
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 22 (diazonium salts, Sandmeyer reaction).",
+            "D. R. Klein, Organic Chemistry, Wiley, chapter on amines (diazotization; Sandmeyer reactions).",
+            "J. K. Kochi, The Mechanism of the Sandmeyer and Meerwein Reactions, J. Am. Chem. Soc. 1957, 79, 2942–2948."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 7
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "substrate",
+              "atom": 6
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 3,
+            "sigmaBondEvents": 5,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 2
+          }
+        },
+        {
+          "id": "os1950-stobbe-condensation-benzophenone-diethyl-succinate",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, entry 'Stobbe condensation'; F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry, Part B, 5th ed., Springer, 2007, ch. 2 (condensation reactions of carbon nucleophiles with carbonyl compounds).",
+          "reaction": "Stobbe condensation. tert-Butoxide forms the enolate of diethyl succinate, which adds to the benzophenone carbonyl carbon (C–C formed) to give a tertiary alkoxide; the alkoxide attacks the second (distal) ester carbonyl (C–O formed, tetrahedral intermediate) and ethoxide leaves (C–OEt broken), giving the γ-lactone (paraconic ester). Deprotonation α to the remaining ester and E1cB opening of the lactone (C–O broken, C=C formed) give the alkene conjugated with the ester and the potassium carboxylate of the half-ester; acidification gives β-carbethoxy-γ,γ-diphenylvinylacetic acid.",
+          "source": {
+            "citation": "W. S. Johnson, W. P. Schneider. β-Carbethoxy-γ,γ-diphenylvinylacetic Acid. Org. Synth. 1950, 30, 18 (Coll. Vol. 4, 132).",
+            "doi": "10.15227/orgsyn.030.0018",
+            "context": "Organic Syntheses procedure: benzophenone and diethyl succinate are heated at reflux with potassium tert-butoxide in tert-butyl alcohol under nitrogen; the mixture is acidified with hydrochloric acid, the tert-butyl alcohol is removed and the half-ester is isolated."
+          },
+          "verified": false,
+          "verificationNote": "Procedure not read in this run (orgsyn.org is not reachable from the run's network); title, volume and page were checked on Crossref (DOI 10.15227/orgsyn.030.0018; authors W. S. Johnson and W. P. Schneider from the Wiley reprint record 10.1002/0471264180.os030.07). Conditions (potassium tert-butoxide from potassium in tert-butyl alcohol, excess diethyl succinate, reflux about 30 min under N₂; then dilute HCl) are as remembered: a chemist should check amounts, times and the work-up. Intermediates follow the established Stobbe mechanism through the γ-lactone (paraconic ester) (W. S. Johnson, G. H. Daub, Org. React. 1951, 6, 1); the lactone enolate is not listed because the comparison key ignores protonation state. PubChem (InChIKey connectivity layer, RDKit vs PubChem): benzophenone CID 3102, diethyl succinate CID 31249 and the product (3-ethoxycarbonyl-4,4-diphenylbut-3-enoic acid) CID 226295 match.",
+          "substrate": {
+            "label": "Benzophenone",
+            "smiles": "O=C(c1ccccc1)c1ccccc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Diethyl succinate (1.5 equiv)",
+                  "smiles": "CCOC(=O)CCC(=O)OCC"
+                },
+                {
+                  "text": "Potassium tert-butoxide (1.1 equiv, from potassium and tert-butyl alcohol)"
+                }
+              ],
+              "conditions": "tert-Butyl alcohol, reflux, 30 min, N₂",
+              "intermediates": [
+                {
+                  "label": "Tertiary alkoxide after addition of the succinate enolate to the ketone (C–C formed)",
+                  "forms": [
+                    "CCOC(=O)CC(C(=O)OCC)C([O-])(c1ccccc1)c1ccccc1",
+                    "CCOC(=O)CC(C(=O)OCC)C(O)(c1ccccc1)c1ccccc1"
+                  ]
+                },
+                {
+                  "label": "Tetrahedral intermediate: the alkoxide has added to the distal ester carbonyl (C–O formed)",
+                  "forms": [
+                    "CCOC1([O-])CC(C(=O)OCC)C(c2ccccc2)(c2ccccc2)O1",
+                    "CCOC1(O)CC(C(=O)OCC)C(c2ccccc2)(c2ccccc2)O1"
+                  ]
+                },
+                {
+                  "label": "γ-Lactone (paraconic ester) after loss of ethoxide (C–OEt broken); its enolate (deprotonated α to the ester) opens the ring to the carboxylate of the product",
+                  "forms": [
+                    "O=C1CC(C(=O)OCC)C(c2ccccc2)(c2ccccc2)O1"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Dilute aqueous HCl"
+                }
+              ],
+              "conditions": "Acidified at room temperature; tert-butyl alcohol removed under reduced pressure; product extracted",
+              "intermediates": []
+            }
+          ],
+          "product": {
+            "label": "β-Carbethoxy-γ,γ-diphenylvinylacetic acid (C₁₉H₁₈O₄)",
+            "smiles": "CCOC(=O)C(CC(=O)O)=C(c1ccccc1)c1ccccc1"
+          },
+          "byproducts": "EtOH, tert-butyl alcohol, KCl",
+          "mechanismRefs": [
+            "W. S. Johnson, G. H. Daub, The Stobbe Condensation, Org. React. 1951, 6, 1–73.",
+            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, 2005, 'Stobbe condensation'."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Diethyl succinate (1.5 equiv)",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Diethyl succinate (1.5 equiv)",
+              "atom": 3
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Diethyl succinate (1.5 equiv)",
+              "atom": 2
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 3,
+            "sigmaBondEvents": 4,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              3.5,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 4.5
+          }
+        },
+        {
+          "id": "anie2026-mn-oac3-transannular-hat-cyclization-dmp-pestalustaine",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Mn(III)-mediated transannular radical cyclization through 1,5-hydrogen atom transfer, then Dess–Martin oxidation. (1) Mn(OAc)₃ oxidizes the 1,3-ketoester (via its Mn(III) enolate) to the radical on the carbon between the two carbonyls (C–H broken). Instead of adding to the ring alkene, this radical abstracts an allylic hydrogen five atoms away across the bicycle (1,5-HAT: C–H broken at the allylic CH₂ next to the quaternary carbon, C–H formed at the ketoester carbon), giving an allylic radical and the ketoester (as its enol). The allylic radical adds to the enol carbon (C–C formed), forming the new six-membered ring and an α-hydroxy radical, which Mn(III) oxidizes to the ketone: the tricyclic allylic alcohol with the octahydro-1,5-methanonaphthalene skeleton (C–C bond between the ketoester carbon and C1, not C2 as first intended). (2) Dess–Martin periodinane exchanges an acetate for the primary alcohol (O–I formed, I–OAc broken); removal of the α-C–H with loss of the iodinane (C–H broken, O–I broken) gives the α,β-unsaturated aldehyde.",
+          "source": {
+            "citation": "W. Cao, A. Ross, J.-P. Baltaze, R. Guillot, M. Xu, R. Qin, B. Yang, I. Wong, K. Formul, C. Kouklovsky, D. J. Tantillo, V. Gandon, G. Vincent. Toward the Synthesis of Pestalustaine A: Structural Revision and Formation of Original Strained Tricyclic Architectures. Angew. Chem. Int. Ed. 2026, 65, e7194437.",
+            "doi": "10.1002/anie.7194437",
+            "context": "Scheme 6 of the route: the bicyclo[4.4.1]undecene allylic alcohol 23 is heated with Mn(OAc)₃ in 1,2-dichloroethane at 90 °C, giving the tricyclic allylic alcohol 28 together with enal 29 (C–C bond from the ketoester carbon C3 to the allylic C1 via 1,5-HAT, as shown by X-ray of a later derivative); allylic alcohol 28 is then converted to enal 29 with Dess–Martin periodinane. These are two separate operations (radical cyclization; oxidation), consecutive in the same scheme, not a one-pot process."
+          },
+          "verified": false,
+          "verificationNote": "Full text read (PubMed Central PMC13549017, via the PMC web page) without the scheme images and without the SI (not reachable), so no structure was read from a drawing. Structures were reconstructed from the text: 23 from the preceding steps (ring expansion of 4-allyl-4-methylcyclohex-2-enone, 1,4-addition of the 2-(silyloxymethyl)allylsilane, ring-closing metathesis to the bicyclo[4.4.1]undec-3-ene); 28/29 from the statements that the new C–C bond joins the ketoester carbon (C3) and the allylic position C1 adjacent to C2 of the C2=C11 alkene, that the product has an octahydro-1,5-methanonaphthalene skeleton (checked: the drawn product has this skeleton) and that the C2=C11 alkene and the C14 hydroxymethyl/aldehyde survive. Mechanism (radical at C3, 1,5-HAT, trapping of the allylic radical by the enol, further oxidation) as proposed in the paper; the order of C–C formation and oxidation of the α-hydroxy radical is drawn as the usual Mn(III) pathway. The amount of Mn(OAc)₃, the reaction time and the conditions of the DMP oxidation are not given in the text (usual conditions are written and must be checked). A chemist should check against Scheme 6: the structures of 23, 28 and 29, the position of the new C–C bond and of the alkene. PubChem (InChIKey connectivity layer, RDKit vs PubChem): Dess–Martin periodinane CID 159087 matches; substrate 23 and enal 29 have no PubChem entry (synthetic intermediates).",
+          "substrate": {
+            "label": "Methyl 4-(hydroxymethyl)-1-methyl-8-oxobicyclo[4.4.1]undec-3-ene-7-carboxylate (C₁₅H₂₂O₄, racemic)",
+            "smiles": "O=C1CCC2(C)CC(CC(CO)=CC2)C1C(=O)OC"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "Mn(OAc)₃",
+                  "uncommon": true
+                }
+              ],
+              "conditions": "1,2-Dichloroethane, 90 °C",
+              "intermediates": [
+                {
+                  "label": "Radical on the carbon between the ketone and the ester (from the Mn(III) enolate; C–H broken)",
+                  "forms": [
+                    "O=C1CCC2(C)CC(CC(CO)=CC2)[C]1C(=O)OC",
+                    "[O]C1=C(C(=O)OC)C2CC(CO)=CCC(C)(C2)CC1"
+                  ]
+                },
+                {
+                  "label": "Allylic radical after 1,5-hydrogen atom transfer from the CH₂ next to the quaternary carbon (C–H broken there, C–H formed at the ketoester carbon); ketoester drawn as keto or enol",
+                  "forms": [
+                    "O=C1CCC2(C)CC(CC(CO)=C[CH]2)C1C(=O)OC",
+                    "O=C1CCC2(C)CC(C[C](CO)C=C2)C1C(=O)OC",
+                    "OC1=C(C(=O)OC)C2CC(CO)=C[CH]C(C)(C2)CC1",
+                    "OC1=C(C(=O)OC)C2C[C](CO)C=CC(C)(C2)CC1"
+                  ]
+                },
+                {
+                  "label": "α-Hydroxy radical after addition of the allylic radical carbon to the enol carbon (C–C formed, new six-membered ring)",
+                  "forms": [
+                    "O[C]1CCC2(C)CC3CC(CO)=CC2C13C(=O)OC"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Dess–Martin periodinane",
+                  "smiles": "CC(=O)OI1(OC(C)=O)(OC(C)=O)OC(=O)c2ccccc21"
+                }
+              ],
+              "conditions": "CH₂Cl₂, room temperature",
+              "intermediates": [
+                {
+                  "label": "Alkoxyperiodinane: the primary alcohol has replaced one acetate on iodine (O–I formed, I–OAc broken)",
+                  "forms": [
+                    "O=C1CCC2(C)CC3CC(COI4(OC(C)=O)(OC(C)=O)OC(=O)c5ccccc54)=CC2C13C(=O)OC"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Tricyclic enal 29 (C₁₅H₁₈O₄; octahydro-1,5-methanonaphthalene skeleton)",
+            "smiles": "O=C1CCC2(C)CC3CC(C=O)=CC2C13C(=O)OC"
+          },
+          "byproducts": "Mn(OAc)₂, AcOH; 1-acetoxy-1,2-benziodoxol-3(1H)-one, AcOH",
+          "mechanismRefs": [
+            "W. Cao et al., Angew. Chem. Int. Ed. 2026, 65, e7194437 (proposed mechanism: 1,5-HAT from the ketoester radical, trapping of the allylic radical by the enol, oxidation).",
+            "B. B. Snider, Manganese(III)-Based Oxidative Free-Radical Cyclizations, Chem. Rev. 1996, 96, 339–363.",
+            "D. B. Dess, J. C. Martin, J. Am. Chem. Soc. 1991, 113, 7277–7287."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 13
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 14
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 4,
+            "sigmaBondEvents": 4,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              6.5,
+              1
+            ],
+            "uncommonReagents": 1,
+            "score": 8.5
           }
         }
       ]
