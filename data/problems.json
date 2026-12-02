@@ -6,303 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-10-30",
-      "problems": [
-        {
-          "id": "tl2016-wolff-kishner-junionone",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Wolff–Kishner reduction (Barton modification): hydrazone formation, then base-mediated reduction to CH₂ (one pot)",
-          "source": {
-            "citation": "I. Erden, S. E. Watson. First ketene cycloaddition approach to (±)-junionone. Tetrahedron Lett. 2016, 57, 237–238.",
-            "doi": "10.1016/j.tetlet.2015.12.043",
-            "context": "Step 2 of the 4-step route to junionone: deoxygenation of the [2+2] dimethylketene/1,5-hexadiene cycloadduct before the Wacker–Tsuji oxidation of the terminal alkene."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central); scheme images and SI not read. Substrate reconstructed from the text (dimethylketene + 1,5-hexadiene, head-to-tail regiochemistry: CMe₂ bonded to the internal CH). Exact Barton conditions (anhydrous N₂H₄, Na, diethylene glycol, temperature) taken from the general Barton protocol cited by the authors; check against the paper. Diazene and carbanion intermediates of step 2 are not listed because the comparison key merges them with the hydrazone and the product.",
-          "substrate": {
-            "label": "3-(but-3-enyl)-2,2-dimethylcyclobutanone",
-            "smiles": "C=CCCC1CC(=O)C1(C)C"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "N₂H₄ (anhydrous)",
-                  "smiles": "NN"
-                }
-              ],
-              "conditions": "diethylene glycol, heat",
-              "intermediates": [
-                {
-                  "label": "Carbinolamine (C–N formed)",
-                  "forms": [
-                    "C=CCCC1CC(O)(NN)C1(C)C"
-                  ]
-                },
-                {
-                  "label": "Hydrazone (C–OH broken, water lost)",
-                  "forms": [
-                    "C=CCCC1CC(=NN)C1(C)C"
-                  ]
-                }
-              ],
-              "stepLevel": "undergraduate"
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "Na / diethylene glycol (alkoxide base)"
-                }
-              ],
-              "conditions": "~200 °C, anhydrous",
-              "intermediates": [],
-              "stepLevel": "undergraduate"
-            }
-          ],
-          "product": {
-            "label": "1-(but-3-enyl)-2,2-dimethylcyclobutane",
-            "smiles": "C=CCCC1CCC1(C)C"
-          },
-          "byproducts": "H₂O, N₂",
-          "mechanismRefs": [
-            "Huang-Minlon, J. Am. Chem. Soc. 1946, 68, 2487 (one-pot Wolff–Kishner).",
-            "D. H. R. Barton, D. A. J. Ives, B. R. Thomas, J. Chem. Soc. 1955, 2056 (anhydrous modification for hindered ketones).",
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., OUP, 2012 (Wolff–Kishner reduction: hydrazone, diazene, carbanion, N₂ loss)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 6
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "N₂H₄ (anhydrous)",
-              "atom": 0
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 2,
-            "sigmaBondEvents": 3,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 2
-          }
-        },
-        {
-          "id": "oprd2026-bischler-napieralski-autumnaline",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "reaction": "Bischler–Napieralski cyclization (POCl₃)",
-          "source": {
-            "citation": "A. Brusa, M. Bottiglieri, C. Tomassi, … F. Pesciaioli, A. Carlone. A Practical and Scalable-Oriented Enantioselective Synthesis of (S)-Autumnaline. Org. Process Res. Dev. 2026, 30, 1789–1796.",
-            "doi": "10.1021/acs.oprd.5c00490",
-            "context": "Cyclization of the bis-benzyl-protected phenethyl amide (from O-benzylvanillin-derived amine and 3-(3-benzyloxy-4,5-dimethoxyphenyl)propanoic acid) to the 3,4-dihydroisoquinoline, before asymmetric transfer hydrogenation."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central); schemes and SI not read. Amide and dihydroisoquinoline reconstructed from the fragment descriptions and the structure of autumnaline (7-OH, 6-OMe isoquinoline; 3-OH, 4,5-(OMe)₂ phenethyl). Check: cyclization para to the OMe group (C6 of the amine ring); drawing of the imidoyl phosphate (neutral vs N-protonated, both accepted) and of the Wheland intermediate.",
-          "substrate": {
-            "label": "phenethyl amide",
-            "smiles": "COc1cc(CCNC(=O)CCc3cc(OC)c(OC)c(OCc4ccccc4)c3)ccc1OCc1ccccc1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "POCl₃ (excess)",
-                  "smiles": "O=P(Cl)(Cl)Cl"
-                }
-              ],
-              "conditions": "toluene, heat (see SI)",
-              "intermediates": [
-                {
-                  "label": "Imidoyl dichlorophosphate (O–P formed, P–Cl broken)",
-                  "forms": [
-                    "COc1cc(CCN=C(OP(=O)(Cl)Cl)CCc3cc(OC)c(OC)c(OCc4ccccc4)c3)ccc1OCc1ccccc1",
-                    "COc1cc(CC[NH+]=C(OP(=O)(Cl)Cl)CCc3cc(OC)c(OC)c(OCc4ccccc4)c3)ccc1OCc1ccccc1"
-                  ]
-                },
-                {
-                  "label": "Nitrilium ion (C–O broken, dichlorophosphate released)",
-                  "forms": [
-                    "COc1cc(CC[N+]#CCCc3cc(OC)c(OC)c(OCc4ccccc4)c3)ccc1OCc1ccccc1",
-                    "COc1cc(CCN=[C+]CCc3cc(OC)c(OC)c(OCc4ccccc4)c3)ccc1OCc1ccccc1"
-                  ]
-                },
-                {
-                  "label": "Wheland intermediate (C–C formed, para to OMe)",
-                  "forms": [
-                    "C[O+]=C1C=C2CCN=C(CCc3cc(OC)c(OC)c(OCc4ccccc4)c3)C2C=C1OCc1ccccc1",
-                    "COC1=C[C+]2CCN=C(CCc3cc(OC)c(OC)c(OCc4ccccc4)c3)C2C=C1OCc1ccccc1",
-                    "COC1=C(OCc5ccccc5)[CH+]C2C(CCc3cc(OC)c(OC)c(OCc4ccccc4)c3)=NCCC2=C1",
-                    "CO[C+]1C=C2CCN=C(CCc3cc(OC)c(OC)c(OCc4ccccc4)c3)C2C=C1OCc1ccccc1"
-                  ]
-                }
-              ],
-              "stepLevel": "graduate"
-            }
-          ],
-          "product": {
-            "label": "3,4-dihydroisoquinoline",
-            "smiles": "COc1cc2c(cc1OCc1ccccc1)C(CCc3cc(OC)c(OC)c(OCc4ccccc4)c3)=NCC2"
-          },
-          "byproducts": "HCl, HOP(O)Cl₂ (H₃PO₄ and HCl after aqueous workup)",
-          "mechanismRefs": [
-            "G. Fodor, S. Nagubandi, Tetrahedron 1980, 36, 1279 (nitrilium ion intermediates in the Bischler–Napieralski reaction).",
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Bischler–Napieralski isoquinoline synthesis)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 8
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 30
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 3,
-            "sigmaBondEvents": 4,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              4
-            ],
-            "uncommonReagents": 0,
-            "score": 4
-          },
-          "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Bischler–Napieralski isoquinoline synthesis"
-        },
-        {
-          "id": "jacs2026-dmp-et3b-boron-enolate-reformatsky-nigrosporinol",
-          "level": "advanced",
-          "textbookLevel": "specialized",
-          "reaction": "Dess–Martin oxidation of a secondary bromohydrin to the α-bromo cyclopentanone, then Et₃B/Bu₃SnH-mediated (Oshima–Utimoto type) generation of a boron enolate and intramolecular Reformatsky-type aldol addition to the pendant methyl ketone, closing the bridged oxepane of the caryophyllene tetracycle (tributyltin radical abstracts Br; the α-keto radical is borylated on oxygen by Et₃B with release of an ethyl radical; the diethylboron enolate adds to the ketone through a chair transition state)",
-          "source": {
-            "citation": "J. Park, L. F. Porras-Santos, M. Owa, J. L. Wood. Divergent Bioinspired Total Syntheses of Caryophyllene Sesquiterpenoids: Nigrosporinol Sulfoxide B, Punctaporonins C and U, and Desuccinoylpunctaporonin C. J. Am. Chem. Soc. 2026, 148, 46045–46050 (published online 2026-10-15).",
-            "doi": "10.1021/jacs.6c15184",
-            "context": "Synthesis of the tetracyclic core (Scheme 3): the bromoetherification product is deprotected (aqueous acid, removal of the TBS ether and of the dioxolane) to the bromohydrin; Dess–Martin periodinane oxidation gives the α-bromo ketone, which under modified Oshima/Utimoto conditions (Et₃B, Bu₃SnH, hexane; hexane was needed to limit simple hydrodebromination) forms a boron enolate that cyclises to a single diastereomer of the tetracyclic β-hydroxy ketone (Zimmerman–Traxler transition state proposed by the authors). These are two separate, consecutive operations of the same scheme (not one pot): step 1 is the oxidation, step 2 the Et₃B/Bu₃SnH cyclisation of the isolated α-bromo ketone."
-          },
-          "verified": false,
-          "verificationNote": "Main text read (PubMed Central full text, compound numbers and schemes not rendered); Scheme 3, the SI and the publisher page could not be read (ACS and PMC web pages blocked by the network proxy). Conditions: the text gives only the reagents (Dess–Martin periodinane; Et₃B and Bu₃SnH in hexane); solvent of step 1 and temperatures of both steps are not stated and are omitted. The diethylboron aldolate is described in the product label but not drawn as a separate intermediate (curate.py's MCS atom mapping assigned the boron transfer to wrong atoms when it was drawn). All structures were reconstructed from the text and from the PubChem structure of punctaporonin C (CID 14037936, C19H28O7: C15 core + succinate): the 4-(TBSO)cyclopentenyl fragment from furfuryl alcohol joined by Tsuji–Trost allylation to the α-carbon of 3,3-dimethylcyclobutanone, addition of 2-(2-methyl-1,3-dioxolan-2-yl)ethylmagnesium bromide to the cyclobutanone, bromoetherification placing O on the alkene carbon next to the cyclobutyl-bearing CH and Br on the next carbon, then deprotection. This gives the bromohydrin C15H23BrO3 (substrate), the α-bromo ketone C15H21BrO3 and the tetracycle C15H22O3 whose skeleton (C4–C(H) bond closing the oxepane; ketone on the cyclopentane at the position that later carries the succinate) matches punctaporonin C. A chemist should check against Scheme 3: the constitution of the bromohydrin (positions of Br, OH and the THF oxygen on the cyclopentane, the 3-oxobutyl chain on the cyclobutane carbinol carbon) and of the tetracyclic β-hydroxy ketone. Mechanism of step 2 follows Nozaki/Oshima/Utimoto (radical chain, boron enolate, aldol); the reference details were written from memory and were not checked. PubChem: substrate, α-bromo ketone and product have no PubChem entry (synthetic intermediates); Dess–Martin periodinane (CID 159087, NKLCNNUWBJBICK) and triethylborane (CID 7357, LALRXNPLTWZJIJ) match PubChem (InChIKey connectivity layer). Stereochemistry not drawn.",
-          "substrate": {
-            "label": "Bromohydrin (tetracyclic precursor as drawn), C15H23BrO3",
-            "smiles": "CC(=O)CCC12OC3C(Br)C(O)CC3C1CC2(C)C"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "1,1,1-Triacetoxy-1,1-dihydro-1,2-benziodoxol-3(1H)-one",
-                  "smiles": "CC(=O)OI1(OC(C)=O)(OC(C)=O)OC(=O)c2ccccc21"
-                }
-              ],
-              "conditions": "Solvent and temperature not stated in the main text; product isolated",
-              "intermediates": [
-                {
-                  "label": "Alkoxyperiodinane: ligand exchange of the secondary alcohol with an acetate on iodine(V) (O–I formed, I–OAc broken, AcOH released)",
-                  "forms": [
-                    "CC(=O)CCC12OC3C(Br)C(OI4(OC(C)=O)(OC(C)=O)OC(=O)c5ccccc54)CC3C1CC2(C)C"
-                  ]
-                },
-                {
-                  "label": "α-Bromo cyclopentanone (isolated): acetate removes the carbinol C–H, C=O formed and the iodinane (I–O broken) and AcOH released",
-                  "forms": [
-                    "CC(=O)CCC12OC3C(Br)C(=O)CC3C1CC2(C)C"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "specialized",
-              "reagents": [
-                {
-                  "text": "Et₃B",
-                  "smiles": "CCB(CC)CC"
-                },
-                {
-                  "text": "Bu₃SnH"
-                }
-              ],
-              "conditions": "Isolated ketone from step 1; hexane, Et₃B, Bu₃SnH (temperature not stated in the main text); then work-up",
-              "intermediates": [
-                {
-                  "label": "α-Keto (enoxy) radical: Bu₃Sn• (formed from Bu₃SnH by the ethyl radical of Et₃B/O₂) abstracts the bromine atom (C–Br broken)",
-                  "forms": [
-                    "CC(=O)CCC12OC3[CH]C(=O)CC3C1CC2(C)C",
-                    "CC(=O)CCC12OC3C=C([O])CC3C1CC2(C)C"
-                  ]
-                },
-                {
-                  "label": "Diethylboron enolate: homolytic substitution at boron by the enoxy oxygen (O–B formed, B–Et broken, ethyl radical released to carry the chain)",
-                  "forms": [
-                    "CC(=O)CCC12OC3C=C(OB(CC)CC)CC3C1CC2(C)C"
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Tetracyclic β-hydroxy ketone (single diastereomer), C15H22O3: the boron enolate adds to the pendant methyl ketone through a chair (Zimmerman–Traxler) transition state (C–C formed, oxepane closed, boron transferred to the new alkoxide); the diethylboron aldolate (not drawn separately) is hydrolysed on work-up",
-            "smiles": "CC1(O)CCC23OC4C1C(=O)CC4C2CC3(C)C"
-          },
-          "byproducts": "Step 1: acetic acid (2 equiv) and 1-acetoxy-1,2-benziodoxol-3(1H)-one. Step 2: Bu₃SnBr, ethane (from the ethyl radical and Bu₃SnH), Et₂BOH after work-up.",
-          "mechanismRefs": [
-            "D. B. Dess, J. C. Martin, J. Org. Chem. 1983, 48, 4155; J. Am. Chem. Soc. 1991, 113, 7277 (periodinane oxidation of alcohols: ligand exchange, then acetate-assisted C–H removal).",
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005), entries 'Dess–Martin oxidation' and 'Reformatsky reaction'.",
-            "K. Nozaki, K. Oshima, K. Utimoto, Tetrahedron Lett. 1988, 29, 1041 (Et₃B-mediated formation of boron enolates from α-halo carbonyl compounds and their aldol (Reformatsky-type) reactions); reference given from memory, not checked.",
-            "J. Park et al., J. Am. Chem. Soc. 2026 (source), Scheme 3: boron enolate formation under modified Oshima/Utimoto conditions and cyclisation via the least hindered Zimmerman–Traxler transition state."
-          ],
-          "hints": [
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 8
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 9
-            },
-            {
-              "transition": "product",
-              "mol": "substrate",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 4,
-            "sigmaBondEvents": 8,
-            "textbookLevel": "specialized",
-            "stepScores": [
-              3.5,
-              7.5
-            ],
-            "uncommonReagents": 0,
-            "score": 11
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-10-31",
       "problems": [
         {
@@ -647,7 +350,7 @@
               3.5
             ],
             "uncommonReagents": 1,
-            "score": 14
+            "score": 14.0
           }
         }
       ]
@@ -958,10 +661,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              4
+              4.0
             ],
             "uncommonReagents": 2,
-            "score": 7
+            "score": 7.0
           }
         }
       ]
@@ -1135,10 +838,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Fischer indole synthesis"
         },
@@ -1240,10 +943,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         }
       ]
@@ -1417,10 +1120,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Horner–Wadsworth–Emmons olefination"
         },
@@ -1555,7 +1258,7 @@
               5.5
             ],
             "uncommonReagents": 1,
-            "score": 15
+            "score": 15.0
           }
         }
       ]
@@ -1794,11 +1497,11 @@
             "sigmaBondEvents": 7,
             "textbookLevel": "graduate",
             "stepScores": [
-              4,
+              4.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Staudinger reaction"
         },
@@ -1953,10 +1656,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              12
+              12.0
             ],
             "uncommonReagents": 2,
-            "score": 15
+            "score": 15.0
           }
         }
       ]
@@ -2172,11 +1875,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Hofmann–Löffler–Freytag reaction"
         },
@@ -2314,7 +2017,7 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "specialized",
             "stepScores": [
-              4,
+              4.0,
               5.5
             ],
             "uncommonReagents": 0,
@@ -2569,7 +2272,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               4.5,
-              3,
+              3.0,
               1
             ],
             "uncommonReagents": 1,
@@ -2716,10 +2419,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -3274,10 +2977,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -4081,7 +3784,7 @@
               1
             ],
             "uncommonReagents": 1,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -4305,7 +4008,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               2.5,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
             "score": 5.5
@@ -4620,10 +4323,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -4796,12 +4499,12 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "graduate",
             "stepScores": [
-              5,
+              5.0,
               1,
               1
             ],
             "uncommonReagents": 1,
-            "score": 8
+            "score": 8.0
           }
         }
       ]
@@ -4990,10 +4693,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -5157,7 +4860,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              3,
+              3.0,
               1,
               5.5
             ],
@@ -5486,7 +5189,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 12
+            "score": 12.0
           }
         }
       ]
@@ -5658,10 +5361,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -5794,7 +5497,7 @@
               7.5
             ],
             "uncommonReagents": 1,
-            "score": 13
+            "score": 13.0
           }
         }
       ]
@@ -6338,10 +6041,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -6503,7 +6206,7 @@
             "sigmaBondEvents": 11,
             "textbookLevel": "specialized",
             "stepScores": [
-              7,
+              7.0,
               5.5
             ],
             "uncommonReagents": 1,
@@ -6840,10 +6543,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              7
+              7.0
             ],
             "uncommonReagents": 1,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -7196,13 +6899,13 @@
             "sigmaBondEvents": 12,
             "textbookLevel": "specialized",
             "stepScores": [
-              2,
+              2.0,
               1,
               1,
-              11
+              11.0
             ],
             "uncommonReagents": 1,
-            "score": 16
+            "score": 16.0
           }
         }
       ]
@@ -7414,11 +7117,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "graduate",
             "stepScores": [
-              4,
+              4.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -7551,11 +7254,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              6,
-              6
+              6.0,
+              6.0
             ],
             "uncommonReagents": 1,
-            "score": 13
+            "score": 13.0
           }
         }
       ]
@@ -7746,11 +7449,11 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              4,
+              4.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -7869,7 +7572,7 @@
               1
             ],
             "uncommonReagents": 0,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -8165,7 +7868,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               5.5,
-              3
+              3.0
             ],
             "uncommonReagents": 3,
             "score": 10.5
@@ -8416,10 +8119,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              5
+              5.0
             ],
             "uncommonReagents": 0,
-            "score": 6
+            "score": 6.0
           }
         },
         {
@@ -8546,11 +8249,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              8,
+              8.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -8746,10 +8449,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -8861,7 +8564,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 11
+            "score": 11.0
           }
         }
       ]
@@ -9050,10 +8753,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -9203,12 +8906,12 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              7,
-              2,
-              5
+              7.0,
+              2.0,
+              5.0
             ],
             "uncommonReagents": 3,
-            "score": 16
+            "score": 16.0
           }
         }
       ]
@@ -10162,7 +9865,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 8
+            "score": 8.0
           }
         },
         {
