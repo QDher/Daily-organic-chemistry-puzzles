@@ -13,6 +13,7 @@ Scheduled runs: the scheduled-task prompt is authoritative; this file does not c
 | Problems | `data/problems.json` (last 32 days and later; built into `index.html` by `src/build.js`) |
 | Archive | `data/archive.json.gz` (older sets, moved by `src/build.js` via `src/archive.js`; read with `zcat`); the page shows the last month only |
 | Feedback log | `data/feedback_log.json` (written by the scheduled runs, step 3b) |
+| Candidate papers | `data/candidates.json`: papers on total synthesis of the advanced-level journals (last 183 days) and the sequences found in them, written by `src/discover.py` (OpenAlex, Europe PMC; `--self-test` must pass after a change) and by the scheduled runs (step 4a: screening, access, sequences with the level they fit). A run without a set records `published: false` and `search` in the feedback log |
 | Problem features | `data/features.json`, rewritten by `src/build.js` via `src/features.js` (same file in both repositories; needs `@rdkit/rdkit`, skipped with a warning if missing) |
 | Rejected structures, classified | `data/wrong_answers.json`, written by `src/classify_checks.py` (same file in both repositories) in step 3c of the scheduled runs |
 | Feedback-driven selection and quality (plan) | `ML_PLAN.md` (both sites) |
