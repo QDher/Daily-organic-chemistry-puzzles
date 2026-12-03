@@ -9,6 +9,9 @@ them into data/candidates.json. Standard library only. Sources (no key):
       "concept"   the OpenAlex concept "Total synthesis";
   - Europe PMC (www.ebi.ac.uk/europepmc): the same journals, phrase in the abstract or in the deposited full
     text ("epmc"); it also tells which papers have a full text (PMC id) and supplementary files there.
+Methodology papers (a new reaction, usually with a proposed mechanism and a substrate table) of the same journals
+come from Europe PMC: "reaction" = one of METHOD_TERMS in the title or the abstract, "mechanism" = in addition the
+phrase "proposed mechanism" (or a close wording) in the deposited full text.
 The title is never required to contain "total synthesis". The script does not judge the chemistry: every new
 candidate is "unscreened"; the fields written by the runs (screen, access, sequences, note) are kept.
 
@@ -22,14 +25,16 @@ Options: --days N (default 183), --today YYYY-MM-DD (default: date in America/Ne
 data/candidates.json: {"version": 1, "searches": [...], "candidates": [...]}; a candidate:
   doi, title, journal, published (online date), foundBy [routes], firstSeen, lastSeen,
   oa {status, url}, pmcid, fullText (Europe PMC has the full text), suppl (it has supplementary files),
-  usedIn [problem ids with this DOI], priority (0 to 11: order of screening)    -- written by this script
-  screen  "unscreened" | "total-synthesis" | "other"
+  usedIn [problem ids with this DOI], priority (0 to 11: order of screening as a synthesis paper),
+  method (0 to 3: order of screening as a methodology paper)                    -- written by this script
+  screen  "unscreened" | "total-synthesis" | "methodology" | "other"
   access  "unread" | "full-text" | "full-text+si" | "abstract-only" | "blocked"
   sequences [{ref, summary, fit, status, problemId?, reason?}], note            -- written by the runs
 """
 import argparse
 import datetime
 import gzip
+import html
 import json
 import os
 import sys
@@ -59,17 +64,28 @@ TERMS = [
     "biomimetic synthesis", "bioinspired synthesis", "step synthesis", "natural product", "natural products",
     "alkaloid", "alkaloids", "terpenoid", "terpenoids", "diterpenoid", "sesquiterpenoid", "polyketide",
 ]
+METHOD_TERMS = [
+    "cascade", "tandem", "domino", "one-pot", "rearrangement", "annulation", "cyclization", "cycloaddition",
+    "ring expansion", "ring contraction", "dearomatization", "skeletal editing", "multicomponent",
+]
+MECHANISM = ["proposed mechanism", "plausible mechanism", "mechanistic proposal", "proposed catalytic cycle"]
 CONCEPT = "C35753019"  # OpenAlex concept "Total synthesis"
 SKIP_TITLES = ("correction", "erratum", "retraction", "addition and correction", "corrigendum")
 RUN_FIELDS = {"screen": "unscreened", "access": "unread", "sequences": [], "note": ""}
 UA = "onepot-puzzles-discovery/1 (python-urllib)"
 
 
-def get_json(url, tries=4):
+BUDGET = 480  # seconds for all requests of one run; later queries are skipped with a warning
+_start = time.time()
+
+
+def get_json(url, tries=3):
     for k in range(tries):
+        if time.time() - _start > BUDGET:
+            raise TimeoutError("time budget of %d s used up" % BUDGET)
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=90) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504) or k == tries - 1:
@@ -111,10 +127,10 @@ def openalex_filters():
 
 
 def epmc(query):
-    """Europe PMC search; yields result dicts (resultType=core)."""
+    """Europe PMC search; yields result dicts (resultType=lite)."""
     cursor = "*"
     while cursor:
-        url = ("https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=200"
+        url = ("https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=lite&pageSize=1000"
                "&query=%s&cursorMark=%s" % (urllib.parse.quote(query), urllib.parse.quote(cursor)))
         d = get_json(url)
         res = d.get("resultList", {}).get("result", [])
@@ -170,6 +186,12 @@ def priority(c):
             + 2 * ("synthes" in title) + 2 * ("total synthes" in title))
 
 
+def method(c):
+    """Order of screening as a methodology paper (higher first)."""
+    by = set(c.get("foundBy", []))
+    return 2 * ("mechanism" in by) + ("reaction" in by)
+
+
 def finish(store):
     used = used_dois()
     for c in store["candidates"]:
@@ -179,6 +201,7 @@ def finish(store):
         c.setdefault("fullText", False)
         c.setdefault("suppl", False)
         c["priority"] = priority(c)
+        c["method"] = method(c)
     store["candidates"].sort(key=lambda c: (c.get("published", ""), c["doi"]), reverse=True)
 
 
@@ -187,7 +210,9 @@ def discover(since, today):
 
     def add(doi, route, **kw):
         doi = norm_doi(doi)
-        title = (kw.get("title") or "").strip()
+        title = html.unescape(kw.get("title") or "").strip()
+        if "title" in kw:
+            kw["title"] = title
         if not doi or title.lower().startswith(SKIP_TITLES):
             return
         rec = found.setdefault(doi, {"foundBy": []})
@@ -210,28 +235,43 @@ def discover(since, today):
                             oa={"status": oa.get("oa_status"), "url": oa.get("oa_url")})
                 except Exception as e:  # one failed query must not lose the others
                     errors.append("openalex %s %s: %s" % (journal, route, e))
-            q = ('ISSN:"%s" AND (ABSTRACT:"total synthesis" OR TITLE:"total synthesis" OR BODY:"total synthesis")'
-                 ' AND FIRST_PDATE:[%s TO %s]' % (issn, since, today))
-            try:
-                for r in epmc(q):
-                    add(r.get("doi"), "epmc", title=r.get("title"), journal=journal,
-                        published=r.get("firstPublicationDate"), pmcid=r.get("pmcid"),
-                        fullText=bool(r.get("pmcid")) and r.get("inEPMC") == "Y", suppl=r.get("hasSuppl") == "Y")
-            except Exception as e:
-                errors.append("epmc %s: %s" % (journal, e))
-    # Full-text availability of the candidates Europe PMC did not return by phrase.
-    todo = [d for d, r in found.items() if "fullText" not in r]
-    for i in range(0, len(todo), 40):
-        q = " OR ".join('DOI:"%s"' % d for d in todo[i:i + 40])
+    # Europe PMC: all journals in one query per route (lite records carry the journal ISSN).
+    by_issn = {i: j for j, issns in JOURNALS.items() for i in issns}
+    allj = "(" + " OR ".join('ISSN:"%s"' % i for i in by_issn) + ")"
+    dates = "FIRST_PDATE:[%s TO %s]" % (since, today)
+
+    def journal_of(r):
+        for i in by_issn:
+            if i in (r.get("journalIssn") or ""):
+                return by_issn[i]
+        return None
+
+    terms = "(" + " OR ".join('"%s"' % t for t in METHOD_TERMS) + ")"
+    reaction = "(TITLE:%s OR ABSTRACT:%s)" % (terms, terms)
+    mech = "(" + " OR ".join('BODY:"%s"' % t for t in MECHANISM) + ")"
+    routes = (
+        ("epmc", '(ABSTRACT:"total synthesis" OR TITLE:"total synthesis" OR BODY:"total synthesis")'),
+        ("reaction", reaction),
+        ("mechanism", reaction + " AND " + mech),
+    )
+    for route, cond in routes:
         try:
-            for r in epmc(q):
-                d = norm_doi(r.get("doi"))
-                if d in found:
-                    found[d].update(pmcid=r.get("pmcid") or found[d].get("pmcid"),
-                                    fullText=bool(r.get("pmcid")) and r.get("inEPMC") == "Y",
-                                    suppl=r.get("hasSuppl") == "Y")
+            for r in epmc("%s AND %s AND %s" % (allj, cond, dates)):
+                add(r.get("doi"), route, title=r.get("title"), journal=journal_of(r),
+                    published=r.get("firstPublicationDate"))
         except Exception as e:
-            errors.append("epmc doi lookup: %s" % e)
+            errors.append("epmc %s: %s" % (route, e))
+    # Which papers of these journals have their full text in Europe PMC (one listing for all candidates).
+    try:
+        full = {norm_doi(r.get("doi")): r for r in epmc("%s AND IN_EPMC:Y AND %s" % (allj, dates))}
+        for d, rec in found.items():
+            r = full.get(d)
+            rec["fullText"] = bool(r)
+            if r:
+                rec["pmcid"] = r.get("pmcid") or rec.get("pmcid")
+                rec["suppl"] = r.get("hasSuppl") == "Y"
+    except Exception as e:
+        errors.append("epmc full-text listing (fullText, pmcid, suppl not refreshed): %s" % e)
     return found, errors
 
 
@@ -245,6 +285,8 @@ def summary(store, since):
         "readableUnused": sum(1 for c in readable if not c["usedIn"]),
         "unscreened": sum(1 for c in cs if c.get("screen") == "unscreened"),
         "readableUnscreened": sum(1 for c in readable if c.get("screen") == "unscreened"),
+        "readableMethod": sum(1 for c in readable if c.get("method", 0) > 0 and not c["usedIn"]),
+        "readableMechanism": sum(1 for c in readable if c.get("method", 0) >= 2 and not c["usedIn"]),
         "openSequences": open_seq,
     }
 
@@ -266,6 +308,7 @@ def self_test():
         b["screen"] == "unscreened" and b["access"] == "unread" and b["sequences"] == [] and b["fullText"] is False,
         store["candidates"][0]["doi"] == "10.1/b",
         priority({"foundBy": ["concept", "epmc"], "title": "Total Synthesis of X"}) == 9 and b["priority"] == 3,
+        method({"foundBy": ["mechanism", "reaction"]}) == 3 and b["method"] == 0,
         norm_doi("https://doi.org/10.1021/JACS.6C06760") == "10.1021/jacs.6c06760",
         summary(store, "2026-01-01")["openSequences"] == 1,
     ]
@@ -306,9 +349,10 @@ def main():
         entry = dict(date=today, since=since, new=new, errors=len(errors), **s)
         store["searches"] = [x for x in store.get("searches", []) if x.get("date") != today][-59:] + [entry]
     print("window %s to %s: %d candidates (%d new), %d with full text in Europe PMC (%d not used yet), "
-          "%d unscreened (%d of them readable), %d open sequences"
+          "%d unscreened (%d of them readable), %d readable unused methodology candidates (%d with a mechanism "
+          "phrase), %d open sequences"
           % (since, today, s["inWindow"], new, s["readable"], s["readableUnused"], s["unscreened"],
-             s["readableUnscreened"], s["openSequences"]))
+             s["readableUnscreened"], s["readableMethod"], s["readableMechanism"], s["openSequences"]))
     for e in errors:
         print("WARNING: " + e)
     if a.write:

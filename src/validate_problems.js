@@ -13,7 +13,8 @@ const LEVELS = ['undergraduate', 'graduate', 'advanced'];
 const MAX_HINTS = { undergraduate: 3, graduate: 5, advanced: 8 };
 const WEEKDAY_FROM = '2026-11-24';
 // From this date on: a step starts only when a reagent is added or the solvent/temperature changes,
-// and the advanced problem has at least 2 such steps. Applied to all sets except LEGACY_DATES.
+// and the advanced problem has at least 2 such steps (one step is accepted from a methodology paper, see
+// source.type below). Applied to all sets except LEGACY_DATES.
 const STEP_RULE_FROM = '2000-01-01';
 // From this date on: increasing scores within the set, and an advanced problem with a specialized step or an
 // uncommon reagent and a score >= 8, a graduate score >= 3, under the step-level score (curate.py). Applied to all sets except LEGACY_DATES.
@@ -74,6 +75,11 @@ init().then(R => {
         if (!(k in P)) err(w, `missing field "${k}"`);
       if (!P.source || !/^10\.\d{4,9}\//.test(P.source.doi || '')) err(w, 'source.doi missing or malformed');
       leakErrors(P).forEach(m => err(w, 'mechanism indicated before solving: ' + m));
+      // source.type (optional): "methodology" = paper reporting a new reaction; its advanced problem may have one
+      // step when that step is specialized and has at least 3 distinct intermediates (decision of 2026-12-03).
+      const srcType = P.source && P.source.type;
+      if (srcType !== undefined && !['total-synthesis', 'methodology'].includes(srcType)) err(w, 'source.type must be "total-synthesis" or "methodology"');
+      const methodology = srcType === 'methodology';
       // difficulty classification (curate.py score)
       P.steps.forEach(st => { if (!STEP_LEVELS.includes(st.stepLevel)) err(w, `step ${st.n}: "stepLevel" must be one of ${STEP_LEVELS.join(', ')}`); });
       P.steps.forEach(st => st.reagents.forEach(r => { if (r.uncommon && COMMON.test((r.text || '').trim())) err(w, `reagent "${r.text}" is a common reagent; remove "uncommon"`); }));
@@ -93,7 +99,8 @@ init().then(R => {
           const c = (st.conditions || '').trim(), prev = (P.steps[i - 1].conditions || '').trim();
           if (NO_CHANGE.test(c) || c === prev) err(w, `step ${st.n} adds no reagent and does not change solvent or temperature; merge its intermediates into step ${P.steps[i - 1].n}`);
         });
-        if (P.level === 'advanced' && P.steps.length < 2) err(w, 'advanced problem needs at least 2 steps (each starting with an added reagent or a change of solvent/temperature)');
+        if (P.level === 'advanced' && P.steps.length < 2 && !methodology) err(w, 'advanced problem needs at least 2 steps (each starting with an added reagent or a change of solvent/temperature), or source.type "methodology"');
+        if (P.level === 'advanced' && P.steps.length < 2 && methodology && P.steps[0] && P.steps[0].stepLevel !== 'specialized') err(w, 'a one-step advanced problem (methodology paper) needs stepLevel "specialized"');
       }
 
       let fp;
@@ -115,6 +122,7 @@ init().then(R => {
         seen.push({ label: `step ${st.n} intermediate ${k + 1}`, infos });
       }
       if (distinct < 2) err(w, `only ${distinct} distinct intermediate(s); at least 2 are required`);
+      if (P.level === 'advanced' && methodology && P.steps.length < 2 && distinct < 3 && !LEGACY_DATES.has(day.date)) err(w, `a one-step advanced problem (methodology paper) needs at least 3 distinct intermediates (found ${distinct})`);
 
       const nh = (P.hints || []).length;
       if (nh < 2 || nh > MAX_HINTS[P.level]) err(w, `${nh} hints (expected 2 to ${MAX_HINTS[P.level]}); run curate.py --write`);
