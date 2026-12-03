@@ -6,356 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-10-31",
-      "problems": [
-        {
-          "id": "jacs2016-robinson-annulation-pallambin",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Robinson annulation with ethyl vinyl ketone (Michael addition, intramolecular aldol, dehydration; one pot)",
-          "source": {
-            "citation": "L. P. Martinez, S. Umemiya, S. E. Wengryniuk, P. S. Baran. 11-Step Total Synthesis of Pallambins C and D. J. Am. Chem. Soc. 2016, 138, 7536–7539.",
-            "doi": "10.1021/jacs.6b04816",
-            "context": "Step 2 of the 11-step route to pallambins C and D (“cyclization 1”): the A ring and the first quaternary centre are built from the aldehyde obtained from furfuryl alcohol in step 1 (68%)."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central); scheme images and SI not read. Reagents and conditions are taken verbatim from the Scheme 1 caption (ethyl vinyl ketone 1.5 equiv, Bu₄NBr 10 mol %, 60% aq. KOH, PhMe, 23 °C, 68%). The substrate was reconstructed from the text (Eschenmoser–Claisen of furfuryl alcohol with N,N-dimethylpropanamide dimethyl acetal, then amide reduction, which places a methyl on the α-carbon and a methyl on furan C2). A chemist should check the substitution pattern of the furan, the regiochemistry of the aldol closure (only the ethyl ketone side can close a six-membered ring) and the position of the enone double bond in the product.",
-          "substrate": {
-            "label": "2-(2-Methylfuran-3-yl)propanal",
-            "smiles": "Cc1occc1C(C)C=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "ethyl vinyl ketone (pent-1-en-3-one, 1.5 equiv)",
-                  "smiles": "C=CC(=O)CC"
-                },
-                {
-                  "text": "60% aq. KOH"
-                },
-                {
-                  "text": "Bu₄NBr (10 mol %, phase-transfer catalyst)"
-                }
-              ],
-              "conditions": "PhMe, 23 °C (68%)",
-              "intermediates": [
-                {
-                  "label": "Michael adduct: 1,5-keto aldehyde (C–C formed at the aldehyde α-carbon, quaternary centre)",
-                  "forms": [
-                    "Cc1occc1C(C)(C=O)CCC(=O)CC"
-                  ]
-                },
-                {
-                  "label": "Aldol: β-hydroxy ketone (second C–C formed; six-membered ring closed)",
-                  "forms": [
-                    "Cc1occc1C1(C)CCC(=O)C(C)C1O"
-                  ]
-                }
-              ],
-              "stepLevel": "undergraduate"
-            }
-          ],
-          "product": {
-            "label": "2,4-Dimethyl-4-(2-methylfuran-3-yl)cyclohex-2-en-1-one",
-            "smiles": "Cc1occc1C1(C)CCC(=O)C(C)=C1"
-          },
-          "byproducts": "H₂O",
-          "mechanismRefs": [
-            "R. Robinson, J. Chem. Soc. Trans. 1917, 111, 762 (annulation).",
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., OUP, 2012, ch. 25–27 (conjugate addition, aldol condensation, Robinson annulation).",
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Robinson annulation)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 6
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 8
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "ethyl vinyl ketone (pent-1-en-3-one, 1.5 equiv)",
-              "atom": 4
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 2,
-            "sigmaBondEvents": 3,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 1
-          }
-        },
-        {
-          "id": "jacs2011-proline-6-enolexo-aldolization",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "reaction": "(S)-Proline-catalysed desymmetrising 6-enolexo intramolecular aldolisation of heptanedial (enamine catalysis)",
-          "source": {
-            "citation": "D. X. Hu, M. D. Clift, K. E. Lazarski, R. J. Thomson. Enantioselective Total Synthesis and Confirmation of the Absolute and Relative Stereochemistry of Streptorubin B. J. Am. Chem. Soc. 2011, 133, 1799–1804.",
-            "doi": "10.1021/ja109165f",
-            "context": "First operation of the nine-step route to streptorubin B: heptanedial, obtained in one step from cycloheptene, is desymmetrised with 10 mol % (S)-proline; in the paper the resulting aldol is not isolated but olefinated in the same pot by a Wittig reaction (69% over the two stages, 98:2 er)."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central); scheme images and SI not read. The problem covers the aldolisation stage only; its product (2-hydroxycyclohexane-1-carbaldehyde) is the species carried on in the same pot, not an isolated compound of the paper, and the structure of the Wittig ylide used in the second stage could not be read. The substrate (heptanedial from cycloheptene) and the regiochemistry of the 6-enolexo closure follow List's proline-catalysed aldolisation of heptanedial; solvent and temperature were not stated in the text read and should be taken from the SI. A chemist should check the catalytic intermediates (carbinolamine, iminium, enamine, cyclised iminium alkoxide) and that stereochemistry, which is ignored here, is as drawn in the paper.",
-          "substrate": {
-            "label": "Heptanedial",
-            "smiles": "O=CCCCCCC=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "(S)-proline (10 mol %)",
-                  "smiles": "OC(=O)C1CCCN1"
-                }
-              ],
-              "conditions": "see SI",
-              "intermediates": [
-                {
-                  "label": "Carbinolamine (C–N formed between proline and one aldehyde)",
-                  "forms": [
-                    "OC(=O)C1CCCN1C(O)CCCCCC=O"
-                  ]
-                },
-                {
-                  "label": "Iminium ion (C–O broken, water lost)",
-                  "forms": [
-                    "OC(=O)C1CCC[N+]1=CCCCCCC=O"
-                  ]
-                },
-                {
-                  "label": "Enamine (nucleophilic α-carbon)",
-                  "forms": [
-                    "OC(=O)C1CCCN1C=CCCCCC=O"
-                  ]
-                },
-                {
-                  "label": "Cyclised iminium alkoxide (C–C formed; six-membered ring)",
-                  "forms": [
-                    "[O-]C1CCCCC1C=[N+]1CCCC1C(=O)O",
-                    "OC1CCCCC1C=[N+]1CCCC1C(=O)O"
-                  ]
-                }
-              ],
-              "stepLevel": "graduate"
-            }
-          ],
-          "product": {
-            "label": "2-Hydroxycyclohexane-1-carbaldehyde",
-            "smiles": "OC1CCCCC1C=O"
-          },
-          "byproducts": "H₂O (condensation); (S)-proline is regenerated on hydrolysis",
-          "mechanismRefs": [
-            "B. List, P. Pojarliev, W. T. Biller, H. J. Martin, J. Am. Chem. Soc. 2002, 124, 827 (proline-catalysed 6-enolexo aldolisation of dialdehydes).",
-            "B. List, Acc. Chem. Res. 2004, 37, 548 (enamine catalysis: carbinolamine, iminium, enamine).",
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Hajos–Parrish–Eder–Sauer–Wiechert reaction / proline-catalysed aldol)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "step 1 int 4",
-              "mol": "substrate",
-              "atom": 7
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 4,
-            "sigmaBondEvents": 5,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              4.5
-            ],
-            "uncommonReagents": 0,
-            "score": 4.5
-          },
-          "courseRef": "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B (5th ed., Springer, 2007), ch. 2: enamine (proline) catalysed aldol reactions"
-        },
-        {
-          "id": "jacs2016-eschenmoser-claisen-amide-reduction",
-          "level": "advanced",
-          "textbookLevel": "graduate",
-          "reaction": "Eschenmoser–Claisen rearrangement of furfuryl alcohol, then Ti(Oi-Pr)₄/TMDS reduction of the amide to the aldehyde (one pot)",
-          "source": {
-            "citation": "L. P. Martinez, S. Umemiya, S. E. Wengryniuk, P. S. Baran. 11-Step Total Synthesis of Pallambins C and D. J. Am. Chem. Soc. 2016, 138, 7536–7539.",
-            "doi": "10.1021/jacs.6b04816",
-            "context": "Step 1 of the 11-step route to pallambins C and D: tandem Eschenmoser–Claisen rearrangement and reduction of the resulting amide in a single flask, 75% after acidic workup."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central); scheme images and SI not read. Reagents and conditions are verbatim from the Scheme 1 caption (furfuryl alcohol 1 equiv, 1,1-dimethoxy-N,N-dimethylpropan-1-amine 1.5 equiv, PhMe, 110 °C, then TMDS 2 equiv, Ti(Oi-Pr)₄ 1.5 equiv, 50 °C; 75%, one pot). The intermediates were written from the established Eschenmoser–Claisen mechanism and the known Ti/silane partial reduction of amides; the paper gives no mechanistic scheme. A chemist should check: that the [3,3] places the new C–C bond on furan C3 (giving a 3-substituted 2-methylfuran after rearomatisation), the α-methyl that comes from the propanamide acetal, and whether the silyl hemiaminal rather than the free hemiaminal should be drawn.",
-          "substrate": {
-            "label": "Furfuryl alcohol",
-            "smiles": "OCc1ccco1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "1,1-dimethoxy-N,N-dimethylpropan-1-amine (N,N-dimethylpropanamide dimethyl acetal, 1.5 equiv)",
-                  "smiles": "CCC(OC)(OC)N(C)C"
-                }
-              ],
-              "conditions": "PhMe, 110 °C",
-              "intermediates": [
-                {
-                  "label": "Mixed acetal (alcohol exchanged for one OMe; C–O formed, C–O broken)",
-                  "forms": [
-                    "CCC(OC)(N(C)C)OCc1ccco1"
-                  ]
-                },
-                {
-                  "label": "Ketene N,O-acetal (second MeOH eliminated; the allyl vinyl ether of the Claisen)",
-                  "forms": [
-                    "CC=C(N(C)C)OCc1ccco1"
-                  ]
-                },
-                {
-                  "label": "Dearomatised 2-methylene-2,3-dihydrofuran ([3,3]: C–C formed at furan C3, C–O broken)",
-                  "forms": [
-                    "C=C1OC=CC1C(C)C(=O)N(C)C"
-                  ]
-                },
-                {
-                  "label": "Rearomatised amide: N,N-dimethyl-2-(2-methylfuran-3-yl)propanamide",
-                  "forms": [
-                    "Cc1occc1C(C)C(=O)N(C)C"
-                  ]
-                }
-              ],
-              "stepLevel": "specialized"
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "1,1,3,3-tetramethyldisiloxane (TMDS, 2 equiv)",
-                  "uncommon": true
-                },
-                {
-                  "text": "Ti(Oi-Pr)₄ (1.5 equiv)"
-                }
-              ],
-              "conditions": "50 °C, then acidic workup (75% over the one-pot sequence)",
-              "intermediates": [
-                {
-                  "label": "Hemiaminal from hydride delivery to the amide carbonyl (drawn free; silylated in the reaction)",
-                  "forms": [
-                    "Cc1occc1C(C)C(O)N(C)C"
-                  ]
-                },
-                {
-                  "label": "Iminium ion (C–O broken)",
-                  "forms": [
-                    "Cc1occc1C(C)C=[N+](C)C"
-                  ]
-                }
-              ],
-              "stepLevel": "graduate"
-            }
-          ],
-          "product": {
-            "label": "2-(2-Methylfuran-3-yl)propanal",
-            "smiles": "Cc1occc1C(C)C=O"
-          },
-          "byproducts": "2 MeOH, HNMe₂, siloxanes",
-          "mechanismRefs": [
-            "A. E. Wick, D. Felix, K. Steen, A. Eschenmoser, Helv. Chim. Acta 1964, 47, 2425 (Eschenmoser–Claisen rearrangement).",
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Eschenmoser–Claisen rearrangement: amide acetal exchange, ketene N,O-acetal, [3,3]).",
-            "S. Bower, K. A. Kreutzer, S. L. Buchwald, Angew. Chem. Int. Ed. Engl. 1996, 35, 1515; and Ti(Oi-Pr)₄/silane partial reduction of amides to aldehydes via hemiaminal and iminium intermediates.",
-            "I. Sharma, D. S. Tan et al. / general: amide to aldehyde hydrosilylation proceeds through a silyl hemiaminal that collapses to an iminium ion hydrolysed on workup."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "1,1-dimethoxy-N,N-dimethylpropan-1-amine (N,N-dimethylpropanamide dimethyl acetal, 1.5 equiv)",
-              "atom": 2
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "1,1-dimethoxy-N,N-dimethylpropan-1-amine (N,N-dimethylpropanamide dimethyl acetal, 1.5 equiv)",
-              "atom": 5
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "1,1-dimethoxy-N,N-dimethylpropan-1-amine (N,N-dimethylpropanamide dimethyl acetal, 1.5 equiv)",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "1,1-dimethoxy-N,N-dimethylpropan-1-amine (N,N-dimethylpropanamide dimethyl acetal, 1.5 equiv)",
-              "atom": 3
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 3
-            },
-            {
-              "transition": "step 2 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "1,1-dimethoxy-N,N-dimethylpropan-1-amine (N,N-dimethylpropanamide dimethyl acetal, 1.5 equiv)",
-              "atom": 7
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 6,
-            "sigmaBondEvents": 8,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              9.5,
-              3.5
-            ],
-            "uncommonReagents": 1,
-            "score": 14.0
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-01",
       "problems": [
         {
@@ -661,10 +311,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              4.0
+              4
             ],
             "uncommonReagents": 2,
-            "score": 7.0
+            "score": 7
           }
         }
       ]
@@ -838,10 +488,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Fischer indole synthesis"
         },
@@ -943,10 +593,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         }
       ]
@@ -1120,10 +770,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Horner–Wadsworth–Emmons olefination"
         },
@@ -1258,7 +908,7 @@
               5.5
             ],
             "uncommonReagents": 1,
-            "score": 15.0
+            "score": 15
           }
         }
       ]
@@ -1497,11 +1147,11 @@
             "sigmaBondEvents": 7,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0,
+              4,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Staudinger reaction"
         },
@@ -1656,10 +1306,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              12.0
+              12
             ],
             "uncommonReagents": 2,
-            "score": 15.0
+            "score": 15
           }
         }
       ]
@@ -1875,11 +1525,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3.0,
+              3,
               1
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Hofmann–Löffler–Freytag reaction"
         },
@@ -2017,7 +1667,7 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "specialized",
             "stepScores": [
-              4.0,
+              4,
               5.5
             ],
             "uncommonReagents": 0,
@@ -2272,7 +1922,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               4.5,
-              3.0,
+              3,
               1
             ],
             "uncommonReagents": 1,
@@ -2419,10 +2069,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -2977,10 +2627,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -3784,7 +3434,7 @@
               1
             ],
             "uncommonReagents": 1,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -4008,7 +3658,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               2.5,
-              3.0
+              3
             ],
             "uncommonReagents": 0,
             "score": 5.5
@@ -4323,10 +3973,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -4499,12 +4149,12 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "graduate",
             "stepScores": [
-              5.0,
+              5,
               1,
               1
             ],
             "uncommonReagents": 1,
-            "score": 8.0
+            "score": 8
           }
         }
       ]
@@ -4693,10 +4343,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -4860,7 +4510,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              3.0,
+              3,
               1,
               5.5
             ],
@@ -5189,7 +4839,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 12.0
+            "score": 12
           }
         }
       ]
@@ -5361,10 +5011,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -5497,7 +5147,7 @@
               7.5
             ],
             "uncommonReagents": 1,
-            "score": 13.0
+            "score": 13
           }
         }
       ]
@@ -6041,10 +5691,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              3.0
+              3
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -6206,7 +5856,7 @@
             "sigmaBondEvents": 11,
             "textbookLevel": "specialized",
             "stepScores": [
-              7.0,
+              7,
               5.5
             ],
             "uncommonReagents": 1,
@@ -6408,14 +6058,14 @@
           "difficulty": {
             "steps": 2,
             "intermediates": 4,
-            "sigmaBondEvents": 6,
+            "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              4.5
+              4
             ],
             "uncommonReagents": 0,
-            "score": 5.5
+            "score": 5
           }
         },
         {
@@ -6543,10 +6193,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              7.0
+              7
             ],
             "uncommonReagents": 1,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -6899,13 +6549,13 @@
             "sigmaBondEvents": 12,
             "textbookLevel": "specialized",
             "stepScores": [
-              2.0,
+              2,
               1,
               1,
-              11.0
+              11
             ],
             "uncommonReagents": 1,
-            "score": 16.0
+            "score": 16
           }
         }
       ]
@@ -7117,11 +6767,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0,
+              4,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -7254,11 +6904,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              6.0,
-              6.0
+              6,
+              6
             ],
             "uncommonReagents": 1,
-            "score": 13.0
+            "score": 13
           }
         }
       ]
@@ -7340,22 +6990,22 @@
               "atom": 2
             },
             {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Benzaldehyde (2 equiv; first portion)",
+              "transition": "step 1 int 3",
+              "mol": "substrate",
               "atom": 0
             },
             {
               "transition": "step 1 int 3",
-              "mol": "substrate",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Benzaldehyde (second equivalent)",
               "atom": 0
             }
           ],
           "difficulty": {
             "steps": 1,
             "intermediates": 3,
-            "sigmaBondEvents": 5,
+            "sigmaBondEvents": 4,
             "textbookLevel": "undergraduate",
             "stepScores": [
               1
@@ -7449,11 +7099,11 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0,
+              4,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -7572,7 +7222,7 @@
               1
             ],
             "uncommonReagents": 0,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -7868,7 +7518,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               5.5,
-              3.0
+              3
             ],
             "uncommonReagents": 3,
             "score": 10.5
@@ -8119,10 +7769,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              5.0
+              5
             ],
             "uncommonReagents": 0,
-            "score": 6.0
+            "score": 6
           }
         },
         {
@@ -8249,11 +7899,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              8.0,
+              8,
               1
             ],
             "uncommonReagents": 0,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -8449,10 +8099,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -8564,7 +8214,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 11.0
+            "score": 11
           }
         }
       ]
@@ -8753,10 +8403,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -8906,12 +8556,12 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              7.0,
-              2.0,
-              5.0
+              7,
+              2,
+              5
             ],
             "uncommonReagents": 3,
-            "score": 16.0
+            "score": 16
           }
         }
       ]
@@ -9865,7 +9515,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 8.0
+            "score": 8
           }
         },
         {
@@ -10338,6 +9988,343 @@
             ],
             "uncommonReagents": 1,
             "score": 8.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "problems": [
+        {
+          "id": "os1945-knoevenagel-piperidine-ethyl-benzalmalonate",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Knoevenagel condensation catalysed by piperidine (with the benzoic acid present in commercial benzaldehyde, as piperidinium benzoate). Piperidine adds to the benzaldehyde carbonyl carbon (C–N formed) to give a carbinolamine, which loses water (C–O broken) to give an N-benzylidenepiperidinium (iminium) ion. The enolate of diethyl malonate (formed by piperidine) adds to the iminium carbon (C–C formed), giving a β-amino diester; elimination of piperidine (C–N broken, C=C formed; E1cB through the malonate enolate) gives diethyl benzylidenemalonate and returns the catalyst.",
+          "source": {
+            "citation": "C. F. H. Allen, F. W. Spangler. Ethyl Benzalmalonate. Org. Synth. 1945, 25, 42 (Coll. Vol. 3, 377).",
+            "doi": "10.15227/orgsyn.025.0042",
+            "context": "Organic Syntheses procedure: diethyl malonate (about 0.63 mol), commercial benzaldehyde (72–76 g; 2–8 % benzoic acid is satisfactory) and piperidine (2–7 mL) are heated in benzene (200 mL); after work-up (extraction with benzene, drying) ethyl benzalmalonate is distilled under reduced pressure (b.p. 140–142 °C/4 mm)."
+          },
+          "verified": false,
+          "verificationNote": "orgsyn.org refused automated access (HTTP 403), so the procedure page itself was not read. Read: search-engine excerpts of the Organic Syntheses page (Coll. Vol. 3, 377): about 0.63 mol diethyl malonate, 72–76 g commercial benzaldehyde (2–8 % benzoic acid is satisfactory), 2–7 mL piperidine, 200 mL benzene, extraction with benzene and drying, b.p. 140–142 °C/4 mm, authors C. F. H. Allen and F. W. Spangler; Crossref: DOI 10.15227/orgsyn.025.0042, 'Ethyl benzalmalonate', 1945. Not seen: heating temperature and time, the separation of water, the washing steps and the yield; the conditions are written as 'heated at reflux' and a chemist should check them against the procedure. Intermediates follow the iminium pathway of the piperidine-catalysed Knoevenagel condensation (Dalessandro et al. 2017); the malonate enolate is not listed because it derives from the reagent and the key ignores protonation state. PubChem (InChIKey connectivity layer, RDKit vs PubChem): benzaldehyde CID 240, diethyl malonate CID 7761, piperidine CID 8082 and diethyl benzylidenemalonate CID 94751 match.",
+          "substrate": {
+            "label": "Benzaldehyde (commercial, 72–76 g; contains 2–8 % benzoic acid)",
+            "smiles": "O=Cc1ccccc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Diethyl malonate (about 0.63 mol)",
+                  "smiles": "CCOC(=O)CC(=O)OCC"
+                },
+                {
+                  "text": "Piperidine (2–7 mL)",
+                  "smiles": "C1CCNCC1"
+                }
+              ],
+              "conditions": "Benzene (200 mL), heated at reflux; extracted, dried and distilled under reduced pressure",
+              "intermediates": [
+                {
+                  "label": "Carbinolamine: piperidine has added to the carbonyl carbon (C–N formed)",
+                  "forms": [
+                    "OC(c1ccccc1)N1CCCCC1",
+                    "[O-]C(c1ccccc1)[NH+]1CCCCC1"
+                  ]
+                },
+                {
+                  "label": "N-Benzylidenepiperidinium (iminium) ion after loss of water (C–O broken); the malonate enolate adds to its carbon next",
+                  "forms": [
+                    "C(=[N+]1CCCCC1)c1ccccc1",
+                    "[CH+](N1CCCCC1)c1ccccc1"
+                  ]
+                },
+                {
+                  "label": "β-Amino diester: the malonate carbon has bonded to the former carbonyl carbon (C–C formed); piperidine then leaves (C–N broken) to give the C=C",
+                  "forms": [
+                    "CCOC(=O)C(C(=O)OCC)C(c1ccccc1)N1CCCCC1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Diethyl benzalmalonate (diethyl benzylidenemalonate, C₁₄H₁₆O₄)",
+            "smiles": "CCOC(=O)C(=Cc1ccccc1)C(=O)OCC"
+          },
+          "byproducts": "H₂O (piperidine is regenerated)",
+          "mechanismRefs": [
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 26 (Knoevenagel reaction).",
+            "E. V. Dalessandro, H. P. Collin, L. G. L. Guimarães, M. S. Valle, J. R. Pliego, Jr. Mechanism of the Piperidine-Catalyzed Knoevenagel Condensation Reaction in Methanol: The Role of Iminium and Enolate Ions. J. Phys. Chem. B 2017, 121, 5300–5307."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Diethyl malonate (about 0.63 mol)",
+              "atom": 5
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 3,
+            "sigmaBondEvents": 4,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 1
+          }
+        },
+        {
+          "id": "os1953-dakin-west-alanine-acetamidobutanone",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, entry 'Dakin–West reaction'.",
+          "reaction": "Dakin–West reaction. Acetic anhydride acetylates the amino group of alanine (N–C formed), and the carboxylic acid of N-acetylalanine forms a mixed anhydride with a second acetic anhydride (O–C formed). The amide oxygen attacks the activated carbonyl (C–O formed, acetate leaves) to give the azlactone 2,4-dimethyl-5(4H)-oxazolone. Pyridine deprotonates C4 of the azlactone (an aromatic oxazol-5-olate), which is C-acetylated by acetic anhydride (C–C formed) to give 4-acetyl-2,4-dimethyl-5(4H)-oxazolone. Acetate/acetic acid opens the ring at the lactone carbonyl (ring C–O broken) to give the β-keto acid (or its carboxylate), which loses CO₂ (C–C broken) to give the enol, which tautomerises to the α-acetamido ketone 3-acetamido-2-butanone.",
+          "source": {
+            "citation": "R. H. Wiley, O. H. Borum. 3-Acetamido-2-butanone. Org. Synth. 1953, 33, 1 (Coll. Vol. 4, 5).",
+            "doi": "10.15227/orgsyn.033.0001",
+            "context": "Organic Syntheses procedure: pyridine (159 mL, 1.98 mol), acetic anhydride (224 mL, 2.35 mol) and vacuum-dried alanine (35.1 g, 0.39 mol) are stirred on the steam bath for 6 h after the solid has dissolved; excess pyridine and acetic anhydride and the acetic acid are removed under reduced pressure, and refractionation gives 3-acetamido-2-butanone (41–45 g, 81–88 %, b.p. 102–106 °C/2 mm)."
+          },
+          "verified": false,
+          "verificationNote": "orgsyn.org refused automated access (HTTP 403), so the procedure page itself was not read. Read: search-engine excerpts quoting the Organic Syntheses text (Coll. Vol. 4, 5): 156.6 g (159 mL, 1.98 mol) pyridine, 239.9 g (224 mL, 2.35 mol) acetic anhydride, 35.1 g (0.39 mol) vacuum-dried alanine, stirred on the steam bath for 6 h after solution is complete; excess pyridine and anhydride and the acetic acid removed at reduced pressure; refractionation gives 41–45 g (81–88 %), b.p. 102–106 °C/2 mm; lower ratios of pyridine or anhydride lower the yield. Authors (R. H. Wiley, O. H. Borum) from a search summary; Crossref: DOI 10.15227/orgsyn.033.0001, '3-Acetamido-2-butanone', 1953. Whether the alanine is DL or L was not seen (the product is racemic either way). Intermediates follow the established Dakin–West mechanism through the azlactone (Kürti–Czakó; Buchanan 1988); acetic anhydride is listed twice because two acetyl groups end up in the product; the mixed anhydride that activates the acid before ring closure is described in 'reaction' and in the azlactone label but not listed as an intermediate (its acetyl group leaves again). The oxazol-5-olate (deprotonated azlactone) and the enol of the product are not listed because the key ignores protonation state and keto/enol tautomers. PubChem (InChIKey connectivity layer, RDKit vs PubChem): alanine CID 5950, acetic anhydride CID 7918 and 3-acetamido-2-butanone CID 97923 match.",
+          "substrate": {
+            "label": "Alanine (35.1 g, 0.39 mol; dried under vacuum)",
+            "smiles": "CC(N)C(=O)O"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Acetic anhydride (224 mL, 2.35 mol)",
+                  "smiles": "CC(=O)OC(C)=O"
+                },
+                {
+                  "text": "Acetic anhydride (same charge, second equivalent)",
+                  "smiles": "CC(=O)OC(C)=O"
+                },
+                {
+                  "text": "Pyridine (159 mL, 1.98 mol)"
+                }
+              ],
+              "conditions": "Steam bath, stirred, 6 h after the solid has dissolved; volatile material removed under reduced pressure, product distilled",
+              "intermediates": [
+                {
+                  "label": "N-Acetylalanine: the amino group has been acetylated (N–C formed)",
+                  "forms": [
+                    "CC(NC(C)=O)C(=O)O"
+                  ]
+                },
+                {
+                  "label": "Azlactone 2,4-dimethyl-5(4H)-oxazolone: after activation of the acid as the mixed anhydride with acetic anhydride, the amide oxygen has attacked the activated carbonyl (C–O formed, acetate lost); deprotonated at C4 it is acetylated next",
+                  "forms": [
+                    "CC1N=C(C)OC1=O"
+                  ]
+                },
+                {
+                  "label": "4-Acetyl-2,4-dimethyl-5(4H)-oxazolone after C-acetylation at C4 (C–C formed); acetate then opens the ring at C5",
+                  "forms": [
+                    "CC(=O)C1(C)N=C(C)OC1=O"
+                  ]
+                },
+                {
+                  "label": "β-Keto acid 2-acetamido-2-methyl-3-oxobutanoic acid after ring opening (ring C–O broken); it loses CO₂ (C–C broken) next",
+                  "forms": [
+                    "CC(=O)C(C)(NC(C)=O)C(=O)O",
+                    "CC(=O)C(C)(NC(C)=O)C(=O)[O-]"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "3-Acetamido-2-butanone (N-(3-oxobutan-2-yl)acetamide, C₆H₁₁NO₂)",
+            "smiles": "CC(=O)C(C)NC(C)=O"
+          },
+          "byproducts": "CO₂, acetic acid (pyridinium acetate)",
+          "mechanismRefs": [
+            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, 2005, 'Dakin–West reaction'.",
+            "H. D. Dakin, R. West. A General Reaction of Amino Acids. J. Biol. Chem. 1928, 78, 91–104.",
+            "G. L. Buchanan. The Dakin–West Reaction. Chem. Soc. Rev. 1988, 17, 91–109."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 2
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Acetic anhydride (224 mL, 2.35 mol)",
+              "atom": 3
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Acetic anhydride (same charge, second equivalent)",
+              "atom": 1
+            },
+            {
+              "transition": "product",
+              "mol": "substrate",
+              "atom": 3
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 4,
+            "sigmaBondEvents": 9,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              6.5
+            ],
+            "uncommonReagents": 0,
+            "score": 6.5
+          }
+        },
+        {
+          "id": "anie2026-fluoromalonate-piperideine-pyrroline-tricycle-tetraponerine",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Sequential one-pot organocatalytic additions of a malonate to two cyclic imines. Step 1: the cinchona alkaloid–urea catalyst C2 deprotonates dimethyl fluoromalonate and controls the face of attack; the fluoromalonate carbon adds to the imine carbon of Δ¹-piperideine (C–C formed; enantioselective Mannich-type addition), giving dimethyl 2-fluoro-2-(piperidin-2-yl)malonate. Piperideine reacts too slowly with this secondary amine for the sequence to continue, so the reaction stops at the mono-addition product. Step 2: acetic acid (10 mol%) suppresses the retro-Mannich reaction back to the malonate and piperideine (and the formation of the 5-6-5 tricycle); the piperidine nitrogen adds to the imine carbon of the added Δ¹-pyrroline (N–C formed), giving an aminal; the new pyrrolidine N–H adds to one methyl ester (N–C formed, tetrahedral intermediate) and methoxide leaves (C–OMe broken), closing the six-membered lactam of the 6-6-5 tricycle. The catalyst sets the configuration in the first addition; the second addition is under substrate control.",
+          "source": {
+            "citation": "F. Kölblin, H. Wennemers. Organocatalytic Enantioselective Addition of Malonates to Cyclic Imines: A Short Total Synthesis of Tetraponerine T-1. Angew. Chem. Int. Ed. 2026, 65, e8336123.",
+            "doi": "10.1002/anie.8336123",
+            "context": "Scheme 4 of the paper and SI General Procedure 6: dimethyl fluoromalonate (0.2 mmol) and Δ¹-piperideine (3.0 equiv) with the cinchona alkaloid–urea catalyst C2 (10 mol%) in CH₂Cl₂ (0.1 M) stop at the mono-addition product; after 2 days acetic acid (10 mol%) and Δ¹-pyrroline (2.5 equiv) are added to the same pot and the mixture is stirred for 18 h at 4 °C, giving the 6-6-5 tricycle 4a (90 %, d.r. > 20:1, 91 % ee). This one-pot sequence is a scope example of the method whose 5-6-5 analogue starts the tetraponerine T-1 route; it is not itself a step of that route (exception for the 2026-12-03 set)."
+          },
+          "verified": false,
+          "verificationNote": "Read: full text (PubMed Central PMC13573027, without the scheme images) and the SI (Europe PMC supplementary files, PDF converted to text by the scheduled run of 2026-12-02; the excerpts used here were recovered from that run's transcript, and a new download failed): General Procedure 6 (catalyst C2 12.2 mg, 0.02 mmol, 10 mol%; CH₂Cl₂ 2 mL, 0.1 M; fluoromalonate 0.2 mmol; Δ¹-piperideine 0.6 mmol, 3.0 equiv; after 2 days acetic acid 0.02 mmol and Δ¹-pyrroline 0.5 mmol, 2.5 equiv, 18 h at 4 °C; solvent removed, flash chromatography), the data of 4a (dimethyl fluoromalonate 0.2 mmol; 48.5 mg, 90 %, 91 % ee; HRMS C₁₃H₁₉FN₂NaO₃ [M+Na]⁺) and Tables S7–S8. The SI writes the acetic acid as '0.01 equiv.', but 0.02 mmol on a 0.2 mmol scale is 0.1 equiv and the main text gives 10 mol%, used here. General Procedure 6 does not state the temperature of the first stage, so none is given. Not read from a drawing: the structure of catalyst C2 (given as text) and the structure of 4a, which follows from its SI name (methyl (6R,6aS,11aS)-6-fluoro-5-oxodecahydro-5H-pyrido[1,2-c]pyrrolo[1,2-a]pyrimidine-6-carboxylate), the HRMS formula (C₁₃H₁₉FN₂O₃) and the mechanism in the text; a chemist should check 4a against Scheme 4. The step-2 intermediates (aminal, tetrahedral intermediate) are drawn from the mechanism described in the text (the mono-addition product with its nucleophilic amino group attacks the second imine; the amine then closes the lactam on the ester); the paper isolates the mono-addition products but does not show the step-2 intermediates. Classification for this set: Δ¹-piperideine marked uncommon (prepared from N-chloropiperidine, SI General Procedure 1; not in the course sources), and the advanced minimum score lowered to 7.5 for 2026-12-03 only. Online publication 2026-07-11 (Crossref; 183-day window); licence CC BY 4.0 (Crossref). PubChem (InChIKey connectivity layer, RDKit vs PubChem): dimethyl fluoromalonate CID 2737111, 2,3,4,5-tetrahydropyridine CID 68161 and 1-pyrroline CID 79803 match; 4a has no PubChem entry.",
+          "substrate": {
+            "label": "Dimethyl fluoromalonate (0.2 mmol)",
+            "smiles": "COC(=O)C(F)C(=O)OC"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "Δ¹-Piperideine (2,3,4,5-tetrahydropyridine, 3.0 equiv)",
+                  "smiles": "C1=NCCCC1",
+                  "uncommon": true
+                },
+                {
+                  "text": "Cinchona alkaloid–urea catalyst C2 (10 mol%)",
+                  "uncommon": true
+                }
+              ],
+              "conditions": "CH₂Cl₂ (0.1 M), 2 days",
+              "intermediates": [
+                {
+                  "label": "Mono-addition product: dimethyl 2-fluoro-2-(piperidin-2-yl)malonate (C–C formed between the fluoromalonate carbon and the imine carbon); its N–H adds to the second imine next",
+                  "forms": [
+                    "COC(=O)C(F)(C1CCCCN1)C(=O)OC",
+                    "COC(=O)C(F)(C1CCCC[NH2+]1)C(=O)OC"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Acetic acid (10 mol%)"
+                },
+                {
+                  "text": "Δ¹-Pyrroline (3,4-dihydro-2H-pyrrole, 2.5 equiv)",
+                  "smiles": "C1=NCCC1"
+                }
+              ],
+              "conditions": "Added to the same pot; 4 °C, 18 h; solvent removed under reduced pressure, flash chromatography (silica, CH₂Cl₂ to CH₂Cl₂/MeOH 90:10)",
+              "intermediates": [
+                {
+                  "label": "Aminal: the piperidine nitrogen has added to the pyrroline imine carbon (N–C formed)",
+                  "forms": [
+                    "COC(=O)C(F)(C1CCCCN1C1CCCN1)C(=O)OC"
+                  ]
+                },
+                {
+                  "label": "Tetrahedral intermediate: the pyrrolidine nitrogen has added to one ester carbonyl (N–C formed); methoxide then leaves (C–OMe broken)",
+                  "forms": [
+                    "COC(=O)C1(F)C2CCCCN2C2CCCN2C1(O)OC",
+                    "COC(=O)C1(F)C2CCCCN2C2CCCN2C1([O-])OC"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "6-6-5 Tricycle 4a: methyl 6-fluoro-5-oxodecahydro-5H-pyrido[1,2-c]pyrrolo[1,2-a]pyrimidine-6-carboxylate (C₁₃H₁₉FN₂O₃; 6R,6aS,11aS; 90 %, 91 % ee)",
+            "smiles": "COC(=O)C1(F)C2CCCCN2C2CCCN2C1=O"
+          },
+          "byproducts": "MeOH; excess piperideine and pyrroline",
+          "mechanismRefs": [
+            "F. Kölblin, H. Wennemers, Angew. Chem. Int. Ed. 2026, 65, e8336123 (mono-addition products isolated; second addition under substrate control, Table 2; reaction progress by ¹⁹F NMR, Scheme 6).",
+            "M. Arend, B. Westermann, N. Risch, Modern Variants of the Mannich Reaction, Angew. Chem. Int. Ed. 1998, 37, 1044–1070."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 4
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Δ¹-Piperideine (2,3,4,5-tetrahydropyridine, 3.0 equiv)",
+              "atom": 0
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Δ¹-Pyrroline (3,4-dihydro-2H-pyrrole, 2.5 equiv)",
+              "atom": 0
+            },
+            {
+              "transition": "step 2 int 2",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "product",
+              "mol": "substrate",
+              "atom": 8
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 3,
+            "sigmaBondEvents": 4,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              4.5,
+              1
+            ],
+            "uncommonReagents": 2,
+            "score": 7.5
           }
         }
       ]

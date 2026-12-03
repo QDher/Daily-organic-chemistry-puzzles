@@ -2708,8 +2708,8 @@
    "reagentsWithSmiles": 2,
    "uncommonReagents": 0,
    "hints": 4,
-   "difficultyScore": 5.5,
-   "sigmaBondEvents": 6,
+   "difficultyScore": 5,
+   "sigmaBondEvents": 5,
    "substrate": {
     "heavyAtoms": 20,
     "rings": 2,
@@ -3138,7 +3138,7 @@
    "uncommonReagents": 0,
    "hints": 3,
    "difficultyScore": 1,
-   "sigmaBondEvents": 5,
+   "sigmaBondEvents": 4,
    "substrate": {
     "heavyAtoms": 4,
     "rings": 0,
@@ -4231,6 +4231,133 @@
     "mw": 310.1
    },
    "heavyAtomChange": 9,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "anie2026-fluoromalonate-piperideine-pyrroline-tricycle-tetraponerine",
+   "date": "2026-12-03",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Sequential one-pot organocatalytic additions of a malonate to two cyclic imines. Step 1: the cinchona alkaloid–urea catalyst C2 deprotonates dimethyl fluoromalonate and controls the face of attack; the fluoromalonate carbon adds to the imine carbon of Δ¹-piperideine (C–C formed; enantioselective Mannich-type addition), giving dimethyl 2-fluoro-2-(piperidin-2-yl)malonate. Piperideine reacts too slowly with this secondary amine for the sequence to continue, so the reaction stops at the mono-addition product. Step 2: acetic acid (10 mol%) suppresses the retro-Mannich reaction back to the malonate and piperideine (and the formation of the 5-6-5 tricycle); the piperidine nitrogen adds to the imine carbon of the added Δ¹-pyrroline (N–C formed), giving an aminal; the new pyrrolidine N–H adds to one methyl ester (N–C formed, tetrahedral intermediate) and methoxide leaves (C–OMe broken), closing the six-membered lactam of the 6-6-5 tricycle. The catalyst sets the configuration in the first addition; the second addition is under substrate control.",
+   "source": "anie",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 3,
+   "forms": 5,
+   "stepLevels": [
+    "specialized",
+    "undergraduate"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 2,
+   "hints": 5,
+   "difficultyScore": 7.5,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 10,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 0,
+    "fsp3": 0.6,
+    "mw": 150
+   },
+   "product": {
+    "heavyAtoms": 19,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 6,
+    "stereocentres": 3,
+    "fsp3": 0.85,
+    "mw": 270.1
+   },
+   "heavyAtomChange": 9,
+   "ringChange": 3,
+   "verified": false
+  },
+  {
+   "id": "os1945-knoevenagel-piperidine-ethyl-benzalmalonate",
+   "date": "2026-12-03",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Knoevenagel condensation catalysed by piperidine (with the benzoic acid present in commercial benzaldehyde, as piperidinium benzoate). Piperidine adds to the benzaldehyde carbonyl carbon (C–N formed) to give a carbinolamine, which loses water (C–O broken) to give an N-benzylidenepiperidinium (iminium) ion. The enolate of diethyl malonate (formed by piperidine) adds to the iminium carbon (C–C formed), giving a β-amino diester; elimination of piperidine (C–N broken, C=C formed; E1cB through the malonate enolate) gives diethyl benzylidenemalonate and returns the catalyst.",
+   "source": "os",
+   "sourceYear": 1945,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 5,
+   "stepLevels": [
+    "undergraduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 1,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 8,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 106
+   },
+   "product": {
+    "heavyAtoms": 18,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 4,
+    "stereocentres": 0,
+    "fsp3": 0.29,
+    "mw": 248.1
+   },
+   "heavyAtomChange": 10,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "os1953-dakin-west-alanine-acetamidobutanone",
+   "date": "2026-12-03",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Dakin–West reaction. Acetic anhydride acetylates the amino group of alanine (N–C formed), and the carboxylic acid of N-acetylalanine forms a mixed anhydride with a second acetic anhydride (O–C formed). The amide oxygen attacks the activated carbonyl (C–O formed, acetate leaves) to give the azlactone 2,4-dimethyl-5(4H)-oxazolone. Pyridine deprotonates C4 of the azlactone (an aromatic oxazol-5-olate), which is C-acetylated by acetic anhydride (C–C formed) to give 4-acetyl-2,4-dimethyl-5(4H)-oxazolone. Acetate/acetic acid opens the ring at the lactone carbonyl (ring C–O broken) to give the β-keto acid (or its carboxylate), which loses CO₂ (C–C broken) to give the enol, which tautomerises to the α-acetamido ketone 3-acetamido-2-butanone.",
+   "source": "os",
+   "sourceYear": 1953,
+   "steps": 1,
+   "intermediates": 4,
+   "forms": 5,
+   "stepLevels": [
+    "graduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 6.5,
+   "sigmaBondEvents": 9,
+   "substrate": {
+    "heavyAtoms": 6,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 1,
+    "fsp3": 0.67,
+    "mw": 89
+   },
+   "product": {
+    "heavyAtoms": 9,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 1,
+    "fsp3": 0.67,
+    "mw": 129.1
+   },
+   "heavyAtomChange": 3,
    "ringChange": 0,
    "verified": false
   }
