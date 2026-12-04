@@ -685,10 +685,111 @@
   {
    "doi": "10.1002/anie.7044179",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Scheme 2B, gem-diphenyl sulfonium salt 24 and 2,5-dimethylfuran to the oxabicyclic adduct 6",
+     "summary": "Sodium tert-butoxide deprotonates the aryl sulfonium salt ortho to sulfur; loss of the cyclic sulfide releases the aryne, which 2,5-dimethylfuran traps in a [4 + 2] cycloaddition, while deprotonation on the scaffold is unproductive because the scaffold-derived aryne is recaptured by its own sulfide and reprotonated back to the precursor.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-04",
+      "parts": "main text (design, Scheme 1 and Scheme 2 discussion with the scaffold comparison); Scheme 2 image; SI not read",
+      "substrate": {
+       "name": "gem-diphenyl aryl sulfonium triflate 24 (4-biphenylyl on sulfur, 9,9-diphenylthioxanthenium scaffold)",
+       "smiles": "c1ccc(-c2ccc([S+]3c4ccccc4C(c4ccccc4)(c4ccccc4)c4ccccc43)cc2)cc1.[O-]S(=O)(=O)C(F)(F)F"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "2,5-dimethylfuran",
+        "amount": "5.0 equiv",
+        "smiles": "Cc1ccc(C)o1"
+       },
+       {
+        "step": 1,
+        "name": "sodium tert-butoxide",
+        "amount": "2.5 equiv",
+        "smiles": "CC(C)(C)[O-].[Na+]"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "PhCF3 (0.1 M), 60 degC, 3 h; adduct 6 84% as a single regioisomer with the gem-diphenyl scaffold (gem-dimethyl 81%; thianthrenium salt 1 gives 30% of 6 and 31% of the scaffold-derived product; tetrafluorothianthrenium and phenoxathiinium are worse)"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "C1#CC=C(c2ccccc2)C=C1",
+        "where": "the target aryne released from the substrate ring after deprotonation ortho to sulfur and loss of the sulfide",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "1,4-dimethyl-1,4-epoxy-1,4-dihydronaphthalene bearing the biphenyl substituent (6)",
+       "smiles": "CC12C=CC(C)(O1)c1ccc(-c3ccccc3)cc12",
+       "yield": "84%"
+      },
+      "mechanism": [
+       "Main text: with thianthrenium salts the base can deprotonate either the substrate ring or the scaffold, and an electronically unbiased substrate gives roughly equal amounts of the wanted adduct and the scaffold-derived product.",
+       "Main text: replacing the scaffold C-H bonds with methyl groups does not help; that precursor instead undergoes a thia-Stevens rearrangement in 70% yield, which shows that proton transfer competes with aryne formation.",
+       "Main text: in the proposed aryne rebound, deprotonation on the scaffold opens the ring to an aryne tethered to a sulfide, which recaptures it intramolecularly to a zwitterion that is reprotonated back to the starting salt, so only the substrate-derived aryne is consumed; deuterium labelling, intermolecular sulfide trapping and DFT support this over direct proton transfer.",
+       "Main text: the precursors are made directly from arene C-H bonds or arylboronic acids, and the arynes undergo [4+2] cycloaddition, nucleophilic addition, insertion and ene reactions, including on complex molecules and with fluoride-sensitive partners."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-04",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "gem-diphenyl aryl sulfonium triflate 24 (4-biphenylyl on sulfur, 9,9-diphenylthioxanthenium scaffold)",
+         "rdkit": "parses",
+         "formula": "C38H27F3O3S2",
+         "inchikey14": "HQJYMWUWWDWODO",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "2,5-dimethylfuran",
+         "rdkit": "parses",
+         "formula": "C6H8O",
+         "inchikey14": "GSNUFIFRDBKVIE",
+         "pubchem": "connectivity match, CID 12266, 13595812, 71309481"
+        },
+        {
+         "role": "reagent",
+         "name": "sodium tert-butoxide",
+         "rdkit": "parses",
+         "formula": "C4H9NaO",
+         "inchikey14": "MFRIHAYPQRLWNB",
+         "pubchem": "connectivity match, CID 23676156"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "the target aryne released from the substrate ring after deprotonation ortho to sulfur and loss of the sulfide",
+         "rdkit": "parses",
+         "formula": "C12H8",
+         "inchikey14": "JSIKLKVEONCYHI"
+        },
+        {
+         "role": "product",
+         "name": "1,4-dimethyl-1,4-epoxy-1,4-dihydronaphthalene bearing the biphenyl substituent (6)",
+         "rdkit": "parses",
+         "formula": "C18H16O",
+         "inchikey14": "YPFCVYLEKSNNAP",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-04: read with institutional access (full text at /doi/full; Scheme 2 comparison read as an image; SI not read). One sequence recorded: aryne generation from a gem-diphenyl aryl sulfonium salt and its trapping with 2,5-dimethylfuran.",
    "foundBy": [
     "reaction"
    ],
