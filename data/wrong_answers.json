@@ -17,6 +17,16 @@
    },
    "examples": []
   },
+  "anie2026-mn-oac3-transannular-hat-cyclization-dmp-pestalustaine": {
+   "rejected": 11,
+   "visitors": 11,
+   "categories": {
+    "other": 5,
+    "fragment_difference": 4,
+    "same_skeleton": 2
+   },
+   "examples": []
+  },
   "anie2026-photoredox-ring-expansion-aldol-melicodenone": {
    "rejected": 2,
    "visitors": 2,
@@ -178,6 +188,16 @@
     }
    ]
   },
+  "jacs2026-ses-sulfonylation-tms-ebx-ynamide-cc1065": {
+   "rejected": 3,
+   "visitors": 3,
+   "categories": {
+    "other": 1,
+    "isomer": 1,
+    "same_skeleton": 1
+   },
+   "examples": []
+  },
   "jacs2026-ticl4-allenylsilane-annulation-arnicenone": {
    "rejected": 14,
    "visitors": 14,
@@ -250,6 +270,23 @@
    },
    "examples": []
   },
+  "os1923-diazotization-sandmeyer-o-chlorotoluene": {
+   "rejected": 3,
+   "visitors": 3,
+   "categories": {
+    "same_skeleton": 2,
+    "fragment_difference": 1
+   },
+   "examples": []
+  },
+  "os1927-acetoacetic-ester-ketonic-cleavage-methyl-amyl-ketone": {
+   "rejected": 3,
+   "visitors": 3,
+   "categories": {
+    "fragment_difference": 3
+   },
+   "examples": []
+  },
   "os1932-claisen-schmidt-dibenzalacetone": {
    "rejected": 1,
    "visitors": 1,
@@ -285,6 +322,38 @@
    },
    "examples": []
   },
+  "os1950-stobbe-condensation-benzophenone-diethyl-succinate": {
+   "rejected": 9,
+   "visitors": 12,
+   "categories": {
+    "fragment_difference": 5,
+    "same_skeleton": 2,
+    "other": 5
+   },
+   "examples": [
+    {
+     "smiles": "CCOC(=O)C(CC(=O)O)C(O)(c1ccccc1)c1ccccc1",
+     "visitors": 2,
+     "category": "fragment_difference (+H2O)",
+     "nearest": "product",
+     "similarity": 0.81
+    },
+    {
+     "smiles": "CCOC(=O)C(CC(=O)O)C(c1ccccc1)c1ccccc1",
+     "visitors": 2,
+     "category": "same_skeleton",
+     "nearest": "product",
+     "similarity": 0.43
+    },
+    {
+     "smiles": "O=C1CC(C(=O)O)C(c2ccccc2)(c2ccccc2)O1",
+     "visitors": 2,
+     "category": "other",
+     "nearest": "step 1 intermediate 3",
+     "similarity": 0.65
+    }
+   ]
+  },
   "os1959-favorskii-chlorocyclohexanone-cyclopentanecarboxylate": {
    "rejected": 3,
    "visitors": 4,
@@ -299,6 +368,38 @@
      "category": "fragment_difference (+H2O)",
      "nearest": "step 1 intermediate 1",
      "similarity": 0.45
+    }
+   ]
+  },
+  "os1986-schreiber-ozonolysis-cyclohexene-methyl-oxohexanoate": {
+   "rejected": 16,
+   "visitors": 20,
+   "categories": {
+    "fragment_difference": 15,
+    "other": 4,
+    "same_skeleton": 1
+   },
+   "examples": [
+    {
+     "smiles": "O=CCCCCC=O",
+     "visitors": 3,
+     "category": "fragment_difference (-CH2O)",
+     "nearest": "product",
+     "similarity": 0.56
+    },
+    {
+     "smiles": "C1CCC2OOC(C1)O2",
+     "visitors": 2,
+     "category": "fragment_difference (-MeOH)",
+     "nearest": "step 1 intermediate 3",
+     "similarity": 0.37
+    },
+    {
+     "smiles": "O=CCCCCC(=O)O",
+     "visitors": 2,
+     "category": "fragment_difference (-MeOH)",
+     "nearest": "step 1 intermediate 3",
+     "similarity": 0.54
     }
    ]
   },

@@ -4360,6 +4360,136 @@
    "heavyAtomChange": 3,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "ccc1967-arnold-reagent-formylation-ethyl-diazoacetate",
+   "date": "2026-12-04",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Vilsmeier-type formylation of a diazo ester. The nucleophilic diazo carbon attacks the iminium carbon of the chloromethylene dimethyliminium salt (C-C formed), the chloride leaves (C-Cl broken) and the proton of the former diazo carbon is lost (C-H broken), giving a diazo-stabilised vinylogous amidinium salt. Aqueous acetic acid then adds water to the iminium carbon (C-O formed) and the hemiaminal loses dimethylamine (C-N broken) to give the aldehyde.",
+   "source": "ccc",
+   "sourceYear": 1967,
+   "steps": 2,
+   "intermediates": 3,
+   "forms": 4,
+   "stepLevels": [
+    "graduate",
+    "undergraduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 1,
+   "hints": 4,
+   "difficultyScore": 5,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 8,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 4,
+    "stereocentres": 0,
+    "fsp3": 0.5,
+    "mw": 114
+   },
+   "product": {
+    "heavyAtoms": 10,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 0,
+    "fsp3": 0.4,
+    "mw": 142
+   },
+   "heavyAtomChange": 2,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-dihydroxylation-cleavage-reductive-amination-massadine",
+   "date": "2026-12-04",
+   "level": "advanced",
+   "textbookLevel": "graduate",
+   "reaction": "One-pot dihydroxylation / glycol cleavage / reductive amination of the alkene side chain of the bicyclic pyrazoline. OsO4 with NMO as reoxidant turns the (E)-alkene into the vicinal diol (two C-O formed); Pb(OAc)4 cleaves that diol (C-C broken), leaving an aldehyde on the ring and releasing the silyloxy aldehyde fragment; dibenzylamine adds to the aldehyde (C-N formed) to give the carbinolamine, which loses water (C-O broken) to the iminium ion, and NaBH(OAc)3 delivers hydride to the iminium carbon (C-H formed) to give the tertiary amine.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 4,
+   "intermediates": 4,
+   "forms": 4,
+   "stepLevels": [
+    "graduate",
+    "graduate",
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 5,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 1,
+   "hints": 2,
+   "difficultyScore": 8.5,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 38,
+    "rings": 2,
+    "aromaticRings": 0,
+    "heteroatoms": 11,
+    "stereocentres": 6,
+    "fsp3": 0.85,
+    "mw": 570.3
+   },
+   "product": {
+    "heavyAtoms": 43,
+    "rings": 4,
+    "aromaticRings": 2,
+    "heteroatoms": 10,
+    "stereocentres": 6,
+    "fsp3": 0.58,
+    "mw": 609.3
+   },
+   "heavyAtomChange": 5,
+   "ringChange": 2,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-dmap-boc-protection-acetylpyrrole-ester-cc1065",
+   "date": "2026-12-04",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Nucleophilic catalysis by DMAP in a carbamate (Boc) protection. The pyridine nitrogen of DMAP attacks one carbonyl of di-tert-butyl dicarbonate (C-N formed) and tert-butyl carbonate leaves (C-O broken), giving the acylpyridinium ion. The pyrrole nitrogen, deprotonated by triethylamine, adds to that carbonyl (C-N formed) to give the tetrahedral intermediate, from which DMAP leaves (C-N broken) to give the N-Boc pyrrole; the carbonate taken off at the start falls apart to CO2 and tert-butanol.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 1,
+   "sigmaBondEvents": 14,
+   "substrate": {
+    "heavyAtoms": 15,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 0,
+    "fsp3": 0.8,
+    "mw": 218.1
+   },
+   "product": {
+    "heavyAtoms": 19,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 6,
+    "stereocentres": 0,
+    "fsp3": 0.46,
+    "mw": 267.1
+   },
+   "heavyAtomChange": 4,
+   "ringChange": 1,
+   "verified": false
   }
  ]
 }

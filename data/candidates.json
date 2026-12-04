@@ -4,19 +4,79 @@
   {
    "date": "2026-12-03",
    "since": "2026-06-03",
-   "new": 0,
+   "new": 7,
    "errors": 0,
-   "inWindow": 1071,
-   "readable": 365,
-   "readableUnused": 344,
-   "unscreened": 1071,
-   "readableUnscreened": 365,
-   "readableMethod": 224,
-   "readableMechanism": 44,
+   "inWindow": 1078,
+   "readable": 376,
+   "readableUnused": 355,
+   "unscreened": 1078,
+   "readableUnscreened": 376,
+   "readableMethod": 232,
+   "readableMechanism": 45,
    "openSequences": 0
   }
  ],
  "candidates": [
+  {
+   "doi": "10.1126/science.aeh7574",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Chiral tertiary alcohols and epoxides from asymmetric C-H activation of α-oxy amides.",
+   "journal": "Science",
+   "published": "2026-12-03",
+   "fullText": false,
+   "lastSeen": "2026-12-03",
+   "usedIn": [],
+   "suppl": false,
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c19497",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Decoupling Catalytic Sites in Space: Tailored Tandem Dehydrogenative Coupling of Ethanol into Aromatic Alcohols as Potential Jet-Fuel Precursors.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-03",
+   "fullText": false,
+   "lastSeen": "2026-12-03",
+   "usedIn": [],
+   "suppl": false,
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c17454",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Heterogeneous-Homogeneous Dehydrogenation-Cyclization Cascades Mediated by Lewis Acid-Base Site Pairs on ZrO2-Based Catalysts.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-03",
+   "fullText": false,
+   "lastSeen": "2026-12-03",
+   "usedIn": [],
+   "suppl": false,
+   "priority": 0,
+   "method": 1
+  },
   {
    "doi": "10.1021/jacs.6c17282",
    "firstSeen": "2026-12-03",
@@ -34,6 +94,66 @@
    "suppl": false,
    "lastSeen": "2026-12-03",
    "usedIn": [],
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1002/anie.6033293",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Multicomponent One-Pot Construction of Fully π-Conjugated Imidazo[1,2-a]pyridine-Linked Covalent Organic Frameworks for Efficient Photocatalysis.",
+   "journal": "Angew. Chem. Int. Ed.",
+   "published": "2026-12-03",
+   "fullText": false,
+   "lastSeen": "2026-12-03",
+   "usedIn": [],
+   "suppl": false,
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1002/anie.5343323",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "TEV Protease-Mediated Cysteine Deprotection for One-Pot Chemical Protein Synthesis.",
+   "journal": "Angew. Chem. Int. Ed.",
+   "published": "2026-12-03",
+   "fullText": false,
+   "lastSeen": "2026-12-03",
+   "usedIn": [],
+   "suppl": false,
+   "priority": 2,
+   "method": 1
+  },
+  {
+   "doi": "10.1002/anie.4790968",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Regulating Wide‑Bandgap Perovskite Crystallization at the Buried Interface via Retarded Two‑Dimensional Phase Transition.",
+   "journal": "Angew. Chem. Int. Ed.",
+   "published": "2026-12-03",
+   "fullText": false,
+   "lastSeen": "2026-12-03",
+   "usedIn": [],
+   "suppl": false,
    "priority": 0,
    "method": 1
   },
@@ -2272,10 +2392,57 @@
   {
    "doi": "10.1021/jacs.6c16182",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "total-synthesis",
+   "access": "full-text+si",
+   "sequences": [
+    {
+     "ref": "Scheme 2, 10a to 18a (one-pot procedure, SI)",
+     "summary": "OsO4/NMO dihydroxylation of the side-chain alkene, Pb(OAc)4 glycol cleavage, then reductive amination with dibenzylamine and NaBH(OAc)3 in one pot.",
+     "fit": "advanced",
+     "status": "used",
+     "problemId": "jacs2026-dihydroxylation-cleavage-reductive-amination-massadine"
+    },
+    {
+     "ref": "SI, preparation of ethyl 2-diazo-3-oxopropanoate (12)",
+     "summary": "Formylation of ethyl diazoacetate with Arnold's reagent in CHCl3, then hydrolysis of the iminium with aqueous acetic acid.",
+     "fit": "graduate",
+     "status": "used",
+     "problemId": "ccc1967-arnold-reagent-formylation-ethyl-diazoacetate"
+    },
+    {
+     "ref": "Scheme 2, 11 + 12 to 10a",
+     "summary": "LDA/LiCl enolization of the symmetrical dienoate, aldol addition to formyldiazoacetate and intramolecular [3+2] cycloaddition of the diazo group onto one alkene.",
+     "fit": "advanced",
+     "status": "rejected",
+     "reason": "only one distinct intermediate after the comparison key (the lithium enolate is the substrate and the kinetic cycloadduct is a stereoisomer of the product)"
+    },
+    {
+     "ref": "Scheme 2, 7 to 1 (NBS/MeOH, then MeCN, aq. HCl, 45 degC)",
+     "summary": "Oxidation of the aminoimidazole of premassadine with NBS in methanol to the dimethoxy adducts, then acid-promoted B-ring closure to massadine.",
+     "fit": "advanced",
+     "status": "rejected",
+     "reason": "the paper does not describe the mechanism of the methanol addition, so the intermediates cannot be drawn unambiguously"
+    },
+    {
+     "ref": "Scheme 2, 17 to 11",
+     "summary": "Deconjugative Johnson-Claisen rearrangement of an allylic alcohol with trimethyl orthoacetate and catalytic propionic acid at 145 degC.",
+     "fit": "graduate",
+     "status": "open"
+    },
+    {
+     "ref": "Scheme 2, 16 to 17 (SI)",
+     "summary": "Red-Al reduction of a propargylic/enyne alcohol to the (E,E)-diene at -50 degC.",
+     "fit": "graduate",
+     "status": "open"
+    },
+    {
+     "ref": "Scheme 2, 22 to 8 (IBX, AcOH, DMSO, then MeOH, 55 degC)",
+     "summary": "IBX oxidation of a primary alcohol to the hemiaminal and dehydration to the aminoimidazole on heating in methanol.",
+     "fit": "advanced",
+     "status": "open"
+    }
+   ],
+   "note": "2026-12-03: full text and supporting information read from Europe PMC (PMC13822346); schemes and SI procedures available.",
    "foundBy": [
     "abstract",
     "concept",
@@ -2290,12 +2457,16 @@
     "status": "hybrid",
     "url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c16182/69192663/jacs.6c16182.pdf"
    },
-   "fullText": false,
-   "suppl": false,
+   "fullText": true,
+   "suppl": true,
    "lastSeen": "2026-12-03",
-   "usedIn": [],
+   "usedIn": [
+    "jacs2026-dihydroxylation-cleavage-reductive-amination-massadine",
+    "ccc1967-arnold-reagent-formylation-ethyl-diazoacetate"
+   ],
    "priority": 11,
-   "method": 1
+   "method": 1,
+   "pmcid": "PMC13822346"
   },
   {
    "doi": "10.1021/jacs.6c15115",
@@ -3940,12 +4111,13 @@
    "title": "Anti-Dihydroxylation-Enabled Dual-Resolution Profiling and Imaging of Fatty Acid C═C Bond Isomers.",
    "journal": "J. Am. Chem. Soc.",
    "published": "2026-11-01",
-   "fullText": false,
-   "suppl": false,
+   "fullText": true,
+   "suppl": true,
    "lastSeen": "2026-12-03",
    "usedIn": [],
    "priority": 0,
-   "method": 1
+   "method": 1,
+   "pmcid": "PMC13822357"
   },
   {
    "doi": "10.1021/jacs.6c14426",
@@ -4282,12 +4454,13 @@
    "title": "Electronic Dynamics in Long Linear and Cyclic Polyynes.",
    "journal": "J. Am. Chem. Soc.",
    "published": "2026-11-01",
-   "fullText": false,
-   "suppl": false,
+   "fullText": true,
+   "suppl": true,
    "lastSeen": "2026-12-03",
    "usedIn": [],
    "priority": 0,
-   "method": 1
+   "method": 1,
+   "pmcid": "PMC13822345"
   },
   {
    "doi": "10.1021/jacs.6c04535",
@@ -4582,12 +4755,13 @@
    "title": "Mechanochemical Defluorination of Polytetrafluoroethylene (PTFE) With Base Metals.",
    "journal": "Angew. Chem. Int. Ed.",
    "published": "2026-10-29",
-   "fullText": false,
-   "suppl": false,
+   "fullText": true,
+   "suppl": true,
    "lastSeen": "2026-12-03",
    "usedIn": [],
    "priority": 0,
-   "method": 1
+   "method": 1,
+   "pmcid": "PMC13821778"
   },
   {
    "doi": "10.1002/anie.2382906",
@@ -4617,17 +4791,19 @@
    "sequences": [],
    "note": "",
    "foundBy": [
+    "mechanism",
     "reaction"
    ],
    "title": "Active Metal Template Synthesis of Rotaxanes From BINOL-Phosphate Macrocycles.",
    "journal": "Angew. Chem. Int. Ed.",
    "published": "2026-10-29",
-   "fullText": false,
-   "suppl": false,
+   "fullText": true,
+   "suppl": true,
    "lastSeen": "2026-12-03",
    "usedIn": [],
    "priority": 2,
-   "method": 1
+   "method": 3,
+   "pmcid": "PMC13821784"
   },
   {
    "doi": "10.1002/anie.1059611",
@@ -4788,6 +4964,27 @@
    "method": 0
   },
   {
+   "doi": "10.1002/anie.9846488",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "epmc"
+   ],
+   "title": "Biocatalysts for Peptide Geranylation With Linear and Cyclic Prenyl Groups.",
+   "journal": "Angew. Chem. Int. Ed.",
+   "published": "2026-10-27",
+   "pmcid": "PMC13821804",
+   "fullText": true,
+   "suppl": true,
+   "lastSeen": "2026-12-03",
+   "usedIn": [],
+   "priority": 2,
+   "method": 0
+  },
+  {
    "doi": "10.1002/anie.8178911",
    "firstSeen": "2026-12-03",
    "screen": "unscreened",
@@ -4880,12 +5077,13 @@
    "title": "Divergent (3+2) Cycloaddition of Vinyl Epoxides with Alkenes by Sequential Cleavage and Formation of C─O or C─C Bonds under Radical Covalent Catalysis of Thiazole-2-Thiones.",
    "journal": "Angew. Chem. Int. Ed.",
    "published": "2026-10-27",
-   "fullText": false,
-   "suppl": false,
+   "fullText": true,
+   "suppl": true,
    "lastSeen": "2026-12-03",
    "usedIn": [],
    "priority": 0,
-   "method": 1
+   "method": 1,
+   "pmcid": "PMC13821783"
   },
   {
    "doi": "10.1021/jacs.6c17479",
@@ -4944,12 +5142,13 @@
    "title": "Photocatalytic Ring Expansion of Indoles to Benzazepinones through Cyclobutane Fragmentation.",
    "journal": "Angew. Chem. Int. Ed.",
    "published": "2026-10-24",
-   "fullText": false,
-   "suppl": false,
+   "fullText": true,
+   "suppl": true,
    "lastSeen": "2026-12-03",
    "usedIn": [],
    "priority": 0,
-   "method": 1
+   "method": 1,
+   "pmcid": "PMC13821795"
   },
   {
    "doi": "10.1021/jacs.6c14664",
@@ -5303,20 +5502,21 @@
     "status": "hybrid",
     "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/anie.7185622"
    },
-   "fullText": false,
-   "suppl": false,
+   "fullText": true,
+   "suppl": true,
    "lastSeen": "2026-12-03",
    "usedIn": [],
    "priority": 1,
-   "method": 0
+   "method": 0,
+   "pmcid": "PMC13821792"
   },
   {
    "doi": "10.1002/anie.6282262",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
+   "screen": "total-synthesis",
+   "access": "full-text",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-03: screened from title and abstract (full text in Europe PMC).",
    "foundBy": [
     "abstract",
     "concept",
@@ -5797,10 +5997,10 @@
   {
    "doi": "10.1021/jacs.6c15184",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
+   "screen": "total-synthesis",
+   "access": "full-text",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-03: screened from title and abstract (full text in Europe PMC).",
    "foundBy": [
     "abstract",
     "concept",
@@ -8197,10 +8397,10 @@
   {
    "doi": "10.1021/jacs.6c15246",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
+   "screen": "total-synthesis",
+   "access": "full-text",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-03: screened from title and abstract (full text in Europe PMC).",
    "foundBy": [
     "abstract",
     "concept",
@@ -13159,10 +13359,10 @@
   {
    "doi": "10.1021/jacs.6c12688",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
+   "screen": "total-synthesis",
+   "access": "full-text",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-03: screened from title and abstract (full text in Europe PMC).",
    "foundBy": [
     "abstract",
     "concept",
@@ -13226,12 +13426,13 @@
    "title": "Rerouting Oxygen Evolution Through Interfacial Carbonate Chemistry in Near-Neutral Seawater Electrolysis.",
    "journal": "Angew. Chem. Int. Ed.",
    "published": "2026-08-26",
-   "fullText": false,
-   "suppl": false,
+   "fullText": true,
+   "suppl": true,
    "lastSeen": "2026-12-03",
    "usedIn": [],
    "priority": 0,
-   "method": 1
+   "method": 1,
+   "pmcid": "PMC13821798"
   },
   {
    "doi": "10.1002/anie.8922921",
@@ -14948,10 +15149,37 @@
   {
    "doi": "10.1021/jacs.6c10775",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "total-synthesis",
+   "access": "full-text+si",
+   "sequences": [
+    {
+     "ref": "Scheme 4, 22 to 23 (SI)",
+     "summary": "DMAP-catalysed Boc protection of a pyrrole nitrogen with di-tert-butyl dicarbonate and triethylamine.",
+     "fit": "undergraduate",
+     "status": "used",
+     "problemId": "jacs2026-dmap-boc-protection-acetylpyrrole-ester-cc1065"
+    },
+    {
+     "ref": "Scheme 4, 21 to 22 (SI)",
+     "summary": "Friedel-Crafts acylation of methyl 1H-pyrrole-2-carboxylate with acetyl chloride and AlCl3, giving the 4-acetyl product.",
+     "fit": "undergraduate",
+     "status": "rejected",
+     "reason": "only one distinct intermediate after the comparison key (the arenium ion differs from the product by a proton)"
+    },
+    {
+     "ref": "Scheme 9, 37 to 9 (SI)",
+     "summary": "CH3MgCl/LiCl deprotonation, magnesium-iodine exchange with i-PrMgCl, trapping with trimethyl borate and oxidation of the boronic ester with H2O2/NaOH to the phenol, in one pot.",
+     "fit": "advanced",
+     "status": "open"
+    },
+    {
+     "ref": "Scheme 9, 36 to 37 (SI)",
+     "summary": "NaBH3CN reduction of the electron-rich pyrrole ring in acetic acid, then Boc protection of the resulting indoline.",
+     "fit": "graduate",
+     "status": "open"
+    }
+   ],
+   "note": "2026-12-03: full text and supporting information read from Europe PMC (PMC13495769).",
    "foundBy": [
     "abstract",
     "concept",
@@ -14973,7 +15201,8 @@
     "jacs2026-danheiser-benzannulation-pde-i",
     "jacs2026-detrifluoroacetylative-diazo-transfer",
     "jacs2026-ses-sulfonylation-tms-ebx-ynamide-cc1065",
-    "jacs2026-van-leusen-pyrrole-cc1065"
+    "jacs2026-van-leusen-pyrrole-cc1065",
+    "jacs2026-dmap-boc-protection-acetylpyrrole-ester-cc1065"
    ],
    "priority": 11,
    "method": 0
@@ -18656,6 +18885,7 @@
    "suppl": true,
    "lastSeen": "2026-12-03",
    "usedIn": [
+    "anie2026-fluoromalonate-piperideine-pyrroline-tricycle-tetraponerine",
     "anie2026-iridium-hydrosilylation-grignard-tetraponerine",
     "anie2026-saponification-decarboxylation-tetraponerine"
    ],
@@ -19979,12 +20209,13 @@
     "status": "green",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819039/"
    },
-   "fullText": false,
-   "suppl": false,
+   "fullText": true,
+   "suppl": true,
    "lastSeen": "2026-12-03",
    "usedIn": [],
    "priority": 3,
-   "method": 0
+   "method": 0,
+   "pmcid": "PMC13819039"
   },
   {
    "doi": "10.1002/anie.6707086",
