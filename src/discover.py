@@ -20,6 +20,13 @@ Usage:
   python3 src/discover.py --write         update data/candidates.json
   python3 src/discover.py --offline --write   only recompute usedIn from the problems (no network)
   python3 src/discover.py --self-test
+Reading and updating the queue without loading the whole file (it holds about a thousand candidates):
+  python3 src/discover.py --next 15       what to handle next: open sequences, candidates to screen, to read
+  python3 src/discover.py --show DOI ...  the full records of these candidates
+  python3 src/discover.py --apply FILE    set the run's fields from FILE, a JSON list of
+                                          {"doi", and any of "screen", "access", "note", "sequences"} (each field
+                                          given replaces the stored one; "sequences" is the whole list); a doi not
+                                          in the queue is added when "title", "journal" and "published" are given
 Options: --days N (default 183), --today YYYY-MM-DD (default: date in America/New_York).
 
 data/candidates.json: {"version": 1, "searches": [...], "candidates": [...]}; a candidate:
@@ -291,6 +298,83 @@ def summary(store, since):
     }
 
 
+def line(c):
+    return "%s | %s | p%d m%d | %s%s | %s" % (
+        c["doi"], c.get("published", ""), c.get("priority", 0), c.get("method", 0),
+        (c.get("pmcid") or "no full text") + ("+suppl" if c.get("suppl") else ""),
+        " | used %d" % len(c["usedIn"]) if c.get("usedIn") else "", (c.get("title") or "")[:110])
+
+
+def show_next(store, since, n):
+    """Compact view of what a run handles next; never the whole file."""
+    cs = [c for c in store["candidates"] if c.get("published", "") >= since]
+    print("OPEN SEQUENCES (fit | doi | published | ref | summary)")
+    k = 0
+    for c in store["candidates"]:
+        for q in c.get("sequences", []):
+            if q.get("status") == "open":
+                k += 1
+                print("  %s | %s | %s | %s | %s" % (q.get("fit"), c["doi"], c.get("published", ""), q.get("ref", ""),
+                                                 (q.get("summary") or "")[:160]))
+    if not k:
+        print("  none")
+    new = lambda c: c.get("screen") == "unscreened" and c.get("fullText") and not c.get("usedIn")
+    recent = lambda c: c.get("published", "")
+    groups = (
+        ("TO SCREEN, synthesis order (unscreened, full text; highest priority, most recent first)",
+         sorted([c for c in cs if new(c) and c.get("priority", 0) > 1],
+                key=lambda c: (c.get("priority", 0), recent(c)), reverse=True)),
+        ("TO SCREEN, methodology order (unscreened, full text; highest method, most recent first)",
+         sorted([c for c in cs if new(c) and c.get("method", 0) > 0],
+                key=lambda c: (c.get("method", 0), recent(c)), reverse=True)),
+        ("TO READ, screened total-synthesis and not read yet",
+         sorted([c for c in cs if c.get("screen") == "total-synthesis" and not c.get("sequences")
+                 and not c.get("usedIn")], key=lambda c: (bool(c.get("fullText")), recent(c)), reverse=True)),
+        ("TO READ AGAIN, used before the queue existed (no sequences recorded)",
+         sorted([c for c in cs if c.get("usedIn") and not c.get("sequences")], key=recent, reverse=True)),
+        ("TO READ, screened methodology and not read yet",
+         sorted([c for c in cs if c.get("screen") == "methodology" and not c.get("sequences")],
+                key=lambda c: (c.get("method", 0), recent(c)), reverse=True)),
+    )
+    for title, g in groups:
+        print("%s: %d, showing %d (doi | published | priority, method | full text | title)" % (title, len(g), min(n, len(g))))
+        for c in g[:n]:
+            print("  " + line(c))
+
+
+def apply_updates(store, updates, today):
+    """Set the run's fields; returns (changed, problems)."""
+    by = {c["doi"]: c for c in store["candidates"]}
+    changed, problems = 0, []
+    for u in updates:
+        doi = norm_doi(u.get("doi"))
+        c = by.get(doi)
+        if c is None:
+            if not (doi and u.get("title") and u.get("journal") and u.get("published")):
+                problems.append("%s: not in the queue (give title, journal and published to add it)" % (doi or "?"))
+                continue
+            c = {"doi": doi, "title": u["title"], "journal": u["journal"], "published": u["published"],
+                 "foundBy": ["manual"], "firstSeen": today, "lastSeen": today}
+            store["candidates"].append(c)
+            by[doi] = c
+        bad = [k for k in u if k not in RUN_FIELDS and k not in ("doi", "title", "journal", "published")]
+        if bad:
+            problems.append("%s: fields not set by the runs: %s" % (doi, ", ".join(bad)))
+            continue
+        if "screen" in u and u["screen"] not in ("unscreened", "total-synthesis", "methodology", "other"):
+            problems.append("%s: unknown screen %r" % (doi, u["screen"]))
+            continue
+        if "sequences" in u and len(u["sequences"]) < len(c.get("sequences", [])):
+            problems.append("%s: sequences are never deleted (%d given, %d stored)"
+                            % (doi, len(u["sequences"]), len(c.get("sequences", []))))
+            continue
+        for k in RUN_FIELDS:
+            if k in u:
+                c[k] = u[k]
+        changed += 1
+    return changed, problems
+
+
 def self_test():
     store = {"version": 1, "searches": [], "candidates": [
         {"doi": "10.1/a", "firstSeen": "2026-01-01", "screen": "total-synthesis", "access": "full-text",
@@ -311,6 +395,13 @@ def self_test():
         method({"foundBy": ["mechanism", "reaction"]}) == 3 and b["method"] == 0,
         norm_doi("https://doi.org/10.1021/JACS.6C06760") == "10.1021/jacs.6c06760",
         summary(store, "2026-01-01")["openSequences"] == 1,
+        apply_updates(store, [{"doi": "10.1/B", "screen": "methodology", "note": "n"}], "2026-03-04") == (1, [])
+        and b["screen"] == "methodology" and b["note"] == "n",
+        apply_updates(store, [{"doi": "10.1/a", "sequences": []}], "2026-03-04")[0] == 0,
+        apply_updates(store, [{"doi": "10.1/b", "fullText": True}], "2026-03-04")[0] == 0,
+        apply_updates(store, [{"doi": "10.1/c"}], "2026-03-04")[0] == 0,
+        apply_updates(store, [{"doi": "10.1/c", "title": "V", "journal": "J", "published": "2026-02-01",
+                               "screen": "total-synthesis"}], "2026-03-04")[0] == 1 and len(store["candidates"]) == 3,
     ]
     print("%d/%d as expected" % (sum(checks), len(checks)))
     return 0 if all(checks) else 1
@@ -323,6 +414,9 @@ def main():
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--offline", action="store_true")
     ap.add_argument("--self-test", action="store_true")
+    ap.add_argument("--next", type=int, metavar="N")
+    ap.add_argument("--show", nargs="+", metavar="DOI")
+    ap.add_argument("--apply", metavar="FILE")
     a = ap.parse_args()
     if a.self_test:
         return self_test()
@@ -339,6 +433,23 @@ def main():
     if os.path.exists(PATH):
         with open(PATH) as f:
             store = json.load(f)
+    if a.next is not None or a.show or a.apply:
+        if a.apply:
+            with open(a.apply) as f:
+                changed, problems = apply_updates(store, json.load(f), today)
+            finish(store)
+            with open(PATH, "w") as f:
+                json.dump(store, f, indent=1, ensure_ascii=False)
+                f.write("\n")
+            print("applied %d update(s) to data/candidates.json" % changed)
+            for m in problems:
+                print("NOT APPLIED: " + m)
+        for d in a.show or []:
+            c = next((c for c in store["candidates"] if c["doi"] == norm_doi(d)), None)
+            print(json.dumps(c, indent=1, ensure_ascii=False) if c else "%s: not in the queue" % d)
+        if a.next is not None:
+            show_next(store, since, a.next)
+        return 0
     new, errors = 0, []
     if not a.offline:
         found, errors = discover(since, today)
