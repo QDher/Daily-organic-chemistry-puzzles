@@ -755,10 +755,134 @@
   {
    "doi": "10.1021/jacs.6c19623",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Table 1, 3-chlorooxindole 1a and 3-methyl-1-phenylbutadiene 2a to allylated oxindole 3aa",
+     "summary": "A cobalt hydride generated from triethoxysilane adds to the terminal carbon of the 1,3-disubstituted diene to give an allylcobalt; single-electron oxidative addition of the tertiary chloride gives an oxindole enolate and a cobalt(III) allyl, which couple at the substituted allyl terminus, building two adjacent quaternary carbons, and the N-carbonate is removed in the same pot.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-04",
+      "parts": "main text (design, Table 1 screening, mechanistic summary); derivatisation figure for the structure of 3aa; SI not read",
+      "substrate": {
+       "name": "3-chloro-3-methyloxindole with an N-(4-methoxyphenyl) carbonate 1a",
+       "smiles": "COc1ccc(OC(=O)N2c3ccccc3C(C)(Cl)C2=O)cc1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "3-methyl-1-phenyl-1,3-butadiene 2a",
+        "amount": "not stated",
+        "smiles": "C=C(C)C=Cc1ccccc1"
+       },
+       {
+        "step": 1,
+        "name": "CoI2",
+        "amount": "not stated"
+       },
+       {
+        "step": 1,
+        "name": "indane-derived bis(oxazoline) ligand with a 2,4,6-triisopropylphenyl group at C5",
+        "amount": "not stated"
+       },
+       {
+        "step": 1,
+        "name": "(EtO)3SiH",
+        "amount": "hydride source",
+        "smiles": "CCO[SiH](OCC)OCC"
+       },
+       {
+        "step": 1,
+        "name": "K3PO4",
+        "amount": "base"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "THF/CPME 1:1, -10 degC, then a one-pot deprotection of the N-carbonate; 3aa 98% ee (90% yield and 93% ee with the simpler indane-BOX ligand L3; 95% yield and 67% ee with L1 in THF at room temperature)"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "COc1ccc(OC(=O)N2c3ccccc3C(C)=C2[O-])cc1",
+        "where": "oxindole enolate formed by single-electron oxidative addition of the tertiary chloride",
+        "source": "paper text"
+       }
+      ],
+      "product": {
+       "name": "allylated oxindole 3aa",
+       "smiles": "CC1(C(C)(C)C=Cc2ccccc2)c2ccccc2NC1=O",
+       "yield": "98% ee (90% yield in the L3 run)"
+      },
+      "mechanism": [
+       "Main text: of the six possible hydrometalation modes of a 1,3-disubstituted diene, only 4,3-hydroalkylation gives the vicinal quaternary carbons; forming a C-C bond at the C3 position of such dienes is hard for hindered partners.",
+       "Main text: 3-chlorooxindoles suppress the homocoupling seen with the bromides, and the reaction is enantioconvergent from the racemic tertiary halide.",
+       "Main text and DFT: the cycle involves sequential SET-type oxidative addition of the Co(I)-allyl complex with the 3-chlorooxindole, giving a nucleophilic oxindole enolate and an electrophilic Co(III)-allyl that couple.",
+       "Main text: the N-carbonate matters for the enantioselectivity; the 4-methoxyphenyl carbonate is better than Boc or phenyl, and lowering the temperature and the concentration both help.",
+       "Derivatisation figure: hydrogenation of 3aa over Pd/C gives the saturated oxindole 6 in 82% and 98% ee, and other products were carried on to pyrrolidinoindoline frameworks."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-04",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "3-chloro-3-methyloxindole with an N-(4-methoxyphenyl) carbonate 1a",
+         "rdkit": "parses",
+         "formula": "C17H14ClNO4",
+         "inchikey14": "MAGFRQOQQTWPTF",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "3-methyl-1-phenyl-1,3-butadiene 2a",
+         "rdkit": "parses",
+         "formula": "C11H12",
+         "inchikey14": "ACRSJMISSHCALU",
+         "pubchem": "connectivity match, CID 53635957, 10701942, 12432719"
+        },
+        {
+         "role": "reagent",
+         "name": "(EtO)3SiH",
+         "rdkit": "parses",
+         "formula": "C6H16O3Si",
+         "inchikey14": "QQQSFSZALRVCSZ",
+         "pubchem": "connectivity match, CID 13830, 135080897"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "the diene after cobalt hydride addition is drawn in the paper as an allylcobalt; the organic fragment is the 1,1-dimethylallyl unit (shown here as the parent diene with the added hydrogen)",
+         "rdkit": "parses",
+         "formula": "C11H12",
+         "inchikey14": "BCRJHHFLBOQAMG"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "oxindole enolate formed by single-electron oxidative addition of the tertiary chloride",
+         "rdkit": "parses",
+         "formula": "C17H14NO4-",
+         "inchikey14": "UDEJCGRQURMOBC"
+        },
+        {
+         "role": "product",
+         "name": "allylated oxindole 3aa",
+         "rdkit": "parses",
+         "formula": "C20H21NO",
+         "inchikey14": "LHVAWBCYICNWDC",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-04: read with institutional access (main text with Table 1; the derivatisation figure read as an image, which shows the model product 3aa; SI not read). One sequence recorded: the cobalt-catalysed asymmetric allylation of a 3-chlorooxindole with a 1,3-diene.",
    "foundBy": [
     "abstract",
     "concept"
@@ -824,10 +948,205 @@
   {
    "doi": "10.1002/anie.9593573",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Figures 2 and 3, leucine methyl ester to the beta2-homologated imine 4aa (activate, alkylate, migrate)",
+     "summary": "The amino ester is condensed with an electron-poor aryl aldehyde, the azaallyl anion is alkylated with dibromomethane, and light-driven halogen atom transfer from a silyl radical then starts a chain in which the primary radical closes onto the imine in 3-exo-trig fashion, the aziridinyl radical fragments the original Calpha-N bond, and hydrogen atom transfer from the silane delivers the amine one carbon further along the chain.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-04",
+      "parts": "main text (design, optimisation entries of Figure 3, mechanistic discussion); Figure 2 image; SI not read",
+      "substrate": {
+       "name": "L-leucine methyl ester hydrochloride 1a.HCl",
+       "smiles": "COC(=O)C(N)CC(C)C.Cl"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "3,5-bis(trifluoromethyl)benzaldehyde 6a",
+        "amount": "not stated",
+        "smiles": "O=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1"
+       },
+       {
+        "step": 1,
+        "name": "Et3N, MgSO4",
+        "amount": "not stated"
+       },
+       {
+        "step": 2,
+        "name": "LiHMDS",
+        "amount": "not stated"
+       },
+       {
+        "step": 2,
+        "name": "dibromomethane",
+        "amount": "not stated",
+        "smiles": "BrCBr"
+       },
+       {
+        "step": 2,
+        "name": "DMPU",
+        "amount": "additive"
+       },
+       {
+        "step": 3,
+        "name": "tris(trimethylsilyl)silane",
+        "amount": "not stated",
+        "smiles": "C[Si](C)(C)[SiH]([Si](C)(C)C)[Si](C)(C)C"
+       },
+       {
+        "step": 3,
+        "name": "K2CO3",
+        "amount": "2 equiv"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "CH2Cl2, imine condensation"
+       },
+       {
+        "step": 2,
+        "text": "MTBE with DMPU; one purification for the two steps"
+       },
+       {
+        "step": 3,
+        "text": "dilute MTBE (dioxane works as well), 390 nm LEDs, constant irradiation; 4aa 90% by NMR (AIBN as thermal initiator: 77%; no reaction in the dark or without silane; 427 nm is much slower; quantum yield 8.48)"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "COC(=O)C(CC(C)C)N=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+        "where": "Figure 2A, imine 2 after activation",
+        "source": "paper"
+       },
+       {
+        "step": 2,
+        "smiles": "COC(=O)C(CBr)(CC(C)C)N=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+        "where": "Figure 2A, bromomethyl compound 3 after alkylation of the azaallyl anion",
+        "source": "paper"
+       },
+       {
+        "step": 3,
+        "smiles": "COC(=O)C([CH2])(CC(C)C)N=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+        "where": "primary carbon radical from halogen atom transfer by the silyl radical (Figure 2B)",
+        "source": "paper"
+       },
+       {
+        "step": 3,
+        "smiles": "COC(=O)C1(CC(C)C)CC(c2cc(C(F)(F)F)cc(C(F)(F)F)c2)[N]1",
+        "where": "aziridinyl (aminyl) radical from 3-exo-trig cyclization onto the imine (Figure 2B)",
+        "source": "paper"
+       },
+       {
+        "step": 3,
+        "smiles": "COC(=O)[C](CC(C)C)CN=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+        "where": "alpha-acyl radical after beta-scission of the original Calpha-N bond (Figure 2B)",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "beta2-homologated leucine imine 4aa",
+       "smiles": "COC(=O)C(CC(C)C)CN=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+       "yield": "90% by NMR"
+      },
+      "mechanism": [
+       "Main text: the strategy copies pyridoxal phosphate-dependent aminomutases, whose 1,2-amine migration runs through imine formation, HAT, 3-exo-trig cyclization, fragmentation and reductive HAT.",
+       "Main text: the strongly electron-poor 3,5-bis(trifluoromethyl)benzaldehyde activator is essential; 4-methoxybenzaldehyde and benzaldehyde give little product, because the arene polarises the imine for the cyclization.",
+       "Main text: dilution suppresses the alpha-methyl amino ester side product that comes from bimolecular HAT to the primary radical before it cyclises.",
+       "Main text: base is needed to mop up HBr and the silyl bromide; constant irradiation is required, consistent with a short chain."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-04",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "L-leucine methyl ester hydrochloride 1a.HCl",
+         "rdkit": "parses",
+         "formula": "C7H16ClNO2",
+         "inchikey14": "DODCBMODXGJOKD",
+         "pubchem": "connectivity match, CID 3084016, 2723695, 11183022"
+        },
+        {
+         "role": "reagent",
+         "name": "3,5-bis(trifluoromethyl)benzaldehyde 6a",
+         "rdkit": "parses",
+         "formula": "C9H4F6O",
+         "inchikey14": "LDWLIXZSDPXYDR",
+         "pubchem": "connectivity match, CID 136247"
+        },
+        {
+         "role": "reagent",
+         "name": "dibromomethane",
+         "rdkit": "parses",
+         "formula": "CH2Br2",
+         "inchikey14": "FJBFPHVGVWTDIP",
+         "pubchem": "connectivity match, CID 3024, 11137644, 15557059"
+        },
+        {
+         "role": "reagent",
+         "name": "tris(trimethylsilyl)silane",
+         "rdkit": "parses",
+         "formula": "C9H28Si4",
+         "inchikey14": "SQMFULTZZQBFBM",
+         "pubchem": "connectivity match, CID 123134, 10977853, 100941886"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Figure 2A, imine 2 after activation",
+         "rdkit": "parses",
+         "formula": "C16H17F6NO2",
+         "inchikey14": "AQWNMZKTQGGKIW"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Figure 2A, bromomethyl compound 3 after alkylation of the azaallyl anion",
+         "rdkit": "parses",
+         "formula": "C17H18BrF6NO2",
+         "inchikey14": "SROPNGFDTOMBSV"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "primary carbon radical from halogen atom transfer by the silyl radical (Figure 2B)",
+         "rdkit": "parses",
+         "formula": "C17H18F6NO2",
+         "inchikey14": "CYAUWCGUOSHVQQ"
+        },
+        {
+         "role": "intermediate 4",
+         "name": "aziridinyl (aminyl) radical from 3-exo-trig cyclization onto the imine (Figure 2B)",
+         "rdkit": "parses",
+         "formula": "C17H18F6NO2",
+         "inchikey14": "MMWFDIAOAPDAJD"
+        },
+        {
+         "role": "intermediate 5",
+         "name": "alpha-acyl radical after beta-scission of the original Calpha-N bond (Figure 2B)",
+         "rdkit": "parses",
+         "formula": "C17H18F6NO2",
+         "inchikey14": "LOTJPYXYBMMCRS"
+        },
+        {
+         "role": "product",
+         "name": "beta2-homologated leucine imine 4aa",
+         "rdkit": "parses",
+         "formula": "C17H19F6NO2",
+         "inchikey14": "CUAYPBHQBYVHFG",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-04: read with institutional access (full text at /doi/full; Figure 2 as an image for the activation, alkylation and radical chain; SI not read). One sequence recorded: the aminomutase-inspired methylene insertion into the Calpha-N bond of an amino ester.",
    "foundBy": [
     "reaction"
    ],
@@ -844,10 +1163,166 @@
   {
    "doi": "10.1002/anie.8095920",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Table 1 and Figure 2, allyl glycosyl sulfone 1a and diisopropylidene galactose 2a to the 1,2-cis disaccharide",
+     "summary": "A perfluorobutyl radical, generated from C4F9I under copper catalysis at 90 degC, adds to the allyl sulfone and releases a glycosyl radical; iodine atom transfer gives the glycosyl iodide, which the acceptor alcohol displaces, the C2 benzophenone imine steering the attack to the 1,2-cis face by hydrogen bonding, and the imine is then hydrolysed and acetylated in the same pot.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-04",
+      "parts": "main text (design, Table 1 optimisation with the control entries, mechanistic discussion); Figure 2 image (general scheme and products); SI not read",
+      "substrate": {
+       "name": "allyl glycosyl sulfone 1a (3,4,6-tri-O-acetyl-2-deoxy-2-(diphenylmethyleneamino)glucopyranosyl 2-methylallyl sulfone)",
+       "smiles": "CC(=C)CS(=O)(=O)C1OC(COC(C)=O)C(OC(C)=O)C(OC(C)=O)C1N=C(c1ccccc1)c1ccccc1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "1,2:3,4-di-O-isopropylidene-D-galactopyranose 2a (acceptor)",
+        "amount": "2.0 equiv",
+        "smiles": "OCC1OC2OC(C)(C)OC2C2OC(C)(C)OC12"
+       },
+       {
+        "step": 1,
+        "name": "perfluorobutyl iodide C4F9I",
+        "amount": "6.0 equiv",
+        "smiles": "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)I"
+       },
+       {
+        "step": 1,
+        "name": "CuI",
+        "amount": "10 mol%"
+       },
+       {
+        "step": 1,
+        "name": "ligand L1 (phenanthroline-type)",
+        "amount": "20 mol%"
+       },
+       {
+        "step": 1,
+        "name": "K2CO3",
+        "amount": "3.0 equiv"
+       },
+       {
+        "step": 1,
+        "name": "3A molecular sieves",
+        "amount": "additive"
+       },
+       {
+        "step": 2,
+        "name": "workup A: hydrolysis of the imine then acetylation",
+        "amount": "one pot"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "EtOAc, 90 degC, no light needed; 4a 77% by NMR, alpha:beta > 19:1 (no C4F9I: no reaction; without CuI 18%, without L1 21%, without K2CO3 23%, without molecular sieves 65%, 80 degC 64%, 60 degC 35%; MeCN 17%, DMSO below 5%)"
+       },
+       {
+        "step": 2,
+        "text": "telescoped to the N-acetyl glycoside 5a, 73% (0.433 g)"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "[CH]1OC(COC(C)=O)C(OC(C)=O)C(OC(C)=O)C1N=C(c1ccccc1)c1ccccc1",
+        "where": "glycosyl radical released when the perfluoroalkyl radical adds to the allyl sulfone",
+        "source": "paper"
+       },
+       {
+        "step": 1,
+        "smiles": "IC1OC(COC(C)=O)C(OC(C)=O)C(OC(C)=O)C1N=C(c1ccccc1)c1ccccc1",
+        "where": "glycosyl iodide formed by iodine atom transfer (the species the acceptor displaces)",
+        "source": "paper"
+       },
+       {
+        "step": 1,
+        "smiles": "O(CC1OC2OC(C)(C)OC2C2OC(C)(C)OC12)C1OC(COC(C)=O)C(OC(C)=O)C(OC(C)=O)C1N=C(c3ccccc3)c3ccccc3",
+        "where": "Figure 2, 1,2-cis disaccharide 4a before the imine is removed",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "N-acetyl 1,2-cis 2-amino-2-deoxy disaccharide 5a",
+       "smiles": "O(CC1OC2OC(C)(C)OC2C2OC(C)(C)OC12)C1OC(COC(C)=O)C(OC(C)=O)C(OC(C)=O)C1NC(C)=O",
+       "yield": "73% over the telescoped sequence"
+      },
+      "mechanism": [
+       "Main text: the glycosyl iodide is generated in a mildly basic medium through a glycosyl radical, instead of the usual Lewis-acidic activation.",
+       "Main text: the C2 N-benzophenone imine is both the latent amine and the stereocontrol element; hydrogen bonding to the acceptor hydroxyl favours attack from the cis face, and the high selectivity even without the ligand shows the control is substrate-based.",
+       "Main text: the imine is electron-withdrawing and bulky, which was expected to disarm the glycosyl iodide and hinder the approach of the acceptor, yet the reaction works and tolerates complex acceptors including sugar-drug conjugates.",
+       "Main text: a little product still forms without copper or ligand, which the authors ascribe to slow thermal homolysis of C4F9I."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-04",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "allyl glycosyl sulfone 1a (3,4,6-tri-O-acetyl-2-deoxy-2-(diphenylmethyleneamino)glucopyranosyl 2-methylallyl sulfone)",
+         "rdkit": "parses",
+         "formula": "C29H33NO9S",
+         "inchikey14": "IKJDDQONKOBTJT",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "1,2:3,4-di-O-isopropylidene-D-galactopyranose 2a (acceptor)",
+         "rdkit": "parses",
+         "formula": "C12H20O6",
+         "inchikey14": "POORJMIIHXHXAV",
+         "pubchem": "connectivity match, CID 19984, 2723629, 7057259"
+        },
+        {
+         "role": "reagent",
+         "name": "perfluorobutyl iodide C4F9I",
+         "rdkit": "parses",
+         "formula": "C4F9I",
+         "inchikey14": "PGRFXXCKHGIFSV",
+         "pubchem": "connectivity match, CID 67917"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "glycosyl radical released when the perfluoroalkyl radical adds to the allyl sulfone",
+         "rdkit": "parses",
+         "formula": "C25H26NO7",
+         "inchikey14": "OAAKIMVCOPMYGR"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "glycosyl iodide formed by iodine atom transfer (the species the acceptor displaces)",
+         "rdkit": "parses",
+         "formula": "C25H26INO7",
+         "inchikey14": "VXKRQZLUSYUGAW"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "Figure 2, 1,2-cis disaccharide 4a before the imine is removed",
+         "rdkit": "parses",
+         "formula": "C37H45NO13",
+         "inchikey14": "IWHHWGLPZNSYDP"
+        },
+        {
+         "role": "product",
+         "name": "N-acetyl 1,2-cis 2-amino-2-deoxy disaccharide 5a",
+         "rdkit": "parses",
+         "formula": "C26H39NO14",
+         "inchikey14": "ZHWYCFFIYYYDMI",
+         "pubchem": "connectivity match, CID 5159347, 11103896, 101735245"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-04: read with institutional access (full text at /doi/full with Table 1; Figure 2 as an image for the general reaction and products; SI not read). One sequence recorded: the copper-catalysed 1,2-cis glycosylation of an allyl glycosyl sulfone, with the telescoped N-acetylation.",
    "foundBy": [
     "reaction"
    ],
@@ -864,10 +1339,121 @@
   {
    "doi": "10.1002/anie.4156517",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Table 1 entry 14, chalcone and 1-phenylbutadiene to beta-dienyl ketone 3a",
+     "summary": "A nickel(0) complex of a spiro monophosphine binds both the enone and the diene and closes an oxanickelacycle; methanol opens that ring to a nickel alkoxide, and hydrogen transfer releases the beta-stereogenic ketone carrying an (E,E)-dienyl group, with no organometallic nucleophile or stoichiometric reductant.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-04",
+      "parts": "main text (Table 1 optimisation and the mechanistic section); Figure 2 image (catalytic cycle A to D, deuterium labelling and KIE experiments); SI not read",
+      "substrate": {
+       "name": "chalcone 1a",
+       "smiles": "O=C(C=Cc1ccccc1)c1ccccc1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "(E)-1-phenyl-1,3-butadiene 2a",
+        "amount": "1.2 equiv",
+        "smiles": "C=CC=Cc1ccccc1"
+       },
+       {
+        "step": 1,
+        "name": "Ni(COD)2",
+        "amount": "5 mol%"
+       },
+       {
+        "step": 1,
+        "name": "spiro chiral monophosphine L11 (tetramethyl-1,1'-spirobiindane scaffold)",
+        "amount": "10 mol%"
+       },
+       {
+        "step": 1,
+        "name": "MeOH",
+        "amount": "solvent",
+        "smiles": "CO"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "MeOH, 60 degC, 12 h; 3a 88% isolated, 98% ee, (E,E)/(Z,E) 12:1 (in EtOH 24 h: 91%, 94% ee, 7:1; at 80 degC in tBuOH with naphthoquinone: 84%, 83% ee, 2:1)"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "OC(=CC(c1ccccc1)C=CC=Cc1ccccc1)c1ccccc1",
+        "where": "enol released after ring opening and hydrogen transfer, before tautomerisation to the ketone (the paper draws the corresponding nickel alkoxide D)",
+        "source": "paper text"
+       }
+      ],
+      "product": {
+       "name": "beta-dienyl ketone 3a",
+       "smiles": "O=C(CC(c1ccccc1)C=CC=Cc1ccccc1)c1ccccc1",
+       "yield": "88%, 98% ee"
+      },
+      "mechanism": [
+       "Main text and Figure 2A: the cycle is coordination of the enone and the diene to Ni(0)/L11, oxidative cyclization to the oxanickelacycle B, methanol-assisted ring opening to the nickel alkoxide D, and hydrogen transfer that releases the product and methanol.",
+       "Main text: the catalyst has to control three things at once, the enone face, which diene terminus reacts, and the geometry of the new diene; ordinary phosphoramidite and phosphonite ligands gave moderate selectivity and the new spiro monophosphines fixed this.",
+       "Main text: deuterium labelling with the dideuterated diene and a parallel kinetic isotope effect experiment support the proposed hydrogen transfer step.",
+       "Main text: shorter reaction time raised both the ee and the (E,E)/(Z,E) ratio, and the stereocontrol is distributed over several stages of the cycle rather than fixed at the C-C bond-forming step."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-04",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "chalcone 1a",
+         "rdkit": "parses",
+         "formula": "C15H12O",
+         "inchikey14": "DQFBYFPFKXHELB",
+         "pubchem": "connectivity match, CID 7189, 637760, 5358548"
+        },
+        {
+         "role": "reagent",
+         "name": "(E)-1-phenyl-1,3-butadiene 2a",
+         "rdkit": "parses",
+         "formula": "C10H10",
+         "inchikey14": "XZKRXPZXQLARHH",
+         "pubchem": "connectivity match, CID 137048, 5371758, 5463122"
+        },
+        {
+         "role": "reagent",
+         "name": "MeOH",
+         "rdkit": "parses",
+         "formula": "CH4O",
+         "inchikey14": "OKKJLVBELUTLKV",
+         "pubchem": "connectivity match, CID 887, 71568, 123113"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "enol released after ring opening and hydrogen transfer, before tautomerisation to the ketone (the paper draws the corresponding nickel alkoxide D)",
+         "rdkit": "parses",
+         "formula": "C25H22O",
+         "inchikey14": "IFTANSLOUSGIHJ"
+        },
+        {
+         "role": "product",
+         "name": "beta-dienyl ketone 3a",
+         "rdkit": "parses",
+         "formula": "C25H22O",
+         "inchikey14": "DXLUMQDCRGYJLJ",
+         "pubchem": "connectivity match, CID 176218802"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-04: read with institutional access (full text at /doi/full with Table 1; Figure 2 as an image for the catalytic cycle; SI not read). One sequence recorded: the nickel-catalysed asymmetric conjugate addition of a 1,3-diene to an enone.",
    "foundBy": [
     "reaction"
    ],
@@ -909,10 +1495,144 @@
   {
    "doi": "10.1021/jacs.6c18862",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Table 1 and Scheme 2, three-component dialkylation of an N-vinyl carbamate (representative substituents)",
+     "summary": "Photoredox and nickel catalysis join an alkyl halide, an enecarbamate and a malonate: with an alkyl bromide the photo-oxidised malonate radical adds to the alkene first and the alkyl group is delivered by nickel, while with an alkyl iodide halogen atom transfer is faster, so the alkyl radical adds first and the malonate couples at nickel, which switches the regiochemistry between gamma- and beta-amino esters.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-04",
+      "parts": "main text (design and Table 1 entry 1); Scheme 2 image (both catalytic pathways, intermediates 8-14); SI not read; R1 and PG are generic in the paper and are drawn here as 2-phenylethyl and Boc",
+      "substrate": {
+       "name": "N-vinyl carbamate 2 (drawn generically as CH2=CH-NHPG; Boc shown here)",
+       "smiles": "C=CNC(=O)OC(C)(C)C"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "dimethyl malonate 1 (protic C(sp3)-H partner)",
+        "amount": "not stated",
+        "smiles": "COC(=O)CC(=O)OC"
+       },
+       {
+        "step": 1,
+        "name": "alkyl bromide 3 (generic R1CH2CH2Br; 2-phenylethyl bromide shown here)",
+        "amount": "not stated",
+        "smiles": "BrCCc1ccccc1"
+       },
+       {
+        "step": 1,
+        "name": "NiBr2(dme)",
+        "amount": "10 mol%"
+       },
+       {
+        "step": 1,
+        "name": "chiral bis(oxazoline) ligand L4",
+        "amount": "20 mol%"
+       },
+       {
+        "step": 1,
+        "name": "Na3PO4",
+        "amount": "2.5 equiv"
+       },
+       {
+        "step": 1,
+        "name": "[Ir(ppy)2(dtbbpy)]PF6",
+        "amount": "1.5 mol%"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "acetonitrile/acetone 2:1, LED irradiation, 15 degC; product 5 61%, regioselectivity > 20:1, 92% ee"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "COC(=O)[CH]C(=O)OC",
+        "where": "Scheme 2, 1,3-dicarbonyl radical 8 from single-electron oxidation of the enolate by the excited iridium catalyst",
+        "source": "paper"
+       },
+       {
+        "step": 1,
+        "smiles": "COC(=O)C(C(=O)OC)C[CH]NC(=O)OC(C)(C)C",
+        "where": "Scheme 2, alpha-amino radical 9 after the malonyl radical adds to the alkene terminus (pathway B)",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "gamma-amino diester 5 (pathway B regioisomer)",
+       "smiles": "COC(=O)C(C(=O)OC)CC(NC(=O)OC(C)(C)C)CCc1ccccc1",
+       "yield": "61%, 92% ee, rr > 20:1"
+      },
+      "mechanism": [
+       "Main text and Scheme 2: with alkyl iodides, halogen atom transfer to Ni(0) is fast, so the alkyl radical adds to the alkene first and the resulting alpha-amino radical is captured by Ni(I); the malonyl radical then binds and reductive elimination gives the other regioisomer 6.",
+       "Main text: with alkyl bromides the halogen atom transfer is slower, so the malonyl radical adds first and the alkyl group arrives by cage-bound oxidative addition of the bromide to the alkyl-Ni(I) species.",
+       "Main text: the redox potentials line up, with the malonate enolate oxidised by the excited iridium catalyst and the Ni(I) reduced by the iridium(II) state.",
+       "Main text: dialkylation is harder than alkylarylation because C(sp3)-nickel intermediates are prone to beta-hydride elimination, and the method gives access to both regioisomers of chiral beta- and gamma-amino esters."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-04",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "N-vinyl carbamate 2 (drawn generically as CH2=CH-NHPG; Boc shown here)",
+         "rdkit": "parses",
+         "formula": "C7H13NO2",
+         "inchikey14": "SJDWKAHMQWSMPV",
+         "pubchem": "connectivity match, CID 251740"
+        },
+        {
+         "role": "reagent",
+         "name": "dimethyl malonate 1 (protic C(sp3)-H partner)",
+         "rdkit": "parses",
+         "formula": "C5H8O4",
+         "inchikey14": "BEPAFCGSDWSTEL",
+         "pubchem": "connectivity match, CID 7943, 15554777, 15554778"
+        },
+        {
+         "role": "reagent",
+         "name": "alkyl bromide 3 (generic R1CH2CH2Br; 2-phenylethyl bromide shown here)",
+         "rdkit": "parses",
+         "formula": "C8H9Br",
+         "inchikey14": "WMPPDTMATNBGJN",
+         "pubchem": "connectivity match, CID 7666, 11644064, 12213634"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 2, 1,3-dicarbonyl radical 8 from single-electron oxidation of the enolate by the excited iridium catalyst",
+         "rdkit": "parses",
+         "formula": "C5H7O4",
+         "inchikey14": "GMXNBRDIVLVMPK"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Scheme 2, alpha-amino radical 9 after the malonyl radical adds to the alkene terminus (pathway B)",
+         "rdkit": "parses",
+         "formula": "C12H20NO6",
+         "inchikey14": "KAOQVGYOZILKAY"
+        },
+        {
+         "role": "product",
+         "name": "gamma-amino diester 5 (pathway B regioisomer)",
+         "rdkit": "parses",
+         "formula": "C20H29NO6",
+         "inchikey14": "PIENDIXKBTVBHM",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-04: read with institutional access (main text with Table 1 conditions and the mechanism of Scheme 2, read as an image). One sequence recorded. The scheme draws R1 and the N-protecting group generically and the exact model substituents were not read, so the structures below are a representative case (Boc carbamate, 2-phenylethyl halide) and are labelled as such.",
    "foundBy": [
     "abstract",
     "concept"
@@ -1295,10 +2015,137 @@
   {
    "doi": "10.1002/anie.3750596",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Figures 2 and 3, N-amidopyridinium salt 2a to 1-methyl-3-phenylpyrazole 3a (two-carbon deletion)",
+     "summary": "Pyrrolidine opens the N-aminopyridinium ring in Zincke fashion to a dienyl hydrazone, acid closes it onto the hydrazone nitrogen, and heterolytic loss of the tosyl group triggers a retro-Mannich fragmentation that expels two ring carbons as a vinyl enamine, leaving the N-alkyl pyrazole with the regiochemistry fixed by the precursor.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-04",
+      "parts": "main text (design, optimisation table of Figure 2, scope of Figure 3); SI not read",
+      "substrate": {
+       "name": "1-(N-methyl-N-tosylamino)-3-phenylpyridin-1-ium salt 2a",
+       "smiles": "CN(S(=O)(=O)c1ccc(C)cc1)[n+]1cccc(-c2ccccc2)c1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "pyrrolidine",
+        "amount": "2.0 equiv",
+        "smiles": "C1CCNC1"
+       },
+       {
+        "step": 1,
+        "name": "4 M HCl in dioxane",
+        "amount": "4.0 equiv",
+        "smiles": "Cl"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "DCE (0.1 M), 60 degC, 6 h, air; 3a 83% (trichloroacetyl chloride as a slow HCl source: 86%; EtOAc as solvent 83%; 40 degC 78%; piperidine 71%, morpholine 32%, dibenzylamine none; HBr, HBF4.Et2O, AcOH and TFA none; no product in DMSO/MeOH, or without HCl or without pyrrolidine)"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "CN(S(=O)(=O)c1ccc(C)cc1)N=CC=C(c1ccccc1)C=CN1CCCC1",
+        "where": "Zincke-type ring-opened dienyl hydrazone (Figure 1D mechanism)",
+        "source": "paper"
+       },
+       {
+        "step": 1,
+        "smiles": "CN1N=C(c2ccccc2)C=C1C=CN1CCCC1",
+        "where": "cyclized aminal/enamine before tosyl departure and retro-Mannich fragmentation (drawn from the described sequence)",
+        "source": "paper text"
+       },
+       {
+        "step": 1,
+        "smiles": "C=CN1CCCC1",
+        "where": "the two-carbon unit released as the vinyl enamine of pyrrolidine",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "1-methyl-3-phenyl-1H-pyrazole 3a",
+       "smiles": "Cn1ccc(-c2ccccc2)n1",
+       "yield": "83%"
+      },
+      "mechanism": [
+       "Main text: the N-tosyl group is essential, because it is the leaving-group precursor; benzoyl, triflyl and acetyl analogues give no pyrazole.",
+       "Main text: HCl and trichloroacetyl chloride work where other acids fail, which points to a specific role for chloride in triggering the cationic departure of the tosyl group; a non-nucleophilic solvent is needed.",
+       "Main text: the amine both opens the ring and carries off the excised two carbons as an enamine, so its nucleophilicity and size matter (pyrrolidine > piperidine > morpholine, dibenzylamine inactive).",
+       "Main text: installing the N-alkyl group at the pyridinium stage sets the pyrazole regiochemistry, which direct alkylation of NH-pyrazoles cannot do because of tautomerism; the method also edits complex pyridine-containing molecules."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-04",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "1-(N-methyl-N-tosylamino)-3-phenylpyridin-1-ium salt 2a",
+         "rdkit": "parses",
+         "formula": "C19H19N2O2S+",
+         "inchikey14": "JYHSPVMDNZXIDL",
+         "pubchem": "connectivity match, CID 176436122"
+        },
+        {
+         "role": "reagent",
+         "name": "pyrrolidine",
+         "rdkit": "parses",
+         "formula": "C4H9N",
+         "inchikey14": "RWRDLPDLKQPQOW",
+         "pubchem": "connectivity match, CID 31268, 11062297, 12196044"
+        },
+        {
+         "role": "reagent",
+         "name": "4 M HCl in dioxane",
+         "rdkit": "parses",
+         "formula": "HCl",
+         "inchikey14": "VEXZGXHMUGYJMC",
+         "pubchem": "connectivity match, CID 313, 105062, 123256"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Zincke-type ring-opened dienyl hydrazone (Figure 1D mechanism)",
+         "rdkit": "parses",
+         "formula": "C23H27N3O2S",
+         "inchikey14": "CWYYPQHNTFSUTP"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "cyclized aminal/enamine before tosyl departure and retro-Mannich fragmentation (drawn from the described sequence)",
+         "rdkit": "parses",
+         "formula": "C16H19N3",
+         "inchikey14": "LIVSADWWVVVFOL"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "the two-carbon unit released as the vinyl enamine of pyrrolidine",
+         "rdkit": "parses",
+         "formula": "C6H11N",
+         "inchikey14": "UDJZTGMLYITLIQ"
+        },
+        {
+         "role": "product",
+         "name": "1-methyl-3-phenyl-1H-pyrazole 3a",
+         "rdkit": "parses",
+         "formula": "C10H10N2",
+         "inchikey14": "AQQUNJMVAKJGKR",
+         "pubchem": "connectivity match, CID 137946"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-04: read with institutional access (full text at /doi/full; Figures 2 and 3 as images for conditions and products; SI not read). One sequence recorded: the pyridine-to-pyrazole skeletal edit by two-carbon deletion.",
    "foundBy": [
     "fulltext",
     "reaction"
@@ -1365,10 +2212,151 @@
   {
    "doi": "10.1021/jacs.6c19550",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Table 1, olefin 1 and alpha-bromoamide 11' to 1,5-dicarbonyl 11 (enantioselective neophyl rearrangement)",
+     "summary": "An organic photocatalyst generates an alpha-amido radical that adds to the 1,1-disubstituted alkene; the resulting tertiary radical attacks the ipso carbon of one pyridine of the neighbouring carbinol, and fragmentation of that spiro radical moves the pyridyl group one carbon, leaving an alkoxy radical that gives the ketone, with a SPINOL-derived chiral phosphoric acid setting the quaternary stereocentre.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-04",
+      "parts": "main text (Table 1a and 1b optimisation, Scheme 2 derivatisations and the precursor-dependent inversion); SI not read",
+      "substrate": {
+       "name": "2-benzyl-1,1-di(pyridin-2-yl)prop-2-en-1-ol (1)",
+       "smiles": "C=C(Cc1ccccc1)C(O)(c1ccccn1)c1ccccn1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "2-bromo-N-(2,6-dibromo-4-(trifluoromethyl)phenyl)acetamide 11'",
+        "amount": "radical precursor",
+        "smiles": "O=C(CBr)Nc1c(Br)cc(C(F)(F)F)cc1Br"
+       },
+       {
+        "step": 1,
+        "name": "4CzIPN",
+        "amount": "1.0 mol%"
+       },
+       {
+        "step": 1,
+        "name": "SPINOL-derived chiral phosphoric acid C1 (C2 in the stereodivergent runs)",
+        "amount": "15 mol%"
+       },
+       {
+        "step": 1,
+        "name": "NaHCO3",
+        "amount": "1.2 equiv"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "CH2Cl2, blue light, -20 degC (25 degC in the first screen); 11 67%, 92% ee; without the acid catalyst 11 still forms in 43%, and the ketone precursor 2' gives racemic product in 67% without acid; Et2O and THF give little or no conversion"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "O=C([CH2])Nc1c(Br)cc(C(F)(F)F)cc1Br",
+        "where": "alpha-amido radical from the C-Br bond (photoredox)",
+        "source": "established mechanism"
+       },
+       {
+        "step": 1,
+        "smiles": "OC(c1ccccn1)(c1ccccn1)[C](Cc1ccccc1)CCC(=O)Nc1c(Br)cc(C(F)(F)F)cc1Br",
+        "where": "tertiary radical after addition to the alkene",
+        "source": "paper text"
+       },
+       {
+        "step": 1,
+        "smiles": "OC1(c2ccccn2)C2(N=CC=C[CH]2)C1(Cc2ccccc2)CCC(=O)Nc2c(Br)cc(C(F)(F)F)cc2Br",
+        "where": "spiro cyclohexadienyl radical of the 1,2-aryl migration (Scheme 1b)",
+        "source": "paper"
+       },
+       {
+        "step": 1,
+        "smiles": "[O]C(c1ccccn1)C(Cc1ccccc1)(c1ccccn1)CCC(=O)Nc1c(Br)cc(C(F)(F)F)cc1Br",
+        "where": "alkoxy radical after fragmentation, before hydrogen loss to the ketone",
+        "source": "established mechanism"
+       }
+      ],
+      "product": {
+       "name": "1,5-dicarbonyl 11",
+       "smiles": "O=C(Nc1c(Br)cc(C(F)(F)F)cc1Br)CCC(Cc1ccccc1)(c1ccccn1)C(=O)c1ccccn1",
+       "yield": "67%, 92% ee"
+      },
+      "mechanism": [
+       "Main text: the neophyl rearrangement needs an electron-poor migrating arene, so azaarenes were chosen; their basic nitrogen also lets the chiral phosphoric acid bind the substrate.",
+       "Main text: the radical precursor decides which binding mode dominates: secondary amides carry an N-H donor and give one enantiomer, while esters, ketones and N-Boc tertiary amides give the other with the same catalyst, as shown by converting 11 into ent-4 through the N-Boc amide 13.",
+       "Main text: there is a substantial uncatalysed background reaction (43% without the acid), so the catalyst has to outcompete it; racemic olefins also work, and experiments on the single enantiomers show the catalyst can override the substrate's own preference.",
+       "Main text: reduction of the ketone in 11 with ammonia borane gives alcohol 12 (78%, 91% ee, dr 19:1)."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-04",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "2-benzyl-1,1-di(pyridin-2-yl)prop-2-en-1-ol (1)",
+         "rdkit": "parses",
+         "formula": "C20H18N2O",
+         "inchikey14": "QVDUEJWRYBLERK",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "2-bromo-N-(2,6-dibromo-4-(trifluoromethyl)phenyl)acetamide 11'",
+         "rdkit": "parses",
+         "formula": "C9H5Br3F3NO",
+         "inchikey14": "QUAIDFVEPGFEKY",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "alpha-amido radical from the C-Br bond (photoredox)",
+         "rdkit": "parses",
+         "formula": "C9H5Br2F3NO",
+         "inchikey14": "JJLCKCBLGTWHRQ"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "tertiary radical after addition to the alkene",
+         "rdkit": "parses",
+         "formula": "C29H23Br2F3N3O2",
+         "inchikey14": "ZOSNHOJTLBATFC"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "spiro cyclohexadienyl radical of the 1,2-aryl migration (Scheme 1b)",
+         "rdkit": "parses",
+         "formula": "C29H23Br2F3N3O2",
+         "inchikey14": "NTJAMCBHMUAVFI"
+        },
+        {
+         "role": "intermediate 4",
+         "name": "alkoxy radical after fragmentation, before hydrogen loss to the ketone",
+         "rdkit": "parses",
+         "formula": "C29H23Br2F3N3O2",
+         "inchikey14": "WCGNSPIITMFUHP"
+        },
+        {
+         "role": "product",
+         "name": "1,5-dicarbonyl 11",
+         "rdkit": "parses",
+         "formula": "C29H22Br2F3N3O2",
+         "inchikey14": "FWMGBRHWXIOEOJ",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-04: read with institutional access (main text with Table 1 and Scheme 2 discussion; scheme images not opened, so structures were drawn from the named compounds in the text; SI not read). One sequence recorded: the photoredox/chiral phosphoric acid neophyl rearrangement.",
    "foundBy": [
     "reaction"
    ],
