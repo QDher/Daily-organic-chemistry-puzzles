@@ -4490,6 +4490,135 @@
    "heavyAtomChange": 4,
    "ringChange": 1,
    "verified": false
+  },
+  {
+   "id": "jacs2026-achmatowicz-oxidopyrylium-5-2-asperterpenoid",
+   "date": "2026-12-07",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two consecutive operations of the route. 1) One pot: vanadium-catalysed Achmatowicz rearrangement and acetylation. VO(acac)2/TBHP oxidises the furan; ring opening gives the cis-enedione carrying the side-chain alcohol (C-O of the furan broken, new C=O), and the alcohol adds to the aldehyde carbonyl (O-C formed) to give the 6-hydroxy-2H-pyran-3(6H)-one lactol; after the excess peroxide is reduced with Me2S, Ac2O/pyridine acetylates the lactol (O-C(acyl) formed) to the 6-acetoxypyranone 17. 2) DBU in toluene: deprotonation at C2 and loss of acetate (C-OAc broken) give the 3-oxidopyrylium betaine, which undergoes an intramolecular type I [5+2] cycloaddition onto the tethered 1,1-disubstituted alkene (two C-C formed: pyrylium C2 to the internal alkene carbon, C6 to the terminal CH2) through a chairlike transition state, giving the oxa-bridged [5,6,7] tricyclic enone 6 as a single diastereomer.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 3,
+   "intermediates": 4,
+   "forms": 5,
+   "stepLevels": [
+    "graduate",
+    "undergraduate",
+    "specialized"
+   ],
+   "reagents": 6,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 10,
+   "sigmaBondEvents": 8,
+   "substrate": {
+    "heavyAtoms": 21,
+    "rings": 2,
+    "aromaticRings": 1,
+    "heteroatoms": 2,
+    "stereocentres": 4,
+    "fsp3": 0.68,
+    "mw": 290.2
+   },
+   "product": {
+    "heavyAtoms": 21,
+    "rings": 4,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 6,
+    "fsp3": 0.84,
+    "mw": 288.2
+   },
+   "heavyAtomChange": 0,
+   "ringChange": 2,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-caglioti-lialh4-tosylhydrazone-damasterpene",
+   "date": "2026-12-07",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Caglioti reduction of an aldehyde tosylhydrazone to a methyl group. Hydride from LiAlH4 adds to the hydrazone carbon (C-H formed) to give the tosylhydrazide; at 60 °C the N-anion expels p-toluenesulfinate (N-S broken) to give the alkyl diazene, which loses N2 with delivery of hydrogen to carbon (C-N broken, C-H formed), turning the former aldehyde carbon into the C1 methyl group.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "graduate"
+   ],
+   "reagents": 1,
+   "reagentsWithSmiles": 0,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 3,
+   "sigmaBondEvents": 2,
+   "substrate": {
+    "heavyAtoms": 41,
+    "rings": 3,
+    "aromaticRings": 1,
+    "heteroatoms": 10,
+    "stereocentres": 5,
+    "fsp3": 0.65,
+    "mw": 606.3
+   },
+   "product": {
+    "heavyAtoms": 29,
+    "rings": 2,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 5,
+    "fsp3": 0.83,
+    "mw": 424.3
+   },
+   "heavyAtomChange": -12,
+   "ringChange": -1,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-wittig-methylenation-lioh-saponification-damasterpene",
+   "date": "2026-12-07",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Wittig methylenation followed in the same pot by saponification of the methyl ester. NaN(TMS)2 deprotonates methyltriphenylphosphonium bromide to the ylide, whose carbanion carbon adds to the methyl ketone carbonyl (C-C formed) and closes the oxaphosphetane (O-P formed); its fragmentation (C-O and C-P broken) gives the 1,1-disubstituted alkene and triphenylphosphine oxide. Hydroxide then adds to the ester carbonyl (C-O formed) to give the tetrahedral intermediate, which expels methoxide (C-O broken); the acid is deprotonated to the carboxylate, which gives the carboxylic acid on acidic work-up.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 3,
+   "forms": 3,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 6,
+   "substrate": {
+    "heavyAtoms": 14,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 2,
+    "fsp3": 0.78,
+    "mw": 202.1
+   },
+   "product": {
+    "heavyAtoms": 13,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 4,
+    "stereocentres": 2,
+    "fsp3": 0.67,
+    "mw": 186.1
+   },
+   "heavyAtomChange": -1,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }

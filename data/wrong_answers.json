@@ -44,6 +44,15 @@
    },
    "examples": []
   },
+  "ccc1967-arnold-reagent-formylation-ethyl-diazoacetate": {
+   "rejected": 3,
+   "visitors": 3,
+   "categories": {
+    "same_skeleton": 1,
+    "fragment_difference": 2
+   },
+   "examples": []
+  },
   "jacs1946-huang-minlon-wolff-kishner-phenoxyphenylbutyric": {
    "rejected": 4,
    "visitors": 4,
@@ -305,6 +314,14 @@
    },
    "examples": []
   },
+  "os1945-knoevenagel-piperidine-ethyl-benzalmalonate": {
+   "rejected": 1,
+   "visitors": 1,
+   "categories": {
+    "fragment_difference": 1
+   },
+   "examples": []
+  },
   "os1948-performic-acid-trans-cyclohexanediol": {
    "rejected": 2,
    "visitors": 2,
@@ -353,6 +370,16 @@
      "similarity": 0.65
     }
    ]
+  },
+  "os1953-dakin-west-alanine-acetamidobutanone": {
+   "rejected": 5,
+   "visitors": 5,
+   "categories": {
+    "same_skeleton": 2,
+    "fragment_difference": 2,
+    "other": 1
+   },
+   "examples": []
   },
   "os1959-favorskii-chlorocyclohexanone-cyclopentanecarboxylate": {
    "rejected": 3,

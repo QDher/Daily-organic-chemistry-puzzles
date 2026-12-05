@@ -710,6 +710,43 @@
      "other": 0
     }
    }
+  },
+  {
+   "date": "2026-12-04",
+   "targetDate": "2026-12-07",
+   "store": "ok",
+   "results": 118,
+   "ratings": 34,
+   "remarks": 26,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "note": "No new ratings or remarks since the previous run (34 ratings, 26 remarks; 118 results, at most 4 per problem). Level means unchanged: advanced 5 ratings 2.60, graduate 12 ratings 3.75, undergraduate 17 ratings 3.71. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is in neither data/problems.json nor the archive are ignored. The three problems were written from sequences with details recorded from the institutional reading of 2026-12-04; 24 candidates screened from abstracts (Europe PMC).",
+   "tierA": {
+    "applied": [],
+    "skipped": 1
+   },
+   "published": true,
+   "search": {
+    "candidates": 1066,
+    "readable": 365,
+    "readableUnused": 343,
+    "readableMethod": 224,
+    "screened": 24,
+    "read": 0,
+    "open": {
+     "advanced": 48,
+     "graduate": 23,
+     "undergraduate": 1
+    },
+    "rejected": {
+     "used": 4,
+     "notReadable": 0,
+     "shape": 0,
+     "score": 0,
+     "other": 0
+    }
+   }
   }
  ]
 }
