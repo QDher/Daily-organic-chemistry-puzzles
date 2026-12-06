@@ -747,6 +747,43 @@
      "other": 0
     }
    }
+  },
+  {
+   "date": "2026-12-06",
+   "targetDate": "2026-12-08",
+   "store": "ok",
+   "results": 118,
+   "ratings": 34,
+   "remarks": 26,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "note": "No new ratings, remarks or results since the previous run (34 ratings, 26 remarks, 118 results after ignoring rows whose problem_id is in neither data/problems.json nor the archive; at most 4 results per problem); evidence of the observations unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Undergraduate and graduate problems from Organic Syntheses (procedures not readable, conditions as remembered); advanced problem from a sequence with details recorded from the institutional reading of 2026-12-04; 24 candidates screened from abstracts (Europe PMC).",
+   "tierA": {
+    "applied": [],
+    "skipped": 1
+   },
+   "published": true,
+   "search": {
+    "candidates": 1070,
+    "readable": 363,
+    "readableUnused": 341,
+    "readableMethod": 221,
+    "screened": 24,
+    "read": 0,
+    "open": {
+     "advanced": 47,
+     "graduate": 23,
+     "undergraduate": 1
+    },
+    "rejected": {
+     "used": 1,
+     "notReadable": 0,
+     "shape": 0,
+     "score": 0,
+     "other": 0
+    }
+   }
   }
  ]
 }

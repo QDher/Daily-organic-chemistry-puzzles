@@ -4619,6 +4619,133 @@
    "heavyAtomChange": -1,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "jacs2026-appel-iodination-b2cat2-aerobic-carbohydroxylation-isocycloamphilectene",
+   "date": "2026-12-08",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two consecutive operations of the route. 1) Appel-type iodination: PPh₃ and I₂ form the iodophosphonium salt (imidazole takes up HI); the primary alcohol attacks phosphorus (O–P formed) to give the alkoxyphosphonium ion, and iodide displaces triphenylphosphine oxide by SN2 at the primary carbon (C–I formed, C–O broken) to give iodide 15. 2) Visible-light, B₂cat₂-mediated aerobic 1,2-carbohydroxylation: under 450 nm light in DMF the C–I bond is cleaved (C–I broken) to the primary alkyl radical IN1, which adds 6-exo to the ring alkene (C–C formed) to close the fourth ring and give the secondary radical IN2 at C7. IN2 is trapped either directly by O₂ (C–O formed) to the peroxyl radical, which is converted to the alcohol (poor facial selectivity, 16/16a 1.4:1), or by B₂cat₂ (C–B formed, B–B cleavage assisted by DMF) to the alkyl boronic ester IN2-Bcat, which is oxidised by O₂/peroxyl species (C–O formed) to the C7 alcohol after work-up.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 6,
+   "forms": 6,
+   "stepLevels": [
+    "graduate",
+    "specialized"
+   ],
+   "reagents": 5,
+   "reagentsWithSmiles": 4,
+   "uncommonReagents": 1,
+   "hints": 4,
+   "difficultyScore": 15,
+   "sigmaBondEvents": 10,
+   "substrate": {
+    "heavyAtoms": 20,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 7,
+    "fsp3": 0.79,
+    "mw": 274.2
+   },
+   "product": {
+    "heavyAtoms": 20,
+    "rings": 4,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 9,
+    "fsp3": 0.89,
+    "mw": 274.2
+   },
+   "heavyAtomChange": 0,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "os1931-hell-volhard-zelinsky-isovaleric-acid",
+   "date": "2026-12-08",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Hell–Volhard–Zelinsky α-bromination. Phosphorus trichloride converts some of the isovaleric acid into its acyl halide through an acyl dichlorophosphite (O–P formed, then C–Cl formed and C–O broken). The acyl halide, unlike the acid, enolises appreciably; the enol attacks bromine (C–Br formed at the α-carbon) to give the α-bromoacyl halide. This exchanges with unreacted isovaleric acid (via the mixed anhydride) to give α-bromoisovaleric acid and a new molecule of acyl halide, so the phosphorus halide is needed only in small amount; HBr is evolved.",
+   "source": "os",
+   "sourceYear": 1931,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 5,
+   "stepLevels": [
+    "undergraduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 1,
+   "sigmaBondEvents": 7,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.8,
+    "mw": 102.1
+   },
+   "product": {
+    "heavyAtoms": 8,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 1,
+    "fsp3": 0.8,
+    "mw": 180
+   },
+   "heavyAtomChange": 1,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "os1945-eschweiler-clarke-phenethylamine-dimethylamine",
+   "date": "2026-12-08",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Eschweiler–Clarke methylation. The primary amine adds to formaldehyde (N–C formed) to give the hemiaminal, which loses water (C–O broken) to give the N-methyleneiminium ion. Formate transfers a hydride to the iminium carbon (C–H formed) with loss of CO₂, giving the secondary N-methylamine. The sequence repeats with a second formaldehyde (N–C formed, C–O broken) through a second hemiaminal and the N-methyl-N-methyleneiminium ion, and a second hydride transfer gives the tertiary N,N-dimethylamine. The tertiary amine cannot form a further iminium ion, so the reaction stops without quaternisation.",
+   "source": "os",
+   "sourceYear": 1945,
+   "steps": 1,
+   "intermediates": 5,
+   "forms": 6,
+   "stepLevels": [
+    "graduate"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 4,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 9,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.25,
+    "mw": 121.1
+   },
+   "product": {
+    "heavyAtoms": 11,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.4,
+    "mw": 149.1
+   },
+   "heavyAtomChange": 2,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }
