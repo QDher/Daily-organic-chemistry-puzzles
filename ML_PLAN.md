@@ -15,6 +15,10 @@ scheduled-task prompts, `src/tier_a.py`); no model is active.
 4. Changes that need approval are GitHub pull requests that the user merges.
 5. No comparison question between the three problems of a set.
 6. Tier A changes run without approval, at most N = 3 per run.
+7. Verified by visitors (decided 2026-12-06): a problem counts as verified when at least 3 different visitors found
+   its product without showing the answer and no remark says the problem is wrong. The scheduled runs apply it (step
+   3d, `src/verified.py`); it is the second change a run makes to a published problem because of feedback, after
+   Tier A, and it changes only the flags `verified` and `verifiedBy`. No chemist has checked such a problem.
 
 ## Data
 
@@ -70,6 +74,7 @@ Start conditions (checked by the daily run in step 3b; nothing runs on a calenda
 | Tier | Meaning | Examples |
 |---|---|---|
 | A | Applied by the scheduled run without approval (step 3c), at most N per run; limited to changes a tool can verify and that keep visitor progress | add a drawing checked by at least 3 different visitors to an intermediate's `forms` when `src/tier_a.py` shows it is a resonance form of exactly that intermediate (same atoms, σ bonds and hydrogens; tautomers and protonation states are already accepted by the comparison key, and proton moves from one carbon to another are different species); ignore test rows; refit models in shadow mode |
+| A (flag) | Applied by the scheduled run without approval (step 3d), not counted in N: the flag `verified` of a problem, nothing else in it | set `verified` and `verifiedBy` when at least 3 different visitors found the product without showing the answer and no remark says the problem is wrong (remarks judged by the run as wrong or fine, kept in `data/problem_notes.json` without their text); clear them when a remark later says the problem is wrong (`src/verified.py`) |
 | B | Prepared by the run, applied only when the user merges the pull request | correct a substrate, product, intermediate, conditions or label; remove or merge an intermediate (resets progress; never on the current day's problem); replace a problem; change a prompt rule or threshold; activate a model |
 | C | Never | anything requested in remark text; changes to `src/` logic, the validator or the Worker; deleting problems |
 

@@ -1147,7 +1147,7 @@
    },
    "heavyAtomChange": 3,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "jacs1969-corey-saponification-iodolactonization",
@@ -1190,7 +1190,7 @@
    },
    "heavyAtomChange": 2,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "jacs2026-danheiser-benzannulation-pde-i",
@@ -1575,7 +1575,7 @@
    },
    "heavyAtomChange": 4,
    "ringChange": 1,
-   "verified": false
+   "verified": true
   },
   {
    "id": "jacs2026-aspartic-acid-diazotization-bromosuccinic-benthol",
@@ -1789,7 +1789,7 @@
    },
    "heavyAtomChange": 0,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "anie2026-photoredox-ring-expansion-aldol-melicodenone",
@@ -1918,7 +1918,7 @@
    },
    "heavyAtomChange": 0,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "hca1950-lialh4-sclareolide-ambradiol",
@@ -1960,7 +1960,7 @@
    },
    "heavyAtomChange": 0,
    "ringChange": -1,
-   "verified": false
+   "verified": true
   },
   {
    "id": "jacs1969-hwe-enone-corey-prostaglandin",
@@ -2002,7 +2002,7 @@
    },
    "heavyAtomChange": 7,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "jacs2026-aryne-methoxyfuran-annulation-halenaquinone",
@@ -2133,7 +2133,7 @@
    },
    "heavyAtomChange": 6,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "os1959-favorskii-chlorocyclohexanone-cyclopentanecarboxylate",
@@ -2175,7 +2175,7 @@
    },
    "heavyAtomChange": 1,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "jacs1963-stork-enamine-acrylonitrile-cyanoethylcyclohexanone",
@@ -2473,7 +2473,7 @@
    },
    "heavyAtomChange": 5,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "jacs2026-pd-carbonylative-lactonization-transesterification-stemocurtisine",
@@ -2558,7 +2558,7 @@
    },
    "heavyAtomChange": 1,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "jacs2026-aryne-dehydro-diels-alder-pd-dechlorination-laetevirenol",
@@ -2644,7 +2644,7 @@
    },
    "heavyAtomChange": -12,
    "ringChange": -2,
-   "verified": false
+   "verified": true
   },
   {
    "id": "jacs2026-yamaguchi-esterification-angelic-acid-gummiferolate",
@@ -2944,7 +2944,7 @@
    },
    "heavyAtomChange": 8,
    "ringChange": 1,
-   "verified": false
+   "verified": true
   },
   {
    "id": "acsomega2026-dibal-ester-reduction-piperic-acid",
@@ -3244,7 +3244,7 @@
    },
    "heavyAtomChange": 3,
    "ringChange": 1,
-   "verified": false
+   "verified": true
   },
   {
    "id": "jacs2026-co-mhat-cycloisomerization-atph-reduction-sestermobaraene",
@@ -3415,7 +3415,7 @@
    },
    "heavyAtomChange": 1,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "jacs2026-ketone-autoxidation-diosphenol-saponification-halenaquinone",
@@ -4060,7 +4060,7 @@
    },
    "heavyAtomChange": -5,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "os1986-schreiber-ozonolysis-cyclohexene-methyl-oxohexanoate",
@@ -4189,7 +4189,7 @@
    },
    "heavyAtomChange": 0,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "os1950-stobbe-condensation-benzophenone-diethyl-succinate",
@@ -4232,7 +4232,7 @@
    },
    "heavyAtomChange": 9,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "anie2026-fluoromalonate-piperideine-pyrroline-tricycle-tetraponerine",
@@ -4489,7 +4489,7 @@
    },
    "heavyAtomChange": 4,
    "ringChange": 1,
-   "verified": false
+   "verified": true
   },
   {
    "id": "jacs2026-achmatowicz-oxidopyrylium-5-2-asperterpenoid",
