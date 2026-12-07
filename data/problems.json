@@ -10542,6 +10542,383 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "problems": [
+        {
+          "id": "anie2026-luche-reduction-k2co3-methanolysis-penostatin-g",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Ketone reduction followed in the same flask by methanolysis of an acetate. Step 1: sodium borohydride in methanol with cerium(III) chloride (Luche conditions) delivers hydride to the ring ketone (C–H formed, C=O becomes C–O⁻), giving the secondary alkoxide/alcohol 32; the lactone is not touched. Step 2: potassium carbonate in methanol generates methoxide, which adds to the acetate carbonyl (O–C formed) to give a tetrahedral intermediate; this collapses and expels the ring alkoxide (C–O broken), releasing methyl acetate and the free secondary alcohol of (–)-penostatin G.",
+          "source": {
+            "citation": "Z. Li, Y. Xiong, Y. Jia, F. Wu, L. Fu, P. Jiang, X. Chen. Total Synthesis of (–)-Penostatins G, B and C Featuring an Intramolecular oxa-Diels–Alder Reaction of a Cyclic Tricarbonyl Precursor. Angew. Chem. Int. Ed. 2026, 65 (published online 28 Sep 2026).",
+            "doi": "10.1002/anie.5853261",
+            "context": "Last operation of the route (Scheme 6): tetracyclic ketone 27 is reduced with NaBH4/CeCl3·7H2O in MeOH at −40 °C (alcohol 32 predominantly; NaBH4 alone gives a 2:1 epimer mixture), and K2CO3 added to the same flask at rt cleaves the acetate to give (–)-penostatin G (58%)."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-04 (main text, Scheme 6 image and SI pages S16-S17: procedure and HRMS of penostatin G); the paper was not read again in this run. Reagents, amounts and conditions come from those details (CeCl3·7H2O 1 equiv, NaBH4 3 equiv, MeOH, -40 °C, 1 h; then K2CO3 10 equiv in the same flask, rt, 30 min). Alcohol 32 is drawn in Scheme 6; the tetrahedral intermediate of the acetate methanolysis is drawn from the textbook mechanism (not in the paper), with methoxide from the methanol solvent. A chemist should check the ring system of 27 and of penostatin G (drawn from the scheme, stereochemistry omitted) and that the lactone survives the K2CO3/MeOH step as the paper reports. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-07): the product matches CID 73104419 by structure (C23H34O5, consistent with the HRMS [M+H] C23H35O5 recorded from the SI; the name penostatin G is not found in PubChem); NaBH4 CID 4311764 and methanol CID 887 match; ketone 27 has no PubChem entry.",
+          "substrate": {
+            "label": "Tetracyclic keto acetate 27 (spiro lactone, acetate, cyclic enol ether ring with an octenyl chain)",
+            "smiles": "O=C1OC2(CC3=O)CC(OC(C)=O)CC2C4C=C(C)C(C=CCCCCCCC)OC134"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "CeCl₃·7H₂O (1 equiv)"
+                },
+                {
+                  "text": "NaBH₄ (3 equiv)",
+                  "smiles": "[BH4-].[Na+]"
+                },
+                {
+                  "text": "MeOH",
+                  "smiles": "CO"
+                }
+              ],
+              "conditions": "MeOH, −40 °C, 1 h",
+              "intermediates": [
+                {
+                  "label": "Secondary alcohol 32 (alkoxide before protonation): hydride added to the ring ketone (C–H formed); the acetate is cleaved next",
+                  "forms": [
+                    "O=C1OC2(CC3O)CC(OC(C)=O)CC2C4C=C(C)C(C=CCCCCCCC)OC134"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "K₂CO₃ (10 equiv)"
+                }
+              ],
+              "conditions": "Same flask, rt, 30 min",
+              "intermediates": [
+                {
+                  "label": "Tetrahedral intermediate: methoxide added to the acetate carbonyl (O–C formed); it expels the ring alkoxide next (C–O broken)",
+                  "forms": [
+                    "O=C1OC2(CC3O)CC(OC(C)([O-])OC)CC2C4C=C(C)C(C=CCCCCCCC)OC134"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "(–)-Penostatin G",
+            "smiles": "O=C1OC2(CC3O)CC(O)CC2C4C=C(C)C(C=CCCCCCCC)OC134"
+          },
+          "byproducts": [
+            "methyl acetate"
+          ],
+          "mechanismRefs": [
+            "Scheme 6 and main text of the paper (Luche reduction of 27 to 32, then K2CO3 in the same flask)",
+            "Clayden, Organic Chemistry, 2nd ed., ch. 6 (hydride addition to C=O) and ch. 10 (nucleophilic substitution at the carbonyl group: transesterification)"
+          ],
+          "hints": [
+            {
+              "transition": "step 2 int 1",
+              "mol": "substrate",
+              "atom": 10
+            },
+            {
+              "transition": "product",
+              "mol": "substrate",
+              "atom": 9
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 2,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 2
+          }
+        },
+        {
+          "id": "jacs2026-dioxinone-acetoacetylation-diazo-transfer-neostenine",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "Kürti–Czakó, Strategic Applications of Named Reactions in Organic Synthesis: Regitz diazo transfer; acetylketene from 2,2,6-trimethyl-1,3-dioxin-4-one (retro-hetero-Diels–Alder), Carey–Sundberg B, ch. 6 (cycloadditions)",
+          "reaction": "One-pot acetoacetylation and Regitz diazo transfer. Step 1: at 145 °C the dioxinone undergoes a retro-hetero-Diels–Alder reaction (two C–O broken) that releases acetone and acetylketene; the secondary alcohol adds to the ketene carbon (O–C formed), and the enol formed tautomerises to the acetoacetate. Step 2: at rt, triethylamine deprotonates the acidic CH₂ between the two carbonyls; the enolate carbon attacks the terminal nitrogen of the sulfonyl azide (C–N formed) to give a triazenide; proton transfer and fragmentation (N–N broken) release the sulfonamide anion and leave the 2-diazo-3-oxobutanoate (no deacylation).",
+          "source": {
+            "citation": "T. Sakai, R. Tadano, K. Tamura, A. Yamamoto, H. Kumazaki, M. Murase, R. Goto, C. Ueda, M. Shiratori, R. Mochizuki, T. Makino, Y. Mori. Asymmetric Total Synthesis of Neostenine, Neotuberostemonine, and the Putative Structure of Tuberostemonine L. J. Am. Chem. Soc. 2026, 148, 48234–48242 (published online 29 Oct 2026).",
+            "doi": "10.1021/jacs.6c15915",
+            "context": "Scheme 3: alcohol 29 is heated with 2,2,6-trimethyl-1,3-dioxin-4-one 30 (2.0 equiv) in xylenes (1 M) at 145 °C for 0.5 h; after cooling to rt, dodecylbenzenesulfonyl azide (2.5 equiv, in toluene) and Et3N (5.0 equiv) are added and the mixture is stirred for 21 h, giving diazo ester 31 (71%) in one pot."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-04 (main text, Scheme 3 image, SI page S42: procedures for 29 and 31); the paper was not read again in this run. Reagents, amounts and conditions come from those details. The acetoacetate is described in the SI (solution used directly); the triazenide is drawn from the established Regitz diazo-transfer mechanism and acetylketene (named in the labels, not listed) from the established dioxinone chemistry. A chemist should check the tricyclic skeleton of 29 and 31 (drawn from the scheme, stereochemistry omitted). PubChem (InChIKey connectivity layer, 2026-12-07): 2,2,6-trimethyl-4H-1,3-dioxin-4-one CID 79368 and 4-dodecylbenzenesulfonyl azide CID 10915143 match by name and structure; alcohol 29 and diazo ester 31 have no PubChem entry.",
+          "substrate": {
+            "label": "Tricyclic amino alcohol 29 (ethyl-substituted azacyclopenta[cd]azulenol)",
+            "smiles": "CCC1C(O)CC2CCN3CCCCC1C23"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "2,2,6-Trimethyl-4H-1,3-dioxin-4-one (2.0 equiv)",
+                  "smiles": "CC1=CC(=O)OC(C)(C)O1"
+                }
+              ],
+              "conditions": "Xylenes (1 M), argon, 145 °C, 0.5 h",
+              "intermediates": [
+                {
+                  "label": "Acetoacetate ester: the alcohol has added to acetylketene released from the dioxinone with loss of acetone (O–C formed); its CH₂ is deprotonated and attacks the sulfonyl azide next",
+                  "forms": [
+                    "CCC1C(OC(=O)CC(C)=O)CC2CCN3CCCCC1C23"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "4-Dodecylbenzenesulfonyl azide (2.5 equiv, in toluene)",
+                  "smiles": "CCCCCCCCCCCCc1ccc(S(=O)(=O)N=[N+]=[N-])cc1"
+                },
+                {
+                  "text": "Et₃N (5.0 equiv)"
+                }
+              ],
+              "conditions": "Cooled to rt, 21 h",
+              "intermediates": [
+                {
+                  "label": "Triazenide: the enolate carbon has added to the terminal azide nitrogen (C–N formed); proton transfer and N–N cleavage release the sulfonamide anion next",
+                  "forms": [
+                    "CCC1C(OC(=O)C(C(C)=O)N=N[N-]S(=O)(=O)c4ccc(CCCCCCCCCCCC)cc4)CC2CCN3CCCCC1C23",
+                    "CCC1C(OC(=O)C(C(C)=O)N=NNS(=O)(=O)c4ccc(CCCCCCCCCCCC)cc4)CC2CCN3CCCCC1C23"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Diazo ester 31",
+            "smiles": "CCC1C(OC(=O)C(=[N+]=[N-])C(C)=O)CC2CCN3CCCCC1C23"
+          },
+          "byproducts": [
+            "acetone",
+            "4-dodecylbenzenesulfonamide"
+          ],
+          "mechanismRefs": [
+            "Scheme 3 and main text of the paper (one-pot acetoacetylation and Regitz diazo transfer)",
+            "Kürti–Czakó, Regitz diazo transfer",
+            "Clemens, R. J.; Hyatt, J. A. J. Org. Chem. 1985, 50, 2431 (acetoacetylation with 2,2,6-trimethyl-4H-1,3-dioxin-4-one via acetylketene)"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 4
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "2,2,6-Trimethyl-4H-1,3-dioxin-4-one (2.0 equiv)",
+              "atom": 3
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "2,2,6-Trimethyl-4H-1,3-dioxin-4-one (2.0 equiv)",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "2,2,6-Trimethyl-4H-1,3-dioxin-4-one (2.0 equiv)",
+              "atom": 9
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "4-Dodecylbenzenesulfonyl azide (2.5 equiv, in toluene)",
+              "atom": 21
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 5,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              3.5,
+              3
+            ],
+            "uncommonReagents": 0,
+            "score": 6.5
+          }
+        },
+        {
+          "id": "jacs2026-spiroammonium-3-aza-cope-mannich-cascade-neostenine",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Elimination / 3-aza-Cope / Mannich cascade, then enol ether hydrolysis. Step 1 (K₂CO₃, 18-crown-6, KBr, refluxing MeCN): bromide displaces the secondary tosylate of the pyrrolidinium ring (C–Br formed, C–O broken), and base-mediated elimination of HBr toward nitrogen (C–Br and C–H broken) gives the enammonium 18. Its N-vinyl group and the 2-(1-methoxyvinyl) group of the piperidine form a 1,5-diene through nitrogen: a cationic 3-aza-Cope rearrangement (C–C formed between the terminal CH₂ and the enammonium β-carbon, C–N broken) expands the system to a bridged iminium 19 carrying a cyclic methyl enol ether. The enol ether carbon attacks the iminium carbon (Mannich, C–C formed) to give an oxocarbenium, which loses a proton to the tricyclic methyl enol ether 20. Step 2 (p-TsOH·H₂O, acetone): protonation of the enol ether and addition of water give a hemiketal, which loses methanol to the amino ketone (+)-7.",
+          "source": {
+            "citation": "T. Sakai, R. Tadano, K. Tamura, A. Yamamoto, H. Kumazaki, M. Murase, R. Goto, C. Ueda, M. Shiratori, R. Mochizuki, T. Makino, Y. Mori. Asymmetric Total Synthesis of Neostenine, Neotuberostemonine, and the Putative Structure of Tuberostemonine L. J. Am. Chem. Soc. 2026, 148, 48234–48242 (published online 29 Oct 2026).",
+            "doi": "10.1021/jacs.6c15915",
+            "context": "Scheme 2b: spiroammonium tosylate 21 (triflate salt, prepared from piperidine (S)-10 and an alkyl bistriflate) is heated with K2CO3 (5.0 equiv), 18-crown-6 (1.0 equiv) and KBr (1.0 equiv) in refluxing CH3CN for 24 h (cascade via bromide 17, enammonium 18 and iminium 19 to the enol ethers 20); the enol ether mixture is then treated with p-TsOH·H2O (1.2 equiv) in acetone at rt for 1.5 h to give (+)-7 (70% from (S)-10, er 95:5). These are two operations: the enol ether is hydrolysed in a separate step with a different solvent."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-04 (main text: cascade paragraph and Table S4 discussion; Scheme 2 image showing 17, 18, 19 and 20; SI pages S24-S26: procedure); the paper was not read again in this run. Two operations: the cascade in refluxing MeCN gives the enol ether mixture 20, which is hydrolysed in a separate step (p-TsOH·H2O, acetone, rt, 1.5 h); conditions of each come from the details. Bromide 17, enammonium 18, iminium 19 and enol ether 20 are species shown in Scheme 2b; the oxocarbenium after the Mannich cyclisation and the hemiketal of the hydrolysis are drawn from the established mechanisms (not in the paper). The substrate is drawn as the cation (triflate salt). A chemist should check the position of the tosylate on the pyrrolidinium ring of 21, the ring sizes of iminium 19 and the bridged skeleton of 20 and 7 (drawn from the scheme, stereochemistry omitted). PubChem (InChIKey connectivity layer, 2026-12-07): amino ketone 7 matches CIDs 177466189 and 177476552 (same connectivity, stereoisomers); KBr CID 253877 and p-toluenesulfonic acid monohydrate CID 521998 match by name and structure; spiroammonium 21 has no PubChem entry.",
+          "substrate": {
+            "label": "Spiroammonium triflate 21 (2-(1-methoxyvinyl)piperidinium spiro-fused to a pyrrolidinium bearing a 3-tosyloxy group; cation drawn)",
+            "smiles": "COC(=C)C1CCCC[N+]12CC(OS(=O)(=O)c1ccc(C)cc1)CC2"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "K₂CO₃ (5.0 equiv)"
+                },
+                {
+                  "text": "18-Crown-6 (1.0 equiv)"
+                },
+                {
+                  "text": "KBr (1.0 equiv)",
+                  "smiles": "[K+].[Br-]"
+                }
+              ],
+              "conditions": "CH₃CN, reflux, 24 h",
+              "intermediates": [
+                {
+                  "label": "Alkyl bromide 17: bromide has displaced the tosylate (C–Br formed, C–O broken); HBr is eliminated toward nitrogen next",
+                  "forms": [
+                    "COC(=C)C1CCCC[N+]12CC(Br)CC2"
+                  ]
+                },
+                {
+                  "label": "Enammonium 18 (C–Br and C–H broken, C=C next to N⁺); its N-vinyl and methoxyvinyl groups undergo a [3,3] shift next",
+                  "forms": [
+                    "COC(=C)C1CCCC[N+]12C=CCC2"
+                  ]
+                },
+                {
+                  "label": "Iminium 19 after the 3-aza-Cope rearrangement (C–C formed, C2–N broken): a bridged ring with a cyclic methyl enol ether; the enol ether carbon attacks the iminium carbon next",
+                  "forms": [
+                    "COC1=CCCCC[N+]2=CC(C1)CC2",
+                    "COC1=CCCCCN2[CH+]C(C1)CC2"
+                  ]
+                },
+                {
+                  "label": "Oxocarbenium ion after the Mannich cyclisation (C–C formed): tricyclic amine; it loses a proton next",
+                  "forms": [
+                    "C[O+]=C1CC2CCN3CCCCC1C23",
+                    "CO[C+]1CC2CCN3CCCCC1C23"
+                  ]
+                },
+                {
+                  "label": "Tricyclic methyl enol ether 20 (proton lost); it is hydrolysed next",
+                  "forms": [
+                    "COC1=CC2CCN3CCCCC1C23"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "p-Toluenesulfonic acid monohydrate (1.2 equiv)",
+                  "smiles": "Cc1ccc(S(=O)(=O)O)cc1.O"
+                }
+              ],
+              "conditions": "Acetone, rt, 1.5 h",
+              "intermediates": [
+                {
+                  "label": "Hemiketal: the enol ether was protonated on carbon and water added to the oxocarbenium (O–C formed); methanol is lost next",
+                  "forms": [
+                    "COC1(O)CC2CCN3CCCCC1C23"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Amino ketone (+)-7",
+            "smiles": "O=C1CC2CCN3CCCCC1C23"
+          },
+          "byproducts": [
+            "TsOK",
+            "KHCO3/KBr",
+            "methanol"
+          ],
+          "mechanismRefs": [
+            "Scheme 2b and main text of the paper (halide exchange, elimination to enammonium 18, 3-aza-Cope rearrangement to iminium 19, Mannich cyclisation to enol ether 20; Table S4: no reaction without KBr/18-crown-6)",
+            "Overman, L. E. et al. aza-Cope/Mannich reaction (Kürti–Czakó, Aza-Cope/Mannich reaction) for the Mannich capture of a rearranged iminium",
+            "Clayden, Organic Chemistry, 2nd ed., ch. 14 (enol ether hydrolysis)"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 11
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 12
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 10
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 2
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 4
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 9
+            },
+            {
+              "transition": "step 1 int 4",
+              "mol": "substrate",
+              "atom": 1
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 6,
+            "sigmaBondEvents": 8,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              11,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 12
+          }
+        }
+      ]
     }
   ]
 }

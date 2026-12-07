@@ -4746,6 +4746,135 @@
    "heavyAtomChange": 2,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "anie2026-luche-reduction-k2co3-methanolysis-penostatin-g",
+   "date": "2026-12-09",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Ketone reduction followed in the same flask by methanolysis of an acetate. Step 1: sodium borohydride in methanol with cerium(III) chloride (Luche conditions) delivers hydride to the ring ketone (C–H formed, C=O becomes C–O⁻), giving the secondary alkoxide/alcohol 32; the lactone is not touched. Step 2: potassium carbonate in methanol generates methoxide, which adds to the acetate carbonyl (O–C formed) to give a tetrahedral intermediate; this collapses and expels the ring alkoxide (C–O broken), releasing methyl acetate and the free secondary alcohol of (–)-penostatin G.",
+   "source": "anie",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 2,
+   "substrate": {
+    "heavyAtoms": 31,
+    "rings": 5,
+    "aromaticRings": 0,
+    "heteroatoms": 6,
+    "stereocentres": 6,
+    "fsp3": 0.72,
+    "mw": 430.2
+   },
+   "product": {
+    "heavyAtoms": 28,
+    "rings": 5,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 7,
+    "fsp3": 0.78,
+    "mw": 390.2
+   },
+   "heavyAtomChange": -3,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-dioxinone-acetoacetylation-diazo-transfer-neostenine",
+   "date": "2026-12-09",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "One-pot acetoacetylation and Regitz diazo transfer. Step 1: at 145 °C the dioxinone undergoes a retro-hetero-Diels–Alder reaction (two C–O broken) that releases acetone and acetylketene; the secondary alcohol adds to the ketene carbon (O–C formed), and the enol formed tautomerises to the acetoacetate. Step 2: at rt, triethylamine deprotonates the acidic CH₂ between the two carbonyls; the enolate carbon attacks the terminal nitrogen of the sulfonyl azide (C–N formed) to give a triazenide; proton transfer and fragmentation (N–N broken) release the sulfonamide anion and leave the 2-diazo-3-oxobutanoate (no deacylation).",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 3,
+   "stepLevels": [
+    "graduate",
+    "graduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 6.5,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 16,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 5,
+    "fsp3": 1,
+    "mw": 223.2
+   },
+   "product": {
+    "heavyAtoms": 24,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 6,
+    "stereocentres": 5,
+    "fsp3": 0.83,
+    "mw": 333.2
+   },
+   "heavyAtomChange": 8,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-spiroammonium-3-aza-cope-mannich-cascade-neostenine",
+   "date": "2026-12-09",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Elimination / 3-aza-Cope / Mannich cascade, then enol ether hydrolysis. Step 1 (K₂CO₃, 18-crown-6, KBr, refluxing MeCN): bromide displaces the secondary tosylate of the pyrrolidinium ring (C–Br formed, C–O broken), and base-mediated elimination of HBr toward nitrogen (C–Br and C–H broken) gives the enammonium 18. Its N-vinyl group and the 2-(1-methoxyvinyl) group of the piperidine form a 1,5-diene through nitrogen: a cationic 3-aza-Cope rearrangement (C–C formed between the terminal CH₂ and the enammonium β-carbon, C–N broken) expands the system to a bridged iminium 19 carrying a cyclic methyl enol ether. The enol ether carbon attacks the iminium carbon (Mannich, C–C formed) to give an oxocarbenium, which loses a proton to the tricyclic methyl enol ether 20. Step 2 (p-TsOH·H₂O, acetone): protonation of the enol ether and addition of water give a hemiketal, which loses methanol to the amino ketone (+)-7.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 6,
+   "forms": 8,
+   "stepLevels": [
+    "specialized",
+    "undergraduate"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 7,
+   "difficultyScore": 12,
+   "sigmaBondEvents": 8,
+   "substrate": {
+    "heavyAtoms": 25,
+    "rings": 3,
+    "aromaticRings": 1,
+    "heteroatoms": 6,
+    "stereocentres": 3,
+    "fsp3": 0.58,
+    "mw": 366.2
+   },
+   "product": {
+    "heavyAtoms": 13,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 3,
+    "fsp3": 0.91,
+    "mw": 179.1
+   },
+   "heavyAtomChange": -12,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }

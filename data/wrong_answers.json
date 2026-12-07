@@ -45,13 +45,29 @@
    "examples": []
   },
   "ccc1967-arnold-reagent-formylation-ethyl-diazoacetate": {
-   "rejected": 3,
-   "visitors": 3,
+   "rejected": 7,
+   "visitors": 9,
    "categories": {
-    "same_skeleton": 1,
-    "fragment_difference": 2
+    "same_skeleton": 2,
+    "fragment_difference": 4,
+    "other": 3
    },
-   "examples": []
+   "examples": [
+    {
+     "smiles": "CCOC(=O)C([N+]#N)C(=O)N(C)C",
+     "visitors": 2,
+     "category": "same_skeleton",
+     "nearest": "step 2 intermediate 1",
+     "similarity": 0.5
+    },
+    {
+     "smiles": "CCOC(=O)CC(=O)N(C)C",
+     "visitors": 2,
+     "category": "fragment_difference (-N2)",
+     "nearest": "step 2 intermediate 1",
+     "similarity": 0.34
+    }
+   ]
   },
   "jacs1946-huang-minlon-wolff-kishner-phenoxyphenylbutyric": {
    "rejected": 4,
@@ -119,6 +135,14 @@
    "visitors": 1,
    "categories": {
     "same_skeleton": 1
+   },
+   "examples": []
+  },
+  "jacs2026-dmap-boc-protection-acetylpyrrole-ester-cc1065": {
+   "rejected": 1,
+   "visitors": 1,
+   "categories": {
+    "other": 1
    },
    "examples": []
   },

@@ -30,7 +30,7 @@
     }
    },
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-07",
    "status": "proposed",
    "proposal": "Add a rule for the undergraduate level: the problem covers one textbook transformation; a preliminary or follow-up operation (e.g. a saponification before the key step, or hydrolysis of the product of the key step) is left out unless it is part of the same named textbook reaction.",
    "proposedOn": "2026-11-06"
@@ -54,7 +54,7 @@
     }
    },
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-11-26",
+   "lastSeen": "2026-12-07",
    "status": "proposed",
    "proposal": "Add a rule for the advanced level: at least half of the difficulty score must come from specialized steps and uncommon reagents, and a problem whose specialized character rests on a deprotection or hydrolysis step is not used at that level.",
    "proposedOn": "2026-11-06"
@@ -76,7 +76,7 @@
     }
    },
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-11-26",
+   "lastSeen": "2026-12-07",
    "status": "observing"
   },
   {
@@ -96,7 +96,7 @@
     }
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-11-26",
+   "lastSeen": "2026-12-07",
    "status": "proposed",
    "proposal": "Add a rule for the advanced level: the product must differ from the substrate by at least two skeletal bonds (C–C or ring C–heteroatom bonds made or broken, protecting-group atoms not counted), so that a one-site reduction or deprotection cannot carry an advanced problem.",
    "proposedOn": "2026-11-10"
@@ -120,7 +120,7 @@
     }
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-11-26",
+   "lastSeen": "2026-12-07",
    "status": "proposed",
    "proposal": "Change the advanced-level shape rule: an undergraduate-level step (deprotection, hydrolysis, work-up) may be part of the sequence but does not count toward the minimum of 2 steps, and its intermediates are optional (shown after solving rather than required).",
    "proposedOn": "2026-11-10"
@@ -143,7 +143,7 @@
     "results": 6
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-12-07",
    "status": "proposed",
    "proposal": "For the advanced level, require that specialized steps and uncommon reagents provide at least two thirds of the difficulty score (undergraduate steps contributing at most one third), so that advanced problems rest on the specialized chemistry that was rated well (4 stars for the Pd-catalysed ring expansion).",
    "proposedOn": "2026-11-10"
@@ -171,7 +171,7 @@
     "results": 19
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-07",
    "status": "proposed",
    "proposal": "Set an upper limit for the graduate difficulty score (for example 7) and no uncommon reagent at the graduate level, so that graduate problems stay below the advanced level in complexity.",
    "proposedOn": "2026-11-10"
@@ -201,7 +201,7 @@
     }
    },
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-07",
    "status": "proposed",
    "proposal": "Add to the selection rules of the procedure a preference for undergraduate problems consisting of one core textbook transformation whose intermediates all belong to that transformation (no preliminary deprotection, separate work-up step or further reaction of a reagent-derived fragment); this is the positive counterpart of the earlier proposal undergraduate-problems-include-extra-steps and could be decided together with it.",
    "proposedOn": "2026-11-12"
@@ -225,7 +225,7 @@
     }
    },
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-11-26",
+   "lastSeen": "2026-12-07",
    "status": "proposed",
    "proposal": "Treat a step whose key event is a silicon-specific process (beta-silicon effect, 1,2-silyl shift, halodesilylation) as at least \"graduate\" in the stepLevel guidance of this procedure, and avoid such a step in undergraduate problems; the remarks come from two different problems (one undergraduate, one graduate).",
    "proposedOn": "2026-11-26"
@@ -778,6 +778,48 @@
     },
     "rejected": {
      "used": 1,
+     "notReadable": 0,
+     "shape": 0,
+     "score": 0,
+     "other": 0
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "targetDate": "2026-12-09",
+   "store": "ok",
+   "results": 120,
+   "ratings": 34,
+   "remarks": 26,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "note": "No new ratings or remarks since the previous run (34 ratings, 26 remarks; 120 results after ignoring rows whose problem_id is in neither data/problems.json nor the archive, 2 more than in the previous run; at most 4 results per problem); evidence of the observations unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. All three problems written from sequences with details recorded from the institutional readings of 2026-12-04 (neostenine paper for the graduate and advanced problems, penostatin paper for the undergraduate problem); 15 synthesis-order and 15 methodology-order candidates screened from titles and Europe PMC abstracts.",
+   "tierA": {
+    "applied": [],
+    "skipped": 1
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   },
+   "published": true,
+   "search": {
+    "candidates": 1068,
+    "readable": 363,
+    "readableUnused": 341,
+    "readableMethod": 221,
+    "screened": 30,
+    "read": 0,
+    "open": {
+     "advanced": 46,
+     "graduate": 21,
+     "undergraduate": 1
+    },
+    "rejected": {
+     "used": 3,
      "notReadable": 0,
      "shape": 0,
      "score": 0,
