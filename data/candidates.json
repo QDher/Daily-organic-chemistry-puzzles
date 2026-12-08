@@ -38668,9 +38668,337 @@
    "doi": "10.1002/anie.7232106",
    "firstSeen": "2026-12-03",
    "screen": "methodology",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Scheme 2, 9a to 10a",
+     "summary": "An amide acetal turns a 2-indolyl alcohol into its ketene N,O-acetal, which rearranges across the indole C2=C3 bond, so the acetamide arm lands on C3 and leaves it quaternary while the ring opens out to an exocyclic alkene at C2.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (Results and Discussion, first two paragraphs); Scheme 2 panels A and B with the six-entry optimization table, read from the rendered page",
+      "substrate": {
+       "name": "1-(3-methyl-1-tosyl-1H-indol-2-yl)ethan-1-ol (9a)",
+       "smiles": "CC(O)c1n(S(=O)(=O)c2ccc(C)cc2)c2ccccc2c1C"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "N,N-dimethylacetamide dimethyl acetal (DMAA)",
+        "amount": "6.0 equiv",
+        "smiles": "COC(C)(OC)N(C)C",
+        "uncommon": true
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "benzene (0.04 M), 140 degC in a sealed tube, 8 h; 85%, E/Z 6:1 (entry 6). Entry 1, 3.0 equiv in toluene at 160 degC for 12 h, gave 51% and E/Z above 20:1; entry 5, 3.0 equiv in benzene at 160 degC for 4.5 h, 69% and 7:1"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "C=C(N(C)C)OC(C)c1n(S(=O)(=O)c2ccc(C)cc2)c2ccccc2c1C",
+        "where": "Scheme 2B, the ketene N,O-acetal drawn in brackets before the sigmatropic step",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "2-(2-ethylidene-3-methyl-1-tosylindolin-3-yl)-N,N-dimethylacetamide (10a)",
+       "smiles": "CC=C1N(S(=O)(=O)c2ccc(C)cc2)c2ccccc2C1(C)CC(=O)N(C)C",
+       "yield": "85%, E/Z 6:1"
+      },
+      "mechanism": [
+       "Main text: the Claisen and Ireland-Claisen rearrangements of the same alcohol gave none of the products 11 or 12, and the Johnson-Claisen version with triethyl orthoacetate and propionic acid at 160 degC gave under 5% of 13.",
+       "Main text: the authors put the difference down to the strong electron-donating dimethylamino group at the C2' position of the ketene acetal, which lowers the activation energy of the sigmatropic step, and to the conditions needing no acid.",
+       "Main text: they ascribe the E/Z selectivity to a boat transition state being favoured over a chair.",
+       "Main text: the reaction does not work on tertiary 2-indolyl alcohols, which they attribute to the bulk hindering formation of the ketene acetal.",
+       "Main text: a chiral substrate of above 99% ee gave the product in 98.5% ee, so the stereocentre transfers essentially intact."
+      ],
+      "stereo": "SMILES without stereodescriptors; the alkene is formed 6:1 E/Z and chirality transfers from the carbinol to the new quaternary centre",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "1-(3-methyl-1-tosyl-1H-indol-2-yl)ethan-1-ol (9a)",
+         "rdkit": "parses",
+         "formula": "C18H19NO3S",
+         "inchikey14": "BOWAFAAIHANDIE",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "N,N-dimethylacetamide dimethyl acetal (DMAA)",
+         "rdkit": "parses",
+         "formula": "C6H15NO2",
+         "inchikey14": "FBZVZUSVGKOWHG",
+         "pubchem": "connectivity match, CID 87835"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 2B, the ketene N,O-acetal drawn in brackets before the sigmatropic step",
+         "rdkit": "parses",
+         "formula": "C22H26N2O3S",
+         "inchikey14": "USNRLRPJPKBPBZ"
+        },
+        {
+         "role": "product",
+         "name": "2-(2-ethylidene-3-methyl-1-tosylindolin-3-yl)-N,N-dimethylacetamide (10a)",
+         "rdkit": "parses",
+         "formula": "C22H26N2O3S",
+         "inchikey14": "XLMSELVZPFXILM",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Scheme 5 steps 1 to 3, 17 to 20",
+     "summary": "A beta-keto ester is masked as its dioxolane, the ester is saponified while the indole nitrogen is tosylated, and trifluoroacetic anhydride then closes the acid on to C2 of the indole to give the tricyclic ketone.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "Scheme 5 of the total synthesis, read from the rendered page",
+      "substrate": {
+       "name": "methyl 4-(1H-indol-3-yl)-3-oxobutanoate (17)",
+       "smiles": "COC(=O)CC(=O)Cc1c[nH]c2ccccc12"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "triethyl orthoformate with ethylene glycol and p-TsOH",
+        "amount": "not stated",
+        "smiles": "CCOC(OCC)OCC"
+       },
+       {
+        "step": 2,
+        "name": "NaOH, then TsCl",
+        "amount": "not stated",
+        "smiles": "Cc1ccc(S(=O)(=O)Cl)cc1"
+       },
+       {
+        "step": 3,
+        "name": "trifluoroacetic anhydride",
+        "amount": "not stated",
+        "smiles": "O=C(OC(=O)C(F)(F)F)C(F)(F)F",
+        "uncommon": true
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "92%"
+       },
+       {
+        "step": 2,
+        "text": "CH2Cl2, then THF/H2O; 19 used without purification"
+       },
+       {
+        "step": 3,
+        "text": "DCE; 73% over the two steps"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "COC(=O)CC1(Cc2c[nH]c3ccccc23)OCCO1",
+        "where": "Scheme 5, dioxolane 18",
+        "source": "paper"
+       },
+       {
+        "step": 2,
+        "smiles": "OC(=O)CC1(Cc2cn(S(=O)(=O)c3ccc(C)cc3)c3ccccc23)OCCO1",
+        "where": "Scheme 5, acid 19, not purified",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "tricyclic ketone 20",
+       "smiles": "O=C1CC2(OCCO2)Cc3c1n(S(=O)(=O)c1ccc(C)cc1)c1ccccc31",
+       "yield": "73% (2 steps)"
+      },
+      "mechanism": [
+       "Scheme 5: 17 is made in one step, the details being left to the SI.",
+       "Read from the scheme: the anhydride activates the acid for an intramolecular acylation at the indole C2, which closes the new six-membered ring on to the C2-C3 bond."
+      ],
+      "stereo": "no stereocentres",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "methyl 4-(1H-indol-3-yl)-3-oxobutanoate (17)",
+         "rdkit": "parses",
+         "formula": "C13H13NO3",
+         "inchikey14": "YLOGQXYEKGJCPI",
+         "pubchem": "connectivity match, CID 46949957"
+        },
+        {
+         "role": "reagent",
+         "name": "triethyl orthoformate with ethylene glycol and p-TsOH",
+         "rdkit": "parses",
+         "formula": "C7H16O3",
+         "inchikey14": "GKASDNZWUGIAMG",
+         "pubchem": "connectivity match, CID 31214, 10877289, 13000347"
+        },
+        {
+         "role": "reagent",
+         "name": "NaOH, then TsCl",
+         "rdkit": "parses",
+         "formula": "C7H7ClO2S",
+         "inchikey14": "YYROPELSRYBVMQ",
+         "pubchem": "connectivity match, CID 7397, 10899485, 12215448"
+        },
+        {
+         "role": "reagent",
+         "name": "trifluoroacetic anhydride",
+         "rdkit": "parses",
+         "formula": "C4F6O3",
+         "inchikey14": "QAEDZJGFFMLHHQ",
+         "pubchem": "connectivity match, CID 9845, 71752747"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 5, dioxolane 18",
+         "rdkit": "parses",
+         "formula": "C15H17NO4",
+         "inchikey14": "ZTRLVGWDVKXNND"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Scheme 5, acid 19, not purified",
+         "rdkit": "parses",
+         "formula": "C21H21NO6S",
+         "inchikey14": "GMTHVSZIJNZDIQ"
+        },
+        {
+         "role": "product",
+         "name": "tricyclic ketone 20",
+         "rdkit": "parses",
+         "formula": "C21H19NO5S",
+         "inchikey14": "ZNWDRKFYFHTKTI",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Scheme 5 steps 4 and 5, 20 to 22",
+     "summary": "A ruthenium catalyst reduces the ketone by transfer hydrogenation to a single enantiomer of the alcohol, and that alcohol is then taken through the paper's own dearomative rearrangement, which builds the quaternary centre of the alkaloid skeleton on gram scale with the enantiomeric excess intact.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "Scheme 5 and the conclusion; the catalyst structure is drawn in the box of Scheme 5",
+      "substrate": {
+       "name": "tricyclic ketone 20",
+       "smiles": "O=C1CC2(OCCO2)Cc3c1n(S(=O)(=O)c1ccc(C)cc1)c1ccccc31"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "ammonium formate with a Noyori-type Ru(II) TsDPEN p-cymene catalyst",
+        "amount": "catalytic",
+        "smiles": "[NH4+].[O-]C=O",
+        "uncommon": true
+       },
+       {
+        "step": 2,
+        "name": "N,N-dimethylacetamide dimethyl acetal (DMAA)",
+        "amount": "excess",
+        "smiles": "COC(C)(OC)N(C)C",
+        "uncommon": true
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "THF; 63%, ee above 99%"
+       },
+       {
+        "step": 2,
+        "text": "mesitylene at reflux; 42% on a 638 mg scale, ee 99%"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "OC1CC2(OCCO2)Cc3c1n(S(=O)(=O)c1ccc(C)cc1)c1ccccc31",
+        "where": "Scheme 5, cyclic 2-indolyl alcohol 21",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "rearranged amide 22",
+       "smiles": "O=C(N(C)C)CC12c3ccccc3N(S(=O)(=O)c3ccc(C)cc3)C2=CCC2(OCCO2)C1",
+       "yield": "42%, ee 99%"
+      },
+      "mechanism": [
+       "Conclusion: the three steps the authors single out are the Ru-catalysed asymmetric transfer hydrogenation, this dearomative [3,3]-Claisen rearrangement with its chirality transfer, and a later intramolecular palladium-catalysed regioselective alpha-vinylation.",
+       "Scheme 5: the structure of 22 was confirmed by X-ray (CCDC 2522951), with the tosyl group omitted from the drawing for clarity.",
+       "Scheme 5 (not recorded as sequences): 22 goes on by Cp2ZrCl2 with LiAlH(OtBu)3 to the aldehyde 24 (86%), reductive amination with the amine 25 and NaBH4 (90%), ketal hydrolysis with p-TsOH in MeCN/water (65%), palladium-catalysed vinylation to 28 (53% with Pd(COD)Cl2, tris(4-methoxyphenyl)phosphine, AgSbF6, K2CO3 and TBAB), enol triflate formation with NaHMDS and Comins' reagent (88%), a Still coupling with tributyl(hydroxymethyl)stannane (77%) and detosylation with Mg in NH4Cl/MeOH (52%), giving (+)-minfiensine."
+      ],
+      "stereo": "SMILES without stereodescriptors; the alcohol is formed in above 99% ee and the rearrangement keeps 99%",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "tricyclic ketone 20",
+         "rdkit": "parses",
+         "formula": "C21H19NO5S",
+         "inchikey14": "ZNWDRKFYFHTKTI",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "ammonium formate with a Noyori-type Ru(II) TsDPEN p-cymene catalyst",
+         "rdkit": "parses",
+         "formula": "CH5NO2",
+         "inchikey14": "VZTDIZULWFCMLS",
+         "pubchem": "connectivity match, CID 2723923, 11094534, 90474510"
+        },
+        {
+         "role": "reagent",
+         "name": "N,N-dimethylacetamide dimethyl acetal (DMAA)",
+         "rdkit": "parses",
+         "formula": "C6H15NO2",
+         "inchikey14": "FBZVZUSVGKOWHG",
+         "pubchem": "connectivity match, CID 87835"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 5, cyclic 2-indolyl alcohol 21",
+         "rdkit": "parses",
+         "formula": "C21H21NO5S",
+         "inchikey14": "KIOCMWQGZQIQOJ"
+        },
+        {
+         "role": "product",
+         "name": "rearranged amide 22",
+         "rdkit": "parses",
+         "formula": "C25H28N2O5S",
+         "inchikey14": "DLOOXORXTZPBRA",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read through the Wiley text-and-data-mining API, which returns the article PDF where the website answers scripted requests with a robot check. Text taken with pdftotext -layout; Schemes 1, 2 and 5 read from pages rendered at 150 dpi with pdftoppm, so the structures come from the drawings. SI not read. Three sequences recorded: the new rearrangement, the preparation of its substrate in the total synthesis, and its use on that substrate.",
    "foundBy": [
     "abstract",
     "concept",
