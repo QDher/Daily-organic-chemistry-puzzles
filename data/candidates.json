@@ -1243,10 +1243,137 @@
   {
    "doi": "10.1021/jacs.6c15449",
    "firstSeen": "2026-12-05",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Figure 2A, 1a to trans-2a",
+     "summary": "An engineered P450 makes an iron hydride from phenylsilane, gives that hydrogen atom to the 1,1-disubstituted alkene of an N-acyl indole to leave a tertiary carbon radical, and that radical closes on to C2 of the indole; one electron and a proton delivered inside the active site then finish the dearomatized tricycle.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (Results and Discussion, indole section with the evolution table); Figure 2A (SVG image) for 1a and trans-2a; Figure 1E for the proposed cycle; Figure 6A for the comparison with Fe, Mn and Co conditions",
+      "substrate": {
+       "name": "methyl 1-(4-methylpent-4-enoyl)indole-3-carboxylate (1a)",
+       "smiles": "COC(=O)c1cn(C(=O)CCC(C)=C)c2ccccc12"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "PhSiH3",
+        "amount": "16.0 mM, 4.0 equiv",
+        "smiles": "[SiH3]c1ccccc1"
+       },
+       {
+        "step": 1,
+        "name": "P450Had1, an engineered cytochrome P450BM3 variant with a cysteine-ligated heme",
+        "amount": "8 microM, 0.2 mol %",
+        "uncommon": true
+       },
+       {
+        "step": 1,
+        "name": "TPGS-1000",
+        "amount": "3 wt %, surfactant"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "1a 4.0 mM in potassium phosphate buffer (100 mM, pH 7.4), room temperature, 6 h; 94%, 96:4 d.r., 94:6 e.r."
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "COC(=O)c1cn(C(=O)CC[C](C)C)c2ccccc12",
+        "where": "the tertiary carbon radical after the iron hydride gives its hydrogen to the terminal carbon of the alkene (Figure 1E, species II; the first step is also the one computed in Figure 5A)",
+        "source": "paper"
+       },
+       {
+        "step": 1,
+        "smiles": "COC(=O)[C]1c2ccccc2N3C(=O)CCC(C)(C)C13",
+        "where": "the dearomatized radical after addition to C2, with the odd electron at C3 next to the ester (Figure 1E, species III)",
+        "source": "paper"
+       },
+       {
+        "step": 1,
+        "smiles": "COC(=O)[C-]1c2ccccc2N3C(=O)CCC(C)(C)C13",
+        "where": "the carbanion after one electron comes back from the ferrous iron, protonated inside the active site (Figure 1E)",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "trans-2a",
+       "smiles": "COC(=O)C1c2ccccc2N3C(=O)CCC(C)(C)C13",
+       "yield": "94%, 96:4 d.r., 94:6 e.r."
+      },
+      "mechanism": [
+       "Main text and Figure 1E: the ferric heme reacts with the hydrosilane to give an iron hydride, that hydride is transferred to the alkene as a hydrogen atom, the resulting nucleophilic radical adds to the arene, and one electron plus a proton from the active site finish the job and return the ferric enzyme.",
+       "Main text: the parent enzyme was the authors' own atom transfer radical cyclase; replacing the serine that binds the iron by cysteine was what made the reaction work at all, and the C400H, C400S and C400A variants give 1.4%, under 1% and nothing.",
+       "Main text: six rounds of site-saturation mutagenesis (L437G, S72L, T436G, M177L, N70M on top of S400C) took the reaction from 14% and 70:30 e.r. to 94% and 94:6 e.r.; adding the surfactant was the last piece. At 0.01 mol % enzyme the turnover number reaches 2,080.",
+       "Main text: a single different mutation at the same position, L437K, gives the opposite diastereomer (cis-2a, 73%, 9:91 d.r., 90:10 e.r.), which the authors ascribe to the enzyme steering the protonation of the benzylic position against the intrinsic preference; both diastereomers were confirmed by X-ray (CCDC 2557453 and 2557149).",
+       "Main text: free hemin gives no product, so the protein is needed, not just the iron.",
+       "Figure 6A: with iron-hydride conditions the same substrate gives 71% but no enantioselectivity (50:50 e.r.), manganese gives 4%, cobalt nothing, and photochemical cobalt 59% with 50:50 e.r.; the simple-arene substrates give under 1% or nothing with all four.",
+       "Main text (not recorded as a sequence): the same enzyme family, further evolved to P450Had5 and P450Had6, dearomatizes plain benzene rings bearing an ester to spirocycles with two adjacent quaternary centres (82%, 98:2 e.r.), and with a nitrile substrate the enzyme both dearomatizes and then reduces the unsaturated nitrile that results."
+      ],
+      "stereo": "SMILES without stereodescriptors; two contiguous stereocentres are set, and the two enzymes give the trans and the cis series",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "methyl 1-(4-methylpent-4-enoyl)indole-3-carboxylate (1a)",
+         "rdkit": "parses",
+         "formula": "C16H17NO3",
+         "inchikey14": "FSYFCSDAVQTCJR",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "PhSiH3",
+         "rdkit": "parses",
+         "formula": "C6H8Si",
+         "inchikey14": "PARWUHTVGZSQPD",
+         "pubchem": "connectivity match, CID 12752, 11332434, 12134389"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "the tertiary carbon radical after the iron hydride gives its hydrogen to the terminal carbon of the alkene (Figure 1E, species II; the first step is also the one computed in Figure 5A)",
+         "rdkit": "parses",
+         "formula": "C16H18NO3",
+         "inchikey14": "MTAPXLSKTYPVBW"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "the dearomatized radical after addition to C2, with the odd electron at C3 next to the ester (Figure 1E, species III)",
+         "rdkit": "parses",
+         "formula": "C16H18NO3",
+         "inchikey14": "GYQVNKQOFHKTBQ"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "the carbanion after one electron comes back from the ferrous iron, protonated inside the active site (Figure 1E)",
+         "rdkit": "parses",
+         "formula": "C16H18NO3-",
+         "inchikey14": "QRAKKBAQUBGJOC"
+        },
+        {
+         "role": "product",
+         "name": "trans-2a",
+         "rdkit": "parses",
+         "formula": "C16H19NO3",
+         "inchikey14": "DJJJZISDHLNCJE",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read with institutional access (main text: introduction, the indole section with its evolution table, the simple-arene section, and the comparison with metal-hydride conditions; Figure 2A read as an SVG for the structures of 1a and trans-2a, Figure 5A for the computed first step, Figure 6A for the comparison of platforms). The figure holding the structures of the benzene substrate 5a and the spirocyclic product 6a was not located among the images opened, so the benzene dearomatization and the nitrile substrate 5k are described in the mechanism notes only and no sequence is recorded for them. SI not read. One sequence recorded.",
    "foundBy": [
     "reaction"
    ],
@@ -16814,10 +16941,597 @@
   {
    "doi": "10.1021/jacs.6c12634",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "total-synthesis",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Scheme 1, 2 to 6",
+     "summary": "A terminal alkene is epoxidized, thiourea swaps the oxygen of the epoxide for sulfur with inversion to give the thiirane, benzoyl chloride and iodide then open that ring to a primary iodide bearing a thiobenzoate, phthalimide displaces the iodide and methoxide finally frees the thiol.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (Results and Discussion, first paragraphs); Scheme 1 (SVG image) and its footnote a",
+      "substrate": {
+       "name": "benzyl ester olefin (+/-)-2",
+       "smiles": "C=CC(C(=O)OCc1ccccc1)C1(CCCCCCCCC)OCCO1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "mCPBA",
+        "amount": "not stated",
+        "smiles": "OOC(=O)c1cccc(Cl)c1"
+       },
+       {
+        "step": 2,
+        "name": "thiourea",
+        "amount": "not stated",
+        "smiles": "NC(N)=S"
+       },
+       {
+        "step": 3,
+        "name": "BzCl with NaI and 2,6-di-tert-butyl-4-methylpyridine",
+        "amount": "not stated",
+        "smiles": "O=C(Cl)c1ccccc1",
+        "uncommon": true
+       },
+       {
+        "step": 4,
+        "name": "potassium phthalimide with 18-crown-6",
+        "amount": "not stated",
+        "smiles": "[K+].[N-]1C(=O)c2ccccc2C1=O"
+       },
+       {
+        "step": 5,
+        "name": "NaOMe",
+        "amount": "not stated"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "CH2Cl2, 0 degC to r.t., 24 h; 69% of the syn epoxide, 19% of the anti"
+       },
+       {
+        "step": 2,
+        "text": "MeOH, 60 degC, 6 h; 83%"
+       },
+       {
+        "step": 3,
+        "text": "MeCN/CH2Cl2, -20 degC to r.t., 2 h; 95%"
+       },
+       {
+        "step": 4,
+        "text": "DMF, 50 degC, 1 h; 41%"
+       },
+       {
+        "step": 5,
+        "text": "MeOH/THF, 0 degC, 45 min; 89%"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "O=C(OCc1ccccc1)C(C1CO1)C1(CCCCCCCCC)OCCO1",
+        "where": "Scheme 1, epoxide (+/-)-syn-3",
+        "source": "paper"
+       },
+       {
+        "step": 2,
+        "smiles": "O=C(OCc1ccccc1)C(C1CS1)C1(CCCCCCCCC)OCCO1",
+        "where": "Scheme 1, thiirane (+/-)-anti-4",
+        "source": "paper"
+       },
+       {
+        "step": 3,
+        "smiles": "O=C(OCc1ccccc1)C(C(CI)SC(=O)c1ccccc1)C1(CCCCCCCCC)OCCO1",
+        "where": "Scheme 1, iodo thiobenzoate (+/-)-anti-5",
+        "source": "paper"
+       },
+       {
+        "step": 4,
+        "smiles": "O=C(OCc1ccccc1)C(C(CN1C(=O)c2ccccc2C1=O)SC(=O)c1ccccc1)C1(CCCCCCCCC)OCCO1",
+        "where": "phthalimide before the methanolysis, not drawn separately in the scheme",
+        "source": "paper text"
+       }
+      ],
+      "product": {
+       "name": "thiol (+/-)-anti-6",
+       "smiles": "O=C(OCc1ccccc1)C(C(S)CN1C(=O)c2ccccc2C1=O)C1(CCCCCCCCC)OCCO1",
+       "yield": "89%"
+      },
+      "mechanism": [
+       "Main text: the epoxidation gives a separable mixture, and both diastereomers were carried through in parallel; only the sequence from the syn epoxide to the anti products is drawn.",
+       "Main text: the thiourea step is clean and converts the epoxide to the thiirane, which is why the labels change from syn to anti.",
+       "Main text: the absolute configuration was settled by single-crystal X-ray.",
+       "Main text: olefin 2 itself is made from gamma-butyrolactone in five steps (SI)."
+      ],
+      "stereo": "SMILES without stereodescriptors; the material is racemic at this stage and the thiirane step inverts one centre",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "benzyl ester olefin (+/-)-2",
+         "rdkit": "parses",
+         "formula": "C23H34O4",
+         "inchikey14": "QOTNIIVQSOFYRU",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "mCPBA",
+         "rdkit": "parses",
+         "formula": "C7H5ClO3",
+         "inchikey14": "NHQDETIJWKXCTC",
+         "pubchem": "connectivity match, CID 70297, 175752938"
+        },
+        {
+         "role": "reagent",
+         "name": "thiourea",
+         "rdkit": "parses",
+         "formula": "CH4N2S",
+         "inchikey14": "UMGDCJDMYOKAJW",
+         "pubchem": "connectivity match, CID 2723790, 11105299, 11400723"
+        },
+        {
+         "role": "reagent",
+         "name": "BzCl with NaI and 2,6-di-tert-butyl-4-methylpyridine",
+         "rdkit": "parses",
+         "formula": "C7H5ClO",
+         "inchikey14": "PASDCCFISLVPSO",
+         "pubchem": "connectivity match, CID 7412, 451297, 2724855"
+        },
+        {
+         "role": "reagent",
+         "name": "potassium phthalimide with 18-crown-6",
+         "rdkit": "parses",
+         "formula": "C8H4KNO2",
+         "inchikey14": "FYRHIOVKTDQVFC",
+         "pubchem": "connectivity match, CID 3356745, 11126984"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 1, epoxide (+/-)-syn-3",
+         "rdkit": "parses",
+         "formula": "C23H34O5",
+         "inchikey14": "HAEDWAMIEGFLSZ"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Scheme 1, thiirane (+/-)-anti-4",
+         "rdkit": "parses",
+         "formula": "C23H34O4S",
+         "inchikey14": "XVCANYCILUOBJI"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "Scheme 1, iodo thiobenzoate (+/-)-anti-5",
+         "rdkit": "parses",
+         "formula": "C30H39IO5S",
+         "inchikey14": "SQKBRLQOXMHPRB"
+        },
+        {
+         "role": "intermediate 4",
+         "name": "phthalimide before the methanolysis, not drawn separately in the scheme",
+         "rdkit": "parses",
+         "formula": "C38H43NO7S",
+         "inchikey14": "IZAXSQDFYZUNCR"
+        },
+        {
+         "role": "product",
+         "name": "thiol (+/-)-anti-6",
+         "rdkit": "parses",
+         "formula": "C31H39NO6S",
+         "inchikey14": "IBLQFJWVZDHSKY",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Scheme 1, 6 to 11",
+     "summary": "The free thiol is alkylated under phase-transfer conditions with a protected bromoalanine, which installs the S-linked cysteine and gives two separable diastereomers, and hydrogenolysis then takes the benzyl ester off to leave the free acid.",
+     "fit": "graduate",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (Results and Discussion, second paragraph); Scheme 1 (SVG image) and its footnote a",
+      "substrate": {
+       "name": "thiol (+/-)-anti-6",
+       "smiles": "O=C(OCc1ccccc1)C(C(S)CN1C(=O)c2ccccc2C1=O)C1(CCCCCCCCC)OCCO1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "tert-butyl (S)-N-Boc-3-bromoalaninate (7)",
+        "amount": "not stated",
+        "smiles": "BrCC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C",
+        "uncommon": true
+       },
+       {
+        "step": 1,
+        "name": "Cs2CO3 with n-Bu4NHSO4",
+        "amount": "base and phase-transfer catalyst"
+       },
+       {
+        "step": 2,
+        "name": "H2 over Pd/C",
+        "amount": "not stated",
+        "smiles": "[H][H]"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "EtOAc/H2O, 45 min; 36% of each of the two separated diastereomers, >10:1 d.r. by 1H NMR"
+       },
+       {
+        "step": 2,
+        "text": "MeOH, 16 to 36 h; 94% and 88% for the two diastereomers"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "O=C(OCc1ccccc1)C(C(SCC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)CN1C(=O)c2ccccc2C1=O)C1(CCCCCCCCC)OCCO1",
+        "where": "Scheme 1, anti-9 (anti-8 is its diastereomer at the carbon bearing the sulfur)",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "acid anti-11",
+       "smiles": "OC(=O)C(C(SCC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)CN1C(=O)c2ccccc2C1=O)C1(CCCCCCCCC)OCCO1",
+       "yield": "88%"
+      },
+      "mechanism": [
+       "Main text: the phase-transfer alkylation with the bromoalanine of VanNieuwenhze and Narayan runs cleanly and the two diastereomers separate on silica.",
+       "Main text: the four diastereomers made this way were what allowed the configuration of mutanolin A to be assigned as C24(R)C25(R) by coinjection with the bacterial extract."
+      ],
+      "stereo": "SMILES without stereodescriptors; 8 and 9 are the two diastereomers of the same constitution",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "thiol (+/-)-anti-6",
+         "rdkit": "parses",
+         "formula": "C31H39NO6S",
+         "inchikey14": "IBLQFJWVZDHSKY",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "tert-butyl (S)-N-Boc-3-bromoalaninate (7)",
+         "rdkit": "parses",
+         "formula": "C12H22BrNO4",
+         "inchikey14": "NPNMQEHNCMBBSE",
+         "pubchem": "connectivity match, CID 176395821"
+        },
+        {
+         "role": "reagent",
+         "name": "H2 over Pd/C",
+         "rdkit": "parses",
+         "formula": "H2",
+         "inchikey14": "UFHFLCQGNIYNRP",
+         "pubchem": "connectivity match, CID 783, 24523, 24824"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 1, anti-9 (anti-8 is its diastereomer at the carbon bearing the sulfur)",
+         "rdkit": "parses",
+         "formula": "C43H60N2O10S",
+         "inchikey14": "KSYQKEAAYVRZHM"
+        },
+        {
+         "role": "product",
+         "name": "acid anti-11",
+         "rdkit": "parses",
+         "formula": "C36H54N2O10S",
+         "inchikey14": "NPGKGSMCJIUPQK",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Scheme 3A, 16 to 19",
+     "summary": "A titanium enolate of an N-acyl oxazolidinone attacks the oxocarbenium formed from a cyclic orthoester, setting the carbon next to a protected ketone, and oxidation of the selenide then gives the alkene by elimination before peroxide removes the auxiliary.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (Second-Generation Route); Scheme 3A (SVG image) and its footnote a",
+      "substrate": {
+       "name": "N-acyl oxazolidinone 16",
+       "smiles": "O=C1OC(C)(C)C(Cc2ccccc2)N1C(=O)CCC[Se]c1ccccc1[N+](=O)[O-]"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "2-methoxy-2-nonyl-1,3-dioxolane (17)",
+        "amount": "not stated",
+        "smiles": "CCCCCCCCCC1(OC)OCCO1",
+        "uncommon": true
+       },
+       {
+        "step": 1,
+        "name": "TiCl4 with i-Pr2NEt",
+        "amount": "soft enolization",
+        "uncommon": true
+       },
+       {
+        "step": 2,
+        "name": "H2O2",
+        "amount": "not stated",
+        "smiles": "OO"
+       },
+       {
+        "step": 3,
+        "name": "LiOH.H2O with H2O2",
+        "amount": "not stated"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "CH2Cl2, 0 degC, 3 h; 80%, d.r. >20:1 on the crude mixture"
+       },
+       {
+        "step": 2,
+        "text": "THF, 0 degC to r.t., 16 h"
+       },
+       {
+        "step": 3,
+        "text": "THF, 50 degC, 10 h; 85% over the two steps"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "O=C1OC(C)(C)C(Cc2ccccc2)N1C(=O)C(CC[Se]c1ccccc1[N+](=O)[O-])C1(CCCCCCCCC)OCCO1",
+        "where": "Scheme 3A, dioxolane 18",
+        "source": "paper"
+       },
+       {
+        "step": 2,
+        "smiles": "O=C1OC(C)(C)C(Cc2ccccc2)N1C(=O)C(C=C)C1(CCCCCCCCC)OCCO1",
+        "where": "alkene after the selenoxide elimination, before the auxiliary is cut off; the scheme runs steps b and c together",
+        "source": "paper text"
+       }
+      ],
+      "product": {
+       "name": "acid 19",
+       "smiles": "OC(=O)C(C=C)C1(CCCCCCCCC)OCCO1",
+       "yield": "85% (2 steps)"
+      },
+      "mechanism": [
+       "Main text: the auxiliary is the 4-benzyl-5,5-dimethyloxazolidin-2-one, written Xc in the scheme, and the orthoester supplies the masked ketone of the lipid chain.",
+       "Main text: the selenide is the o-nitrophenyl selenide, so oxidation with H2O2 gives the terminal alkene straight away."
+      ],
+      "stereo": "SMILES without stereodescriptors; the alkylation is >20:1 diastereoselective and sets the single centre of 19",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "N-acyl oxazolidinone 16",
+         "rdkit": "parses",
+         "formula": "C22H24N2O5Se",
+         "inchikey14": "ISDCMNAKSIMAPF",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "2-methoxy-2-nonyl-1,3-dioxolane (17)",
+         "rdkit": "parses",
+         "formula": "C13H26O3",
+         "inchikey14": "UDWVKDKEAPJBPR",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "H2O2",
+         "rdkit": "parses",
+         "formula": "H2O2",
+         "inchikey14": "MHAJPDPJQMAIIY",
+         "pubchem": "connectivity match, CID 784, 15793810, 22789539"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 3A, dioxolane 18",
+         "rdkit": "parses",
+         "formula": "C34H46N2O7Se",
+         "inchikey14": "YTDQMCXYLFQNSQ"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "alkene after the selenoxide elimination, before the auxiliary is cut off; the scheme runs steps b and c together",
+         "rdkit": "parses",
+         "formula": "C28H41NO5",
+         "inchikey14": "XSTBIWFSCBRJHH"
+        },
+        {
+         "role": "product",
+         "name": "acid 19",
+         "rdkit": "parses",
+         "formula": "C16H28O4",
+         "inchikey14": "RGFPESOGFQIVDC",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Scheme 3A, 19 to 24",
+     "summary": "The acid is esterified with a silyl ethanol, the alkene is then opened by a sulfenyl chloride made in situ from a protected cysteine and N-chlorosuccinimide, which puts the sulfur on the inner carbon and chlorine on the outer one, azide replaces that chlorine and fluoride finally frees the acid.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (Second-Generation Route and the paragraph on the diastereoselectivity); Scheme 3A, 3B and 3C (SVG image) and footnote a",
+      "substrate": {
+       "name": "acid 19",
+       "smiles": "OC(=O)C(C=C)C1(CCCCCCCCC)OCCO1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "2-(trimethylsilyl)ethanol (20) with DCC and DMAP",
+        "amount": "not stated",
+        "smiles": "C[Si](C)(C)CCO"
+       },
+       {
+        "step": 2,
+        "name": "N-chlorosuccinimide with tert-butyl N-Boc-cysteinate",
+        "amount": "mixed first, then the alkene added",
+        "smiles": "CC(C)(C)OC(=O)C(CS)NC(=O)OC(C)(C)C",
+        "uncommon": true
+       },
+       {
+        "step": 3,
+        "name": "NaN3",
+        "amount": "not stated",
+        "smiles": "[Na+].[N-]=[N+]=[N-]"
+       },
+       {
+        "step": 4,
+        "name": "n-Bu4NF",
+        "amount": "not stated"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "CH2Cl2, 0 degC to r.t., 3 h; 91%"
+       },
+       {
+        "step": 2,
+        "text": "CH2Cl2, the sulfenyl chloride formed over 30 min, then the alkene at -78 degC to r.t., 30 min"
+       },
+       {
+        "step": 3,
+        "text": "DMF, 45 degC, 16 h; 82% over the two steps, d.r. 10:1"
+       },
+       {
+        "step": 4,
+        "text": "THF, 0 degC to r.t., 24 h; 96%"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "C[Si](C)(C)CCOC(=O)C(C=C)C1(CCCCCCCCC)OCCO1",
+        "where": "Scheme 3A, TMSE ester 21",
+        "source": "paper"
+       },
+       {
+        "step": 2,
+        "smiles": "C[Si](C)(C)CCOC(=O)C(C(CCl)SCC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)C1(CCCCCCCCC)OCCO1",
+        "where": "Scheme 3A, chloride 22, isolated and used directly",
+        "source": "paper"
+       },
+       {
+        "step": 3,
+        "smiles": "C[Si](C)(C)CCOC(=O)C(C(CN=[N+]=[N-])SCC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)C1(CCCCCCCCC)OCCO1",
+        "where": "Scheme 3A, azide 23",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "enantioenriched acid 24",
+       "smiles": "OC(=O)C(C(CN=[N+]=[N-])SCC(NC(=O)OC(C)(C)C)C(=O)OC(C)(C)C)C1(CCCCCCCCC)OCCO1",
+       "yield": "96%"
+      },
+      "mechanism": [
+       "Main text: the authors call the high diastereoselectivity unexpected; they explain it through the conformer 21b, lower in energy than 21a by about 1.5 kcal/mol, and attack on the re face away from the dioxolane, giving the episulfonium 21c that the nucleophile then opens at the less hindered carbon.",
+       "Main text: they speculate that the episulfonium may be stabilized by a chalcogen bond to the nearby ester, citing Nagao's S-O interaction and the catalyst designs of Smith and Birman.",
+       "Main text: two controls support the model. PhSH with NCS on the same alkene gives >20:1, so the optically active cysteine is not what controls the selectivity; replacing the ester by a hindered silyl ether drops the ratio to 2.6:1.",
+       "Main text: the azide replaces the phthalimide of the first route as the masked amine, and is later reduced on the resin with PMe3."
+      ],
+      "stereo": "SMILES without stereodescriptors; the sulfenylchlorination is 10:1 diastereoselective",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "acid 19",
+         "rdkit": "parses",
+         "formula": "C16H28O4",
+         "inchikey14": "RGFPESOGFQIVDC",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "2-(trimethylsilyl)ethanol (20) with DCC and DMAP",
+         "rdkit": "parses",
+         "formula": "C5H14OSi",
+         "inchikey14": "ZNGINKJHQQQORD",
+         "pubchem": "connectivity match, CID 18013, 12447896"
+        },
+        {
+         "role": "reagent",
+         "name": "N-chlorosuccinimide with tert-butyl N-Boc-cysteinate",
+         "rdkit": "parses",
+         "formula": "C12H23NO4S",
+         "inchikey14": "ZLVFXLRGWYCEIQ",
+         "pubchem": "connectivity match, CID 22994609, 10468754, 15060040"
+        },
+        {
+         "role": "reagent",
+         "name": "NaN3",
+         "rdkit": "parses",
+         "formula": "N3Na",
+         "inchikey14": "PXIPVTKHYLBLMZ",
+         "pubchem": "connectivity match, CID 33557, 71752214, 139214331"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 3A, TMSE ester 21",
+         "rdkit": "parses",
+         "formula": "C21H40O4Si",
+         "inchikey14": "COQSBWSNHUTKKC"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Scheme 3A, chloride 22, isolated and used directly",
+         "rdkit": "parses",
+         "formula": "C33H62ClNO8SSi",
+         "inchikey14": "QPPGOBSADDYDKZ"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "Scheme 3A, azide 23",
+         "rdkit": "parses",
+         "formula": "C33H62N4O8SSi",
+         "inchikey14": "VTDIMZUMYDMKLA"
+        },
+        {
+         "role": "product",
+         "name": "enantioenriched acid 24",
+         "rdkit": "parses",
+         "formula": "C28H50N4O8S",
+         "inchikey14": "DJNFFTZREBVIJB",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read with institutional access (main text through the second-generation route; Scheme 1 and Scheme 3 read as SVG images, and the reagents, solvents, temperatures, times and yields come from the lettered footnotes of those schemes, which carry them in full; SI not read, and not needed for these sequences). The solid-phase peptide part (Schemes 2 and 4) is resin chemistry and is not recorded. Four sequences recorded.",
    "foundBy": [
     "abstract",
     "concept",
@@ -18472,10 +19186,504 @@
   {
    "doi": "10.1021/jacs.6c15393",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "total-synthesis",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Scheme 1, 15 to 8",
+     "summary": "A methyl Grignard with copper(I) adds across a propargylic alcohol from one face, and iodine then takes the place of the metal, giving a single trisubstituted Z-vinyl iodide.",
+     "fit": "graduate",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (preparation of the Z-iodoalkenes); Scheme 1 (SVG image) and its footnote a",
+      "substrate": {
+       "name": "(R)-hex-1-yn-3-ol (15)",
+       "smiles": "C#CC(O)CCC"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "MeMgBr with CuCl",
+        "amount": "3.5 equiv MeMgBr, 1.0 equiv CuCl",
+        "smiles": "C[Mg]Br"
+       },
+       {
+        "step": 2,
+        "name": "I2",
+        "amount": "3.5 equiv",
+        "smiles": "II"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "toluene, -78 degC to r.t."
+       },
+       {
+        "step": 2,
+        "text": "in THF, -40 to 0 degC; 65%, Z only"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "CC(=C[Cu])C(O)CCC",
+        "where": "the alkenyl copper before iodination, not drawn",
+        "source": "established mechanism"
+       }
+      ],
+      "product": {
+       "name": "Z-iodoalkene 8",
+       "smiles": "CC(=CI)C(O)CCC",
+       "yield": "65%"
+      },
+      "mechanism": [
+       "Main text: the carbocupration is anti and all three Z-iodoalkenes of the route were made with excellent stereoselectivity on a multigram scale.",
+       "Main text: 8 later serves as the alkenyl partner, free allylic alcohol and all, in Baran's electrochemical decarboxylative alkenylation with an N-hydroxyphthalimide ester."
+      ],
+      "stereo": "SMILES without stereodescriptors; the alkene is Z and the carbinol centre comes from the (R) alcohol",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "(R)-hex-1-yn-3-ol (15)",
+         "rdkit": "parses",
+         "formula": "C6H10O",
+         "inchikey14": "LTFTWJYRQNTCHI",
+         "pubchem": "connectivity match, CID 7746, 6995683, 6999992"
+        },
+        {
+         "role": "reagent",
+         "name": "MeMgBr with CuCl",
+         "rdkit": "parses",
+         "formula": "CH3BrMg",
+         "inchikey14": "AVFUHBJCUUTGCD",
+         "pubchem": "connectivity match, CID 6349, 451249, 12336958"
+        },
+        {
+         "role": "reagent",
+         "name": "I2",
+         "rdkit": "parses",
+         "formula": "I2",
+         "inchikey14": "PNDPGZBMCMUPRI",
+         "pubchem": "connectivity match, CID 807, 24855, 9859769"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "the alkenyl copper before iodination, not drawn",
+         "rdkit": "parses",
+         "formula": "C7H13CuO",
+         "inchikey14": "QUAYFMMGXTUSAM"
+        },
+        {
+         "role": "product",
+         "name": "Z-iodoalkene 8",
+         "rdkit": "parses",
+         "formula": "C7H13IO",
+         "inchikey14": "WOUAONRKUZYILB",
+         "pubchem": "connectivity match, CID 134979173"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Scheme 2A, 12 to 30",
+     "summary": "An iridium catalyst takes a hydride from the primary alcohol and adds a crotyl group to the aldehyde it makes, light then cleaves the benzyl ether without touching the alkene, and TEMPO with a hypervalent iodine oxidant closes the resulting diol to a six-membered lactone.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (synthesis of fragment 4); Scheme 2A (SVG image)",
+      "substrate": {
+       "name": "benzyl-protected diol 12",
+       "smiles": "OCC(C)CC(C)COCc1ccccc1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "but-3-en-2-yl acetate (11) with K3PO4 and an (R)-Ir-SEGPHOS catalyst",
+        "amount": "not stated",
+        "smiles": "C=CC(C)OC(C)=O",
+        "uncommon": true
+       },
+       {
+        "step": 2,
+        "name": "DBPP with HCO2Cs, n-BuSH and Cs2CO3 under 415 nm light",
+        "amount": "not stated",
+        "uncommon": true
+       },
+       {
+        "step": 3,
+        "name": "TEMPO with PhI(OAc)2",
+        "amount": "not stated",
+        "uncommon": true
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "d.r. 8:1; 53%, gram scale"
+       },
+       {
+        "step": 2,
+        "text": "415 nm; 77%, gram scale"
+       },
+       {
+        "step": 3,
+        "text": "84%"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "C=CC(C)C(O)C(C)CC(C)COCc1ccccc1",
+        "where": "Scheme 2A, homoallylic alcohol 28",
+        "source": "paper"
+       },
+       {
+        "step": 2,
+        "smiles": "C=CC(C)C(O)C(C)CC(C)CO",
+        "where": "Scheme 2A, diol 29",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "lactone 30",
+       "smiles": "O=C1OC(C(C)C=C)C(C)CC1C",
+       "yield": "84%"
+      },
+      "mechanism": [
+       "Main text: the crotylation is Krische's transfer-hydrogenative version, so the alcohol itself is the aldehyde source and no separate oxidation is needed; the authors call this a redox-economic asymmetric C-C bond formation.",
+       "Main text: the debenzylation is a visible-light mesolytic cleavage and is chemoselective, leaving the alkene untouched.",
+       "Main text: every step of this fragment synthesis runs on gram scale."
+      ],
+      "stereo": "SMILES without stereodescriptors; the crotylation sets two centres with 8:1 diastereoselectivity",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "benzyl-protected diol 12",
+         "rdkit": "parses",
+         "formula": "C14H22O2",
+         "inchikey14": "URWKTSZIEPWOLR",
+         "pubchem": "connectivity match, CID 11333538, 15139774, 15139775"
+        },
+        {
+         "role": "reagent",
+         "name": "but-3-en-2-yl acetate (11) with K3PO4 and an (R)-Ir-SEGPHOS catalyst",
+         "rdkit": "parses",
+         "formula": "C6H10O2",
+         "inchikey14": "LYWCPTCPTWCZSZ",
+         "pubchem": "connectivity match, CID 138821, 11378468, 59989714"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 2A, homoallylic alcohol 28",
+         "rdkit": "parses",
+         "formula": "C18H28O2",
+         "inchikey14": "OQVZGJOKPSUFOP"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Scheme 2A, diol 29",
+         "rdkit": "parses",
+         "formula": "C11H22O2",
+         "inchikey14": "KJONOCQNKBBEOJ"
+        },
+        {
+         "role": "product",
+         "name": "lactone 30",
+         "rdkit": "parses",
+         "formula": "C11H18O2",
+         "inchikey14": "BIZOTKWXFQPIRE",
+         "pubchem": "connectivity match, CID 154731534"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Scheme 2A, 30 to 4",
+     "summary": "The lactone is reduced to the lactol, a Horner-Wadsworth-Emmons olefination on the open-chain aldehyde gives an unsaturated ester that closes again by oxa-Michael addition to the tetrahydropyran, and ozonolysis then cuts the terminal alkene to an aldehyde.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (synthesis of fragment 4); Scheme 2A (SVG image)",
+      "substrate": {
+       "name": "lactone 30",
+       "smiles": "O=C1OC(C(C)C=C)C(C)CC1C"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "DIBAL-H",
+        "amount": "not stated"
+       },
+       {
+        "step": 2,
+        "name": "trimethyl phosphonoacetate (13) with t-BuOK",
+        "amount": "not stated",
+        "smiles": "COC(=O)CP(=O)(OC)OC"
+       },
+       {
+        "step": 3,
+        "name": "O3 then PPh3",
+        "amount": "not stated"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "gives a mixture of the aldehyde and the hemiacetal"
+       },
+       {
+        "step": 2,
+        "text": "48% from 30 over the two steps"
+       },
+       {
+        "step": 3,
+        "text": "85%"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "O=CC(C)CC(C)C(O)C(C)C=C",
+        "where": "the open-chain hydroxy aldehyde in equilibrium with the lactol, described in the text and not drawn",
+        "source": "paper text"
+       },
+       {
+        "step": 2,
+        "smiles": "C=CC(C)C(O)C(C)CC(C)=CC(=O)OC",
+        "where": "the unsaturated ester before the oxa-Michael closure, described as spontaneous and not drawn",
+        "source": "paper text"
+       }
+      ],
+      "product": {
+       "name": "fragment 4",
+       "smiles": "O=CC(C)C1OC(CC(=O)OC)C(C)CC1C",
+       "yield": "85%"
+      },
+      "mechanism": [
+       "Main text: the oxa-Michael cyclization follows the olefination in the same operation, giving the tetrahydropyran directly.",
+       "Main text: the structure of 31 was confirmed by X-ray."
+      ],
+      "stereo": "SMILES without stereodescriptors; the ring of 31 is drawn with both substituents equatorial",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "lactone 30",
+         "rdkit": "parses",
+         "formula": "C11H18O2",
+         "inchikey14": "BIZOTKWXFQPIRE",
+         "pubchem": "connectivity match, CID 154731534"
+        },
+        {
+         "role": "reagent",
+         "name": "trimethyl phosphonoacetate (13) with t-BuOK",
+         "rdkit": "parses",
+         "formula": "C5H11O5P",
+         "inchikey14": "SIGOIUCRXKUEIG",
+         "pubchem": "connectivity match, CID 80029, 10910208, 76973432"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "the open-chain hydroxy aldehyde in equilibrium with the lactol, described in the text and not drawn",
+         "rdkit": "parses",
+         "formula": "C11H20O2",
+         "inchikey14": "LZXMQGDVKRRXEO"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "the unsaturated ester before the oxa-Michael closure, described as spontaneous and not drawn",
+         "rdkit": "parses",
+         "formula": "C13H22O3",
+         "inchikey14": "XKDAFHIJDKGMMK"
+        },
+        {
+         "role": "product",
+         "name": "fragment 4",
+         "rdkit": "parses",
+         "formula": "C13H22O4",
+         "inchikey14": "RMHKPEILHTUJNP",
+         "pubchem": "connectivity match, CID 154731523"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Scheme 2B, 14 to 34",
+     "summary": "Tetronic acid is masked as a silyl-ethyl enol ether, a Mannich reaction with Eschenmoser's salt followed by methylation and elimination puts an exocyclic methylene on the ring, and permanganate with chlorotrimethylsilane then replaces one of its hydrogens by chlorine.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (fragments 5 and 6 from tetronic acid); Scheme 2B (SVG image)",
+      "substrate": {
+       "name": "tetronic acid (14)",
+       "smiles": "OC1=CC(=O)OC1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "2-(trimethylsilyl)ethanol with TsOH",
+        "amount": "not stated",
+        "smiles": "C[Si](C)(C)CCO"
+       },
+       {
+        "step": 2,
+        "name": "n-BuLi then Eschenmoser's salt",
+        "amount": "not stated",
+        "smiles": "C[N+](C)=C.[I-]",
+        "uncommon": true
+       },
+       {
+        "step": 3,
+        "name": "MeI with NaHCO3",
+        "amount": "not stated",
+        "smiles": "CI"
+       },
+       {
+        "step": 4,
+        "name": "KMnO4 with TMSCl and BnEt3NCl, then DBU",
+        "amount": "not stated",
+        "uncommon": true
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "76%"
+       },
+       {
+        "step": 2,
+        "text": "not stated"
+       },
+       {
+        "step": 3,
+        "text": "79% over the two steps"
+       },
+       {
+        "step": 4,
+        "text": "43%"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "C[Si](C)(C)CCOC1=CC(=O)OC1",
+        "where": "Scheme 2B, the silyl-ethyl enol ether of tetronic acid",
+        "source": "paper"
+       },
+       {
+        "step": 2,
+        "smiles": "CN(C)CC1OC(=O)C=C1OCC[Si](C)(C)C",
+        "where": "the aminomethylated lactone before quaternization, not drawn",
+        "source": "paper text"
+       },
+       {
+        "step": 3,
+        "smiles": "C=C1OC(=O)C=C1OCC[Si](C)(C)C",
+        "where": "Scheme 2B, exocyclic methylene 33",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "chloromethylidene tetronate 34",
+       "smiles": "ClC=C1OC(=O)C=C1OCC[Si](C)(C)C",
+       "yield": "43%"
+      },
+      "mechanism": [
+       "Main text: 14 is inexpensive and the two tetronic acid fragments of the route both come from it by methylenation.",
+       "Main text: the exocyclic methylene of the tetronic acid turns out to matter for the potency; nonthmicin carries the chloromethylidene version."
+      ],
+      "stereo": "SMILES without stereodescriptors; 34 is drawn as one alkene isomer",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "tetronic acid (14)",
+         "rdkit": "parses",
+         "formula": "C4H4O3",
+         "inchikey14": "JZQBAGOECGRTSA",
+         "pubchem": "connectivity match, CID 54683813"
+        },
+        {
+         "role": "reagent",
+         "name": "2-(trimethylsilyl)ethanol with TsOH",
+         "rdkit": "parses",
+         "formula": "C5H14OSi",
+         "inchikey14": "ZNGINKJHQQQORD",
+         "pubchem": "connectivity match, CID 18013, 12447896"
+        },
+        {
+         "role": "reagent",
+         "name": "n-BuLi then Eschenmoser's salt",
+         "rdkit": "parses",
+         "formula": "C3H8IN",
+         "inchikey14": "VVDUZZGYBOWDSQ",
+         "pubchem": "connectivity match, CID 2724133"
+        },
+        {
+         "role": "reagent",
+         "name": "MeI with NaHCO3",
+         "rdkit": "parses",
+         "formula": "CH3I",
+         "inchikey14": "INQOMBQAUSQDDS",
+         "pubchem": "connectivity match, CID 6328, 451239, 2723978"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 2B, the silyl-ethyl enol ether of tetronic acid",
+         "rdkit": "parses",
+         "formula": "C9H16O3Si",
+         "inchikey14": "PTFLVHWAUKVTMV"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "the aminomethylated lactone before quaternization, not drawn",
+         "rdkit": "parses",
+         "formula": "C12H23NO3Si",
+         "inchikey14": "RJBSRGLLNNMUOB"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "Scheme 2B, exocyclic methylene 33",
+         "rdkit": "parses",
+         "formula": "C10H16O3Si",
+         "inchikey14": "OLLMDTUKXFAFBW"
+        },
+        {
+         "role": "product",
+         "name": "chloromethylidene tetronate 34",
+         "rdkit": "parses",
+         "formula": "C10H15ClO3Si",
+         "inchikey14": "HFKVHMGMQKNHNM",
+         "pubchem": "connectivity match, CID 154731551"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read with institutional access (main text through the fragment syntheses and the endgame discussion; Scheme 1 and Scheme 2 read as SVG images, with reagents, equivalents, solvents, temperatures and yields taken from the numbered footnote of Scheme 1 and the labels of Scheme 2; SI not read). The polyether fragment 3 and the two natural products carry fourteen stereocentres on a 38-carbon chain and their drawings were not read atom by atom, so nothing from the main chain assembly is recorded. Four sequences recorded, all from the small fragments.",
    "foundBy": [
     "abstract",
     "concept",
