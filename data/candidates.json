@@ -237,10 +237,302 @@
   {
    "doi": "10.1021/jacs.6c21646",
    "firstSeen": "2026-12-07",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "total-synthesis",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Figure 3, p-bromophenylalanine methyl ester 16 to tripeptide 19",
+     "summary": "Two HATU-mediated amide couplings, with an HCl Boc removal in between, join 4-bromophenylalanine methyl ester, Boc-isoleucine and the Boc-protected trans-3-hydroxyproline made by the engineered hydroxylase, giving the macrocyclization precursor on gram scale without chromatography.",
+     "fit": "graduate",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (synthesis section); SI not read; structures built from the compound names in the text",
+      "substrate": {
+       "name": "4-bromophenylalanine methyl ester 16",
+       "smiles": "COC(=O)C(N)Cc1ccc(Br)cc1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "Boc-L-isoleucine 17",
+        "amount": "not stated",
+        "smiles": "CCC(C)C(NC(=O)OC(C)(C)C)C(=O)O"
+       },
+       {
+        "step": 1,
+        "name": "HATU",
+        "amount": "coupling reagent"
+       },
+       {
+        "step": 2,
+        "name": "HCl",
+        "amount": "Boc removal",
+        "smiles": "Cl"
+       },
+       {
+        "step": 3,
+        "name": "Boc-trans-3-hydroxy-L-proline 15 (from the enzymatic hydroxylation of L-proline)",
+        "amount": "not stated",
+        "smiles": "OC1CCN(C(=O)OC(C)(C)C)C1C(=O)O"
+       },
+       {
+        "step": 3,
+        "name": "HATU",
+        "amount": "coupling reagent"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "dipeptide 18 96%, no chromatography"
+       },
+       {
+        "step": 2,
+        "text": "HCl-mediated Boc deprotection"
+       },
+       {
+        "step": 3,
+        "text": "tripeptide 19 96% on gram scale"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "CCC(C)C(NC(=O)OC(C)(C)C)C(=O)NC(Cc1ccc(Br)cc1)C(=O)OC",
+        "where": "Figure 3, dipeptide 18",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "tripeptide 19",
+       "smiles": "OC1CCN(C(=O)OC(C)(C)C)C1C(=O)NC(C(C)CC)C(=O)NC(Cc1ccc(Br)cc1)C(=O)OC",
+       "yield": "96%"
+      },
+      "mechanism": [
+       "Main text: the trans-3-hydroxyproline building block comes from a biocatalytic C-H hydroxylation of L-proline with an engineered, ancestral-sequence-derived proline hydroxylase, run on gram scale; the amino acid costs about 100 USD per gram against 26 USD per 100 g for proline."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "4-bromophenylalanine methyl ester 16",
+         "rdkit": "parses",
+         "formula": "C10H12BrNO2",
+         "inchikey14": "YQWYXOBDKUWXCE",
+         "pubchem": "connectivity match, CID 21921420, 24720903, 75487948"
+        },
+        {
+         "role": "reagent",
+         "name": "Boc-L-isoleucine 17",
+         "rdkit": "parses",
+         "formula": "C11H21NO4",
+         "inchikey14": "QJCNLJWUIOIMMF",
+         "pubchem": "connectivity match, CID 433623, 83171, 2724762"
+        },
+        {
+         "role": "reagent",
+         "name": "HCl",
+         "rdkit": "parses",
+         "formula": "HCl",
+         "inchikey14": "VEXZGXHMUGYJMC",
+         "pubchem": "connectivity match, CID 313, 105062, 123256"
+        },
+        {
+         "role": "reagent",
+         "name": "Boc-trans-3-hydroxy-L-proline 15 (from the enzymatic hydroxylation of L-proline)",
+         "rdkit": "parses",
+         "formula": "C10H17NO5",
+         "inchikey14": "JLDHXHPQMBNKMC",
+         "pubchem": "connectivity match, CID 14037015, 10657135, 11096439"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Figure 3, dipeptide 18",
+         "rdkit": "parses",
+         "formula": "C21H31BrN2O5",
+         "inchikey14": "QDSNQTYCXQTVSN"
+        },
+        {
+         "role": "product",
+         "name": "tripeptide 19",
+         "rdkit": "parses",
+         "formula": "C26H38BrN3O7",
+         "inchikey14": "AXKVBWIFNBIJCX",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Figure 3, tripeptide 19 to macrocycle 20 (photoredox/nickel intramolecular C(sp2)-O coupling)",
+     "summary": "An organic photocatalyst with a nickel complex carrying a dicarbazolyl bipyridine ligand closes the 14-membered ring by coupling the aryl bromide of the phenylalanine with the secondary alcohol of the hydroxyproline, where palladium, copper and ordinary nickel catalysis all failed.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (macrocyclization paragraph with the Table S6 and S7 results quoted); SI not read",
+      "substrate": {
+       "name": "tripeptide 19",
+       "smiles": "OC1CCN(C(=O)OC(C)(C)C)C1C(=O)NC(C(C)CC)C(=O)NC(Cc1ccc(Br)cc1)C(=O)OC"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "4DPAIPN (organic photocatalyst)",
+        "amount": "catalytic"
+       },
+       {
+        "step": 1,
+        "name": "nickel(II) with 4,4'-dicarbazolyl-2,2'-bipyridine",
+        "amount": "5-20 mol%"
+       },
+       {
+        "step": 1,
+        "name": "base (quinuclidine-type; BTMG, DBU and DIPEA were also tried)",
+        "amount": "not stated"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "DMSO/MeCN, blue LEDs, ambient temperature; macrocycle 20 39% (3% with the iridium photocatalyst and dtbbpy nickel, 23% with 4DPAIPN and dtbbpy); Buchwald palladium conditions decomposed the substrate, copper gave the same, plain nickel only traces"
+       }
+      ],
+      "intermediates": [],
+      "product": {
+       "name": "14-membered macrocycle 20",
+       "smiles": "COC(=O)C1Cc2ccc(OC3CCN(C(=O)OC(C)(C)C)C3C(=O)NC(C(C)CC)C(=O)N1)cc2",
+       "yield": "39%"
+      },
+      "mechanism": [
+       "Main text: the route deliberately replaces the biosynthetic copper-dependent burpitide cyclase, which could not be reconstituted in useful amounts, with a transition-metal C-O cross-coupling.",
+       "Main text: the authors note that such macroetherifications are rare, and that earlier syntheses of this family used a Mitsunobu etherification with macrolactamization (Joullie) or an intramolecular SNAr (Zhu).",
+       "Main text: the aryl ether formed here is the same linkage that the enzyme makes in the biosynthesis of lotusine A."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "tripeptide 19",
+         "rdkit": "parses",
+         "formula": "C26H38BrN3O7",
+         "inchikey14": "AXKVBWIFNBIJCX",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "product",
+         "name": "14-membered macrocycle 20",
+         "rdkit": "parses",
+         "formula": "C26H37N3O7",
+         "inchikey14": "NCPVABMLZOGVSO",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Figure 3, macrocycle 20 to enamide 22 (saponification, cobalt/photoredox decarboxyolefination)",
+     "summary": "Lithium hydroxide frees the carboxylic acid, and a cobaloxime with an iridium photocatalyst removes it as carbon dioxide while taking a hydrogen from the benzylic position, installing the styrenyl enamide of the burpitide skeleton.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (enamide installation paragraph); SI not read",
+      "substrate": {
+       "name": "macrocycle 20",
+       "smiles": "COC(=O)C1Cc2ccc(OC3CCN(C(=O)OC(C)(C)C)C3C(=O)NC(C(C)CC)C(=O)N1)cc2"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "LiOH",
+        "amount": "not stated"
+       },
+       {
+        "step": 2,
+        "name": "Co(dmgH)2(4-OMe-py)Cl",
+        "amount": "catalytic"
+       },
+       {
+        "step": 2,
+        "name": "Ir[dF(CF3)ppy]2(dtbbpy)PF6",
+        "amount": "catalytic"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "acid 21 94%"
+       },
+       {
+        "step": 2,
+        "text": "visible light, ambient temperature; enamide macrocycle 22 63%"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "OC(=O)C1Cc2ccc(OC3CCN(C(=O)OC(C)(C)C)C3C(=O)NC(C(C)CC)C(=O)N1)cc2",
+        "where": "Figure 3, carboxylic acid 21",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "enamide macrocycle 22",
+       "smiles": "O=C1NC=Cc2ccc(OC3CCN(C(=O)OC(C)(C)C)C3C(=O)NC1C(C)CC)cc2",
+       "yield": "63%"
+      },
+      "mechanism": [
+       "Main text: the dehydrogenative decarboxyolefination follows Ritter's method, with the cobaloxime taking the hydrogen atom and the iridium photocatalyst running the decarboxylation.",
+       "Main text: TMSOTf with 2,6-lutidine at -10 degC then removes the Boc group, and peptide coupling with different carboxylic acids turns the common macrocycle 22 into lotusine A, spinachristene A, nummularine F and mauritine C.",
+       "Main text: the same enamide can also be installed enzymatically, since the decarboxylase ZjuDC accepts non-native macrocyclic substrates."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "macrocycle 20",
+         "rdkit": "parses",
+         "formula": "C26H37N3O7",
+         "inchikey14": "NCPVABMLZOGVSO",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Figure 3, carboxylic acid 21",
+         "rdkit": "parses",
+         "formula": "C25H35N3O7",
+         "inchikey14": "UCTPBGUQLQWIDY"
+        },
+        {
+         "role": "product",
+         "name": "enamide macrocycle 22",
+         "rdkit": "parses",
+         "formula": "C24H33N3O5",
+         "inchikey14": "JGWDKFCIGGQTBY",
+         "pubchem": "connectivity match, CID 10950321, 11396624, 23229226"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read with institutional access (main text, including the optimisation discussion of Tables S6 and S7 quoted there; the Figure 3 scheme image was not opened, so the structures were built from the named compounds and the 14-membered ring described in the title; SI not read). Three sequences recorded: the peptide assembly, the photocatalytic macroetherification and the decarboxyolefination.",
    "foundBy": [
     "abstract",
     "concept",
@@ -623,10 +915,303 @@
   {
    "doi": "10.1021/jacs.6c20478",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "total-synthesis",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Figure 4A, cardenolide 34 to digitoxigenin",
+     "summary": "A fungal P450 hydroxylates C15 of a butenolide-bearing steroid on gram scale; Burgess dehydration and Mukaiyama hydration then move that oxygen from C15 to C14, hydrogenation saturates the enone alkene and selective reduction of the C3 ketone completes digitoxigenin.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (collective chemoenzymatic synthesis section); structures built from the text and the PubChem skeleton of digitoxigenin; SI not read",
+      "substrate": {
+       "name": "cardenolide-type substrate 34 (3-oxo-card-4,20(22)-dienolide; made in two steps from a commercial compound)",
+       "smiles": "CC12CCC(=O)C=C1CCC1C2CCC2(C)C(C3=CC(=O)OC3)CCC12"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "CYP68J3_YNI (cytochrome P450 monooxygenase from Fusarium spp.)",
+        "amount": "biocatalyst"
+       },
+       {
+        "step": 2,
+        "name": "Burgess reagent",
+        "amount": "not stated"
+       },
+       {
+        "step": 3,
+        "name": "Mukaiyama hydration (Co catalyst, O2, silane)",
+        "amount": "not stated"
+       },
+       {
+        "step": 4,
+        "name": "H2, Pd/C",
+        "amount": "not stated",
+        "smiles": "[H][H]"
+       },
+       {
+        "step": 5,
+        "name": "selective C3 ketone reduction",
+        "amount": "not stated"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "enzymatic C15alpha-hydroxylation; 34a 58% on gram scale"
+       },
+       {
+        "step": 2,
+        "text": "dehydration of the 15-alcohol"
+       },
+       {
+        "step": 3,
+        "text": "hydration to the 14beta-alcohol; 49 29% over the two steps"
+       },
+       {
+        "step": 4,
+        "text": "MeOH; 50 70%"
+       },
+       {
+        "step": 5,
+        "text": "gives the 3-alcohol with the required configuration; digitoxigenin in seven steps from the commercial starting material"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "CC12CCC(=O)C=C1CCC1C2CCC2(C)C(C3=CC(=O)OC3)CC(O)C12",
+        "where": "Figure 4A, 15alpha-hydroxy product 34a",
+        "source": "paper"
+       },
+       {
+        "step": 3,
+        "smiles": "CC12CCC(=O)C=C1CCC1C2CCC2(C)C(C3=CC(=O)OC3)CCC12O",
+        "where": "Figure 4A, 14beta-alcohol 49",
+        "source": "paper"
+       },
+       {
+        "step": 4,
+        "smiles": "CC12CCC(=O)CC1CCC1C2CCC2(C)C(C3=CC(=O)OC3)CCC12O",
+        "where": "Figure 4A, saturated 3-ketone 50",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "digitoxigenin (1)",
+       "smiles": "CC12CCC(O)CC1CCC1C2CCC2(C)C(C3=CC(=O)OC3)CCC12O",
+       "yield": "not stated for the last step"
+      },
+      "mechanism": [
+       "Main text: the enzyme hydroxylates C15, C12 and C7 depending on the substrate, and time-course and docking work show a C7alpha then C15alpha then C12beta order driven by the substrate shifting in the pocket after each hydroxylation.",
+       "Main text: this is the first hydroxylase reported to hydroxylate C15 directly on steroids that already carry a five- or six-membered unsaturated lactone in the E ring, which is what makes the short route possible."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "cardenolide-type substrate 34 (3-oxo-card-4,20(22)-dienolide; made in two steps from a commercial compound)",
+         "rdkit": "parses",
+         "formula": "C23H30O3",
+         "inchikey14": "SCWZDGMCCVXECB",
+         "pubchem": "connectivity match, CID 21723334"
+        },
+        {
+         "role": "reagent",
+         "name": "H2, Pd/C",
+         "rdkit": "parses",
+         "formula": "H2",
+         "inchikey14": "UFHFLCQGNIYNRP",
+         "pubchem": "connectivity match, CID 783, 24523, 24824"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Figure 4A, 15alpha-hydroxy product 34a",
+         "rdkit": "parses",
+         "formula": "C23H30O4",
+         "inchikey14": "AEFQMHXJGLHODD"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Figure 4A, 14beta-alcohol 49",
+         "rdkit": "parses",
+         "formula": "C23H30O4",
+         "inchikey14": "PDHLJIBDBNGBOL"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "Figure 4A, saturated 3-ketone 50",
+         "rdkit": "parses",
+         "formula": "C23H32O4",
+         "inchikey14": "REJBTXQSIQFRRE"
+        },
+        {
+         "role": "product",
+         "name": "digitoxigenin (1)",
+         "rdkit": "parses",
+         "formula": "C23H34O4",
+         "inchikey14": "XZTUSOXSLKTKJQ",
+         "pubchem": "connectivity match, CID 274159, 8932, 10071"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Figure 4A, 15alpha-hydroxy bufadienolide 35a to bufalin and resibufogenin",
+     "summary": "Oppenauer oxidation of the 3-alcohol and Burgess dehydration of the 15-alcohol give a 14,15-alkene; hydride reduction sets the 3-alcohol, and N-bromosuccinimide in aqueous acetone adds across the alkene, the bromohydrin giving bufalin on radical debromination and resibufogenin directly when the reaction is run under base.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (collective chemoenzymatic synthesis section); structures built from the text and the PubChem skeletons of bufalin and resibufogenin; SI not read",
+      "substrate": {
+       "name": "15alpha-hydroxy bufadienolide 35a (from the enzymatic hydroxylation of 35)",
+       "smiles": "CC12CCC(O)CC1CCC1C2CCC2(C)C(c3ccc(=O)oc3)CC(O)C12"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "Oppenauer oxidation conditions",
+        "amount": "site-selective for the C3 alcohol"
+       },
+       {
+        "step": 2,
+        "name": "Burgess reagent",
+        "amount": "not stated"
+       },
+       {
+        "step": 3,
+        "name": "L-selectride (NaBH4 gives the other C3 epimer)",
+        "amount": "not stated"
+       },
+       {
+        "step": 4,
+        "name": "N-bromosuccinimide in acetone/water",
+        "amount": "not stated",
+        "smiles": "O=C1CCC(=O)N1Br"
+       },
+       {
+        "step": 5,
+        "name": "radical debromination",
+        "amount": "not stated"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "oxidation of the 3-alcohol only"
+       },
+       {
+        "step": 2,
+        "text": "dehydration to the 14,15-alkene; 51"
+       },
+       {
+        "step": 3,
+        "text": "L-selectride gives the 3beta-alcohol 52, NaBH4 the 3alpha epimer 53"
+       },
+       {
+        "step": 4,
+        "text": "acetone/water; bromohydrin S17; under basic conditions the bromohydrin closes instead to resibufogenin"
+       },
+       {
+        "step": 5,
+        "text": "bufalin (12); 3-epi-bufalin and 3-epi-resibufogenin come from 53 the same way"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 2,
+        "smiles": "CC12CCC(=O)CC1CCC1C2CCC2(C)C(c3ccc(=O)oc3)CC=C12",
+        "where": "Figure 4A, 3-ketone with the 14,15-alkene 51",
+        "source": "paper"
+       },
+       {
+        "step": 3,
+        "smiles": "CC12CCC(O)CC1CCC1C2CCC2(C)C(c3ccc(=O)oc3)CC=C12",
+        "where": "Figure 4A, 3beta-alcohol 52 (53 is its C3 epimer, the same connectivity)",
+        "source": "paper"
+       },
+       {
+        "step": 4,
+        "smiles": "CC12CCC(O)CC1CCC1C2CCC2(C)C(c3ccc(=O)oc3)CC(Br)C12O",
+        "where": "Figure 4A, bromohydrin S17",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "bufalin (12)",
+       "smiles": "CC12CCC(O)CC1CCC1C2CCC2(C)C(c3ccc(=O)oc3)CCC12O",
+       "yield": "not stated"
+      },
+      "mechanism": [
+       "Main text: running the bromohydroxylation under basic conditions lets the alkoxide displace the bromide intramolecularly, so resibufogenin (the 14,15-epoxide) forms directly instead of the bromohydrin.",
+       "Main text: six cardiotonic steroids were made this way, and the highly oxidised 12beta-hydroxycinobufagin was reached in 12 steps (10.6% overall) from the 15,12-dihydroxylated vinyl iodide 38a through Suzuki-Miyaura coupling, elimination, singlet-oxygen oxidation and rearrangement to a diepoxide, then reduction, acetylation and deprotection."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "15alpha-hydroxy bufadienolide 35a (from the enzymatic hydroxylation of 35)",
+         "rdkit": "parses",
+         "formula": "C24H34O4",
+         "inchikey14": "IGEMTCISAMZVHU",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "N-bromosuccinimide in acetone/water",
+         "rdkit": "parses",
+         "formula": "C4H4BrNO2",
+         "inchikey14": "PCLIMKBDDGJMGD",
+         "pubchem": "connectivity match, CID 67184"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Figure 4A, 3-ketone with the 14,15-alkene 51",
+         "rdkit": "parses",
+         "formula": "C24H30O3",
+         "inchikey14": "VKYZAIOQMTVXEU"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Figure 4A, 3beta-alcohol 52 (53 is its C3 epimer, the same connectivity)",
+         "rdkit": "parses",
+         "formula": "C24H32O3",
+         "inchikey14": "LPARRDGBTTTYTR"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "Figure 4A, bromohydrin S17",
+         "rdkit": "parses",
+         "formula": "C24H33BrO4",
+         "inchikey14": "QOCFZOVKZCXUPO"
+        },
+        {
+         "role": "product",
+         "name": "bufalin (12)",
+         "rdkit": "parses",
+         "formula": "C24H34O4",
+         "inchikey14": "QEEBRPGZBVVINN",
+         "pubchem": "connectivity match, CID 2464, 10060, 10061"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read with institutional access (main text, including the substrate-scope and synthesis sections; scheme images not opened, so the steroid structures were built on the PubChem skeletons of digitoxigenin (CID 4369270), bufalin (CID 9547215) and resibufogenin (CID 6917974) and the oxidation positions stated in the text; SI not read). Two sequences recorded: the cardenolide and the bufadienolide routes.",
    "foundBy": [
     "abstract"
    ],
@@ -647,10 +1232,233 @@
   {
    "doi": "10.1021/jacs.6c19043",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Table 1, methyl acrylate 1a to alkenyl thianthrenium salt 2a",
+     "summary": "Thianthrene S-oxide activated by trifluoroacetic anhydride and triflic acid gives the thianthrene dication, which adds across the electron-poor alkene in an inverse-electron-demand cycloaddition; trifluoroacetate released in situ then removes the proton next to the ester, so the salt forms as a single regioisomer without any external base.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (Table 1 and the two control experiments); Figures 3 and 4 images for the structure of 2; SI not read",
+      "substrate": {
+       "name": "methyl acrylate 1a",
+       "smiles": "C=CC(=O)OC"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "thianthrene 5-oxide (TTO)",
+        "amount": "1.03 equiv",
+        "smiles": "O=S1c2ccccc2Sc2ccccc21"
+       },
+       {
+        "step": 1,
+        "name": "trifluoroacetic anhydride",
+        "amount": "3.0 equiv",
+        "smiles": "O=C(OC(=O)C(F)(F)F)C(F)(F)F"
+       },
+       {
+        "step": 1,
+        "name": "triflic acid",
+        "amount": "1.1 equiv",
+        "smiles": "OS(=O)(=O)C(F)(F)F"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "CH3CN (0.25 M), 0 degC, 2 h, then precipitation with Et2O"
+       },
+       {
+        "step": 2,
+        "text": "the crude heated in CH3CN (0.5 M) at 45 degC and precipitated twice; 2a 85% (82% isolated), 2a:2a' > 99:1; on 70 mmol, 27.7 g, 88% without chromatography"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "COC(=O)C1C[S+]2c3ccccc3[S+]1c1ccccc1-2",
+        "where": "Table 1, dicationic cycloadduct 2a' (the [4+2] adduct of the thianthrene dication with the alkene), isolated at 0 degC and converted to 2a on warming",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "alkenyl thianthrenium salt 2a (methyl 2-(thianthren-5-ium-5-yl)acrylate triflate)",
+       "smiles": "C=C([S+]1c2ccccc2Sc2ccccc21)C(=O)OC.[O-]S(=O)(=O)C(F)(F)F",
+       "yield": "82% isolated"
+      },
+      "mechanism": [
+       "Main text: the ester, not sterics, decides where the dication is deprotonated, so the thianthrenium ends up on the carbon that carries the ester, the opposite regiochemistry to ordinary alkenes.",
+       "Main text: no external base is needed; the trifluoroacetate formed when the sulfoxide is activated removes the proton.",
+       "Main text (control experiments): added 1-octene is thianthrenated instead, which shows how much the reagent prefers electron-rich alkenes, and dibenzothiophene S-oxide gives nothing, consistent with a thianthrene dication being the reactive species; acrylonitrile converts below 10%.",
+       "Main text: 2a is a bench-stable solid that keeps for months in a freezer."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "methyl acrylate 1a",
+         "rdkit": "parses",
+         "formula": "C4H6O2",
+         "inchikey14": "BAPJBEWLBFYGME",
+         "pubchem": "connectivity match, CID 7294, 11182571, 12196259"
+        },
+        {
+         "role": "reagent",
+         "name": "thianthrene 5-oxide (TTO)",
+         "rdkit": "parses",
+         "formula": "C12H8OS2",
+         "inchikey14": "NYVGTLXTOJKHJN",
+         "pubchem": "connectivity match, CID 73220"
+        },
+        {
+         "role": "reagent",
+         "name": "trifluoroacetic anhydride",
+         "rdkit": "parses",
+         "formula": "C4F6O3",
+         "inchikey14": "QAEDZJGFFMLHHQ",
+         "pubchem": "connectivity match, CID 9845, 71752747"
+        },
+        {
+         "role": "reagent",
+         "name": "triflic acid",
+         "rdkit": "parses",
+         "formula": "CHF3O3S",
+         "inchikey14": "ITMCEJHCFYSIIV",
+         "pubchem": "connectivity match, CID 62406, 105320, 87536125"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Table 1, dicationic cycloadduct 2a' (the [4+2] adduct of the thianthrene dication with the alkene), isolated at 0 degC and converted to 2a on warming",
+         "rdkit": "parses",
+         "formula": "C16H14O2S2+2",
+         "inchikey14": "BJUUJEOZHLIPMM"
+        },
+        {
+         "role": "product",
+         "name": "alkenyl thianthrenium salt 2a (methyl 2-(thianthren-5-ium-5-yl)acrylate triflate)",
+         "rdkit": "parses",
+         "formula": "C17H13F3O5S3",
+         "inchikey14": "LJHRWZZDGLALJE",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Table 2 and Figure 3, salt 2a and 5,6-dimethylbenzimidazole to cyclopropane 4a",
+     "summary": "An azole adds to the activated alkene to give an ester-stabilised sulfonium ylide, which adds to a second equivalent of the salt; the second ylide then displaces thianthrene from the first unit intramolecularly, closing a cyclopropane with two adjacent quaternary carbons and leaving one thianthrenium group in place.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (cascade cyclopropanation section, Table 2 optimisation); Figure 3 image (ylides I and II, products 4a-4i); SI not read",
+      "substrate": {
+       "name": "alkenyl thianthrenium salt 2a",
+       "smiles": "C=C([S+]1c2ccccc2Sc2ccccc21)C(=O)OC.[O-]S(=O)(=O)C(F)(F)F"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "5,6-dimethyl-1H-benzimidazole 3a",
+        "amount": "0.55 equiv",
+        "smiles": "Cc1cc2[nH]cnc2cc1C"
+       },
+       {
+        "step": 1,
+        "name": "K2CO3",
+        "amount": "1.5 equiv"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "CH3CN (0.25 M), 23 degC, 12 h; 4a 79% by NMR, 70% isolated, single diastereomer (dr > 20); 0.75 equiv of the azole drops the yield to 66%, and DCM, THF, DMF, dioxane, DIPEA, Cs2CO3, KOtBu or DMAP all give less"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "COC(=O)[C-]([S+]1c2ccccc2Sc2ccccc21)Cn1cnc2cc(C)c(C)cc21",
+        "where": "Figure 3, ester-stabilised sulfonium ylide I after conjugate addition of the azole",
+        "source": "paper"
+       },
+       {
+        "step": 1,
+        "smiles": "COC(=O)C(Cn1cnc2cc(C)c(C)cc21)([S+]1c2ccccc2Sc2ccccc21)C[C-](C(=O)OC)[S+]1c2ccccc2Sc2ccccc21",
+        "where": "Figure 3, ylide II after addition of ylide I to a second equivalent of 2a",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "thianthrenium-substituted cyclopropane 4a",
+       "smiles": "COC(=O)C1(Cn2cnc3cc(C)c(C)cc32)CC1(C(=O)OC)[S+]1c2ccccc2Sc2ccccc21.[O-]S(=O)(=O)C(F)(F)F",
+       "yield": "70%, single diastereomer"
+      },
+      "mechanism": [
+       "Main text: the ester next to the sulfonium stabilises the ylide enough to stop the cine-substitution (elimination) that conventional alkenyl thianthrenium salts undergo, so the ylide survives to add a second time.",
+       "Main text: three bonds and two adjacent quaternary stereocentres form in one operation; the relative configuration of 4d was settled by X-ray (CCDC 2577933).",
+       "Main text: 35 cyclopropanes were made from imidazoles, pyrazoles, triazoles, their benzo- and aza-fused relatives, amides and azides, with useful N-regioselectivity on unsymmetrical azoles.",
+       "Main text: without base, the same salt instead adds azoles and other weak nucleophiles across the alkene (hydrofunctionalization), and the products that keep the thianthrenium group can be taken further by substitution, cyclization or radical chemistry."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "alkenyl thianthrenium salt 2a",
+         "rdkit": "parses",
+         "formula": "C17H13F3O5S3",
+         "inchikey14": "LJHRWZZDGLALJE",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "5,6-dimethyl-1H-benzimidazole 3a",
+         "rdkit": "parses",
+         "formula": "C9H10N2",
+         "inchikey14": "LJUQGASMPRMWIW",
+         "pubchem": "connectivity match, CID 675, 121225297, 172990286"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Figure 3, ester-stabilised sulfonium ylide I after conjugate addition of the azole",
+         "rdkit": "parses",
+         "formula": "C25H22N2O2S2",
+         "inchikey14": "DFNZRKRHZIUYKE"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Figure 3, ylide II after addition of ylide I to a second equivalent of 2a",
+         "rdkit": "parses",
+         "formula": "C41H35N2O4S4+",
+         "inchikey14": "RWFWIILHOLDKKN"
+        },
+        {
+         "role": "product",
+         "name": "thianthrenium-substituted cyclopropane 4a",
+         "rdkit": "parses",
+         "formula": "C30H27F3N2O7S3",
+         "inchikey14": "UGLGHBURTXKZCH",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read with institutional access (main text with Tables 1 and 2; Figures 3 and 4 as vector images for the products and the ylide mechanism; SI not read). Two sequences recorded: the regioselective thianthrenation of methyl acrylate and the cascade cyclopropanation of the resulting salt.",
    "foundBy": [
     "abstract",
     "reaction"
@@ -968,10 +1776,137 @@
   {
    "doi": "10.1021/jacs.6c19425",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Scheme 2, enyne Z-1a to cyclopentane-fused butyrolactone 2a",
+     "summary": "Palladium with a pyridinyl oxazoline ligand and a hypervalent iodine oxidant turns a propiolate ester of an internal allylic alcohol into a cyclopentane-fused gamma-butyrolactone: cis-oxypalladation of the alkyne, alkene insertion, chain-walking of palladium to the terminus, oxidation to palladium(IV) and an SN2-type reductive elimination in which the enol ester acts as the carbon nucleophile.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (design, solvent and ligand optimisation, DFT summary in the abstract and introduction); Scheme 2 image (Z-1a, 2a, E-3a, Z-3a and ligand L1); SI not read",
+      "substrate": {
+       "name": "(Z)-pent-2-en-1-yl 3-phenylpropiolate (Z-1a)",
+       "smiles": "O=C(OCC=CCC)C#Cc1ccccc1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "Pd(OAc)2",
+        "amount": "10 mol%"
+       },
+       {
+        "step": 1,
+        "name": "pyridinyl oxazoline ligand L1 (4-methyl-2-(4-phenyloxazolin-2-yl)pyridine)",
+        "amount": "15 mol%",
+        "smiles": "Cc1ccnc(C2=NC(c3ccccc3)CO2)c1"
+       },
+       {
+        "step": 1,
+        "name": "PhI(OPiv)2",
+        "amount": "2 equiv",
+        "smiles": "CC(C)(C)C(=O)O[I](OC(=O)C(C)(C)C)c1ccccc1"
+       },
+       {
+        "step": 1,
+        "name": "2,2,2-trifluoroethanol",
+        "amount": "solvent, 0.125 M",
+        "smiles": "OCC(F)(F)F"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "TFE (8 mL), 60 degC, 48 h; 2a 60%, 93% ee with L1 (with the electron-rich ligand L6 at room temperature for 7 days: 78%, 86% ee). With PhI(OAc)2 in TFE: 2a 42%, 86% ee plus E-3a 32% and Z-3a 8%; in acetic acid no 2a at all, only the oxygenation products; HFIP gives 46% and 80% ee"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "CC(=O)OCCCC1COC(=O)C1=C(OC(C)=O)c1ccccc1",
+        "where": "Scheme 2, oxygenation by-products E-3a and Z-3a (R = Me); drawn here once because they differ only in alkene geometry. E-3a shares the cis-oxypalladation intermediate with 2a, Z-3a comes from trans-oxypalladation and cannot go on to 2a",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "cyclopentane-fused gamma-butyrolactone 2a",
+       "smiles": "O=C1OCC2CCCC12C(=O)c1ccccc1",
+       "yield": "60%, 93% ee"
+      },
+      "mechanism": [
+       "Abstract and main text: enantioselectivity is set by cis-oxypalladation of the alkyne, not by the alkene insertion as in earlier asymmetric enyne cyclizations; the vinyl-palladium(II) species then inserts the alkene, palladium migrates along the chain, the oxidant gives a terminal alkyl-palladium(IV), and an SN2-type reductive elimination with the enol ester as nucleophile closes the cyclopentane.",
+       "Main text: acetic acid favours trans-oxypalladation and gives Z-3a; trifluoroethanol favours cis-oxypalladation and the cyclization product, so the solvent decides the chemoselectivity.",
+       "Main text: 2a and the by-product E-3a have almost the same ee, while Z-3a has a lower one, which is the evidence that 2a and E-3a share an intermediate.",
+       "Main text: both E- and Z-configured enynes give the same product 2a, but with opposite ligand preference (L6 gives 93% ee from E-1a where L1 gives 33%)."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "(Z)-pent-2-en-1-yl 3-phenylpropiolate (Z-1a)",
+         "rdkit": "parses",
+         "formula": "C14H14O2",
+         "inchikey14": "BUZLWGULWPWWHT",
+         "pubchem": "connectivity match, CID 11252875, 102379178"
+        },
+        {
+         "role": "reagent",
+         "name": "pyridinyl oxazoline ligand L1 (4-methyl-2-(4-phenyloxazolin-2-yl)pyridine)",
+         "rdkit": "parses",
+         "formula": "C15H14N2O",
+         "inchikey14": "QORJUUBPGJRIBB",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "PhI(OPiv)2",
+         "rdkit": "parses",
+         "formula": "C16H23IO4",
+         "inchikey14": "DZKPLZUSZXYHFB",
+         "pubchem": "connectivity match, CID 11846058"
+        },
+        {
+         "role": "reagent",
+         "name": "2,2,2-trifluoroethanol",
+         "rdkit": "parses",
+         "formula": "C2H3F3O",
+         "inchikey14": "RHQDFWAXVIIEBN",
+         "pubchem": "connectivity match, CID 6409, 2724851, 12255975"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 2, oxygenation by-product E-3a (R = Me), which the paper says shares the cis-oxypalladation intermediate with 2a",
+         "rdkit": "parses",
+         "formula": "C18H20O6",
+         "inchikey14": "SNTYWZVMUAOWJR"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Scheme 2, Z-3a, the by-product of the trans-oxypalladation pathway, which cannot go on to 2a",
+         "rdkit": "parses",
+         "formula": "C18H20O6",
+         "inchikey14": "SNTYWZVMUAOWJR"
+        },
+        {
+         "role": "product",
+         "name": "cyclopentane-fused gamma-butyrolactone 2a",
+         "rdkit": "parses",
+         "formula": "C14H14O3",
+         "inchikey14": "SQDQTMSODYATLG",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read with institutional access (main text; Schemes 1 and 2 as vector images with the solvent and ligand tables; SI not read). One sequence recorded: the palladium-catalysed oxidative remote (4+1) cyclization of a 1,6-enyne.",
    "foundBy": [
     "reaction"
    ],
