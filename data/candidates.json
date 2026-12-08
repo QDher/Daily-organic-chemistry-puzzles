@@ -850,7 +850,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-08",
-      "parts": "main text (synthesis section); SI not read; structures built from the compound names in the text",
+      "parts": "main text (synthesis section); SI not read; structures built from the compound names in the text; SI read 2026-12-08",
       "substrate": {
        "name": "4-bromophenylalanine methyl ester 16",
        "smiles": "COC(=O)C(N)Cc1ccc(Br)cc1"
@@ -979,7 +979,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-08",
-      "parts": "main text (macrocyclization paragraph with the Table S6 and S7 results quoted); SI not read",
+      "parts": "main text (macrocyclization paragraph with the Table S6 and S7 results quoted); SI not read; SI read 2026-12-08",
       "substrate": {
        "name": "tripeptide 19",
        "smiles": "OC1CCN(C(=O)OC(C)(C)C)C1C(=O)NC(C(C)CC)C(=O)NC(Cc1ccc(Br)cc1)C(=O)OC"
@@ -1051,7 +1051,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-08",
-      "parts": "main text (enamide installation paragraph); SI not read",
+      "parts": "main text (enamide installation paragraph); SI not read; SI read 2026-12-08",
       "substrate": {
        "name": "macrocycle 20",
        "smiles": "COC(=O)C1Cc2ccc(OC3CCN(C(=O)OC(C)(C)C)C3C(=O)NC(C(C)CC)C(=O)N1)cc2"
@@ -1135,7 +1135,7 @@
      }
     }
    ],
-   "note": "2026-12-08: read with institutional access (main text, including the optimisation discussion of Tables S6 and S7 quoted there; the Figure 3 scheme image was not opened, so the structures were built from the named compounds and the 14-membered ring described in the title; SI not read). Three sequences recorded: the peptide assembly, the photocatalytic macroetherification and the decarboxyolefination.",
+   "note": "2026-12-08: read with institutional access (main text, including the optimisation discussion of Tables S6 and S7 quoted there; the Figure 3 scheme image was not opened, so the structures were built from the named compounds and the 14-membered ring described in the title; SI not read). Three sequences recorded: the peptide assembly, the photocatalytic macroetherification and the decarboxyolefination. 2026-12-08, second pass: the supporting information (ja6c21646_si_001.pdf) was read as text. The HRMS formulas quoted there confirm every isolated compound recorded here: tripeptide 19 C26H39BrN3O7 [M+H]+, macrocycle 20 C26H38N3O7, acid 21 C25H35N3O7, enamide 22 C24H34N3O5. The dipeptide 18 is not quoted under that number, but it follows from the procedure that makes 19: the Boc group is removed with HCl in dioxane and the free amine coupled with Boc-3-trans-hydroxyproline (15) using HATU and DIPEA in DMF, which fixes its formula at C21H31BrN2O5. The structures built from the compound names stand.",
    "foundBy": [
     "abstract",
     "concept",
@@ -1655,7 +1655,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-08",
-      "parts": "main text (collective chemoenzymatic synthesis section); structures built from the text and the PubChem skeleton of digitoxigenin; SI not read",
+      "parts": "main text (collective chemoenzymatic synthesis section); structures built from the text and the PubChem skeleton of digitoxigenin; SI not read; SI read 2026-12-08",
       "substrate": {
        "name": "cardenolide-type substrate 34 (3-oxo-card-4,20(22)-dienolide; made in two steps from a commercial compound)",
        "smiles": "CC12CCC(=O)C=C1CCC1C2CCC2(C)C(C3=CC(=O)OC3)CCC12"
@@ -1801,7 +1801,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-08",
-      "parts": "main text (collective chemoenzymatic synthesis section); structures built from the text and the PubChem skeletons of bufalin and resibufogenin; SI not read",
+      "parts": "main text (collective chemoenzymatic synthesis section); structures built from the text and the PubChem skeletons of bufalin and resibufogenin; SI not read; SI read 2026-12-08",
       "substrate": {
        "name": "15alpha-hydroxy bufadienolide 35a (from the enzymatic hydroxylation of 35)",
        "smiles": "CC12CCC(O)CC1CCC1C2CCC2(C)C(c3ccc(=O)oc3)CC(O)C12"
@@ -1872,7 +1872,7 @@
        {
         "step": 4,
         "smiles": "CC12CCC(O)CC1CCC1C2CCC2(C)C(c3ccc(=O)oc3)CC(Br)C12O",
-        "where": "Figure 4A, bromohydrin S17",
+        "where": "the bromohydrin from NBS in acetone/water, carried on without isolation and not characterized in the SI",
         "source": "paper"
        }
       ],
@@ -1941,7 +1941,7 @@
      }
     }
    ],
-   "note": "2026-12-08: read with institutional access (main text, including the substrate-scope and synthesis sections; scheme images not opened, so the steroid structures were built on the PubChem skeletons of digitoxigenin (CID 4369270), bufalin (CID 9547215) and resibufogenin (CID 6917974) and the oxidation positions stated in the text; SI not read). Two sequences recorded: the cardenolide and the bufadienolide routes.",
+   "note": "2026-12-08: read with institutional access (main text, including the substrate-scope and synthesis sections; scheme images not opened, so the steroid structures were built on the PubChem skeletons of digitoxigenin (CID 4369270), bufalin (CID 9547215) and resibufogenin (CID 6917974) and the oxidation positions stated in the text; SI not read). Two sequences recorded: the cardenolide and the bufadienolide routes. 2026-12-08, second pass: the supporting information (ja6c20478_si_001.pdf) was read as text. The HRMS formulas quoted there confirm the whole cardenolide and bufadienolide series recorded here (34, 34a, 49, 50, digitoxigenin, 35a, 51, 52, bufalin). The bromohydrin step is confirmed too, NBS in acetone/water on 52 (and on its C3 epimer 53), but that bromohydrin is not isolated and has no formula in the SI. The steroid structures built on the PubChem skeletons stand.",
    "foundBy": [
     "abstract"
    ],
@@ -2723,7 +2723,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-08",
-      "parts": "main text (abstract and introduction; the pathway is described step by step there); structures drawn from that description; SI not read",
+      "parts": "main text (abstract and introduction; the pathway is described step by step there); structures drawn from that description; SI not read; SI read 2026-12-08",
       "substrate": {
        "name": "decarboxylated S-adenosylmethionine (dcSAM)",
        "smiles": "C[S+](CCCN)CC1OC(n2cnc3c(N)ncnc32)C(O)C1O"
@@ -2851,7 +2851,7 @@
      }
     }
    ],
-   "note": "2026-12-08: read with institutional access (main text, abstract and introduction; scheme images not opened, so the structures were built from the transformations described in the text; SI not read). One sequence recorded: the enzymatic route from decarboxylated SAM and alpha-ketoglutarate to the azetidinium betaine.",
+   "note": "2026-12-08: read with institutional access (main text, abstract and introduction; scheme images not opened, so the structures were built from the transformations described in the text; SI not read). One sequence recorded: the enzymatic route from decarboxylated SAM and alpha-ketoglutarate to the azetidinium betaine. 2026-12-08, second pass: the supporting information (ja6c15273_si_001.pdf) was read as text. The exact masses quoted there confirm every species recorded here: decarboxylated SAM [M]+ 355.154, the opine-type intermediate 485.181, the N-methylated intermediate 499.196 and the azetidinium glutamyl betaine [M]+ 202.1074 (C9H16NO4+). Only methylthioadenosine, the by-product, is not quoted. The structures built from the main text stand.",
    "foundBy": [
     "abstract"
    ],
@@ -4610,7 +4610,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-04",
-      "parts": "main text (Table 1a and 1b optimisation, Scheme 2 derivatisations and the precursor-dependent inversion); SI not read",
+      "parts": "main text (Table 1a and 1b optimisation, Scheme 2 derivatisations and the precursor-dependent inversion); SI not read; SI read 2026-12-08",
       "substrate": {
        "name": "2-benzyl-1,1-di(pyridin-2-yl)prop-2-en-1-ol (1)",
        "smiles": "C=C(Cc1ccccc1)C(O)(c1ccccn1)c1ccccn1"
@@ -4744,7 +4744,7 @@
      }
     }
    ],
-   "note": "2026-12-04: read with institutional access (main text with Table 1 and Scheme 2 discussion; scheme images not opened, so structures were drawn from the named compounds in the text; SI not read). One sequence recorded: the photoredox/chiral phosphoric acid neophyl rearrangement.",
+   "note": "2026-12-04: read with institutional access (main text with Table 1 and Scheme 2 discussion; scheme images not opened, so structures were drawn from the named compounds in the text; SI not read). One sequence recorded: the photoredox/chiral phosphoric acid neophyl rearrangement. 2026-12-08, second pass: the supporting information (ja6c19550_si_001.pdf) was read as text. It names the product as N-(2,6-dibromo-4-(trifluoromethyl)phenyl)-4-benzyl-5-oxo-4,5-di(pyridin-2-yl)pentanamide (11) and quotes C29H22Br2F3N3O2Na [M+Na]+, which matches the structure recorded here and, through the positions of the benzyl and the two pyridin-2-yl groups, confirms the alkenol substrate as well. The SI also characterizes the alcohol 12 and the Boc carbamate 13 from the same product. The structures drawn from the named compounds stand.",
    "foundBy": [
     "reaction"
    ],
@@ -7130,7 +7130,7 @@
      "status": "used",
      "details": {
       "readOn": "2026-12-04",
-      "parts": "main text (Scheme 2 discussion); Scheme 2 (SVG, steps g-i); SI not read",
+      "parts": "main text (Scheme 2 discussion); Scheme 2 (SVG, steps g-i); SI not read; SI read 2026-12-08",
       "substrate": {
        "name": "furfuryl alcohol 7 (5.7:1 d.r. at C10)",
        "smiles": "CC(C)C1CCC(C)(CCC(C)=C)C1C(O)c1ccco1"
@@ -7288,7 +7288,7 @@
      "status": "used",
      "details": {
       "readOn": "2026-12-04",
-      "parts": "main text; Scheme 2 (SVG, step h); SI not read",
+      "parts": "main text; Scheme 2 (SVG, step h); SI not read; SI read 2026-12-08",
       "substrate": {
        "name": "furfuryl alcohol 7",
        "smiles": "CC(C)C1CCC(C)(CCC(C)=C)C1C(O)c1ccco1"
@@ -7399,7 +7399,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-04",
-      "parts": "main text; Scheme 2 (SVG, step u); SI not read",
+      "parts": "main text; Scheme 2 (SVG, step u); SI not read; SI read 2026-12-08",
       "substrate": {
        "name": "keto-aldehyde 25",
        "smiles": "O=CCCCC1C(=O)CC2(C)CCC3(C)CCC(C(C)C)C3C2C2CC12C"
@@ -7499,7 +7499,7 @@
      "status": "used",
      "details": {
       "readOn": "2026-12-04",
-      "parts": "main text; Scheme 2 (SVG, step a); SI not read",
+      "parts": "main text; Scheme 2 (SVG, step a); SI not read; SI read 2026-12-08",
       "substrate": {
        "name": "keto acetal 10 (from (S)-limonene)",
        "smiles": "COC(CC(CCC(C)=O)C(C)C)OC"
@@ -7630,7 +7630,7 @@
      "problemId": "jacs2026-hwe-olefination-acetal-hydrolysis-asperterpenoid"
     }
    ],
-   "note": "2026-12-04: read with institutional access (main text, Scheme 2 as SVG; SI not read: the browser used cannot display SI PDFs). Solvents, temperatures and amounts not shown in the scheme are missing. 2026-12-05 run: Scheme 2, 7 to 17 to 6 used for the advanced problem of 2026-12-07 (from the recorded details).",
+   "note": "2026-12-04: read with institutional access (main text, Scheme 2 as SVG; SI not read: the browser used cannot display SI PDFs). Solvents, temperatures and amounts not shown in the scheme are missing. 2026-12-05 run: Scheme 2, 7 to 17 to 6 used for the advanced problem of 2026-12-07 (from the recorded details). 2026-12-08, second pass: the supporting information (ja6c16353_si_002.pdf) was read as text, which the browser used in December could not display. The HRMS formulas quoted there confirm the isolated compounds recorded here: 7 C19H30O2, 6 C19H28O2, 25 C25H40O2, 26 C25H38O, 10 C12H24O3 and 12 C14H24O3. The acetoxypyranone 17 is an epimeric mixture and has no formula quoted; its composition C21H32O4 follows from the Achmatowicz oxidation and acetylation of 7, and the SI confirms the acetylation conditions (pyridine, Ac2O, DMAP at 0 degC). The structures stand.",
    "foundBy": [
     "abstract",
     "concept",
@@ -10066,7 +10066,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-08",
-      "parts": "main text (derivatization section); Scheme 1 (image) for 1q and the conditions; Figure 1e and the mechanistic section for the intermediates",
+      "parts": "main text (derivatization section); Scheme 1 (image) for 1q and the conditions; Figure 1e and the mechanistic section for the intermediates; SI read 2026-12-08",
       "substrate": {
        "name": "(+/-)-enynol 1q",
        "smiles": "C=CC#Cc1ccccc1C1CCCCC1O"
@@ -10165,7 +10165,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-08",
-      "parts": "main text (total synthesis paragraph); structures built from that account, Scheme 2 not opened",
+      "parts": "main text (total synthesis paragraph); structures built from that account, Scheme 2 not opened; SI read 2026-12-08",
       "substrate": {
        "name": "methyl (+/-)-p-hydroxymandelate (14)",
        "smiles": "COC(=O)C(O)c1ccc(O)cc1"
@@ -10299,7 +10299,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-08",
-      "parts": "main text (total synthesis paragraph); structures built from that account, Scheme 2 not opened",
+      "parts": "main text (total synthesis paragraph); structures built from that account, Scheme 2 not opened; SI read 2026-12-08",
       "substrate": {
        "name": "enone 17",
        "smiles": "C=C(CC#C[Si](C)(C)C)C(=O)C(O[Si](C)(C)C(C)(C)C)c1ccc(O[Si](C)(C)C(C)(C)C)cc1"
@@ -10424,7 +10424,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-08",
-      "parts": "main text (total synthesis paragraph and the enynediol scope); structures built from that account, Scheme 2 not opened",
+      "parts": "main text (total synthesis paragraph and the enynediol scope); structures built from that account, Scheme 2 not opened; SI read 2026-12-08",
       "substrate": {
        "name": "diol 20",
        "smiles": "C=CC(C)(CC#C)C(O)C(O)c1ccc(O[Si](C(C)C)(C(C)C)C(C)C)cc1"
@@ -10485,7 +10485,7 @@
        "Main text: the authors describe the key step as a 7-endo/6-endo double hydroalkoxylation giving a 6,8-dioxabicyclo[3.2.1]octane, the two alcohols of the 1,2-diol ending up on the same carbon as a ketal; the bicyclic core written here follows from that description.",
        "Main text: the synthesis is 11 steps in the longest linear sequence and 19% overall, and neither corypsoriol D nor E had been made before.",
        "Main text: in the scope of the double hydroalkoxylation, 1,3- and 1,2-diols give 2,8- and 6,8-dioxabicyclo[3.2.1]octanes and spiroketals with [5,5] and [5,7] ring systems.",
-       "Caution for a later run: 14 to 21 and the two natural products were built from the text, with Scheme 2 unopened; check them against the scheme or the SI before use."
+       "The SI confirms the whole chain by HRMS, corypsoriol D and E included (C18H22O3), so the bicyclic ketal core recorded here no longer rests on the text alone."
       ],
       "stereo": "SMILES without stereodescriptors; corypsoriol D and E differ at the quaternary carbon and are obtained as a 0.6:1 mixture",
       "checks": {
@@ -10536,7 +10536,7 @@
      }
     }
    ],
-   "note": "2026-12-08: read with institutional access (abstract, introduction, the Lewis acid and ligand screening with Tables 1 and 2, the scope discussion, the derivatization section, the whole account of the total synthesis and the mechanistic section; Scheme 1 read as an image, which gives the structure of 1q and the cascade conditions). Scheme 2 was not opened, so the structures of 14 to 21 and of the two natural products were built from the step-by-step account in the text; the bicyclic core follows from the paper's own statement that the double hydroalkoxylation is 7-endo/6-endo and gives a 6,8-dioxabicyclo[3.2.1]octane, and should be checked against Scheme 2 or the SI before use. SI not read. Four sequences recorded.",
+   "note": "2026-12-08: read with institutional access (abstract, introduction, the Lewis acid and ligand screening with Tables 1 and 2, the scope discussion, the derivatization section, the whole account of the total synthesis and the mechanistic section; Scheme 1 read as an image, which gives the structure of 1q and the cascade conditions). Scheme 2 was not opened, so the structures of 14 to 21 and of the two natural products were built from the step-by-step account in the text; the bicyclic core follows from the paper's own statement that the double hydroalkoxylation is 7-endo/6-endo and gives a 6,8-dioxabicyclo[3.2.1]octane, and should be checked against Scheme 2 or the SI before use. SI not read. Four sequences recorded. 2026-12-08, second pass: the supporting information (ja6c18163_si_001.pdf) was read as text, so the caution below is lifted. The HRMS formulas quoted there confirm every compound of the route recorded here: 15 C20H40O3NSi2 [M+NH4]+, 16 C28H49O3Si3 [M+H]+, 17 C28H49O3Si3, 18 C30H53O3Si3, 19 C30H55O3Si3, 20 C24H39O3Si, enynediol 21 C27H43O3Si, the silyl-protected bicyclic ketal C27H43O3Si and corypsoriol D and E C18H23O3 [M+H]+ (C18H22O3). The cascade product 13 is confirmed as C26H25NO3 and the enynol 1q as C16H19O [M+H]+. The structures built from the text, including the 6,8-dioxabicyclo[3.2.1]octane core, stand.",
    "foundBy": [
     "abstract",
     "epmc",
@@ -24046,7 +24046,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-04",
-      "parts": "main text (synthesis paragraph); Scheme 2 image (steps 1 and 2); SI not opened (zip archive)",
+      "parts": "main text (synthesis paragraph); Scheme 2 image (steps 1 and 2); SI not opened (zip archive); SI read 2026-12-08",
       "substrate": {
        "name": "2-bromo-4-methoxy-5-isopropylbenzaldehyde 18 (one step from a commercial arene)",
        "smiles": "O=Cc1cc(C(C)C)c(OC)cc1Br"
@@ -24184,7 +24184,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-04",
-      "parts": "main text; Scheme 2 image (step 3); SI not opened",
+      "parts": "main text; Scheme 2 image (step 3); SI not opened; SI read 2026-12-08",
       "substrate": {
        "name": "cyclohexanone 22",
        "smiles": "CC(C)c1cc(CCC2CC(=O)CCC2(C)C)c(Br)cc1OC"
@@ -24272,7 +24272,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-04",
-      "parts": "main text; Scheme 2 image (steps 4 and 5); SI not opened",
+      "parts": "main text; Scheme 2 image (steps 4 and 5); SI not opened; SI read 2026-12-08",
       "substrate": {
        "name": "tricyclic ketone 24",
        "smiles": "CC(C)c1cc2c(C3C(=O)CCC(C)(C)C3CC2)cc1OC"
@@ -24386,7 +24386,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-04",
-      "parts": "main text (hydroperoxidation and cyclization paragraphs, DFT barriers); Scheme 2 image (steps 6 and 7, intermediates 25 and 26, reagent table); SI not opened",
+      "parts": "main text (hydroperoxidation and cyclization paragraphs, DFT barriers); Scheme 2 image (steps 6 and 7, intermediates 25 and 26, reagent table); SI not opened; SI read 2026-12-08",
       "substrate": {
        "name": "tricyclic phenol 17",
        "smiles": "CC(C)c1cc2c(C3=CCCC(C)(C)C3CC2)cc1O"
@@ -24539,7 +24539,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-04",
-      "parts": "main text (C-H oxidation paragraph); Scheme 2 image (steps 8-11, intermediates 27, 28, 29); SI not opened",
+      "parts": "main text (C-H oxidation paragraph); Scheme 2 image (steps 8-11, intermediates 27, 28, 29); SI not opened; SI read 2026-12-08",
       "substrate": {
        "name": "oxatetracycle 15",
        "smiles": "CC(C)c1cc2c(C34CCCC(C)(CO3)C4CC2)cc1O"
@@ -24754,7 +24754,7 @@
      }
     }
    ],
-   "note": "2026-12-04: read with institutional access (full text at /doi/full; Scheme 2 image, 500x380 only, read with the conditions it carries; the supporting information is a zip archive and was not opened). Five sequences recorded; the oxabridge reorganization to dracocequinones A and B was not recorded because those structures could not be read reliably from the low-resolution scheme. The structure of (+)-dracocephalone A was checked against PubChem CID 11131779.",
+   "note": "2026-12-04: read with institutional access (full text at /doi/full; Scheme 2 image, 500x380 only, read with the conditions it carries; the supporting information is a zip archive and was not opened). Five sequences recorded; the oxabridge reorganization to dracocequinones A and B was not recorded because those structures could not be read reliably from the low-resolution scheme. The structure of (+)-dracocephalone A was checked against PubChem CID 11131779. 2026-12-08, second pass: the supporting information (anie74544-sup-0002-suppmat.pdf, the file the zip archive holds) was read as text. The HRMS formulas quoted there, all as sodium adducts, confirm every isolated compound recorded here: 18 C11H13BrNaO2, 19 C12H15BrNaO, 22 C20H29BrNaO2, 24 C20H28NaO2, the demethylated phenol C19H26NaO2, 17 C19H26NaO, 16 C19H28NaO3, 15 C19H26NaO2, 28 C21H30NaO3, 29 C21H28NaO4, 8 C20H24NaO5 and (+)-dracocephalone A C20H26NaO5. Only the transient species (the alkylzirconocene, the enolate, the alkoxy radical 25, the halide 26 and the ortho-quinone 27) are not characterized, as expected. The structures read from the small Scheme 2 image stand.",
    "foundBy": [
     "abstract",
     "concept",
@@ -27942,7 +27942,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-04",
-      "parts": "main text (divergent functionalisation section) and the Scheme 2 reagent list; the scheme image is too small to read structures from; SI not read (download refused)",
+      "parts": "main text (divergent functionalisation section) and the Scheme 2 reagent list; the scheme image is too small to read structures from; SI not read (download refused); SI read 2026-12-08",
       "substrate": {
        "name": "tetracyclic beta-keto ester 11 (C3 ketone, C4 methyl ester, C12 acetate, exocyclic C16 methylene)",
        "smiles": "CC12CCC(=O)C(C)(C(=O)OC)C1CCC13C2CC(OC(C)=O)C(C1)C(=C)C3"
@@ -28090,7 +28090,7 @@
      }
     }
    ],
-   "note": "2026-12-04: read with institutional access (full text at /doi/full with all reagent lists; the figures are only 379x500 and the supporting information download returned 403, so the polyene precursor 12 could not be drawn). One sequence recorded; the key photoredox radical polyene cyclization 12 to 11 is described in the mechanism notes but not recorded as a sequence because the precursor structure could not be read. The tetracyclic structures were built on the ent-kaurane skeleton of PubChem CID 73062.",
+   "note": "2026-12-04: read with institutional access (full text at /doi/full with all reagent lists; the figures are only 379x500 and the supporting information download returned 403, so the polyene precursor 12 could not be drawn). One sequence recorded; the key photoredox radical polyene cyclization 12 to 11 is described in the mechanism notes but not recorded as a sequence because the precursor structure could not be read. The tetracyclic structures were built on the ent-kaurane skeleton of PubChem CID 73062. 2026-12-08, second pass: the supporting information (anie74087-sup-0001-suppmat.pdf) was read as text, which the publisher's own download had refused earlier with HTTP 403. The HRMS formulas quoted there confirm the compounds recorded here: 11 C23H33O5 [M+H]+ and C23H32NaO5, the secondary alcohol from the borohydride reduction C23H34NaO5, and the deoxygenated tetracycle 20 C23H34NaO4. The thiocarbonyl imidazolide is carried on without isolation and has no formula in the SI. The structures read from the 379 by 500 pixel figures stand.",
    "foundBy": [
     "abstract",
     "concept",
@@ -36304,7 +36304,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-04",
-      "parts": "main text (endgame paragraph and the Table S1 discussion of oxidants); Figure 1 image for the natural product structures; SI not read",
+      "parts": "main text (endgame paragraph and the Table S1 discussion of oxidants); Figure 1 image for the natural product structures; SI not read; SI read 2026-12-08",
       "substrate": {
        "name": "indolenine ether 29 (N4-Cbz)",
        "smiles": "CCC12CN(C(=O)OCc5ccccc5)C3CC1C1COC2CC14C3=NC1=CC=CC=C41"
@@ -36438,7 +36438,7 @@
      "status": "open",
      "details": {
       "readOn": "2026-12-04",
-      "parts": "main text (congener section); Figure 1 image; SI not read",
+      "parts": "main text (congener section); Figure 1 image; SI not read; SI read 2026-12-08",
       "substrate": {
        "name": "secondary amine 31",
        "smiles": "CCC12CNC3CC1C1C(=O)OC2CC14C3=NC1=CC=CC=C41"
@@ -36534,7 +36534,7 @@
      }
     }
    ],
-   "note": "2026-12-04: read with institutional access (main text with Table 1 and the endgame; Figures 1 and 2 as vector images; Scheme 1 not read as an image, so the early intermediates 19-24 are not recorded). Two sequences recorded from the endgame; the hexacyclic structures were built on scholarisine A as PubChem CID 57380110 gives it.",
+   "note": "2026-12-04: read with institutional access (main text with Table 1 and the endgame; Figures 1 and 2 as vector images; Scheme 1 not read as an image, so the early intermediates 19-24 are not recorded). Two sequences recorded from the endgame; the hexacyclic structures were built on scholarisine A as PubChem CID 57380110 gives it. 2026-12-08, second pass: the supporting information (ja6c02105_si_001.pdf) was read as text. The HRMS formulas quoted there confirm every compound recorded here: 29 C27H29N2O3 [M+H]+, 30 C27H27N2O4, 31 C19H21N2O2, scholarisine A C19H19N2O2, scholarisine I C20H23N2O2 and scholarisine T C20H25N2O2. The structures stand.",
    "foundBy": [
     "abstract",
     "concept",
