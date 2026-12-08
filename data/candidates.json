@@ -13282,9 +13282,261 @@
    "doi": "10.1002/anie.6282262",
    "firstSeen": "2026-12-03",
    "screen": "total-synthesis",
-   "access": "full-text",
-   "sequences": [],
-   "note": "2026-12-03: screened from title and abstract (full text in Europe PMC).",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Scheme 2, 7 to 6",
+     "summary": "A chiral lithium amide removes one of the two equivalent alpha protons of a meso ketone and the enolate is trapped as its vinyl triflate, a Heck reaction with butyl vinyl ether followed by hydrolysis on silica gives the methyl ketone, and silylation of that ketone delivers the 2-silyloxy diene.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "Scheme 2 with its amine screening table; main text of the Results and Discussion",
+      "substrate": {
+       "name": "meso-3,5-dimethylcyclohexan-1-one (7)",
+       "smiles": "CC1CC(C)CC(=O)C1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "the hydrochloride of (R)-N-(2,2,2-trifluoroethyl)-1-phenylethylamine (ent-12.HCl) with 2 equiv n-BuLi",
+        "amount": "chiral base; the salt also makes the LiCl in situ",
+        "smiles": "Cl.CC(NCC(F)(F)F)c1ccccc1",
+        "uncommon": true
+       },
+       {
+        "step": 2,
+        "name": "PhNTf2",
+        "amount": "a cheaper stand-in for Comins' reagent on scale",
+        "smiles": "O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F",
+        "uncommon": true
+       },
+       {
+        "step": 3,
+        "name": "butyl vinyl ether with catalytic Pd(OAc)2 and Et3N, then silica",
+        "amount": "not stated",
+        "smiles": "CCCCOC=C"
+       },
+       {
+        "step": 4,
+        "name": "TBSOTf with Et3N",
+        "amount": "not stated",
+        "smiles": "CC(C)(C)[Si](C)(C)OS(=O)(=O)C(F)(F)F"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "THF, -100 degC, 1 h"
+       },
+       {
+        "step": 2,
+        "text": "THF, -78 degC, 2 h; 81% and 96:4 e.r. on 5 g scale, with 95% of the amine salt recovered"
+       },
+       {
+        "step": 3,
+        "text": "regioselective Heck, then hydrolysis on silica; 88%"
+       },
+       {
+        "step": 4,
+        "text": "97%"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 2,
+        "smiles": "CC1CC(C)C=C(OS(=O)(=O)C(F)(F)F)C1",
+        "where": "Scheme 2, vinyl triflate (-)-9",
+        "source": "paper"
+       },
+       {
+        "step": 3,
+        "smiles": "CC(=O)C1=CC(C)CC(C)C1",
+        "where": "Scheme 2, methyl ketone 15",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "2-silyloxy diene 6",
+       "smiles": "C=C(O[Si](C)(C)C(C)(C)C)C1=CC(C)CC(C)C1",
+       "yield": "97%"
+      },
+      "mechanism": [
+       "Main text: this is a desymmetrization of a meso ketone, in the spirit of Majewski and Koga, and lithium chloride is what breaks up the aggregates of the lithium amide and gives the high enantioselectivity in this external-quenching setup.",
+       "Main text: amines 10 and 11 worked early on, but the fluorinated amine 12 was better, reaching 96:4 at -100 degC against 90:10 at -78 degC; the other fluorinated amines 13 and 14 did not improve on it.",
+       "Main text: amines 10 to 14 all gave the (+) enantiomer, the opposite of what the synthesis needed, so the opposite enantiomer of amine 12 was used, as its hydrochloride for easier handling.",
+       "Main text: desymmetrizing cyclic ketones to silyl enol ethers is well documented, but reaching vinyl triflates this way is not, which is the point the authors make for the method."
+      ],
+      "stereo": "SMILES without stereodescriptors; the desymmetrization sets the configuration, 96:4 e.r.",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "meso-3,5-dimethylcyclohexan-1-one (7)",
+         "rdkit": "parses",
+         "formula": "C8H14O",
+         "inchikey14": "MSANHHHQJYQEOK",
+         "pubchem": "connectivity match, CID 137544, 642498, 642499"
+        },
+        {
+         "role": "reagent",
+         "name": "the hydrochloride of (R)-N-(2,2,2-trifluoroethyl)-1-phenylethylamine (ent-12.HCl) with 2 equiv n-BuLi",
+         "rdkit": "parses",
+         "formula": "C10H13ClF3N",
+         "inchikey14": "ASYKBJLZKPNIGM",
+         "pubchem": "connectivity match, CID 155896084, 155905603"
+        },
+        {
+         "role": "reagent",
+         "name": "PhNTf2",
+         "rdkit": "parses",
+         "formula": "C8H5F6NO4S2",
+         "inchikey14": "DIOHEXPTUTVCNX",
+         "pubchem": "connectivity match, CID 142176"
+        },
+        {
+         "role": "reagent",
+         "name": "butyl vinyl ether with catalytic Pd(OAc)2 and Et3N, then silica",
+         "rdkit": "parses",
+         "formula": "C6H12O",
+         "inchikey14": "UZKWTJUDCOPSNM",
+         "pubchem": "connectivity match, CID 8108, 10351657, 134967879"
+        },
+        {
+         "role": "reagent",
+         "name": "TBSOTf with Et3N",
+         "rdkit": "parses",
+         "formula": "C7H15F3O3SSi",
+         "inchikey14": "WLLIXJBWWFGEHT",
+         "pubchem": "connectivity match, CID 123564, 57174345"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 2, vinyl triflate (-)-9",
+         "rdkit": "parses",
+         "formula": "C9H13F3O3S",
+         "inchikey14": "ZZDDXKWBIYNONB"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Scheme 2, methyl ketone 15",
+         "rdkit": "parses",
+         "formula": "C10H16O",
+         "inchikey14": "AEGSGUWXDPUYGC"
+        },
+        {
+         "role": "product",
+         "name": "2-silyloxy diene 6",
+         "rdkit": "parses",
+         "formula": "C16H30OSi",
+         "inchikey14": "YORIZWZGZFJBOG",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Scheme 3, 6 to 18",
+     "summary": "The silyloxy diene and an ynoate cycloadd on heating with no solvent, and DDQ then oxidizes the cyclohexadiene through to the arene, so the Diels-Alder builds an aromatic ring already carrying the ester, the methyl and the silyl ether.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "Scheme 3 and the Total Synthesis of Tanzawaic Acid A section",
+      "substrate": {
+       "name": "2-silyloxy diene 6",
+       "smiles": "C=C(O[Si](C)(C)C(C)(C)C)C1=CC(C)CC(C)C1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "benzyl but-2-ynoate (16)",
+        "amount": "not stated",
+        "smiles": "CC#CC(=O)OCc1ccccc1",
+        "uncommon": true
+       },
+       {
+        "step": 2,
+        "name": "DDQ",
+        "amount": "not stated",
+        "uncommon": true
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "neat, 170 degC"
+       },
+       {
+        "step": 2,
+        "text": "added to the same pot; 63% over the two"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "CC1CC(C)CC2=C1C(C(=O)OCc1ccccc1)=C(C)C=C2O[Si](C)(C)C(C)(C)C",
+        "where": "Scheme 3, the cyclohexadiene cycloadduct 17, drawn in brackets and not isolated; written here as the regiochemistry the scheme shows, one ring-fusion carbon still sp3 in the drawing",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "aromatized ester 18",
+       "smiles": "CC1CC(C)Cc2c1c(C(=O)OCc1ccccc1)c(C)cc2O[Si](C)(C)C(C)(C)C",
+       "yield": "63% (2 steps)"
+      },
+      "mechanism": [
+       "Main text: the cycloaddition shows the expected regiochemistry and the adduct is aromatized in situ, so the sequence is run without isolating 17.",
+       "Main text (not recorded as sequences): 18 goes on to tanzawaic acid A by a three-step deoxygenation of the phenol (TBAF, then Tf2O with pyridine, then Pd(OAc)2/PPh3 with HCO2H and DIPEA; 68%), full reduction with DIBAL-H and re-oxidation with PCC, a Horner-Wadsworth-Emmons reaction with the phosphonate 20 giving the single E isomer 21 (61% over three steps), and ester hydrolysis with aqueous LiOH (93%). The route is 12 steps in the longest linear sequence against 17 and 20 steps in the literature.",
+       "Main text (Scheme 4): the same diene with the (Z)-acyl oxazolidinone 22 and AlMe2Cl gives a 3:1 mixture of cis- and trans-23, exo-selective through the auxiliary; the mixture is carried on with EtSH and n-BuLi then TBAF to the thioester 24 (61% over three steps), which leads on to tanzawaic acids B, Q and T, the last two by first total synthesis."
+      ],
+      "stereo": "SMILES without stereodescriptors; the two methyls of the saturated ring come through from the desymmetrization",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "2-silyloxy diene 6",
+         "rdkit": "parses",
+         "formula": "C16H30OSi",
+         "inchikey14": "YORIZWZGZFJBOG",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "benzyl but-2-ynoate (16)",
+         "rdkit": "parses",
+         "formula": "C11H10O2",
+         "inchikey14": "YLCQNPXYLIMILB",
+         "pubchem": "connectivity match, CID 10866825"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 3, the cyclohexadiene cycloadduct 17, drawn in brackets and not isolated; written here as the regiochemistry the scheme shows, one ring-fusion carbon still sp3 in the drawing",
+         "rdkit": "parses",
+         "formula": "C27H38O3Si",
+         "inchikey14": "DFKFHLLMFLCGEP"
+        },
+        {
+         "role": "product",
+         "name": "aromatized ester 18",
+         "rdkit": "parses",
+         "formula": "C27H38O3Si",
+         "inchikey14": "DFKFHLLMFLCGEP",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read through the Wiley text-and-data-mining API. Text with pdftotext -layout; Schemes 2, 3 and 4 read from pages 3 and 4 rendered at 150 dpi. SI not read. Two sequences recorded, the diene synthesis and the aromative Diels-Alder that follows it. The later steps of the tanzawaic acid routes, and the octahydronaphthalene series of Scheme 4, are summarized in the mechanism notes rather than written out.",
    "foundBy": [
     "abstract",
     "concept",
@@ -32318,10 +32570,10 @@
   {
    "doi": "10.1002/anie.5419423",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
+   "screen": "total-synthesis",
+   "access": "institutional",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-08: read through the Wiley text-and-data-mining API (text with pdftotext -layout; Scheme 1 read from page 3 rendered at 150 dpi). No sequence recorded. The route runs through aromadendrene-type polycycles that carry a fused cyclopropane and are drawn in perspective; at the resolution read, the ring fusions and the cyclopropane attachment cannot be written out with confidence, and a wrong skeleton is worse than an empty entry. The chemistry and conditions, kept here so a later run with the SI can pick it up: a 1,6-enyne is prepared in three steps from farnesol, its alcohol is formylated (formyl acetate, 90%) and the formate ester 12a is cycloisomerized with 2 mol % of Echavarren's gold catalyst in CH2Cl2 at room temperature, 84% on gram scale, favouring the 1,4-oxygen migration product 13a over the 1,2-migration product 14 by 3:1; bulkier esters invert that preference (acetate 1.4:1, benzoate 1:1.2, pivaloate 1:5), which the authors attribute to steric repulsion between the ester and the gold catalyst in the transition state leading to 1,4-migration. Methanolysis with K2CO3 gives the alcohol (10R)-9 (84%). It is then taken on by CrO3 with 3,5-dimethylpyrazole to the enone 15 (62%, X-ray CCDC 2478479), an allylic bromination/epoxidation with NBS and AIBN in CCl4 then aqueous NaOH to the epoxide 16 (53%, X-ray CCDC 2500606), a ligand-controlled palladium-catalysed reductive hydrogenolysis with Pd2dba3, the bulky phosphine L4, HCO2H and DIPEA in 1,4-dioxane at 45 degC giving the C1-isomerized 17 (86%, d.r. 3:1; with n-Bu3P instead only 13%), dehydration with SOCl2 in pyridine (86%, 3:2 mixture of alkene isomers), an MHAT-initiated Baran-Giese cyclization with Fe(dpm)3, iPrOH and PhSi(iPrO)H2 at 60 degC (50% of 19 and 19% of 20; Mn(dpm)3 with PhSiH3 instead gives no 19 and 75% of 20), and finally PhSeCl with HCl in EtOAc then H2O2 (41%) to the subunit 7.",
    "foundBy": [
     "abstract",
     "concept",
