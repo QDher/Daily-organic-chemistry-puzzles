@@ -5047,10 +5047,133 @@
   {
    "doi": "10.1002/anie.3685132",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Table 1 entry 2, dehydrocostus lactone to the hydrocarboxylation product 5",
+     "summary": "Under blue light an iridium photocatalyst and formate generate the carbon dioxide radical anion, which adds to the exocyclic methylene of the lactone while thiophenol hands over a hydrogen atom, so the alkene gains a carboxymethyl group at its terminus.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "Table 1 with its thirteen entries and footnote a, read from page 3 at 300 dpi; main text of the optimization discussion",
+      "substrate": {
+       "name": "dehydrocostus lactone (DHL, 4)",
+       "smiles": "C=C1CCC2C(C3C1CCC3=C)OC(=O)C2=C"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "HCOOH with K2CO3",
+        "amount": "1.1 equiv and 1.1 equiv",
+        "smiles": "OC=O"
+       },
+       {
+        "step": 1,
+        "name": "thiophenol",
+        "amount": "2 mol %",
+        "smiles": "Sc1ccccc1",
+        "uncommon": true
+       },
+       {
+        "step": 1,
+        "name": "Ir[dF(CF3)ppy]2(dtbpy)PF6",
+        "amount": "1 mol %",
+        "uncommon": true
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "DMSO, 0.1 M, room temperature, 440 nm, 1 h, deoxygenated by argon bubbling; 80% of 5, with 18% of the reduced lactone 6 and none of the dimers"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "[O-]C(=O)[O-]",
+        "where": "not applicable; the carbon dioxide radical anion from formate is the chain carrier described in the text",
+        "source": "paper text"
+       },
+       {
+        "step": 1,
+        "smiles": "C=C1CCC2C(C3C1CCC3=C)OC(=O)C2(CC(=O)O)[CH2]",
+        "where": "the alpha-acyl radical after the carboxyl radical adds to the exocyclic methylene, before hydrogen atom transfer from thiophenol",
+        "source": "established mechanism"
+       }
+      ],
+      "product": {
+       "name": "hydrocarboxylation product 5",
+       "smiles": "C=C1CCC2C(C3C1CCC3=C)OC(=O)C2CC(=O)O",
+       "yield": "80%"
+      },
+      "mechanism": [
+       "Main text: both thiophenol and formate are required. Leaving out either gives no reaction at all (entries 12 and 13), which is what identifies the pair as the chain carriers rather than the photocatalyst alone.",
+       "Main text: the product distribution depends strongly on the conditions. Concentration decides it: at 0.1 M the acid 5 dominates (80%), while at 0.43 M the dimers appear and 5 falls to 10%.",
+       "Main text: removing the iridium photocatalyst changes the reactivity sharply. Under formate and thiophenol alone at 427 nm the acid 5 is suppressed and the reaction runs to the dimers, giving aucklappalide A in 65% isolated yield and completing its first total synthesis (entry 1, the standard conditions: HCOOH 0.55 equiv, K2CO3 1.1 equiv, PhSH 2 mol %, DMSO 0.1 M, room temperature, 427 nm, 1 h).",
+       "Main text: the authors suggest the acid 5 re-enters a productive radical manifold by decarboxylative radical generation followed by intermolecular alkene addition, which is how the two monomers are joined.",
+       "Main text: the method also dimerizes micheliolide, santamarine acetate, parthenolide and arglabin; michelenolide gave an inseparable mixture of oxidative and reductive dimers, and kinetic experiments suggest the reduced products come largely from secondary reduction of the unsaturated dimers.",
+       "Read from Table 1: in aucklappalide A (1) the two units are joined by a two-carbon bridge built from the two exocyclic methylene carbons, with one lactone left alpha,beta-unsaturated inside its ring; the homodimer 7 has the same bridge but both lactones saturated at the alpha position."
+      ],
+      "stereo": "SMILES without stereodescriptors; the substrate is a single natural enantiomer and the new centre is set by the face the radical attacks",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "dehydrocostus lactone (DHL, 4)",
+         "rdkit": "parses",
+         "formula": "C15H18O2",
+         "inchikey14": "NETSQGRTUNRXEO",
+         "pubchem": "connectivity match, CID 4426320, 73174, 11673075"
+        },
+        {
+         "role": "reagent",
+         "name": "HCOOH with K2CO3",
+         "rdkit": "parses",
+         "formula": "CH2O2",
+         "inchikey14": "BDAGIHXWWSANSR",
+         "pubchem": "connectivity match, CID 284, 123092, 136699"
+        },
+        {
+         "role": "reagent",
+         "name": "thiophenol",
+         "rdkit": "parses",
+         "formula": "C6H6S",
+         "inchikey14": "RMVRSNDYEFQCLF",
+         "pubchem": "connectivity match, CID 7969, 6914125, 12205935"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "not applicable; the carbon dioxide radical anion from formate is the chain carrier described in the text",
+         "rdkit": "parses",
+         "formula": "CO3-2",
+         "inchikey14": "BVKZGUZCCUSVTD"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "the alpha-acyl radical after the carboxyl radical adds to the exocyclic methylene, before hydrogen atom transfer from thiophenol",
+         "rdkit": "parses",
+         "formula": "C17H21O4",
+         "inchikey14": "ODIOZPNWJQYTGT"
+        },
+        {
+         "role": "product",
+         "name": "hydrocarboxylation product 5",
+         "rdkit": "parses",
+         "formula": "C16H20O4",
+         "inchikey14": "HTIUUICGPYQCNH",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read through the Wiley text-and-data-mining API. Text with pdftotext -layout; Table 1 and its product structures read from page 3 rendered at 300 and 350 dpi. The substrate is dehydrocostus lactone (PubChem CID 73174, C15H18O2), identified from the drawing's three exocyclic methylenes and confirmed by connectivity; the paper abbreviates it DHL. SI not read. One sequence recorded. The dimers 1 and 7 were read from the drawing but are not written out: they are two dehydrocostus lactone units joined by a two-carbon bridge formed from the two exocyclic methylene carbons, with the lactone of one unit left alpha,beta-unsaturated in aucklappalide A and saturated in the homodimer 7.",
    "foundBy": [
     "abstract",
     "concept",
@@ -32971,9 +33094,353 @@
    "doi": "10.1002/anie.2110292",
    "firstSeen": "2026-12-03",
    "screen": "total-synthesis",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Scheme 2a, 15 to 14",
+     "summary": "A silyl triflate caps the allylic alcohol of a keto alcohol and a propargylzinc reagent then adds to the ketone in the same pot, and a gold catalyst with a pyridine N-oxide oxidises the terminal alkyne to a carbene that the tertiary alcohol traps, closing the dihydrofuranone.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "Scheme 2a, read from page 3 at 300 dpi; main text of the synthesis section",
+      "substrate": {
+       "name": "hex-5-en-4-ol-2-one (15)",
+       "smiles": "CC(=O)CC(O)C=C"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "TBSOTf with 2,6-lutidine",
+        "amount": "not stated",
+        "smiles": "CC(C)(C)[Si](C)(C)OS(=O)(=O)C(F)(F)F"
+       },
+       {
+        "step": 2,
+        "name": "propargylzinc bromide (16)",
+        "amount": "not stated",
+        "smiles": "C#CC[Zn]Br",
+        "uncommon": true
+       },
+       {
+        "step": 3,
+        "name": "3,5-dichloropyridine N-oxide (18)",
+        "amount": "not stated",
+        "smiles": "[O-][n+]1cc(Cl)cc(Cl)c1",
+        "uncommon": true
+       },
+       {
+        "step": 3,
+        "name": "XPhosAuNTf2 with MsOH",
+        "amount": "catalyst",
+        "uncommon": true
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "THF, -60 degC, 12 h"
+       },
+       {
+        "step": 2,
+        "text": "25 degC, 6 h; 53% over the two, on gram scale"
+       },
+       {
+        "step": 3,
+        "text": "DCE, 25 degC, 3 h; 66%, gram scale"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 2,
+        "smiles": "C#CCC(C)(O)CC(O[Si](C)(C)C(C)(C)C)C=C",
+        "where": "Scheme 2a, homopropargylic tertiary alcohol 17",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "dihydrofuran-3(2H)-one 14",
+       "smiles": "O=C1COC(C)(CC(O[Si](C)(C)C(C)(C)C)C=C)C1",
+       "yield": "66%"
+      },
+      "mechanism": [
+       "Read from the scheme: the N-oxide delivers oxygen to the gold-activated terminal alkyne, and the tertiary alcohol closes on the resulting carbene, so the alkyne becomes the ketone and the ring in one operation.",
+       "Scheme 2a: both steps were run on gram scale."
+      ],
+      "stereo": "SMILES without stereodescriptors; the secondary carbinol of 15 sets the configuration and the scheme draws 17 and 14 as single diastereomers",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "hex-5-en-4-ol-2-one (15)",
+         "rdkit": "parses",
+         "formula": "C6H10O2",
+         "inchikey14": "RJULJIFWGXGSCK",
+         "pubchem": "connectivity match, CID 12712021, 59179844"
+        },
+        {
+         "role": "reagent",
+         "name": "TBSOTf with 2,6-lutidine",
+         "rdkit": "parses",
+         "formula": "C7H15F3O3SSi",
+         "inchikey14": "WLLIXJBWWFGEHT",
+         "pubchem": "connectivity match, CID 123564, 57174345"
+        },
+        {
+         "role": "reagent",
+         "name": "propargylzinc bromide (16)",
+         "rdkit": "parses",
+         "formula": "C3H3BrZn",
+         "inchikey14": "AOMXXEVANNYFNW",
+         "pubchem": "connectivity match, CID 11171395"
+        },
+        {
+         "role": "reagent",
+         "name": "3,5-dichloropyridine N-oxide (18)",
+         "rdkit": "parses",
+         "formula": "C5H3Cl2NO",
+         "inchikey14": "RODXBOIDZPQDBH",
+         "pubchem": "connectivity match, CID 276223, 21822074"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 2a, homopropargylic tertiary alcohol 17",
+         "rdkit": "parses",
+         "formula": "C15H28O2Si",
+         "inchikey14": "MJBYIFYOEBIMBC"
+        },
+        {
+         "role": "product",
+         "name": "dihydrofuran-3(2H)-one 14",
+         "rdkit": "parses",
+         "formula": "C15H28O3Si",
+         "inchikey14": "BRVUISBRFZCAQH",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Scheme 2a, 14 to 13",
+     "summary": "The ketone is converted to its enol triflate, a Suzuki coupling puts a cyclohexenyl group on that carbon to give the diene, and fluoride then frees the secondary alcohol.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "Scheme 2a, read from page 3 at 300 dpi",
+      "substrate": {
+       "name": "dihydrofuran-3(2H)-one 14",
+       "smiles": "O=C1COC(C)(CC(O[Si](C)(C)C(C)(C)C)C=C)C1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "NaHMDS then PhNTf2",
+        "amount": "not stated",
+        "uncommon": true
+       },
+       {
+        "step": 2,
+        "name": "cyclohex-1-en-1-ylboronic acid pinacol ester (20)",
+        "amount": "not stated",
+        "smiles": "CC1(C)OB(OC1(C)C)C1=CCCCC1"
+       },
+       {
+        "step": 2,
+        "name": "Pd(dppf)2Cl2 with Cs2CO3",
+        "amount": "catalyst and base"
+       },
+       {
+        "step": 3,
+        "name": "TBAF",
+        "amount": "not stated"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "THF, -78 degC, 3 h; 77%, gram scale"
+       },
+       {
+        "step": 2,
+        "text": "toluene/water, 65 degC, 6 h"
+       },
+       {
+        "step": 3,
+        "text": "25 degC, 4 h; 50% over the two steps, gram scale"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "O=S(=O)(OC1=CC(C)(CC(O[Si](C)(C)C(C)(C)C)C=C)OC1)C(F)(F)F",
+        "where": "Scheme 2a, enol triflate 19",
+        "source": "paper"
+       },
+       {
+        "step": 2,
+        "smiles": "C1(=CC(C)(CC(O[Si](C)(C)C(C)(C)C)C=C)OC1)C1=CCCCC1",
+        "where": "the silyl ether before the fluoride step, not drawn separately",
+        "source": "paper text"
+       }
+      ],
+      "product": {
+       "name": "dienol 13",
+       "smiles": "C1(=CC(C)(CC(O)C=C)OC1)C1=CCCCC1",
+       "yield": "50% (2 steps)"
+      },
+      "mechanism": [
+       "Read from the scheme: the coupling joins the two alkenes into the 1,3-diene that later serves as the diene of the intramolecular cycloaddition."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "dihydrofuran-3(2H)-one 14",
+         "rdkit": "parses",
+         "formula": "C15H28O3Si",
+         "inchikey14": "BRVUISBRFZCAQH",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "cyclohex-1-en-1-ylboronic acid pinacol ester (20)",
+         "rdkit": "parses",
+         "formula": "C12H21BO2",
+         "inchikey14": "QNZFUMVTUFOLRT",
+         "pubchem": "connectivity match, CID 10932675"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 2a, enol triflate 19",
+         "rdkit": "parses",
+         "formula": "C16H27F3O5SSi",
+         "inchikey14": "RPNNGCMDCSMGPO"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "the silyl ether before the fluoride step, not drawn separately",
+         "rdkit": "parses",
+         "formula": "C21H36O2Si",
+         "inchikey14": "SJKFGNSQLDJWSG"
+        },
+        {
+         "role": "product",
+         "name": "dienol 13",
+         "rdkit": "parses",
+         "formula": "C15H22O2",
+         "inchikey14": "WLHQQXVUUUHMQC",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Scheme 2a, 13 to 12",
+     "summary": "Acrylic acid is esterified on to the free alcohol, giving a substrate with two terminal alkenes, and ring-closing metathesis then joins them into the butenolide that will act as the dienophile.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "Scheme 2a and 2c, read from page 3 at 300 dpi; main text on the one-pot variant",
+      "substrate": {
+       "name": "dienol 13",
+       "smiles": "C1(=CC(C)(CC(O)C=C)OC1)C1=CCCCC1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "acrylic acid (21) with DCC and DMAP",
+        "amount": "not stated",
+        "smiles": "C=CC(=O)O"
+       },
+       {
+        "step": 2,
+        "name": "Grubbs second-generation catalyst",
+        "amount": "not stated",
+        "uncommon": true
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "DCE, 80 degC, 4 h; 85%, gram scale"
+       },
+       {
+        "step": 2,
+        "text": "toluene, 80 degC, 4 h; 88%, gram scale"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "C=CC(=O)OC(C=C)CC1(C)OCC(=C1)C1=CCCCC1",
+        "where": "Scheme 2a, acrylate ester 22, which carries two terminal alkenes",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "butenolide 12",
+       "smiles": "O=C1C=CC(CC2(C)OCC(=C2)C2=CCCCC2)O1",
+       "yield": "88%"
+      },
+      "mechanism": [
+       "Main text (not recorded as a sequence): heating 12 in p-xylene at 160 degC under nitrogen for 4 days closes the intramolecular Diels-Alder between the diene and the butenolide, giving the pentacyclic 23 as a single diastereomer in 72% at 0.01 mol/L. Toluene or DCE at 100-120 degC gave no reaction, and Lewis acids decomposed the substrate.",
+       "Main text: the authors explain the selectivity by Hammond's postulate for a late transition state, the exo arrangement being destabilized by steric congestion and ring strain while the endo one is strain-minimized.",
+       "Main text: residual Grubbs catalyst does not harm the cycloaddition, so the metathesis and the cycloaddition were run as one pot from 22 in p-xylene, 80 degC for 8 h then 160 degC for 4 days, 55% on gram scale."
+      ],
+      "stereo": "SMILES without stereodescriptors; 23 is formed as a single diastereomer",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "dienol 13",
+         "rdkit": "parses",
+         "formula": "C15H22O2",
+         "inchikey14": "WLHQQXVUUUHMQC",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "acrylic acid (21) with DCC and DMAP",
+         "rdkit": "parses",
+         "formula": "C3H4O2",
+         "inchikey14": "NIXOWILDQLNWCW",
+         "pubchem": "connectivity match, CID 6581, 11205714, 12999056"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 2a, acrylate ester 22, which carries two terminal alkenes",
+         "rdkit": "parses",
+         "formula": "C18H24O3",
+         "inchikey14": "ZMRBNZNFRLZIBS"
+        },
+        {
+         "role": "product",
+         "name": "butenolide 12",
+         "rdkit": "parses",
+         "formula": "C16H20O3",
+         "inchikey14": "KWIUQXDKFCJQOI",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read through the Wiley text-and-data-mining API. Text with pdftotext -layout; Scheme 2 read from page 3 rendered at 300 dpi in two crops, so the structures come from the drawings. SI not read. Three sequences recorded, covering the fragment synthesis up to the metathesis. The intramolecular Diels-Alder product 23 is a pentacyclic cage drawn in perspective and is not written out here; its conditions and the one-pot variant are in the mechanism notes.",
    "foundBy": [
     "abstract",
     "concept",
