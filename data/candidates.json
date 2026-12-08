@@ -1983,10 +1983,145 @@
   {
    "doi": "10.1021/jacs.6c15273",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Biosynthetic pathway, decarboxylated SAM and alpha-ketoglutarate to the azetidinium glutamyl betaine",
+     "summary": "An opine-type reductive amination joins the aminopropyl chain of decarboxylated S-adenosylmethionine to alpha-ketoglutarate, a SAM-dependent methyltransferase methylates the resulting secondary amine, and a cyclase then lets that tertiary amine displace methylthioadenosine in an intramolecular SN2 at the carbon next to the sulfonium, closing the strained azetidinium ring.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (abstract and introduction; the pathway is described step by step there); structures drawn from that description; SI not read",
+      "substrate": {
+       "name": "decarboxylated S-adenosylmethionine (dcSAM)",
+       "smiles": "C[S+](CCCN)CC1OC(n2cnc3c(N)ncnc32)C(O)C1O"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "alpha-ketoglutarate",
+        "amount": "co-substrate",
+        "smiles": "O=C(O)CCC(=O)C(=O)O"
+       },
+       {
+        "step": 1,
+        "name": "reductive aminase (opine-type dehydrogenase) with NAD(P)H",
+        "amount": "enzyme"
+       },
+       {
+        "step": 2,
+        "name": "SAM-dependent N-methyltransferase",
+        "amount": "enzyme"
+       },
+       {
+        "step": 3,
+        "name": "azetidinium-forming cyclase (from Lihuaxuella thermophila)",
+        "amount": "enzyme"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "stereospecific reductive amination of the keto acid by the aminopropyl group of dcSAM"
+       },
+       {
+        "step": 2,
+        "text": "N-methylation of the secondary amine"
+       },
+       {
+        "step": 3,
+        "text": "cyclization with loss of 5'-methylthioadenosine; the crystal structure with a substrate analogue suggests desolvation and proximity drive the SN2, not acid/base catalysis"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "O=C(O)CCC(NCCC[S+](C)CC1OC(n2cnc3c(N)ncnc32)C(O)C1O)C(=O)O",
+        "where": "opine-type secondary amine from the reductive amination",
+        "source": "paper text"
+       },
+       {
+        "step": 2,
+        "smiles": "O=C(O)CCC(N(C)CCC[S+](C)CC1OC(n2cnc3c(N)ncnc32)C(O)C1O)C(=O)O",
+        "where": "tertiary amine after N-methylation, the cyclase substrate",
+        "source": "paper text"
+       },
+       {
+        "step": 3,
+        "smiles": "CSCC1OC(n2cnc3c(N)ncnc32)C(O)C1O",
+        "where": "5'-methylthioadenosine, the leaving group of the ring closure",
+        "source": "paper text"
+       }
+      ],
+      "product": {
+       "name": "azetidinium glutamyl betaine",
+       "smiles": "O=C(O)CCC(C(=O)O)[N+]1(C)CCC1",
+       "yield": "not stated"
+      },
+      "mechanism": [
+       "Abstract: the ring is formed by nucleophilic attack of the tertiary amine at the carbon next to the sulfonium, which makes this a different route to a betaine from the usual successive methylations of an amino acid.",
+       "Abstract: the cyclase is strikingly promiscuous, giving azetidines and azetidiniums of D and L configuration, alanyl as well as glutamyl compounds, and substituted rings with stereogenic nitrogen.",
+       "Abstract: cyclases of this kind are poorly conserved across Actinobacteria, Proteobacteria and Firmicutes, which the authors read as a sign that azetidinium betaines may be ancient, varied, or both."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "decarboxylated S-adenosylmethionine (dcSAM)",
+         "rdkit": "parses",
+         "formula": "C14H23N6O3S+",
+         "inchikey14": "ZUNBITIXDCPNSD",
+         "pubchem": "connectivity match, CID 1078, 122049, 439415"
+        },
+        {
+         "role": "reagent",
+         "name": "alpha-ketoglutarate",
+         "rdkit": "parses",
+         "formula": "C5H6O5",
+         "inchikey14": "KPGXRSRHYNQIFN",
+         "pubchem": "connectivity match, CID 51, 10374598, 10419327"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "opine-type secondary amine from the reductive amination",
+         "rdkit": "parses",
+         "formula": "C19H29N6O7S+",
+         "inchikey14": "DKUDBDNDVUHTOH"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "tertiary amine after N-methylation, the cyclase substrate",
+         "rdkit": "parses",
+         "formula": "C20H31N6O7S+",
+         "inchikey14": "ZTENXFRQSNSANZ"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "5'-methylthioadenosine, the leaving group of the ring closure",
+         "rdkit": "parses",
+         "formula": "C11H15N5O3S",
+         "inchikey14": "WUUGFSXJNOTRMR"
+        },
+        {
+         "role": "product",
+         "name": "azetidinium glutamyl betaine",
+         "rdkit": "parses",
+         "formula": "C9H16NO4+",
+         "inchikey14": "NPRQHGLHQKNRSK",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read with institutional access (main text, abstract and introduction; scheme images not opened, so the structures were built from the transformations described in the text; SI not read). One sequence recorded: the enzymatic route from decarboxylated SAM and alpha-ketoglutarate to the azetidinium betaine.",
    "foundBy": [
     "abstract"
    ],
@@ -33529,10 +33664,432 @@
   {
    "doi": "10.1021/jacs.6c06625",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "total-synthesis",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Scheme 1 steps a-f, L-serine methyl ester to the Pro-thiazoline dipeptide acid 8",
+     "summary": "The serine ester is acylated with Fmoc-proline and silylated, Lawesson's reagent turns the amide into a thioamide, the silyl ether is removed with acetic acid, DAST closes the thiazoline by dehydration, and trimethyltin hydroxide hydrolyses the methyl ester without touching the ring.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (total synthesis section) and the full reagent list in the Scheme 1 footnote; SI not read",
+      "substrate": {
+       "name": "L-serine methyl ester",
+       "smiles": "COC(=O)C(N)CO"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "Fmoc-L-proline, EDCI.HCl, HOBt, DIPEA",
+        "amount": "not stated",
+        "smiles": "O=C(O)C1CCCN1C(=O)OCC1c2ccccc2-c2ccccc21"
+       },
+       {
+        "step": 2,
+        "name": "TESCl, imidazole",
+        "amount": "not stated",
+        "smiles": "CC[Si](CC)(CC)Cl"
+       },
+       {
+        "step": 3,
+        "name": "Lawesson's reagent",
+        "amount": "not stated"
+       },
+       {
+        "step": 4,
+        "name": "AcOH, H2O",
+        "amount": "not stated",
+        "smiles": "CC(=O)O"
+       },
+       {
+        "step": 5,
+        "name": "DAST",
+        "amount": "not stated",
+        "smiles": "CCN(CC)S(F)(F)F"
+       },
+       {
+        "step": 6,
+        "name": "Me3SnOH",
+        "amount": "not stated"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "DCM, 0 degC to rt; 3 93%"
+       },
+       {
+        "step": 2,
+        "text": "DCM, 0 degC; 4 92%"
+       },
+       {
+        "step": 3,
+        "text": "benzene, reflux; thioamide 5 76%"
+       },
+       {
+        "step": 4,
+        "text": "THF, rt; alcohol 6 79%"
+       },
+       {
+        "step": 5,
+        "text": "DCM, -78 degC; thiazoline 7 98%"
+       },
+       {
+        "step": 6,
+        "text": "1,2-DCE, 80 degC; acid 8 quantitative, single diastereomer"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "COC(=O)C(CO)NC(=O)C1CCCN1C(=O)OCC1c2ccccc2-c2ccccc21",
+        "where": "Scheme 1, dipeptide 3",
+        "source": "paper"
+       },
+       {
+        "step": 2,
+        "smiles": "COC(=O)C(CO[Si](CC)(CC)CC)NC(=O)C1CCCN1C(=O)OCC1c2ccccc2-c2ccccc21",
+        "where": "Scheme 1, silyl ether 4",
+        "source": "paper"
+       },
+       {
+        "step": 3,
+        "smiles": "COC(=O)C(CO[Si](CC)(CC)CC)NC(=S)C1CCCN1C(=O)OCC1c2ccccc2-c2ccccc21",
+        "where": "Scheme 1, thioamide 5",
+        "source": "paper"
+       },
+       {
+        "step": 4,
+        "smiles": "COC(=O)C(CO)NC(=S)C1CCCN1C(=O)OCC1c2ccccc2-c2ccccc21",
+        "where": "Scheme 1, hydroxy thioamide 6",
+        "source": "paper"
+       },
+       {
+        "step": 5,
+        "smiles": "COC(=O)C1CSC(=N1)C1CCCN1C(=O)OCC1c2ccccc2-c2ccccc21",
+        "where": "Scheme 1, thiazoline ester 7",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "Pro-thiazoline dipeptide acid 8",
+       "smiles": "OC(=O)C1CSC(=N1)C1CCCN1C(=O)OCC1c2ccccc2-c2ccccc21",
+       "yield": "quantitative"
+      },
+      "mechanism": [
+       "Main text: the thiazoline ring is built by the route used in the thiostrepton synthesis, thionation then dehydrative cyclization.",
+       "Main text: the alpha centre of the thiazoline epimerises easily once the acid is activated, so the later couplings use DEPBT or an allenone instead of HATU (allenone gives dr 20:1 at 40%, DEPBT dr 6.9:1 at 80%)."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "L-serine methyl ester",
+         "rdkit": "parses",
+         "formula": "C4H9NO3",
+         "inchikey14": "ANSUDRATXSJBLY",
+         "pubchem": "connectivity match, CID 416960, 90387, 2723731"
+        },
+        {
+         "role": "reagent",
+         "name": "Fmoc-L-proline, EDCI.HCl, HOBt, DIPEA",
+         "rdkit": "parses",
+         "formula": "C20H19NO4",
+         "inchikey14": "ZPGDWQNBZYOZTI",
+         "pubchem": "connectivity match, CID 100106, 688135, 688136"
+        },
+        {
+         "role": "reagent",
+         "name": "TESCl, imidazole",
+         "rdkit": "parses",
+         "formula": "C6H15ClSi",
+         "inchikey14": "DCFKHNIGBAHNSS",
+         "pubchem": "connectivity match, CID 13819, 53752624"
+        },
+        {
+         "role": "reagent",
+         "name": "AcOH, H2O",
+         "rdkit": "parses",
+         "formula": "C2H4O2",
+         "inchikey14": "QTBSBXVTEAMEQO",
+         "pubchem": "connectivity match, CID 176, 136860, 164769"
+        },
+        {
+         "role": "reagent",
+         "name": "DAST",
+         "rdkit": "parses",
+         "formula": "C4H10F3NS",
+         "inchikey14": "CSJLBAMHHLJAAS",
+         "pubchem": "connectivity match, CID 123472, 178256336"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 1, dipeptide 3",
+         "rdkit": "parses",
+         "formula": "C24H26N2O6",
+         "inchikey14": "SFJRSBJEDJRSLB"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Scheme 1, silyl ether 4",
+         "rdkit": "parses",
+         "formula": "C30H40N2O6Si",
+         "inchikey14": "MMFGHIQQQIOCIX"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "Scheme 1, thioamide 5",
+         "rdkit": "parses",
+         "formula": "C30H40N2O5SSi",
+         "inchikey14": "ZARXDGKYZHWDQD"
+        },
+        {
+         "role": "intermediate 4",
+         "name": "Scheme 1, hydroxy thioamide 6",
+         "rdkit": "parses",
+         "formula": "C24H26N2O5S",
+         "inchikey14": "HPBISBGIOFOKAV"
+        },
+        {
+         "role": "intermediate 5",
+         "name": "Scheme 1, thiazoline ester 7",
+         "rdkit": "parses",
+         "formula": "C24H24N2O4S",
+         "inchikey14": "NDXWQMCYLTZXEI"
+        },
+        {
+         "role": "product",
+         "name": "Pro-thiazoline dipeptide acid 8",
+         "rdkit": "parses",
+         "formula": "C23H22N2O4S",
+         "inchikey14": "TVAXTFGXHYBWNX",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Scheme 1 steps m-r, D-allo-isoleucine to the Ile-thiazole amine 20",
+     "summary": "The amino acid is Boc-protected, converted through a mixed anhydride into the primary amide and dehydrated to the nitrile with cyanuric chloride; cysteine methyl ester condenses with that nitrile in buffer to give the thiazoline, bromotrichloromethane with DBU oxidises it to the thiazole, and TFA frees the amine.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text and the Scheme 1 footnote; SI not read",
+      "substrate": {
+       "name": "D-allo-isoleucine",
+       "smiles": "CCC(C)C(N)C(=O)O"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "Boc2O, aqueous NaOH",
+        "amount": "not stated",
+        "smiles": "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C"
+       },
+       {
+        "step": 2,
+        "name": "isobutyl chloroformate, NMM, then aqueous NH4OH",
+        "amount": "not stated",
+        "smiles": "CC(C)COC(=O)Cl"
+       },
+       {
+        "step": 3,
+        "name": "cyanuric chloride",
+        "amount": "not stated",
+        "smiles": "Clc1nc(Cl)nc(Cl)n1"
+       },
+       {
+        "step": 4,
+        "name": "L-cysteine methyl ester hydrochloride, NaHCO3",
+        "amount": "not stated",
+        "smiles": "COC(=O)C(N)CS.Cl"
+       },
+       {
+        "step": 5,
+        "name": "BrCCl3, DBU",
+        "amount": "not stated",
+        "smiles": "ClC(Cl)(Cl)Br"
+       },
+       {
+        "step": 6,
+        "name": "TFA",
+        "amount": "not stated",
+        "smiles": "OC(=O)C(F)(F)F"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "1,4-dioxane/THF, rt"
+       },
+       {
+        "step": 2,
+        "text": "THF, 0 degC, then ammonia"
+       },
+       {
+        "step": 3,
+        "text": "DMF, rt; nitrile 91% over the three steps"
+       },
+       {
+        "step": 4,
+        "text": "phosphate buffer pH 6 (0.2 M)/MeOH, 60 degC; thiazoline 38%"
+       },
+       {
+        "step": 5,
+        "text": "DCM, 0 degC; thiazole 97%"
+       },
+       {
+        "step": 6,
+        "text": "DCM, rt; amine 20 91%"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 2,
+        "smiles": "CCC(C)C(NC(=O)OC(C)(C)C)C(N)=O",
+        "where": "primary amide from the mixed anhydride (Scheme 1, step n)",
+        "source": "paper"
+       },
+       {
+        "step": 3,
+        "smiles": "CCC(C)C(NC(=O)OC(C)(C)C)C#N",
+        "where": "nitrile after dehydration with cyanuric chloride",
+        "source": "paper"
+       },
+       {
+        "step": 4,
+        "smiles": "CCC(C)C(NC(=O)OC(C)(C)C)C1=NC(C(=O)OC)CS1",
+        "where": "thiazoline from the nitrile and cysteine methyl ester",
+        "source": "paper"
+       },
+       {
+        "step": 5,
+        "smiles": "CCC(C)C(NC(=O)OC(C)(C)C)c1nc(C(=O)OC)cs1",
+        "where": "thiazole after oxidation with BrCCl3/DBU",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "Ile-thiazole amine 20",
+       "smiles": "CCC(C)C(N)c1nc(C(=O)OC)cs1",
+       "yield": "91%"
+      },
+      "mechanism": [
+       "Main text: the thiazole unit is made in six steps from D-allo-isoleucine through thiazoline formation and oxidation.",
+       "Main text: the Pro-Tzn-Ile-Tzl tetrapeptide is the substructure common to terukufazolines A and B, which is why these two building blocks carry the convergent route."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "D-allo-isoleucine",
+         "rdkit": "parses",
+         "formula": "C6H13NO2",
+         "inchikey14": "AGPKZVBTJJNPAG",
+         "pubchem": "connectivity match, CID 791, 6306, 76551"
+        },
+        {
+         "role": "reagent",
+         "name": "Boc2O, aqueous NaOH",
+         "rdkit": "parses",
+         "formula": "C10H18O5",
+         "inchikey14": "DYHSDKLCOJIUFX",
+         "pubchem": "connectivity match, CID 90495"
+        },
+        {
+         "role": "reagent",
+         "name": "isobutyl chloroformate, NMM, then aqueous NH4OH",
+         "rdkit": "parses",
+         "formula": "C5H9ClO2",
+         "inchikey14": "YOETUEMZNOLGDB",
+         "pubchem": "connectivity match, CID 62365"
+        },
+        {
+         "role": "reagent",
+         "name": "cyanuric chloride",
+         "rdkit": "parses",
+         "formula": "C3Cl3N3",
+         "inchikey14": "MGNCLNQXLYJVJD",
+         "pubchem": "connectivity match, CID 7954, 12202911, 16213356"
+        },
+        {
+         "role": "reagent",
+         "name": "L-cysteine methyl ester hydrochloride, NaHCO3",
+         "rdkit": "parses",
+         "formula": "C4H10ClNO2S",
+         "inchikey14": "WHOHXJZQBJXAKL",
+         "pubchem": "connectivity match, CID 21951, 637545, 2733208"
+        },
+        {
+         "role": "reagent",
+         "name": "BrCCl3, DBU",
+         "rdkit": "parses",
+         "formula": "CBrCl3",
+         "inchikey14": "XNNQFQFUQLJSQT",
+         "pubchem": "connectivity match, CID 6383, 71309025"
+        },
+        {
+         "role": "reagent",
+         "name": "TFA",
+         "rdkit": "parses",
+         "formula": "C2HF3O2",
+         "inchikey14": "DTQVDTLACAAQTR",
+         "pubchem": "connectivity match, CID 6422, 71502, 10964458"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "primary amide from the mixed anhydride (Scheme 1, step n)",
+         "rdkit": "parses",
+         "formula": "C11H22N2O3",
+         "inchikey14": "ZXLNERXKXKBCJS"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "nitrile after dehydration with cyanuric chloride",
+         "rdkit": "parses",
+         "formula": "C11H20N2O2",
+         "inchikey14": "FZTVKXQXWQJUTR"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "thiazoline from the nitrile and cysteine methyl ester",
+         "rdkit": "parses",
+         "formula": "C15H26N2O4S",
+         "inchikey14": "XRQRLEYSMLLHAC"
+        },
+        {
+         "role": "intermediate 4",
+         "name": "thiazole after oxidation with BrCCl3/DBU",
+         "rdkit": "parses",
+         "formula": "C15H24N2O4S",
+         "inchikey14": "CYXQFLWMJIRIRP"
+        },
+        {
+         "role": "product",
+         "name": "Ile-thiazole amine 20",
+         "rdkit": "parses",
+         "formula": "C10H16N2O2S",
+         "inchikey14": "HMETXQDXWRTBAC",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read with institutional access (main text and the Scheme 1 reagent footnote, which carries all conditions; scheme images not opened; SI not read). Two sequences recorded, the two heterocyclic building blocks; the 22-residue peptide assembly and macrolactamization were deliberately left out, since those fragments are too large to serve as puzzles.",
    "foundBy": [
     "abstract",
     "concept",
@@ -33761,10 +34318,363 @@
   {
    "doi": "10.1021/jacs.6c04688",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "total-synthesis",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Table 1, tosylamide 1a to bispyrroloindoline 2a (catalytic asymmetric oxidative dimerization)",
+     "summary": "N-Iodosuccinimide with a spiropyrrolidine-derived N-sulfonylated urea catalyst iodinates one face of the indole, the sulfonamide closes onto C2 to give a 3-iodopyrroloindoline, and a second tryptamine displaces the iodide, joining the two units at C3 and setting both quaternary centres without going through radical recombination.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text (design and Table 1 optimisation); Figure 2 image for the structure of 2a; SI not read",
+      "substrate": {
+       "name": "N-(2-(1-methylindol-3-yl)ethyl)-4-methylbenzenesulfonamide 1a",
+       "smiles": "CN1C=C(CCNS(=O)(=O)c2ccc(C)cc2)c2ccccc21"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "N-iodosuccinimide",
+        "amount": "oxidant",
+        "smiles": "O=C1CCC(=O)N1I"
+       },
+       {
+        "step": 1,
+        "name": "spiropyrrolidine-derived N-sulfonylated urea catalyst (cat. 9/cat. 10)",
+        "amount": "20 mol%"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "DCM, -80 to -90 degC; 2a 87% ee and 4.4:1 dr (90% ee at -90 degC); without catalyst 61% and racemic; a BINOL phosphoric acid gives racemic material, thioureas and squaramides little conversion; acetone reverses the sense of induction and other iodonium reagents (NIPyr, DIH, NIP, NISac, ICl) are worse"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "CN1c2ccccc2C2(I)CCN(S(=O)(=O)c3ccc(C)cc3)C12",
+        "where": "3-iodopyrroloindoline from the dearomative iodocyclization, the electrophile that the second tryptamine attacks (described in the text, drawn here)",
+        "source": "paper text"
+       }
+      ],
+      "product": {
+       "name": "bispyrroloindoline 2a",
+       "smiles": "CN1c2ccccc2C2(C34CCN(S(=O)(=O)c5ccc(C)cc5)C3N(C)c3ccccc34)CCN(S(=O)(=O)c3ccc(C)cc3)C12",
+       "yield": "87% ee, dr 4.4:1"
+      },
+      "mechanism": [
+       "Main text: the iodide route avoids the radical recombination that makes direct oxidative dimerization hard to control, and the catalyst has to beat a fast uncatalysed background reaction.",
+       "Main text: electron-poor aryl groups on the urea give better enantiocontrol, which the authors put down to more acidic N-H bonds and a tighter hydrogen-bonded network between catalyst, NIS and substrate.",
+       "Main text: the same catalyst also couples tryptamines with arenes and with anilines (C3-N1' bonds), which is what the psychotriasine and psychotetramine syntheses use."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "N-(2-(1-methylindol-3-yl)ethyl)-4-methylbenzenesulfonamide 1a",
+         "rdkit": "parses",
+         "formula": "C18H20N2O2S",
+         "inchikey14": "SUHPUZHUMUHGSE",
+         "pubchem": "connectivity match, CID 101557897"
+        },
+        {
+         "role": "reagent",
+         "name": "N-iodosuccinimide",
+         "rdkit": "parses",
+         "formula": "C4H4INO2",
+         "inchikey14": "LQZMLBORDGWNPD",
+         "pubchem": "connectivity match, CID 120273, 10421136"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "3-iodopyrroloindoline from the dearomative iodocyclization, the electrophile that the second tryptamine attacks (described in the text, drawn here)",
+         "rdkit": "parses",
+         "formula": "C18H19IN2O2S",
+         "inchikey14": "SACUZLSITPHZKZ"
+        },
+        {
+         "role": "product",
+         "name": "bispyrroloindoline 2a",
+         "rdkit": "parses",
+         "formula": "C36H38N4O4S2",
+         "inchikey14": "VZTMDCHZSHISDP",
+         "pubchem": "connectivity match, CID 139182360"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Figure 2, dimer 2a to (-)-folicanthine",
+     "summary": "Magnesium in methanol removes both tosyl groups, and reductive amination with formaldehyde methylates the two pyrrolidine nitrogens to give the tetramethyl alkaloid.",
+     "fit": "graduate",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text and Figure 2 image; SI not read",
+      "substrate": {
+       "name": "bispyrroloindoline 2a",
+       "smiles": "CN1c2ccccc2C2(C34CCN(S(=O)(=O)c5ccc(C)cc5)C3N(C)c3ccccc34)CCN(S(=O)(=O)c3ccc(C)cc3)C12"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "Mg, MeOH",
+        "amount": "not stated"
+       },
+       {
+        "step": 2,
+        "name": "formaldehyde",
+        "amount": "not stated",
+        "smiles": "C=O"
+       },
+       {
+        "step": 2,
+        "name": "NaBH(OAc)3",
+        "amount": "not stated"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "detosylation of the diastereomer mixture"
+       },
+       {
+        "step": 2,
+        "text": "MeOH; (-)-folicanthine 52% over the two steps"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "CN1c2ccccc2C2(C34CCNC3N(C)c3ccccc34)CCNC12",
+        "where": "the bis-secondary amine after detosylation (not drawn separately)",
+        "source": "paper text"
+       }
+      ],
+      "product": {
+       "name": "(-)-folicanthine",
+       "smiles": "CN1CCC2(C1N(C3=CC=CC=C32)C)C45CCN(C4N(C6=CC=CC=C56)C)C",
+       "yield": "52% over 2 steps"
+      },
+      "mechanism": [
+       "Main text: the two diastereomers of 2a need not be separated for this route, since both converge on the natural product."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "bispyrroloindoline 2a",
+         "rdkit": "parses",
+         "formula": "C36H38N4O4S2",
+         "inchikey14": "VZTMDCHZSHISDP",
+         "pubchem": "connectivity match, CID 139182360"
+        },
+        {
+         "role": "reagent",
+         "name": "formaldehyde",
+         "rdkit": "parses",
+         "formula": "CH2O",
+         "inchikey14": "WSFSSNUMVMOOMR",
+         "pubchem": "connectivity match, CID 712, 123127, 141095"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "the bis-secondary amine after detosylation (not drawn separately)",
+         "rdkit": "parses",
+         "formula": "C22H26N4",
+         "inchikey14": "JKUVEXHEQZKNSO"
+        },
+        {
+         "role": "product",
+         "name": "(-)-folicanthine",
+         "rdkit": "parses",
+         "formula": "C24H30N4",
+         "inchikey14": "UEOHDZULNTUKEK",
+         "pubchem": "connectivity match, CID 604246, 11143267, 16720248"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Figure 2, dimer 2a to (-)-chimonanthine and (+)-calycanthine",
+     "summary": "Exchanging the sulfonamides for methyl carbamates lets the diastereomers be separated, oxidative demethylation frees the two aniline nitrogens, Red-Al reduces the carbamates to N-methyl groups to give chimonanthine, and aqueous acetic acid isomerises that skeleton to calycanthine.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-08",
+      "parts": "main text and Figure 2 image (X-ray of 5, CCDC 2521761); SI not read",
+      "substrate": {
+       "name": "bispyrroloindoline 2a",
+       "smiles": "CN1c2ccccc2C2(C34CCN(S(=O)(=O)c5ccc(C)cc5)C3N(C)c3ccccc34)CCN(S(=O)(=O)c3ccc(C)cc3)C12"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "Mg, MeOH",
+        "amount": "not stated"
+       },
+       {
+        "step": 2,
+        "name": "methyl chloroformate, Et3N",
+        "amount": "not stated",
+        "smiles": "COC(=O)Cl"
+       },
+       {
+        "step": 3,
+        "name": "PDC",
+        "amount": "not stated"
+       },
+       {
+        "step": 4,
+        "name": "1 M HCl in MeOH",
+        "amount": "not stated",
+        "smiles": "Cl"
+       },
+       {
+        "step": 5,
+        "name": "Red-Al",
+        "amount": "not stated"
+       },
+       {
+        "step": 6,
+        "name": "0.43 M AcOH in water",
+        "amount": "not stated",
+        "smiles": "CC(=O)O"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 2,
+        "text": "DCM; bis-carbamate 5 50% over the two steps, diastereomers separable by chromatography"
+       },
+       {
+        "step": 4,
+        "text": "oxidative demethylation of the two aniline nitrogens; 6 82% over the two steps"
+       },
+       {
+        "step": 5,
+        "text": "toluene; (-)-chimonanthine 90%"
+       },
+       {
+        "step": 6,
+        "text": "skeletal isomerisation; (+)-calycanthine 55%"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 2,
+        "smiles": "CN1c2ccccc2C2(C34CCN(C(=O)OC)C3N(C)c3ccccc34)CCN(C(=O)OC)C12",
+        "where": "Figure 2, bis-carbamate 5 (X-ray)",
+        "source": "paper"
+       },
+       {
+        "step": 4,
+        "smiles": "N1c2ccccc2C2(C34CCN(C(=O)OC)C3Nc3ccccc34)CCN(C(=O)OC)C12",
+        "where": "Figure 2, demethylated bis-carbamate 6",
+        "source": "paper"
+       },
+       {
+        "step": 5,
+        "smiles": "CN1CCC2(C34CCN(C)C3Nc3ccccc34)c3ccccc3NC12",
+        "where": "Figure 2, (-)-chimonanthine",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "(+)-calycanthine",
+       "smiles": "CN1CCC23c4ccccc4NC1C21CCN(C)C3Nc2ccccc21",
+       "yield": "55%"
+      },
+      "mechanism": [
+       "Main text: chimonanthine and calycanthine need free N1 and N1' nitrogens, which is why the N-methyl groups carried through the dimerization are removed oxidatively at this stage.",
+       "Main text: 6 is also one of the two enantioenriched fragments used later to build the tetrameric alkaloid psychotetramine."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-08",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "bispyrroloindoline 2a",
+         "rdkit": "parses",
+         "formula": "C36H38N4O4S2",
+         "inchikey14": "VZTMDCHZSHISDP",
+         "pubchem": "connectivity match, CID 139182360"
+        },
+        {
+         "role": "reagent",
+         "name": "methyl chloroformate, Et3N",
+         "rdkit": "parses",
+         "formula": "C2H3ClO2",
+         "inchikey14": "XMJHPCRAQCTCFT",
+         "pubchem": "connectivity match, CID 6586, 54477126, 91514563"
+        },
+        {
+         "role": "reagent",
+         "name": "1 M HCl in MeOH",
+         "rdkit": "parses",
+         "formula": "HCl",
+         "inchikey14": "VEXZGXHMUGYJMC",
+         "pubchem": "connectivity match, CID 313, 105062, 123256"
+        },
+        {
+         "role": "reagent",
+         "name": "0.43 M AcOH in water",
+         "rdkit": "parses",
+         "formula": "C2H4O2",
+         "inchikey14": "QTBSBXVTEAMEQO",
+         "pubchem": "connectivity match, CID 176, 136860, 164769"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Figure 2, bis-carbamate 5 (X-ray)",
+         "rdkit": "parses",
+         "formula": "C26H30N4O4",
+         "inchikey14": "JQXNCHREHWLVCE"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Figure 2, demethylated bis-carbamate 6",
+         "rdkit": "parses",
+         "formula": "C24H26N4O4",
+         "inchikey14": "WZOJVNSUNPTWID"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "Figure 2, (-)-chimonanthine",
+         "rdkit": "parses",
+         "formula": "C22H26N4",
+         "inchikey14": "HOYXPMHLHJOGHD"
+        },
+        {
+         "role": "product",
+         "name": "(+)-calycanthine",
+         "rdkit": "parses",
+         "formula": "C22H26N4",
+         "inchikey14": "XSYCDVWYEVUDKQ",
+         "pubchem": "connectivity match, CID 264115, 73418, 1274456"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-08: read with institutional access (main text with the Table 1 optimisation discussion; Figure 2 as an image for the total-synthesis routes; SI not read). Three sequences recorded; the dimeric alkaloids were checked against PubChem (chimonanthine CID 3083909, folicanthine CID 604246, calycanthine CID 5392245).",
    "foundBy": [
     "abstract",
     "concept",
