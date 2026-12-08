@@ -6,407 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-04",
-      "problems": [
-        {
-          "id": "jacs2026-rawal-diels-alder-gummiferolate",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Diels–Alder cycloaddition of a 1-amino-3-siloxy-1,3-butadiene (Rawal diene) with methacrolein, then acid treatment: C-protonation of the silyl enol ether (silyloxocarbenium ion), desilylation to the β-dimethylamino ketone and β-elimination of dimethylamine to the cyclohexenone",
-          "source": {
-            "citation": "W. Zhao, J. Zhen, M. Dai. Convergent Total Synthesis of (−)-Methyl Gummiferolate Enabled by Pattern Recognition and Radical Cyclization. J. Am. Chem. Soc. 2026, 148, 42898–42903.",
-            "doi": "10.1021/jacs.6c15246",
-            "context": "Start of the route: known cyclohexenone 12 was prepared by an enantioselective Diels–Alder reaction between the Rawal diene and methacrolein followed by acetal formation (86% ee; procedure cited from Rawal). Only the Diels–Alder reaction and the acid treatment that unmasks the enone (4-formyl-4-methylcyclohex-2-en-1-one) are the problem; the later acetalisation is not."
-          },
-          "verified": false,
-          "verificationNote": "Full text of the source read (PubMed Central); schemes and SI not seen. The paper only states that 12 was made by an enantioselective Diels–Alder reaction of the Rawal diene with methacrolein followed by acetal formation; the catalyst (Cr(III)–salen, Rawal) and the acid used to convert the cycloadduct into the enone (HF, CH₃CN) were taken from Rawal's general procedure and should be checked against the SI. The diene was taken as 1-(dimethylamino)-3-(tert-butyldimethylsiloxy)-1,3-butadiene (TBS rather than another silyl group should be checked). Regiochemistry (diene C4 to the methacrolein CH₂, amine carbon next to the quaternary carbon) follows the usual 'ortho' rule and gives 4-formyl-4-methylcyclohex-2-enone; a chemist should check the order of desilylation and amine loss in the acid step.",
-          "substrate": {
-            "label": "1-(dimethylamino)-3-(tert-butyldimethylsiloxy)-1,3-butadiene",
-            "smiles": "CN(C)C=CC(=C)O[Si](C)(C)C(C)(C)C"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "methacrolein",
-                  "smiles": "C=C(C)C=O"
-                },
-                {
-                  "text": "Cr(III)–salen catalyst",
-                  "uncommon": true
-                }
-              ],
-              "conditions": "toluene or CH₂Cl₂, low temperature (see SI)",
-              "intermediates": [
-                {
-                  "label": "Diels–Alder cycloadduct: 4-dimethylamino-1-siloxy-cyclohexene bearing the quaternary C(Me)CHO next to the amine carbon (two C–C bonds formed)",
-                  "forms": [
-                    "CN(C)C1C=C(O[Si](C)(C)C(C)(C)C)CCC1(C)C=O"
-                  ]
-                }
-              ],
-              "stepLevel": "undergraduate"
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "HF (aq.)"
-                }
-              ],
-              "conditions": "CH₃CN, rt, same pot",
-              "intermediates": [
-                {
-                  "label": "Silyloxocarbenium ion after C-protonation of the silyl enol ether",
-                  "forms": [
-                    "CN(C)C1CC(=[O+][Si](C)(C)C(C)(C)C)CCC1(C)C=O",
-                    "CN(C)C1C[C+](O[Si](C)(C)C(C)(C)C)CCC1(C)C=O"
-                  ]
-                },
-                {
-                  "label": "β-Dimethylamino ketone after loss of the silyl group (O–Si broken)",
-                  "forms": [
-                    "CN(C)C1CC(=O)CCC1(C)C=O"
-                  ]
-                }
-              ],
-              "stepLevel": "undergraduate"
-            }
-          ],
-          "product": {
-            "label": "4-Formyl-4-methylcyclohex-2-en-1-one (after β-elimination of Me₂NH, C–N broken)",
-            "smiles": "CC1(C=O)CCC(=O)C=C1"
-          },
-          "byproducts": "TBSF, Me₂NH (as its HF salt)",
-          "mechanismRefs": [
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., OUP, 2012, ch. 34 (Diels–Alder reaction, regioselectivity with 1- and 2-donor-substituted dienes, Danishefsky-type dienes) and ch. 20/26 (enol ether hydrolysis, E1cB elimination).",
-            "S. A. Kozmin, V. H. Rawal, J. Org. Chem. 1997, 62, 5252 (1-amino-3-siloxy-1,3-butadienes).",
-            "Y. Huang, T. Iwama, V. H. Rawal, J. Am. Chem. Soc. 2000, 122, 7843 (Cr(III)–salen catalysed enantioselective Diels–Alder reactions of 1-amino-3-siloxy dienes; conversion of the adducts to cyclohexenones)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 3
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "methacrolein",
-              "atom": 0
-            },
-            {
-              "transition": "product",
-              "mol": "substrate",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 3,
-            "sigmaBondEvents": 4,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1,
-              1
-            ],
-            "uncommonReagents": 1,
-            "score": 3
-          }
-        },
-        {
-          "id": "jacs2026-staudinger-boc-stemocurtisine",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "reaction": "Staudinger reduction of a secondary alkyl azide (PPh₃: phosphazide, four-membered phosphatriazene, loss of N₂ to the iminophosphorane, hydrolysis to the amine and Ph₃PO), then in situ Boc protection of the amine with Boc₂O",
-          "source": {
-            "citation": "M. Zhang, H. Yu, X. Huang, M. Dai. Total Synthesis of (±)-Stemocurtisine via Catalytic Carbonylation. J. Am. Chem. Soc. 2026, 148, 37600–37605.",
-            "doi": "10.1021/jacs.6c12593",
-            "context": "First approach to the pyrido[1,2-a]azepine (SN2 route): the α-methylated C10a azide was subjected to a one-pot Staudinger reduction with triphenylphosphine followed by protection of the resulting amine as its Boc carbamate, before hydrogenolysis of the two benzyl ethers, ditosylation, Boc removal and double N-alkylation."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central); schemes and SI not seen. The azide was reconstructed from the structure of stemocurtisine (C19H25NO5, InChI from a vendor page) and the text: 2,6-dioxabicyclo[3.3.0]octan-3-one (tetrahydrofuro[2,3-b]furanone) core with the α-methyl group, the azide at C10a and two 3-(benzyloxy)propyl chains (on the acetal carbon and on the adjacent ring CH–O carbon). Conditions (THF/H₂O, temperature, base for the Boc step) were not given in the text. A chemist should check the positions of the two benzyloxypropyl chains and the azide against Scheme 1. Intermediates follow the established Staudinger mechanism.",
-          "substrate": {
-            "label": "α-Methylated azido furofuranone bearing two 3-(benzyloxy)propyl chains",
-            "smiles": "CC1C2C(N=[N+]=[N-])C(CCCOCc3ccccc3)OC2(CCCOCc2ccccc2)OC1=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "PPh₃",
-                  "smiles": "c1ccc(cc1)P(c1ccccc1)c1ccccc1"
-                }
-              ],
-              "conditions": "THF (see SI)",
-              "intermediates": [
-                {
-                  "label": "Phosphazide: PPh₃ adds to the terminal azide nitrogen (N–P formed)",
-                  "forms": [
-                    "CC1C2C(N=NN=P(c4ccccc4)(c4ccccc4)c4ccccc4)C(CCCOCc3ccccc3)OC2(CCCOCc2ccccc2)OC1=O",
-                    "CC1C2C([N-]N=N[P+](c4ccccc4)(c4ccccc4)c4ccccc4)C(CCCOCc3ccccc3)OC2(CCCOCc2ccccc2)OC1=O"
-                  ]
-                },
-                {
-                  "label": "Four-membered phosphatriazene ring (N–P bond to the substituted nitrogen)",
-                  "forms": [
-                    "CC1C2C(N5N=NP5(c4ccccc4)(c4ccccc4)c4ccccc4)C(CCCOCc3ccccc3)OC2(CCCOCc2ccccc2)OC1=O"
-                  ]
-                },
-                {
-                  "label": "Iminophosphorane (aza-ylide) after loss of N₂ (N–N broken)",
-                  "forms": [
-                    "CC1C2C(N=P(c4ccccc4)(c4ccccc4)c4ccccc4)C(CCCOCc3ccccc3)OC2(CCCOCc2ccccc2)OC1=O",
-                    "CC1C2C([N-][P+](c4ccccc4)(c4ccccc4)c4ccccc4)C(CCCOCc3ccccc3)OC2(CCCOCc2ccccc2)OC1=O"
-                  ]
-                }
-              ],
-              "stepLevel": "graduate"
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "H₂O"
-                },
-                {
-                  "text": "Boc₂O",
-                  "smiles": "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C"
-                }
-              ],
-              "conditions": "same pot: H₂O, then Boc₂O (see SI)",
-              "intermediates": [
-                {
-                  "label": "Aminophosphonium ion after N-protonation by water",
-                  "forms": [
-                    "CC1C2C(N[P+](c4ccccc4)(c4ccccc4)c4ccccc4)C(CCCOCc3ccccc3)OC2(CCCOCc2ccccc2)OC1=O"
-                  ]
-                },
-                {
-                  "label": "Primary amine after hydrolysis (N–P broken, Ph₃PO released)",
-                  "forms": [
-                    "CC1C2C(N)C(CCCOCc3ccccc3)OC2(CCCOCc2ccccc2)OC1=O"
-                  ]
-                },
-                {
-                  "label": "Tetrahedral intermediate from amine addition to Boc₂O (N–C formed)",
-                  "forms": [
-                    "CC1C2C(NC([O-])(OC(C)(C)C)OC(=O)OC(C)(C)C)C(CCCOCc3ccccc3)OC2(CCCOCc2ccccc2)OC1=O",
-                    "CC1C2C(NC(O)(OC(C)(C)C)OC(=O)OC(C)(C)C)C(CCCOCc3ccccc3)OC2(CCCOCc2ccccc2)OC1=O"
-                  ]
-                }
-              ],
-              "stepLevel": "undergraduate"
-            }
-          ],
-          "product": {
-            "label": "Boc carbamate (C–O broken: tert-butyl carbonate leaves, then CO₂ + t-BuOH)",
-            "smiles": "CC1C2C(NC(=O)OC(C)(C)C)C(CCCOCc3ccccc3)OC2(CCCOCc2ccccc2)OC1=O"
-          },
-          "byproducts": "N₂, Ph₃PO, CO₂, t-BuOH",
-          "mechanismRefs": [
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Staudinger reaction).",
-            "H. Staudinger, J. Meyer, Helv. Chim. Acta 1919, 2, 635.",
-            "Y. G. Gololobov, L. F. Kasukhin, Tetrahedron 1992, 48, 1353 (mechanism of the Staudinger reaction: phosphazide, four-membered transition structure, iminophosphorane)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 5
-            },
-            {
-              "transition": "step 2 int 3",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "Boc₂O",
-              "atom": 5
-            },
-            {
-              "transition": "product",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "Boc₂O",
-              "atom": 7
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 6,
-            "sigmaBondEvents": 7,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              4,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 5
-          },
-          "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Staudinger reaction"
-        },
-        {
-          "id": "jacs2026-borrowing-hydrogen-double-amination-stemocurtisine",
-          "level": "advanced",
-          "textbookLevel": "specialized",
-          "reaction": "Ruthenium (Shvo catalyst)/Brønsted acid cooperative borrowing-hydrogen double N-alkylation: dehydrogenation of a primary alcohol to the aldehyde, condensation with the primary amine (hemiaminal, cyclic imine), return of the hydrogen to give the piperidine, then dehydrogenation of the second primary alcohol, hemiaminal and iminium formation and reduction to close the azepane (pyrido[1,2-a]azepine)",
-          "source": {
-            "citation": "M. Zhang, H. Yu, X. Huang, M. Dai. Total Synthesis of (±)-Stemocurtisine via Catalytic Carbonylation. J. Am. Chem. Soc. 2026, 148, 37600–37605.",
-            "doi": "10.1021/jacs.6c12593",
-            "context": "Second (borrowing hydrogen) approach to the pyrido[1,2-a]azepine: the azido bis(benzyl ether) was converted in one pot (Pd(OH)₂/C, H₂) into the crude amino diol, which with Shvo's catalyst and dibenzyl phosphate formed both C–N bonds in a single operation to give the tetracyclic lactone (40% over 2 steps), later converted to stemocurtisine. Two sequential operations: hydrogenation to the crude amino diol (step 1), then the borrowing-hydrogen cyclisation in one pot (step 2)."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central); schemes and SI not seen. Substrate and product were reconstructed from the structure of stemocurtisine (C19H25NO5, InChI/SMILES from a vendor page, consistent with the stemocurtisinol InChI on SpectraBase) and the text: the product is the tetracyclic lactone of stemocurtisine (butenolide replaced by C=O), the substrate the corresponding C10a amine with two 3-hydroxypropyl chains. The order of the two ring closures (piperidine first via the cyclic imine, then azepane via the iminium ion) is assumed, not stated; the paper gives the catalysts but not solvent or temperature in the text. Intermediates follow the established borrowing-hydrogen mechanism (Shvo/acid cooperative catalysis, Barta; Zhao); Ru–H species are not drawn. A chemist should check the substrate constitution, the ring-closure order and the conditions against the SI. Restructured on 2026-11-06 (step rule): the hydrogenation step was added; the azido bis(benzyl ether) substrate is reconstructed from the amino diol and the text (azide at C10a, both chains as benzyl ethers), and the order of azide reduction and debenzylation is assumed. Check against the SI.",
-          "substrate": {
-            "label": "Azido bis(benzyl ether) on the furofuranone core",
-            "smiles": "CC1C2C(N=[N+]=[N-])C(CCCOCc3ccccc3)OC2(CCCOCc3ccccc3)OC1=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "H₂"
-                },
-                {
-                  "text": "Pd(OH)₂/C"
-                }
-              ],
-              "conditions": "see SI",
-              "intermediates": [
-                {
-                  "label": "Primary amine (azide reduced, N₂ released; benzyl ethers still present; order of the two reductions assumed)",
-                  "forms": [
-                    "CC1C2C(N)C(CCCOCc3ccccc3)OC2(CCCOCc3ccccc3)OC1=O"
-                  ]
-                },
-                {
-                  "label": "Amino diol (both benzyl ethers cleaved; C–O broken, toluene released); used crude",
-                  "forms": [
-                    "CC1C2C(N)C(CCCO)OC2(CCCO)OC1=O"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "Shvo's catalyst (Ru)",
-                  "uncommon": true
-                },
-                {
-                  "text": "dibenzyl phosphate",
-                  "uncommon": true
-                }
-              ],
-              "conditions": "see SI",
-              "intermediates": [
-                {
-                  "label": "Aldehyde from dehydrogenation of the primary alcohol on the CH–O ring carbon (H₂ stored on Ru)",
-                  "forms": [
-                    "CC1C2C(N)C(CCC=O)OC2(CCCO)OC1=O"
-                  ]
-                },
-                {
-                  "label": "Cyclic hemiaminal (2-hydroxypiperidine; N–C formed)",
-                  "forms": [
-                    "CC1C2C3NC(O)CCC3OC2(CCCO)OC1=O"
-                  ]
-                },
-                {
-                  "label": "Cyclic imine (Δ¹-piperideine) after loss of water (C–O broken)",
-                  "forms": [
-                    "CC1C2C3N=CCCC3OC2(CCCO)OC1=O",
-                    "CC1C2C3NC=CCC3OC2(CCCO)OC1=O"
-                  ]
-                },
-                {
-                  "label": "Piperidine (secondary amine) after transfer of the stored hydrogen to the imine",
-                  "forms": [
-                    "CC1C2C3NCCCC3OC2(CCCO)OC1=O"
-                  ]
-                },
-                {
-                  "label": "Aldehyde from dehydrogenation of the second primary alcohol (chain on the acetal carbon)",
-                  "forms": [
-                    "CC1C2C3NCCCC3OC2(CCC=O)OC1=O"
-                  ]
-                },
-                {
-                  "label": "Bicyclic hemiaminal closing the seven-membered ring (N–C formed)",
-                  "forms": [
-                    "CC1C2C3C4CCCN3C(O)CCC2(O4)OC1=O"
-                  ]
-                },
-                {
-                  "label": "Iminium ion after loss of water (C–O broken)",
-                  "forms": [
-                    "CC1C2C3C4CCC[N+]3=CCCC2(O4)OC1=O",
-                    "CC1C2C3C4CCCN3[CH+]CCC2(O4)OC1=O"
-                  ]
-                }
-              ],
-              "stepLevel": "specialized"
-            }
-          ],
-          "product": {
-            "label": "Tetracyclic lactone with the pyrido[1,2-a]azepine (after hydride transfer to the iminium ion)",
-            "smiles": "CC1C2C3C4CCCN3CCCC2(O4)OC1=O"
-          },
-          "byproducts": "N₂, 2 toluene (step 1); 2 H₂O (step 2; no net H₂ consumed or released)",
-          "mechanismRefs": [
-            "M. H. S. A. Hamid, P. A. Slatford, J. M. J. Williams, Adv. Synth. Catal. 2007, 349, 1555 (borrowing hydrogen in the activation of alcohols).",
-            "T. Yan, B. L. Feringa, K. Barta, Nat. Commun. 2014, 5, 5602 (iron/Brønsted acid and Shvo-type catalysts with phosphoric acid for direct amination of alcohols).",
-            "Y. Zhang, C.-S. Lim, D. S. B. Sim, H.-J. Pan, Y. Zhao, Angew. Chem. Int. Ed. 2014, 53, 1399 (cooperative metal/phosphoric acid borrowing-hydrogen amination).",
-            "B. L. Conley, M. K. Pennington-Boggio, E. Boz, T. J. Williams, Chem. Rev. 2010, 110, 2294 (Shvo's catalyst)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 4
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 11
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 24
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 10
-            },
-            {
-              "transition": "step 2 int 5",
-              "mol": "substrate",
-              "atom": 23
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 9,
-            "sigmaBondEvents": 7,
-            "textbookLevel": "specialized",
-            "stepScores": [
-              1,
-              12
-            ],
-            "uncommonReagents": 2,
-            "score": 15
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-05",
       "problems": [
         {
@@ -622,11 +221,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           },
           "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Hofmann–Löffler–Freytag reaction"
         },
@@ -764,7 +363,7 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "specialized",
             "stepScores": [
-              4,
+              4.0,
               5.5
             ],
             "uncommonReagents": 0,
@@ -1024,7 +623,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               4.5,
-              3,
+              3.0,
               1
             ],
             "uncommonReagents": 1,
@@ -1171,10 +770,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         }
       ]
@@ -1729,10 +1328,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -2546,7 +2145,7 @@
               1
             ],
             "uncommonReagents": 1,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -2775,7 +2374,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               2.5,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
             "score": 5.5
@@ -3100,10 +2699,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -3276,12 +2875,12 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "graduate",
             "stepScores": [
-              5,
+              5.0,
               1,
               1
             ],
             "uncommonReagents": 1,
-            "score": 8
+            "score": 8.0
           }
         }
       ]
@@ -3480,10 +3079,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -3647,7 +3246,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              3,
+              3.0,
               1,
               5.5
             ],
@@ -3976,7 +3575,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 12
+            "score": 12.0
           }
         }
       ]
@@ -4148,10 +3747,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -4284,7 +3883,7 @@
               7.5
             ],
             "uncommonReagents": 1,
-            "score": 13
+            "score": 13.0
           }
         }
       ]
@@ -4843,10 +4442,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -5008,7 +4607,7 @@
             "sigmaBondEvents": 11,
             "textbookLevel": "specialized",
             "stepScores": [
-              7,
+              7.0,
               5.5
             ],
             "uncommonReagents": 1,
@@ -5214,10 +4813,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -5345,10 +4944,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              7
+              7.0
             ],
             "uncommonReagents": 1,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -5706,13 +5305,13 @@
             "sigmaBondEvents": 12,
             "textbookLevel": "specialized",
             "stepScores": [
-              2,
+              2.0,
               1,
               1,
-              11
+              11.0
             ],
             "uncommonReagents": 1,
-            "score": 16
+            "score": 16.0
           }
         }
       ]
@@ -5924,11 +5523,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "graduate",
             "stepScores": [
-              4,
+              4.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -6061,11 +5660,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              6,
-              6
+              6.0,
+              6.0
             ],
             "uncommonReagents": 1,
-            "score": 13
+            "score": 13.0
           }
         }
       ]
@@ -6256,11 +5855,11 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              4,
+              4.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -6379,7 +5978,7 @@
               1
             ],
             "uncommonReagents": 0,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -6680,7 +6279,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               5.5,
-              3
+              3.0
             ],
             "uncommonReagents": 3,
             "score": 10.5
@@ -6936,10 +6535,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              5
+              5.0
             ],
             "uncommonReagents": 0,
-            "score": 6
+            "score": 6.0
           }
         },
         {
@@ -7066,11 +6665,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              8,
+              8.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -7266,10 +6865,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -7381,7 +6980,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 11
+            "score": 11.0
           }
         }
       ]
@@ -7570,10 +7169,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -7723,12 +7322,12 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              7,
-              2,
-              5
+              7.0,
+              2.0,
+              5.0
             ],
             "uncommonReagents": 3,
-            "score": 16
+            "score": 16.0
           }
         }
       ]
@@ -8687,7 +8286,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 8
+            "score": 8.0
           }
         },
         {
@@ -9718,11 +9317,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               1
             ],
             "uncommonReagents": 1,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -9850,7 +9449,7 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               2.5,
               1,
               1
@@ -10043,10 +9642,10 @@
             "sigmaBondEvents": 2,
             "textbookLevel": "graduate",
             "stepScores": [
-              3
+              3.0
             ],
             "uncommonReagents": 0,
-            "score": 3
+            "score": 3.0
           }
         },
         {
@@ -10186,7 +9785,7 @@
               5.5
             ],
             "uncommonReagents": 0,
-            "score": 10
+            "score": 10.0
           }
         }
       ]
@@ -10397,10 +9996,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -10538,7 +10137,7 @@
               10.5
             ],
             "uncommonReagents": 1,
-            "score": 15
+            "score": 15.0
           }
         }
       ]
@@ -10760,7 +10359,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               3.5,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
             "score": 6.5
@@ -10911,11 +10510,373 @@
             "sigmaBondEvents": 8,
             "textbookLevel": "specialized",
             "stepScores": [
-              11,
+              11.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 12
+            "score": 12.0
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "problems": [
+        {
+          "id": "jacs2026-hwe-olefination-acetal-hydrolysis-asperterpenoid",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Horner–Wadsworth–Emmons olefination followed in the same flask by acetal hydrolysis. NaN(SiMe3)2 deprotonates triethyl phosphonoacetate; the phosphonate carbanion adds to the methyl ketone carbonyl (C–C formed) to give an alkoxide, which attacks phosphorus to close the oxaphosphetane (O–P formed). The ring fragments (C–P and C–O broken) to the α,β-unsaturated ethyl ester and diethyl phosphate. On quenching with dilute aqueous HCl, the dimethyl acetal is protonated and loses methanol (C–O broken) to the oxocarbenium ion, water adds (C–O formed) to give the hemiacetal, and loss of the second methanol (C–O broken) gives the aldehyde.",
+          "source": {
+            "citation": "T. Wu, G. Liu, H. Wang, M. Cui, S.-H. Wang, D.-Y. Zhu, M. Zhu, H. Jiao, T. Zhang, X. Chen. Asymmetric Total Syntheses of (+)-Asperterpenoids D and E with a Concurrent Synthesis of ent-(-)-Homoverrucosanol. J. Am. Chem. Soc. 2026, 148, 48759-48765 (published online 7 Nov 2026).",
+            "doi": "10.1021/jacs.6c16353",
+            "context": "Step a of Scheme 2: keto acetal 10 (prepared from (S)-limonene) is olefinated with triethyl phosphonoacetate 11 and NaHMDS, and the reaction is quenched with dilute aqueous HCl, which also hydrolyses the dimethyl acetal, to give alkenal 12 (83%, E:Z 5:1). Solvent, temperature and amounts are in the SI (not read)."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-04 (main text and Scheme 2, step a; SI not read): reagents come from the scheme; solvent, temperature and amounts were not recorded and are not shown. The alkoxide adduct, oxaphosphetane, enoate, oxocarbenium ion and hemiacetal are drawn from the established mechanisms (not drawn in the paper). Structures without stereochemistry. A chemist should check keto acetal 10 and alkenal 12 against Scheme 2. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-08): keto acetal 10 matches CID 554341, triethyl phosphonoacetate CID 13345 and water CID 962 match; alkenal 12 has no PubChem entry.",
+          "substrate": {
+            "label": "Keto acetal 10 (7,7-dimethoxy-5-isopropylheptan-2-one)",
+            "smiles": "COC(CC(CCC(C)=O)C(C)C)OC"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Triethyl phosphonoacetate",
+                  "smiles": "CCOC(=O)CP(=O)(OCC)OCC"
+                },
+                {
+                  "text": "NaN(SiMe3)2"
+                }
+              ],
+              "conditions": "Solvent and temperature not shown in the scheme",
+              "intermediates": [
+                {
+                  "label": "Alkoxide adduct: the phosphonate carbanion carbon has bonded to the ketone carbon (C–C formed); the alkoxide attacks phosphorus next (O–P formed)",
+                  "forms": [
+                    "CCOC(=O)C(P(=O)(OCC)OCC)C(C)([O-])CCC(CC(OC)OC)C(C)C"
+                  ]
+                },
+                {
+                  "label": "Oxaphosphetane (O–P formed); it fragments next (C–P and C–O broken)",
+                  "forms": [
+                    "CCOC(=O)C1C(C)(CCC(CC(OC)OC)C(C)C)OP1([O-])(OCC)OCC"
+                  ]
+                },
+                {
+                  "label": "α,β-Unsaturated ethyl ester (C=C formed, diethyl phosphate released); the acetal is protonated on work-up next",
+                  "forms": [
+                    "CCOC(=O)C=C(C)CCC(CC(OC)OC)C(C)C"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Dilute aqueous HCl",
+                  "smiles": "O"
+                }
+              ],
+              "conditions": "Same flask, quench",
+              "intermediates": [
+                {
+                  "label": "Oxocarbenium ion: methanol has left the protonated acetal (C–O broken); water adds next (C–O formed)",
+                  "forms": [
+                    "CCOC(=O)C=C(C)CCC(CC=[O+]C)C(C)C",
+                    "CCOC(=O)C=C(C)CCC(C[CH+]OC)C(C)C"
+                  ]
+                },
+                {
+                  "label": "Hemiacetal (C–O formed); it loses the second methanol next (C–O broken)",
+                  "forms": [
+                    "CCOC(=O)C=C(C)CCC(CC(O)OC)C(C)C"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Alkenal 12",
+            "smiles": "CCOC(=O)C=C(C)CCC(CC=O)C(C)C"
+          },
+          "byproducts": "Sodium diethyl phosphate, hexamethyldisilazane, methanol (2 equiv)",
+          "mechanismRefs": [
+            "T. Wu et al. J. Am. Chem. Soc. 2026, 148, 48759-48765, Scheme 2 (step a).",
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 11 (Horner–Wadsworth–Emmons reaction) and ch. 11 (acetal hydrolysis)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 7
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 2 int 2",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Dilute aqueous HCl",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 5,
+            "sigmaBondEvents": 7,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 2
+          }
+        },
+        {
+          "id": "jacs2026-deconjugative-johnson-claisen-dienol-massadine",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "L. Kurti, B. Czako, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Claisen rearrangement, Johnson–Claisen variant); F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry, Part B, 5th ed., Springer, 2007, ch. 6 (orthoester Claisen rearrangement).",
+          "reaction": "Johnson–Claisen (orthoester Claisen) rearrangement of a dienyl allylic alcohol. Under propionic acid catalysis the secondary alcohol exchanges onto trimethyl orthoacetate (O–C formed, C–OMe broken) to give the mixed orthoester; loss of a second methanol (C–O broken) gives the dialkoxycarbenium ion, and loss of a proton gives the ketene acetal. The ketene acetal undergoes a [3,3]-sigmatropic rearrangement through the C3=C4 alkene of the diene (C–C formed at C4, allylic C–O broken), which moves that alkene to C2=C3, out of conjugation with the remaining C5=C6 alkene, and gives the symmetrical methyl dienoate.",
+          "source": {
+            "citation": "L. Prener, L. Postova Slavetinska, I. Cisarova, U. Jahn. Desymmetrization-Enabled Total Synthesis of Massadine. J. Am. Chem. Soc. 2026, 148, 50536-50544 (published online 13 Nov 2026).",
+            "doi": "10.1021/jacs.6c16182",
+            "context": "Scheme 2 and SI (Table S2, entry 6, large-scale procedure): dienol 17 (14.0 g, 37.6 mmol) in trimethyl orthoacetate (120 mL) with propionic acid (0.1 equiv) in a sealed pressure tube at 145 °C for 22 h gives the symmetrical dienoate 11 (74.5%), the starting material of the tandem aldol/dipolar cycloaddition."
+          },
+          "verified": false,
+          "verificationNote": "Full text and SI read from Europe PMC (PMC13822346; SI procedures and compound names of 17 and 11 read). The mixed orthoester, the dialkoxycarbenium ion and the ketene acetal are drawn from the established Johnson–Claisen mechanism (not drawn in the paper). Structures without stereochemistry (17 is (3E,5E); 11 is (E,E)). Structures from the SI names: (3E,5E)-1,7-bis(tert-butyldimethylsilyloxy)hept-3,5-dien-2-ol (17) and methyl (E)-6-(tert-butyldimethylsilyloxy)-3-[(E)-3-(tert-butyldimethylsilyloxy)prop-1-en-1-yl]hex-4-enoate (11). A chemist should check that 11 is drawn with both alkenes in the allylic positions. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-08): trimethyl orthoacetate matches CID 15050; dienol 17 and dienoate 11 have no PubChem entry (molecular formulas C19H40O3Si2 and C22H44O4Si2 agree with the HRMS data of the SI).",
+          "substrate": {
+            "label": "Dienol 17, (3E,5E)-1,7-bis(tert-butyldimethylsilyloxy)hept-3,5-dien-2-ol",
+            "smiles": "CC(C)(C)[Si](C)(C)OCC(O)C=CC=CCO[Si](C)(C)C(C)(C)C"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Trimethyl orthoacetate (solvent, about 3 mL per mmol)",
+                  "smiles": "COC(C)(OC)OC"
+                },
+                {
+                  "text": "Propionic acid (0.1 equiv)"
+                }
+              ],
+              "conditions": "Sealed pressure tube, 145 °C, 22 h",
+              "intermediates": [
+                {
+                  "label": "Mixed orthoester: the alcohol oxygen has bonded to the orthoester carbon (O–C formed, C–OMe broken); a second methanol leaves next",
+                  "forms": [
+                    "CC(C)(C)[Si](C)(C)OCC(OC(C)(OC)OC)C=CC=CCO[Si](C)(C)C(C)(C)C"
+                  ]
+                },
+                {
+                  "label": "Dialkoxycarbenium ion (C–OMe broken); loss of a proton from the methyl group gives the ketene acetal next",
+                  "forms": [
+                    "CC(C)(C)[Si](C)(C)OCC(OC(C)=[O+]C)C=CC=CCO[Si](C)(C)C(C)(C)C",
+                    "CC(C)(C)[Si](C)(C)OCC(O[C+](C)OC)C=CC=CCO[Si](C)(C)C(C)(C)C",
+                    "CC(C)(C)[Si](C)(C)OCC([O+]=C(C)OC)C=CC=CCO[Si](C)(C)C(C)(C)C"
+                  ]
+                },
+                {
+                  "label": "Ketene acetal (C=C formed); the [3,3]-sigmatropic rearrangement follows (C–C formed at C4, allylic C–O broken)",
+                  "forms": [
+                    "CC(C)(C)[Si](C)(C)OCC(OC(=C)OC)C=CC=CCO[Si](C)(C)C(C)(C)C"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Dienoate 11",
+            "smiles": "COC(=O)CC(C=CCO[Si](C)(C)C(C)(C)C)C=CCO[Si](C)(C)C(C)(C)C"
+          },
+          "byproducts": "Methanol (2 equiv)",
+          "mechanismRefs": [
+            "L. Prener et al. J. Am. Chem. Soc. 2026, 148, 50536-50544, Scheme 2 and SI (Table S2).",
+            "W. S. Johnson, L. Werthemann, W. R. Bartlett, T. J. Brocksom, T.-T. Li, D. J. Faulkner, M. R. Petersen. J. Am. Chem. Soc. 1970, 92, 741-743 (orthoester Claisen rearrangement).",
+            "L. Kurti, B. Czako, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Claisen rearrangement and its variants)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 10
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Trimethyl orthoacetate (solvent, about 3 mL per mmol)",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Trimethyl orthoacetate (solvent, about 3 mL per mmol)",
+              "atom": 4
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Trimethyl orthoacetate (solvent, about 3 mL per mmol)",
+              "atom": 3
+            },
+            {
+              "transition": "product",
+              "mol": "substrate",
+              "atom": 9
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 3,
+            "sigmaBondEvents": 5,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              4.5
+            ],
+            "uncommonReagents": 0,
+            "score": 4.5
+          }
+        },
+        {
+          "id": "jacs2026-hydroxymethylation-hydride-transfer-deformylation-damasterpene",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "One-pot α-hydroxymethylation, intramolecular hydride transfer and deformylation. Under NaH/HMPA, 1-(hydroxymethyl)benzotriazole releases formaldehyde (with benzotriazolide). The enolate of the α-branched aldehyde 22 adds to formaldehyde (C–C formed) to give the β-alkoxy aldehyde with a quaternary carbon. The alkoxide adds to a second formaldehyde (O–C formed), and the resulting hemiacetal alkoxide transfers a hydride from its CH2 to the neighbouring aldehyde carbonyl through a six-membered transition state (C–H formed at the aldehyde carbon; crossed Cannizzaro/Tishchenko-type). This reduces the aldehyde to a CH2O⁻ group and oxidises the hemiacetal to a formate ester, giving formate 24 (d.r. 1.6:1 at C1). Ammonia in methanol then attacks the formate carbonyl (C–N formed), and the tetrahedral intermediate expels the alkoxide (C–O broken), giving the 1,3-diol 25 and formamide.",
+          "source": {
+            "citation": "Y. Yamada, H. Fujino, M. Inoue. Total Synthesis of Damasterpenes II, IV, V, and VII. J. Am. Chem. Soc. 2026, 148, 48422-48430 (published online 30 Oct 2026).",
+            "doi": "10.1021/jacs.6c17218",
+            "context": "Step l of Scheme 2, one pot: aldehyde 22 is treated with 1-(hydroxymethyl)benzotriazole 23, NaH and HMPA in THF at 0 °C, which gives formate 24 (drawn in brackets, d.r. 1.6:1) through C-hydroxymethylation, aldehyde reduction and O-formylation; NH3 in MeOH (0 °C) is then added to the same pot to remove the formate, giving diol 25 (89%). Direct C1 methylation of 22 (MeI, NaH, HMPA) gave only epi-8."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-04 (main text; Scheme 2 image showing 22, 23, 24 and 25, and footnote l; SI not read): reagents and conditions come from the footnote; amounts are not given there. Formate 24 is drawn in the paper; the β-alkoxy aldehyde, the hemiacetal alkoxide and the tetrahedral intermediate of the deformylation are drawn from the mechanism the paper cites (C-hydroxymethylation, aldehyde reduction and O-formylation, ref 36; basic O-deformylation, ref 37); whether NH3 or methoxide attacks the formate is not stated. Structures without stereochemistry. A chemist should check the substitution pattern of the cyclopentane of 22 and 25 (C1 aldehyde, C3 OTBS, isopropylidene at C5 and the dioxolane at C4) against Scheme 2. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-08): 1-(hydroxymethyl)benzotriazole matches CID 224169 and ammonia CID 222; aldehyde 22 and diol 25 have no PubChem entry.",
+          "substrate": {
+            "label": "Aldehyde 22",
+            "smiles": "CC(=C)C1OC(C)(C)OC1C1C(C=O)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "1-(Hydroxymethyl)benzotriazole",
+                  "smiles": "OCn1nnc2ccccc21",
+                  "uncommon": true
+                },
+                {
+                  "text": "1-(Hydroxymethyl)benzotriazole (second equivalent)",
+                  "smiles": "OCn1nnc2ccccc21",
+                  "uncommon": true
+                },
+                {
+                  "text": "NaH"
+                },
+                {
+                  "text": "HMPA"
+                }
+              ],
+              "conditions": "THF, 0 °C",
+              "intermediates": [
+                {
+                  "label": "β-Alkoxy aldehyde: the enolate α-carbon has bonded to formaldehyde (C–C formed, quaternary carbon); the alkoxide adds to a second formaldehyde next (O–C formed)",
+                  "forms": [
+                    "CC(=C)C1OC(C)(C)OC1C1C(C=O)(C[O-])CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C",
+                    "CC(=C)C1OC(C)(C)OC1C1C(C=O)(CO)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C"
+                  ]
+                },
+                {
+                  "label": "Hemiacetal alkoxide (O–C formed); its CH2 transfers a hydride to the aldehyde carbon next (C–H formed)",
+                  "forms": [
+                    "CC(=C)C1OC(C)(C)OC1C1C(C=O)(COC[O-])CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C",
+                    "CC(=C)C1OC(C)(C)OC1C1C(C=O)(COCO)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C"
+                  ]
+                },
+                {
+                  "label": "Formate 24 (as its alkoxide): the aldehyde is reduced to CH2O⁻ and the hemiacetal oxidised to the formate ester; on the second reagent the formate carbonyl is attacked next",
+                  "forms": [
+                    "CC(=C)C1OC(C)(C)OC1C1C(C[O-])(COC=O)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C",
+                    "CC(=C)C1OC(C)(C)OC1C1C(CO)(COC=O)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "NH3 in MeOH",
+                  "smiles": "N"
+                }
+              ],
+              "conditions": "Same pot, 0 °C",
+              "intermediates": [
+                {
+                  "label": "Tetrahedral intermediate: ammonia has bonded to the formate carbon (C–N formed); the alkoxide is expelled next (C–O broken)",
+                  "forms": [
+                    "CC(=C)C1OC(C)(C)OC1C1C(CO)(COC([O-])N)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C",
+                    "CC(=C)C1OC(C)(C)OC1C1C(CO)(COC(O)N)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Diol 25",
+            "smiles": "CC(=C)C1OC(C)(C)OC1C1C(CO)(CO)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C"
+          },
+          "byproducts": "Benzotriazole (as its sodium salt), H2, formamide",
+          "mechanismRefs": [
+            "Y. Yamada, H. Fujino, M. Inoue. J. Am. Chem. Soc. 2026, 148, 48422-48430, Scheme 2 (step l) and main text (refs 36 and 37).",
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry, Part B, 5th ed., Springer, 2007, ch. 2 (aldol addition of formaldehyde and crossed Cannizzaro reduction, as in the pentaerythritol synthesis).",
+            "L. Kurti, B. Czako, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Cannizzaro reaction; Tishchenko reaction)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 11
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "1-(Hydroxymethyl)benzotriazole",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "1-(Hydroxymethyl)benzotriazole",
+              "atom": 2
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 4,
+            "sigmaBondEvents": 6,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              8.0,
+              1
+            ],
+            "uncommonReagents": 1,
+            "score": 10.0
           }
         }
       ]

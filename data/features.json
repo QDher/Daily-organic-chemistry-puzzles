@@ -4875,6 +4875,134 @@
    "heavyAtomChange": -12,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "jacs2026-deconjugative-johnson-claisen-dienol-massadine",
+   "date": "2026-12-10",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Johnson–Claisen (orthoester Claisen) rearrangement of a dienyl allylic alcohol. Under propionic acid catalysis the secondary alcohol exchanges onto trimethyl orthoacetate (O–C formed, C–OMe broken) to give the mixed orthoester; loss of a second methanol (C–O broken) gives the dialkoxycarbenium ion, and loss of a proton gives the ketene acetal. The ketene acetal undergoes a [3,3]-sigmatropic rearrangement through the C3=C4 alkene of the diene (C–C formed at C4, allylic C–O broken), which moves that alkene to C2=C3, out of conjugation with the remaining C5=C6 alkene, and gives the symmetrical methyl dienoate.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 5,
+   "stepLevels": [
+    "graduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 4.5,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 24,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 1,
+    "fsp3": 0.79,
+    "mw": 372.3
+   },
+   "product": {
+    "heavyAtoms": 28,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 6,
+    "stereocentres": 0,
+    "fsp3": 0.77,
+    "mw": 428.3
+   },
+   "heavyAtomChange": 4,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-hwe-olefination-acetal-hydrolysis-asperterpenoid",
+   "date": "2026-12-10",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Horner–Wadsworth–Emmons olefination followed in the same flask by acetal hydrolysis. NaN(SiMe3)2 deprotonates triethyl phosphonoacetate; the phosphonate carbanion adds to the methyl ketone carbonyl (C–C formed) to give an alkoxide, which attacks phosphorus to close the oxaphosphetane (O–P formed). The ring fragments (C–P and C–O broken) to the α,β-unsaturated ethyl ester and diethyl phosphate. On quenching with dilute aqueous HCl, the dimethyl acetal is protonated and loses methanol (C–O broken) to the oxocarbenium ion, water adds (C–O formed) to give the hemiacetal, and loss of the second methanol (C–O broken) gives the aldehyde.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 5,
+   "forms": 6,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 7,
+   "substrate": {
+    "heavyAtoms": 15,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 1,
+    "fsp3": 0.92,
+    "mw": 216.2
+   },
+   "product": {
+    "heavyAtoms": 17,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 1,
+    "fsp3": 0.71,
+    "mw": 240.2
+   },
+   "heavyAtomChange": 2,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-hydroxymethylation-hydride-transfer-deformylation-damasterpene",
+   "date": "2026-12-10",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "One-pot α-hydroxymethylation, intramolecular hydride transfer and deformylation. Under NaH/HMPA, 1-(hydroxymethyl)benzotriazole releases formaldehyde (with benzotriazolide). The enolate of the α-branched aldehyde 22 adds to formaldehyde (C–C formed) to give the β-alkoxy aldehyde with a quaternary carbon. The alkoxide adds to a second formaldehyde (O–C formed), and the resulting hemiacetal alkoxide transfers a hydride from its CH2 to the neighbouring aldehyde carbonyl through a six-membered transition state (C–H formed at the aldehyde carbon; crossed Cannizzaro/Tishchenko-type). This reduces the aldehyde to a CH2O⁻ group and oxidises the hemiacetal to a formate ester, giving formate 24 (d.r. 1.6:1 at C1). Ammonia in methanol then attacks the formate carbonyl (C–N formed), and the tetrahedral intermediate expels the alkoxide (C–O broken), giving the 1,3-diol 25 and formamide.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 4,
+   "forms": 8,
+   "stepLevels": [
+    "specialized",
+    "undergraduate"
+   ],
+   "reagents": 5,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 2,
+   "hints": 3,
+   "difficultyScore": 10,
+   "sigmaBondEvents": 6,
+   "substrate": {
+    "heavyAtoms": 28,
+    "rings": 2,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 5,
+    "fsp3": 0.78,
+    "mw": 408.3
+   },
+   "product": {
+    "heavyAtoms": 30,
+    "rings": 2,
+    "aromaticRings": 0,
+    "heteroatoms": 6,
+    "stereocentres": 4,
+    "fsp3": 0.83,
+    "mw": 440.3
+   },
+   "heavyAtomChange": 2,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }

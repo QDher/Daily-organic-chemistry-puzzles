@@ -162,13 +162,14 @@
     "jacs2026-ticl4-allenylsilane-annulation-arnicenone",
     "os1959-vilsmeier-haack-indole-3-aldehyde",
     "os1971-shapiro-camphor-tosylhydrazone-bornene",
-    "os1986-schreiber-ozonolysis-cyclohexene-methyl-oxohexanoate"
+    "os1986-schreiber-ozonolysis-cyclohexene-methyl-oxohexanoate",
+    "jacs2026-caglioti-lialh4-tosylhydrazone-damasterpene"
    ],
    "evidence": {
-    "ratings": 12,
-    "distinctProblems": 10,
-    "meanStars": 3.75,
-    "results": 19
+    "ratings": 13,
+    "distinctProblems": 11,
+    "meanStars": 3.69,
+    "results": 21
    },
    "firstSeen": "2026-11-10",
    "lastSeen": "2026-12-07",
@@ -823,6 +824,50 @@
      "notReadable": 0,
      "shape": 0,
      "score": 0,
+     "other": 0
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "targetDate": "2026-12-10",
+   "store": "ok",
+   "results": 124,
+   "ratings": 35,
+   "remarks": 27,
+   "newObservations": [],
+   "updated": [
+    "graduate-level-low-ratings"
+   ],
+   "newProposals": [],
+   "note": "One new rating with a short remark since the previous run (graduate problem jacs2026-caglioti-lialh4-tosylhydrazone-damasterpene, 3 stars; the remark gives no reason and names no structure, judged 'fine' in step 3d); it is counted in graduate-level-low-ratings (13 ratings on 11 graduate problems, mean 3.69). 124 results after ignoring rows whose problem_id is in neither data/problems.json nor the archive. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Undergraduate and advanced problems written from sequences with details recorded from the institutional readings of 2026-12-04; graduate problem from the Europe PMC full text and SI of the massadine paper. Candidates screened from titles only (no abstracts fetched).",
+   "tierA": {
+    "applied": [],
+    "skipped": 1
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 1
+   },
+   "published": true,
+   "search": {
+    "candidates": 1078,
+    "readable": 363,
+    "readableUnused": 341,
+    "readableMethod": 221,
+    "screened": 25,
+    "read": 1,
+    "open": {
+     "advanced": 44,
+     "graduate": 20,
+     "undergraduate": 0
+    },
+    "rejected": {
+     "used": 3,
+     "notReadable": 0,
+     "shape": 0,
+     "score": 1,
      "other": 0
     }
    }

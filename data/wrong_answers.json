@@ -257,6 +257,15 @@
    },
    "examples": []
   },
+  "jacs2026-wittig-methylenation-lioh-saponification-damasterpene": {
+   "rejected": 6,
+   "visitors": 6,
+   "categories": {
+    "fragment_difference": 4,
+    "isomer": 2
+   },
+   "examples": []
+  },
   "jcsp1982-dabco-acrylate-acetaldehyde-integerrinecic": {
    "rejected": 3,
    "visitors": 3,
