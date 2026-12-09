@@ -84,6 +84,10 @@ init().then(R => {
       for (const k of ['reaction', 'source', 'substrate', 'steps', 'product', 'mechanismRefs', 'hints', 'difficulty', 'textbookLevel'])
         if (!(k in P)) err(w, `missing field "${k}"`);
       if (!P.source || !/^10\.\d{4,9}\//.test(P.source.doi || '')) err(w, 'source.doi missing or malformed');
+      for (const [smi, xy] of Object.entries(P.layouts || {})) {   // 2D layouts written by curate.py
+        const m = R.get_mol(smi), n = m ? m.get_num_atoms() : -1; if (m) m.delete();
+        if (!Array.isArray(xy) || xy.length !== n || xy.some(q => !Array.isArray(q) || q.length !== 2 || !q.every(Number.isFinite))) err(w, 'layout does not match its SMILES: ' + smi);
+      }
       leakErrors(P).forEach(m => err(w, 'mechanism indicated before solving: ' + m));
       // source.type (optional): "methodology" = paper reporting a new reaction; its advanced problem may have one
       // step when that step is specialized and has at least 3 distinct intermediates (decision of 2026-12-03).
