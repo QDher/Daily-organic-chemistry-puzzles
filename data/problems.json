@@ -40,6 +40,10 @@
                   "forms": [
                     "COC([O-])(O)C1C2CCCN2C2CCCN2C1=O",
                     "COC(O)(O)C1C2CCCN2C2CCCN2C1=O"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 },
                 {
@@ -47,6 +51,10 @@
                   "forms": [
                     "[O-]C(=O)C1C2CCCN2C2CCCN2C1=O",
                     "OC(=O)C1C2CCCN2C2CCCN2C1=O"
+                  ],
+                  "hint": [
+                    1,
+                    3
                   ]
                 }
               ],
@@ -130,6 +138,10 @@
                   "forms": [
                     "CC(=O)C(C)(O)NCCc1c[nH]c2ccccc12",
                     "CC(=O)C(C)([O-])[NH2+]CCc1c[nH]c2ccccc12"
+                  ],
+                  "hint": [
+                    3,
+                    5
                   ]
                 },
                 {
@@ -137,6 +149,10 @@
                   "forms": [
                     "CC(=O)C(C)=[NH+]CCc1c[nH]c2ccccc12",
                     "CC(=O)C(C)=NCCc1c[nH]c2ccccc12"
+                  ],
+                  "hint": [
+                    3,
+                    9
                   ]
                 },
                 {
@@ -144,6 +160,11 @@
                   "forms": [
                     "CC(=O)C1(C)NCC[C+]2c3ccccc3NC21",
                     "CC(=O)C1(C)NCCC2=C3C=CC=CC3=[NH+]C21"
+                  ],
+                  "hint": [
+                    8,
+                    15,
+                    16
                   ]
                 }
               ],
@@ -226,6 +247,10 @@
                   "label": "Hemithioketal (thiol adds to the activated C=O; C–S formed)",
                   "forms": [
                     "CC12C(=O)CC3(C)CCCC13CCC2(O)SCCS"
+                  ],
+                  "hint": [
+                    13,
+                    14
                   ]
                 },
                 {
@@ -233,12 +258,19 @@
                   "forms": [
                     "CC12C(=O)CC3(C)CCCC13CCC2=[S+]CCS",
                     "CC12C(=O)CC3(C)CCCC13CC[C+]2SCCS"
+                  ],
+                  "hint": [
+                    13,
+                    17
                   ]
                 },
                 {
                   "label": "1,3-Dithiolane after attack of the second SH (C–S formed) — isolated",
                   "forms": [
                     "CC12C(=O)CC3(C)CCCC13CCC24SCCS4"
+                  ],
+                  "hint": [
+                    2
                   ]
                 }
               ],
@@ -261,6 +293,11 @@
                   "label": "Oxaphosphetane ([2+2] of the methylene ylide with the C=O; C–C and P–O formed)",
                   "forms": [
                     "CC12C5(CP(c6ccccc6)(c6ccccc6)(c6ccccc6)O5)CC3(C)CCCC13CCC24SCCS4"
+                  ],
+                  "hint": [
+                    2,
+                    3,
+                    4
                   ]
                 }
               ],
@@ -371,36 +408,59 @@
                   "label": "Hemiaminal (MeNH₂ adds to one CHO; C–N formed)",
                   "forms": [
                     "CNC(O)CCC=O"
+                  ],
+                  "hint": [
+                    1,
+                    6
                   ]
                 },
                 {
                   "label": "1-Methylpyrrolidine-2,5-diol (N adds to the second CHO; ring closed)",
                   "forms": [
                     "CN1C(O)CCC1O"
+                  ],
+                  "hint": [
+                    2,
+                    3
                   ]
                 },
                 {
                   "label": "N-Methyl-1-pyrrolinium ion (loss of water; C–O broken)",
                   "forms": [
                     "C[N+]1=CCCC1O"
+                  ],
+                  "hint": [
+                    2
                   ]
                 },
                 {
                   "label": "Mannich adduct (enol of acetonedicarboxylic acid adds to the iminium C; C–C formed)",
                   "forms": [
                     "CN1C(O)CCC1C(C(=O)O)C(=O)CC(=O)O"
+                  ],
+                  "hint": [
+                    2,
+                    3
                   ]
                 },
                 {
                   "label": "Second iminium ion (loss of water at C5)",
                   "forms": [
                     "C[N+]1=CCCC1C(C(=O)O)C(=O)CC(=O)O"
+                  ],
+                  "hint": [
+                    2,
+                    12
                   ]
                 },
                 {
                   "label": "Tropinone-2,4-dicarboxylic acid (intramolecular Mannich addition; second C–C bond, bicycle closed)",
                   "forms": [
                     "CN1C2CCC1C(C(=O)O)C(=O)C2C(=O)O"
+                  ],
+                  "hint": [
+                    6,
+                    7
                   ]
                 }
               ]
@@ -420,6 +480,10 @@
                   "forms": [
                     "CN1C2CCC1CC(=O)C2C(=O)O",
                     "CN1C2CCC1C(C(=O)O)C(O)=C2"
+                  ],
+                  "hint": [
+                    9,
+                    10
                   ]
                 }
               ]
@@ -504,18 +568,30 @@
                   "label": "Hemiaminal (amine adds to the isobutyryl ketone; C–N formed)",
                   "forms": [
                     "CC(C)C(O)(NCCC1CC(CC(=O)OC(C)(C)C)OC(C)(C)O1)C(C(=O)Nc1ccccc1)C(c1ccccc1)C(=O)c1ccc(F)cc1"
+                  ],
+                  "hint": [
+                    5,
+                    41
                   ]
                 },
                 {
                   "label": "2,5-Dihydroxypyrrolidine (N adds to the aryl ketone; second C–N bond, ring closed)",
                   "forms": [
                     "CC(C)C1(O)N(CCC2CC(CC(=O)OC(C)(C)C)OC(C)(C)O2)C(O)(c2ccc(F)cc2)C(c2ccccc2)C1C(=O)Nc1ccccc1"
+                  ],
+                  "hint": [
+                    3,
+                    4
                   ]
                 },
                 {
                   "label": "2-Hydroxy-2,3-dihydropyrrole after the first dehydration (C–O broken)",
                   "forms": [
                     "CC(C)C1=C(C(=O)Nc2ccccc2)C(c2ccccc2)C(O)(c2ccc(F)cc2)N1CCC1CC(CC(=O)OC(C)(C)C)OC(C)(C)O1"
+                  ],
+                  "hint": [
+                    21,
+                    22
                   ]
                 }
               ]
@@ -555,10 +631,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -598,12 +674,19 @@
                   "label": "O-Silyl iminium ion (silylium transferred to the lactam O; O–Si formed)",
                   "forms": [
                     "C[SiH](C)O[Si](C)(C)OC1=[N+]2CCCC2N2CCCC2C1"
+                  ],
+                  "hint": [
+                    8
                   ]
                 },
                 {
                   "label": "O-Silyl hemiaminal (hydride delivered to the iminium C)",
                   "forms": [
                     "C[SiH](C)O[Si](C)(C)OC1CC2CCCN2C2CCCN12"
+                  ],
+                  "hint": [
+                    7,
+                    8
                   ]
                 }
               ]
@@ -623,6 +706,9 @@
                   "label": "Cyclic iminium ion (loss of the siloxide; C–O broken)",
                   "forms": [
                     "C1=[N+]2CCCC2N2CCCC2C1"
+                  ],
+                  "hint": [
+                    0
                   ]
                 }
               ]
@@ -717,18 +803,30 @@
                   "label": "Tetrahedral alkoxide: the ester enolate adds to one carbonyl of diethyl oxalate (C–C formed)",
                   "forms": [
                     "CCOC(=O)C([O-])(OCC)C(C(=O)OCC)C(C)(C)CC(=O)OCC"
+                  ],
+                  "hint": [
+                    5,
+                    7
                   ]
                 },
                 {
                   "label": "α-Oxalyl ester after loss of ethoxide (C–O broken); deprotonated to its stabilized enolate under the conditions",
                   "forms": [
                     "CCOC(=O)C(=O)C(C(=O)OCC)C(C)(C)CC(=O)OCC"
+                  ],
+                  "hint": [
+                    3,
+                    16
                   ]
                 },
                 {
                   "label": "Cyclic tetrahedral alkoxide: the enolate of the second ester attacks the remaining oxalyl ester carbonyl (five-membered ring, C–C formed)",
                   "forms": [
                     "CCOC(=O)C1C(=O)C([O-])(OCC)C(C(=O)OCC)C1(C)C"
+                  ],
+                  "hint": [
+                    8,
+                    10
                   ]
                 }
               ]
@@ -817,18 +915,30 @@
                   "label": "N-Nitrosamine (the amine attacks the nitrosating species from nitrous acid; N–N formed)",
                   "forms": [
                     "O=NNC(CC(=O)O)C(=O)O"
+                  ],
+                  "hint": [
+                    0
                   ]
                 },
                 {
                   "label": "Alkyldiazonium ion after tautomerization to the diazohydroxide and loss of water (N–O broken)",
                   "forms": [
                     "N#[N+]C(CC(=O)O)C(=O)O"
+                  ],
+                  "hint": [
+                    1,
+                    2,
+                    9
                   ]
                 },
                 {
                   "label": "α-Lactone: the neighbouring α-carboxylate displaces N₂ (C–N broken, C–O formed; first inversion)",
                   "forms": [
                     "O=C1OC1CC(=O)O"
+                  ],
+                  "hint": [
+                    2,
+                    3
                   ]
                 }
               ]
@@ -908,18 +1018,30 @@
                   "label": "Six-membered Pd(II) chelate of the carboxylate and the tertiary alkoxide (two O–Pd bonds formed)",
                   "forms": [
                     "O=C1O[Pd]OC2(CC(C(C)=O)CCC2C)C1CCC1(C)OCCO1"
+                  ],
+                  "hint": [
+                    3
                   ]
                 },
                 {
                   "label": "Pd(IV) fluoride chelate after oxidation by Selectfluor (Pd–F formed; MeCN ligands omitted)",
                   "forms": [
                     "O=C1O[Pd+](F)OC2(CC(C(C)=O)CCC2C)C1CCC1(C)OCCO1"
+                  ],
+                  "hint": [
+                    1,
+                    14,
+                    16
                   ]
                 },
                 {
                   "label": "Ring-expanded cycloheptanone: concerted anti-periplanar migration of the methyl-bearing ring carbon to the α-carbon with loss of CO₂ and Pd(II) (C–C broken and formed, C–CO₂ broken)",
                   "forms": [
                     "CC(=O)C1CCC(C)C(CCC2(C)OCCO2)C(=O)C1"
+                  ],
+                  "hint": [
+                    11,
+                    16
                   ]
                 }
               ]
@@ -940,12 +1062,19 @@
                   "forms": [
                     "CC(=O)C1CCC(C)C(CCC(C)=[O+]CCO)C(=O)C1",
                     "CC(=O)C1CCC(C)C(CC[C+](C)OCCO)C(=O)C1"
+                  ],
+                  "hint": [
+                    11
                   ]
                 },
                 {
                   "label": "Hemiketal (water adds to the oxocarbenium ion; C–O formed)",
                   "forms": [
                     "CC(=O)C1CCC(C)C(CCC(C)(O)OCCO)C(=O)C1"
+                  ],
+                  "hint": [
+                    11,
+                    14
                   ]
                 }
               ]
@@ -1059,18 +1188,27 @@
                   "label": "α-Chloro ketone (enolate attacks Cl of hypochlorite; C–Cl formed)",
                   "forms": [
                     "COc1ccc(C(=O)CCl)cc1OC"
+                  ],
+                  "hint": [
+                    8
                   ]
                 },
                 {
                   "label": "α,α-Dichloro ketone (second enolization and chlorination; the first Cl makes the remaining α-H more acidic)",
                   "forms": [
                     "COc1ccc(C(=O)C(Cl)Cl)cc1OC"
+                  ],
+                  "hint": [
+                    8
                   ]
                 },
                 {
                   "label": "Trichloromethyl ketone (third chlorination)",
                   "forms": [
                     "COc1ccc(C(=O)C(Cl)(Cl)Cl)cc1OC"
+                  ],
+                  "hint": [
+                    6
                   ]
                 },
                 {
@@ -1078,6 +1216,10 @@
                   "forms": [
                     "COc1ccc(C([O-])(O)C(Cl)(Cl)Cl)cc1OC",
                     "COc1ccc(C(O)(O)C(Cl)(Cl)Cl)cc1OC"
+                  ],
+                  "hint": [
+                    6,
+                    9
                   ]
                 }
               ]
@@ -1166,30 +1308,48 @@
                   "label": "Open-chain hydroxy aldehyde (ring–chain equilibrium of the hemiacetal: C–O broken); epimerization α to the aldehyde occurs at this stage",
                   "forms": [
                     "O=CC1OC(C)(C)OC1C(O)CO"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
                   "label": "Alkoxide adduct: the dimethyl diazomethylphosphonate anion (formed by methanolysis of the acetyl group) adds to the aldehyde (C–C formed)",
                   "forms": [
                     "[O-]C(C1OC(C)(C)OC1C(O)CO)C(=[N+]=[N-])P(=O)(OC)OC"
+                  ],
+                  "hint": [
+                    0,
+                    16
                   ]
                 },
                 {
                   "label": "Oxaphosphetane (alkoxide attacks phosphorus: O–P formed)",
                   "forms": [
                     "[O-]P1(OC)(OC)OC(C2OC(C)(C)OC2C(O)CO)C1=[N+]=[N-]"
+                  ],
+                  "hint": [
+                    1,
+                    6,
+                    7
                   ]
                 },
                 {
                   "label": "Vinyl diazo compound after cycloreversion (C–O and C–P broken; dimethyl phosphate released)",
                   "forms": [
                     "[N-]=[N+]=C=CC1OC(C)(C)OC1C(O)CO"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
                   "label": "Vinylidene carbene after loss of N₂ (C–N broken)",
                   "forms": [
                     "[C]=CC1OC(C)(C)OC1C(O)CO"
+                  ],
+                  "hint": [
+                    0
                   ]
                 }
               ]
@@ -1284,6 +1444,10 @@
                   "label": "Triethylsilyl dienol ether: 1,4-hydrosilylation of the C19=C8–C9=O enone (H delivered to C19, Si–O formed; via Rh(III) silyl hydride and an O-bound Rh enolate)",
                   "forms": [
                     "CCC1OC(=O)C(C)C(=O)C(C)C(OC2OC(C)CC(N(C)C)C2OC(=O)c2ccccc2)C(C)CC(C)=C(O[Si](CC)(CC)CC)C=CC1C"
+                  ],
+                  "hint": [
+                    38,
+                    39
                   ]
                 }
               ]
@@ -1307,12 +1471,19 @@
                   "forms": [
                     "CCC1OC(=O)C(C)C(=O)C(C)C(OC2OC(C)CC(N(C)C)C2OC(=O)c2ccccc2)C(C)CC(C)C(=[O+][Si](CC)(CC)CC)C=CC1C",
                     "CCC1OC(=O)C(C)C(=O)C(C)C(OC2OC(C)CC(N(C)C)C2OC(=O)c2ccccc2)C(C)CC(C)[C+](O[Si](CC)(CC)CC)C=CC1C"
+                  ],
+                  "hint": [
+                    39,
+                    40
                   ]
                 },
                 {
                   "label": "2′-O-Benzoylnarbomycin after loss of the triethylsilyl group (Si–O broken)",
                   "forms": [
                     "CCC1OC(=O)C(C)C(=O)C(C)C(OC2OC(C)CC(N(C)C)C2OC(=O)c2ccccc2)C(C)CC(C)C(=O)C=CC1C"
+                  ],
+                  "hint": [
+                    25
                   ]
                 }
               ]
@@ -1333,6 +1504,10 @@
                   "forms": [
                     "CCC1OC(=O)C(C)C(=O)C(C)C(OC2OC(C)CC(N(C)C)C2OC([O-])(OC)c2ccccc2)C(C)CC(C)C(=O)C=CC1C",
                     "CCC1OC(=O)C(C)C(=O)C(C)C(OC2OC(C)CC(N(C)C)C2OC(O)(OC)c2ccccc2)C(C)CC(C)C(=O)C=CC1C"
+                  ],
+                  "hint": [
+                    24,
+                    25
                   ]
                 }
               ]
@@ -1372,7 +1547,7 @@
               1
             ],
             "uncommonReagents": 1,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -1416,12 +1591,20 @@
                   "forms": [
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)OC([O-])(Cl)OCC",
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)OC(O)(Cl)OCC"
+                  ],
+                  "hint": [
+                    33,
+                    35
                   ]
                 },
                 {
                   "label": "Mixed carboxylic–carbonic anhydride (C–Cl broken)",
                   "forms": [
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)OC(=O)OCC"
+                  ],
+                  "hint": [
+                    30,
+                    32
                   ]
                 }
               ]
@@ -1444,6 +1627,11 @@
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)N1C=CC(=[N+](C)C)C=C1.CCOC([O-])=O",
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)[n+]1ccc(N(C)C)cc1",
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C(=O)N1C=CC(=[N+](C)C)C=C1"
+                  ],
+                  "hint": [
+                    30,
+                    43,
+                    44
                   ]
                 },
                 {
@@ -1451,6 +1639,10 @@
                   "forms": [
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C([O-])(OCC)[n+]1ccc(N(C)C)cc1",
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C([O-])(OCC)N1C=CC(=[N+](C)C)C=C1"
+                  ],
+                  "hint": [
+                    30,
+                    35
                   ]
                 }
               ]
@@ -1537,6 +1729,10 @@
                     "[O-]C1(C[Si](C)(C)C)CCC23C(C)CCC3C2(C)C2CC3C(C(C)C)CCC3(C)CC12",
                     "OC1(C[Si](C)(C)C)CCC23C(C)CCC3C2(C)C2CC3C(C(C)C)CCC3(C)CC12",
                     "[Li]OC1(C[Si](C)(C)C)CCC23C(C)CCC3C2(C)C2CC3C(C(C)C)CCC3(C)CC12"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 }
               ]
@@ -1558,6 +1754,10 @@
                   "label": "β-Silyl tertiary carbocation after loss of water from the protonated alcohol (C–O broken)",
                   "forms": [
                     "[C+]1(C[Si](C)(C)C)CCC23C(C)CCC3C2(C)C2CC3C(C(C)C)CCC3(C)CC12"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 }
               ]
@@ -1601,7 +1801,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               2.5,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
             "score": 5.5
@@ -1644,12 +1844,19 @@
                   "forms": [
                     "CC(C)=C1CCC(C)[CH]CC1=[O+][Si](C)(C)C",
                     "CC(C)=C1CCC(C)[CH]C[C+]1O[Si](C)(C)C"
+                  ],
+                  "hint": [
+                    11,
+                    12
                   ]
                 },
                 {
                   "label": "β-Keto radical after loss of the trimethylsilyl group (Si–O broken)",
                   "forms": [
                     "CC(C)=C1CCC(C)[CH]CC1=O"
+                  ],
+                  "hint": [
+                    8
                   ]
                 },
                 {
@@ -1663,6 +1870,10 @@
                   "label": "Diketone 33 (3-(3-oxobutyl)cycloheptanone), formed when the enolate is protonated; isolated before the second operation",
                   "forms": [
                     "CC(C)=C1CCC(C)C(CCC(C)=O)CC1=O"
+                  ],
+                  "hint": [
+                    11,
+                    14
                   ]
                 }
               ]
@@ -1682,6 +1893,10 @@
                   "forms": [
                     "CC(C)=C1CCC(C)C2CCC(C)(O)C2C1=O",
                     "CC(C)=C1CCC(C)C2CCC(C)([O-])C2C1=O"
+                  ],
+                  "hint": [
+                    11,
+                    13
                   ]
                 }
               ]
@@ -1794,6 +2009,10 @@
                   "forms": [
                     "CC1(C)CCCC2(C)C1CCC1(C)OC([O-])CC21",
                     "CC1(C)CCCC2(C)C1CCC1(C)OC(O)CC21"
+                  ],
+                  "hint": [
+                    13,
+                    14
                   ]
                 },
                 {
@@ -1801,6 +2020,9 @@
                   "forms": [
                     "CC1(C)CCCC2(C)C1CCC(C)([O-])C2CC=O",
                     "CC1(C)CCCC2(C)C1CCC(C)(O)C2CC=O"
+                  ],
+                  "hint": [
+                    16
                   ]
                 }
               ]
@@ -1878,12 +2100,21 @@
                   "forms": [
                     "CCCCCC(=O)C(C([O-])C1C(OC(C)=O)CC2OC(=O)CC12)P(=O)(OC)OC",
                     "CCCCCC(=O)C(C(O)C1C(OC(C)=O)CC2OC(=O)CC12)P(=O)(OC)OC"
+                  ],
+                  "hint": [
+                    9,
+                    23
                   ]
                 },
                 {
                   "label": "Oxaphosphetane: the alkoxide oxygen bonds to phosphorus (P–O formed)",
                   "forms": [
                     "CCCCCC(=O)C1C(C2C(OC(C)=O)CC3OC(=O)CC23)OP1([O-])(OC)OC"
+                  ],
+                  "hint": [
+                    7,
+                    8,
+                    22
                   ]
                 }
               ]
@@ -1926,10 +2157,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -1970,12 +2201,20 @@
                   "forms": [
                     "CC12CCCC(C)(C1CCc1cc([Li])c(OS(=O)(=O)C(F)(F)F)cc12)C(=O)O",
                     "CC12CCCC(C)(C1CCC1=C[C-]=C(OS(=O)(=O)C(F)(F)F)C=C12)C(=O)O"
+                  ],
+                  "hint": [
+                    12,
+                    13,
+                    14
                   ]
                 },
                 {
                   "label": "Aryne after loss of LiOTf (C–O bond to the triflate broken)",
                   "forms": [
                     "CC12CCCC(C)(C1CCC1=CC#CC=C12)C(=O)O"
+                  ],
+                  "hint": [
+                    12
                   ]
                 },
                 {
@@ -1983,6 +2222,10 @@
                   "forms": [
                     "CC12CCCC(C)(C1CCc1cc3c(cc12)C4(OC)C=CC3O4)C(=O)O",
                     "CC12CCCC(C)(C1CCc1cc3c(cc12)C4C=CC3(OC)O4)C(=O)O"
+                  ],
+                  "hint": [
+                    16,
+                    22
                   ]
                 }
               ]
@@ -2004,6 +2247,11 @@
                     "CC12CCCC(C)(C1CCc1cc3c(cc12)C(O)C=CC3=[O+]C)C(=O)O",
                     "CC12CCCC(C)(C1CCc1cc3c(cc12)[C+](OC)C=CC3O)C(=O)O",
                     "CC12CCCC(C)(C1CCc1cc3c(cc12)C(O)C=C[C+]3OC)C(=O)O"
+                  ],
+                  "hint": [
+                    16,
+                    19,
+                    21
                   ]
                 },
                 {
@@ -2011,6 +2259,9 @@
                   "forms": [
                     "CC12CCCC(C)(C1CCc1cc3c(cc12)c(OC)ccc3O)C(=O)O",
                     "CC12CCCC(C)(C1CCc1cc3c(cc12)c(O)ccc3OC)C(=O)O"
+                  ],
+                  "hint": [
+                    22
                   ]
                 }
               ]
@@ -2033,6 +2284,9 @@
                   "label": "1,4-Dimethoxynaphthalene carboxylic acid: the naphthoxide is O-methylated by dimethyl sulfate (O–C formed)",
                   "forms": [
                     "CC12CCCC(C)(C1CCc1cc3c(cc12)c(OC)ccc3OC)C(=O)O"
+                  ],
+                  "hint": [
+                    26
                   ]
                 }
               ]
@@ -2102,12 +2356,12 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "graduate",
             "stepScores": [
-              5,
+              5.0,
               1,
               1
             ],
             "uncommonReagents": 1,
-            "score": 8
+            "score": 8.0
           }
         }
       ]
@@ -2158,6 +2412,9 @@
                     "[O+]#CCCC(=O)[O-]",
                     "O=[C+]CCC(=O)O",
                     "O=[C+]CCC(=O)[O-]"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
@@ -2167,6 +2424,11 @@
                     "OC(=O)CCC(=O)C1C=C[CH+]C=C1",
                     "[O-]C(=O)CCC(=O)C1C=CC=C[CH+]1",
                     "[O-]C(=O)CCC(=O)C1C=C[CH+]C=C1"
+                  ],
+                  "hint": [
+                    7,
+                    8,
+                    10
                   ]
                 }
               ]
@@ -2250,6 +2512,9 @@
                   "label": "Bicyclic cyclopropanone (bicyclo[3.1.0]hexan-6-one): the enolate carbon displaces chloride (C–C formed, C–Cl broken)",
                   "forms": [
                     "O=C1C2CCCC12"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
@@ -2257,6 +2522,10 @@
                   "forms": [
                     "COC1([O-])C2CCCC12",
                     "COC1(O)C2CCCC12"
+                  ],
+                  "hint": [
+                    2,
+                    8
                   ]
                 }
               ]
@@ -2306,10 +2575,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -2344,6 +2613,10 @@
                   "label": "Primary alkyllithium 18 (lithium–iodine exchange: C–I broken, C–Li formed)",
                   "forms": [
                     "[Li]CC1C(C)=CCCC1(C)C1OCCO1"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 }
               ]
@@ -2364,6 +2637,10 @@
                   "forms": [
                     "[O-]C(N(C)OC)(CC1C(C)=CCCC1(C)C1OCCO1)C1CCC(C2(C)CO2)CC=1",
                     "OC(N(C)OC)(CC1C(C)=CCCC1(C)C1OCCO1)C1CCC(C2(C)CO2)CC=1"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 }
               ]
@@ -2382,6 +2659,9 @@
                   "label": "Enone 21 (isolated, 55%): the tetrahedral intermediate collapses and N,O-dimethylhydroxylamine is released (C–N broken)",
                   "forms": [
                     "O=C(CC1C(C)=CCCC1(C)C1OCCO1)C1CCC(C2(C)CO2)CC=1"
+                  ],
+                  "hint": [
+                    4
                   ]
                 }
               ]
@@ -2405,6 +2685,10 @@
                   "label": "Tertiary radical: H atom transferred from the iron hydride to the less substituted alkene carbon (C–H formed)",
                   "forms": [
                     "O=C(CC1[C](C)CCCC1(C)C1OCCO1)C1CCC(C2(C)CO2)CC=1"
+                  ],
+                  "hint": [
+                    4,
+                    25
                   ]
                 },
                 {
@@ -2473,7 +2757,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              3,
+              3.0,
               1,
               5.5
             ],
@@ -2522,6 +2806,11 @@
                   "forms": [
                     "BrNC(=O)c1cccnc1",
                     "Br[N-]C(=O)c1cccnc1"
+                  ],
+                  "hint": [
+                    0,
+                    1,
+                    4
                   ]
                 }
               ]
@@ -2536,6 +2825,9 @@
                   "label": "3-Pyridyl isocyanate: the pyridyl group migrates from the carbonyl carbon to nitrogen as bromide leaves (C–C broken, C–N formed, N–Br broken)",
                   "forms": [
                     "O=C=Nc1cccnc1"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
@@ -2543,6 +2835,10 @@
                   "forms": [
                     "[O-]C(=O)Nc1cccnc1",
                     "OC(=O)Nc1cccnc1"
+                  ],
+                  "hint": [
+                    1,
+                    3
                   ]
                 }
               ]
@@ -2621,6 +2917,10 @@
                   "forms": [
                     "N#C[CH-]CC1CCCCC1=[N+]1CCCC1",
                     "[N-]=C=CCC1CCCCC1=[N+]1CCCC1"
+                  ],
+                  "hint": [
+                    4,
+                    9
                   ]
                 },
                 {
@@ -2628,6 +2928,9 @@
                   "forms": [
                     "N#CCCC1=C(N2CCCC2)CCCC1",
                     "N#CCCC1CCCC=C1N1CCCC1"
+                  ],
+                  "hint": [
+                    5
                   ]
                 }
               ]
@@ -2647,6 +2950,10 @@
                   "label": "Carbinolamine: the enamine is protonated on carbon to the iminium ion and water adds to the iminium carbon (C–O formed)",
                   "forms": [
                     "N#CCCC1CCCCC1(O)N1CCCC1"
+                  ],
+                  "hint": [
+                    9,
+                    11
                   ]
                 }
               ]
@@ -2734,18 +3041,30 @@
                   "forms": [
                     "C1[I+]C12C(O)CCC3(C)C2=C(O)C(=O)c2cc4c(cc23)C(OC)=CC=C4OC",
                     "IC[C+]1C(O)CCC2(C)C1=C(O)C(=O)c1cc3c(cc12)C(OC)=CC=C3OC"
+                  ],
+                  "hint": [
+                    0,
+                    1,
+                    11
                   ]
                 },
                 {
                   "label": "4-Iodo-2,3-dihydrofuran: the diosphenol enol oxygen attacks the methylene carbon (C–O formed, five-membered ring), iodide stays on C4; proton lost from oxygen",
                   "forms": [
                     "C1OC2=C3C(C)(CCC(O)C13I)c1cc4c(cc1C2=O)C(OC)=CC=C4OC"
+                  ],
+                  "hint": [
+                    10,
+                    11
                   ]
                 },
                 {
                   "label": "Furan alcohol (not isolated): HI eliminated (C–I broken), aromatic 3,4-fused furan",
                   "forms": [
                     "OC1CCC2(C)C3=C(OC=C13)C(=O)c1cc3c(cc12)C(OC)=CC=C3OC"
+                  ],
+                  "hint": [
+                    0
                   ]
                 }
               ]
@@ -2765,6 +3084,10 @@
                   "label": "Alkoxy-λ⁵-iodane: ligand exchange of the C3 alcohol with the hydroxy group on iodine(V) (O–I formed, water released)",
                   "forms": [
                     "O=C1OI(=O)(OC2CCC3(C)C4=C(OC=C24)C(=O)c2cc4c(cc23)C(OC)=CC=C4OC)c2ccccc21"
+                  ],
+                  "hint": [
+                    3,
+                    5
                   ]
                 }
               ]
@@ -2802,7 +3125,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 12
+            "score": 12.0
           }
         }
       ]
@@ -2845,6 +3168,10 @@
                   "label": "Carbinolamine (hemiaminal): dimethylamine adds to the carbonyl carbon (C–N formed)",
                   "forms": [
                     "CN(C)C1(O)CCCCC1"
+                  ],
+                  "hint": [
+                    3,
+                    4
                   ]
                 },
                 {
@@ -2852,6 +3179,9 @@
                   "forms": [
                     "C[N+](C)=C1CCCCC1",
                     "CN(C)[C+]1CCCCC1"
+                  ],
+                  "hint": [
+                    1
                   ]
                 }
               ]
@@ -2928,12 +3258,19 @@
                   "label": "α-Oxo carbene (or silver carbenoid) after loss of N₂ (C–N broken)",
                   "forms": [
                     "O=C([CH])c1cccc2ccccc12"
+                  ],
+                  "hint": [
+                    0,
+                    2
                   ]
                 },
                 {
                   "label": "1-Naphthylketene: the naphthyl group migrates from the carbonyl carbon to the carbene carbon (C–C broken and formed)",
                   "forms": [
                     "O=C=Cc1cccc2ccccc12"
+                  ],
+                  "hint": [
+                    1
                   ]
                 }
               ]
@@ -2974,10 +3311,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -3017,12 +3354,20 @@
                   "forms": [
                     "[O-]C(CCCOCc1ccccc1)=CC(OOCC)C(O[Si](c1ccccc1)(c1ccccc1)C(C)(C)C)CCCOCc1ccccc1",
                     "O=C(CCCOCc1ccccc1)CC(OOCC)C(O[Si](c1ccccc1)(c1ccccc1)C(C)(C)C)CCCOCc1ccccc1"
+                  ],
+                  "hint": [
+                    13,
+                    15,
+                    16
                   ]
                 },
                 {
                   "label": "α,β-Epoxy ketone 24a (isolated): the enolate α-carbon displaces ethoxide from the peroxide (C–O formed, O–O broken)",
                   "forms": [
                     "O=C(CCCOCc1ccccc1)C1OC1C(O[Si](c1ccccc1)(c1ccccc1)C(C)(C)C)CCCOCc1ccccc1"
+                  ],
+                  "hint": [
+                    0
                   ]
                 }
               ]
@@ -3044,6 +3389,11 @@
                   "forms": [
                     "I[Zn]CC(O[Zn]I)(CCCOCc1ccccc1)C1OC1C(O[Si](c1ccccc1)(c1ccccc1)C(C)(C)C)CCCOCc1ccccc1",
                     "[CH2-]C([O-])(CCCOCc1ccccc1)C1OC1C(O[Si](c1ccccc1)(c1ccccc1)C(C)(C)C)CCCOCc1ccccc1"
+                  ],
+                  "hint": [
+                    2,
+                    5,
+                    18
                   ]
                 }
               ]
@@ -3110,7 +3460,7 @@
               7.5
             ],
             "uncommonReagents": 1,
-            "score": 13
+            "score": 13.0
           }
         }
       ]
@@ -3159,12 +3509,19 @@
                   "forms": [
                     "NC(=O)Cc1ccccc1",
                     "N=C(O)Cc1ccccc1"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
                   "label": "Tetrahedral intermediate: water adds to the protonated amide carbonyl carbon (C–O formed)",
                   "forms": [
                     "NC(O)(O)Cc1ccccc1"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 }
               ]
@@ -3246,6 +3603,10 @@
                   "label": "Mixed orthoester: the allylic alcohol replaces one ethoxy group of the orthoester (C–O formed, C–O broken)",
                   "forms": [
                     "CC(OC(C)C(C)=C)(OCC)OCC"
+                  ],
+                  "hint": [
+                    1,
+                    11
                   ]
                 },
                 {
@@ -3254,12 +3615,21 @@
                     "CC(OCC)=[O+]C(C)C(C)=C",
                     "CC(=[O+]CC)OC(C)C(C)=C",
                     "C[C+](OCC)OC(C)C(C)=C"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 },
                 {
                   "label": "Ketene acetal (allyl vinyl ether) after loss of a proton from the methyl group",
                   "forms": [
                     "C=C(OCC)OC(C)C(C)=C"
+                  ],
+                  "hint": [
+                    0,
+                    5,
+                    6
                   ]
                 }
               ]
@@ -3358,6 +3728,10 @@
                   "forms": [
                     "[Pd]CC(C(=O)CCCOCc1ccccc1)C(O)C(O)CCCOCc1ccccc1",
                     "CC(=O)O[Pd]CC(C(=O)CCCOCc1ccccc1)C(O)C(O)CCCOCc1ccccc1"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 },
                 {
@@ -3365,12 +3739,21 @@
                   "forms": [
                     "O=C([Pd])CC(C(=O)CCCOCc1ccccc1)C(O)C(O)CCCOCc1ccccc1",
                     "CC(=O)O[Pd]C(=O)CC(C(=O)CCCOCc1ccccc1)C(O)C(O)CCCOCc1ccccc1"
+                  ],
+                  "hint": [
+                    1,
+                    2,
+                    19
                   ]
                 },
                 {
                   "label": "γ-Lactone (undesired isomer, major at this stage): the C10a alcohol attacks the acylpalladium (C–O formed, Pd(0) released and reoxidized by DDQ)",
                   "forms": [
                     "O=C1CC(C(=O)CCCOCc2ccccc2)C(C(O)CCCOCc2ccccc2)O1"
+                  ],
+                  "hint": [
+                    4,
+                    19
                   ]
                 }
               ]
@@ -3389,6 +3772,10 @@
                   "label": "Hemiketal: the C1 alcohol adds to the ketone (C–O formed), closing the tetrahydrofuran ring",
                   "forms": [
                     "O=C1CC2C(O1)C(CCCOCc1ccccc1)OC2(O)CCCOCc1ccccc1"
+                  ],
+                  "hint": [
+                    1,
+                    20
                   ]
                 },
                 {
@@ -3396,6 +3783,10 @@
                   "forms": [
                     "OC14CC2C(O1)C(CCCOCc5ccccc5)OC2(CCCOCc6ccccc6)O4",
                     "[O-]C14CC2C(O1)C(CCCOCc5ccccc5)OC2(CCCOCc6ccccc6)O4"
+                  ],
+                  "hint": [
+                    1,
+                    5
                   ]
                 }
               ]
@@ -3499,6 +3890,10 @@
                   "forms": [
                     "OOC([O-])(N1C(Cc2ccccc2)COC1=O)C(N=[N+]=[N-])C(O)C=CC(NC(=O)OCC1c2ccccc2-c2ccccc21)CCCNC(=O)OC(C)(C)C",
                     "OOC(O)(N1C(Cc2ccccc2)COC1=O)C(N=[N+]=[N-])C(O)C=CC(NC(=O)OCC1c2ccccc2-c2ccccc21)CCCNC(=O)OC(C)(C)C"
+                  ],
+                  "hint": [
+                    2,
+                    4
                   ]
                 },
                 {
@@ -3506,6 +3901,10 @@
                   "forms": [
                     "OOC(=O)C(N=[N+]=[N-])C(O)C=CC(NC(=O)OCC1c2ccccc2-c2ccccc21)CCCNC(=O)OC(C)(C)C",
                     "[O-]OC(=O)C(N=[N+]=[N-])C(O)C=CC(NC(=O)OCC1c2ccccc2-c2ccccc21)CCCNC(=O)OC(C)(C)C"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 }
               ]
@@ -3603,12 +4002,19 @@
                   "forms": [
                     "CC=C(C)C(=O)OC([O-])(Cl)c1c(Cl)cc(Cl)cc1Cl",
                     "CC=C(C)C(=O)OC(O)(Cl)c1c(Cl)cc(Cl)cc1Cl"
+                  ],
+                  "hint": [
+                    7,
+                    9
                   ]
                 },
                 {
                   "label": "Mixed angelic–2,4,6-trichlorobenzoic anhydride (C–Cl broken)",
                   "forms": [
                     "CC=C(C)C(=O)OC(=O)c1c(Cl)cc(Cl)cc1Cl"
+                  ],
+                  "hint": [
+                    4
                   ]
                 }
               ]
@@ -3629,6 +4035,10 @@
                   "forms": [
                     "CC=C(C)C([O-])(OC(=O)c1c(Cl)cc(Cl)cc1Cl)OC1CC2C(C)(CCCC2(C)C(=O)OC)C2CCC3CC12CC3=C",
                     "CC=C(C)C(O)(OC(=O)c1c(Cl)cc(Cl)cc1Cl)OC1CC2C(C)(CCCC2(C)C(=O)OC)C2CCC3CC12CC3=C"
+                  ],
+                  "hint": [
+                    4,
+                    6
                   ]
                 }
               ]
@@ -3669,10 +4079,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -3716,12 +4126,20 @@
                     "COc1ccc(C[C+]2C(c3cc(OC)cc(OC)c3)=C(c3ccc(OC)cc3)c3c(OC)cc(OC)cc32)[c-]c1Cl",
                     "COc1ccc(CC2=C(c3cc(OC)cc(OC)c3)[C+](c3ccc(OC)cc3)c3c(OC)cc(OC)cc32)[c-]c1Cl",
                     "COc1ccc(CC2=C3[CH+]C(OC)=CC(OC)=C3C(c3ccc(OC)cc3)=C2c4cc(OC)cc(OC)c4)[c-]c1Cl"
+                  ],
+                  "hint": [
+                    36,
+                    38
                   ]
                 },
                 {
                   "label": "Dearomatized cycloadduct (11g′): the aryl anion bonds to C7 of the dimethoxyarene ring (C–C formed), closing the new six-membered ring",
                   "forms": [
                     "COc1ccc2c(c1Cl)C1C(OC)=CC(OC)=C3C(c4ccc(OC)cc4)=C(c4cc(OC)cc(OC)c4)C(=C31)C2"
+                  ],
+                  "hint": [
+                    7,
+                    8
                   ]
                 }
               ]
@@ -3747,18 +4165,30 @@
                   "label": "Arylpalladium(II) chloride: oxidative addition of Pd(0) into the C–Cl bond (C–Cl broken, C–Pd formed)",
                   "forms": [
                     "COc1cc(OC)c2c3c1C(c1ccc(OC)cc1)=C(c1cc(OC)cc(OC)c1)c3cc1ccc(OC)c([Pd]Cl)c12"
+                  ],
+                  "hint": [
+                    39,
+                    40
                   ]
                 },
                 {
                   "label": "Arylpalladium formate: formate replaces chloride on palladium (Pd–Cl broken, Pd–O formed)",
                   "forms": [
                     "COc1cc(OC)c2c3c1C(c1ccc(OC)cc1)=C(c1cc(OC)cc(OC)c1)c3cc1ccc(OC)c([Pd]OC=O)c12"
+                  ],
+                  "hint": [
+                    39,
+                    40
                   ]
                 },
                 {
                   "label": "Arylpalladium hydride: the formate ligand loses CO₂ (Pd–O broken, Pd–H formed); reductive elimination then forms the aryl C–H bond (C–Pd broken)",
                   "forms": [
                     "COc1cc(OC)c2c3c1C(c1ccc(OC)cc1)=C(c1cc(OC)cc(OC)c1)c3cc1ccc(OC)c([PdH])c12"
+                  ],
+                  "hint": [
+                    38,
+                    39
                   ]
                 }
               ]
@@ -3834,7 +4264,7 @@
             "sigmaBondEvents": 11,
             "textbookLevel": "specialized",
             "stepScores": [
-              7,
+              7.0,
               5.5
             ],
             "uncommonReagents": 1,
@@ -3879,12 +4309,21 @@
                   "forms": [
                     "CC(CC1[Br+]C1[Si](C)(C)C)B1OC(C)(C)C(C)(C)O1",
                     "CC(C[CH+]C(Br)[Si](C)(C)C)B1OC(C)(C)C(C)(C)O1"
+                  ],
+                  "hint": [
+                    4,
+                    5
                   ]
                 },
                 {
                   "label": "1,2-Dibromide: bromide opens the bromonium ion anti (anti addition; C–Br formed at C2, bridging C–Br broken)",
                   "forms": [
                     "CC(CC(Br)C(Br)[Si](C)(C)C)B1OC(C)(C)C(C)(C)O1"
+                  ],
+                  "hint": [
+                    3,
+                    4,
+                    5
                   ]
                 }
               ]
@@ -3959,6 +4398,9 @@
                   "label": "Michael adduct: the 1,3-dicarbonyl enolate adds to the β-carbon of MVK (C–C formed), giving the 2-formyl-2-(3-oxobutyl) ketone",
                   "forms": [
                     "CCOC(=O)C12CCCC(C)(C)C1CCC(C=O)(CCC(C)=O)C2=O"
+                  ],
+                  "hint": [
+                    16
                   ]
                 }
               ]
@@ -3979,12 +4421,20 @@
                   "forms": [
                     "CCOC([O-])C1(CCC(C)=O)CCC2C(C)(C)CCCC2(C(=O)OCC)C1=O",
                     "CCOC(=O)C12CCCC(C)(C)C1CCC(C(O)OCC)(CCC(C)=O)C2=O"
+                  ],
+                  "hint": [
+                    3,
+                    5
                   ]
                 },
                 {
                   "label": "Deformylated 1,5-diketone: the tetrahedral intermediate expels the ring-ketone enolate (C–C broken, ethyl formate released); drawn after protonation",
                   "forms": [
                     "CCOC(=O)C12CCCC(C)(C)C1CCC(CCC(C)=O)C2=O"
+                  ],
+                  "hint": [
+                    19,
+                    21
                   ]
                 },
                 {
@@ -3992,6 +4442,10 @@
                   "forms": [
                     "CCOC(=O)C12CCCC(C)(C)C1CCC1CCC(=O)CC12O",
                     "CCOC(=O)C12CCCC(C)(C)C1CCC1CCC(=O)CC12[O-]"
+                  ],
+                  "hint": [
+                    21,
+                    22
                   ]
                 }
               ]
@@ -4040,10 +4494,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -4078,12 +4532,19 @@
                   "forms": [
                     "CC1=CCC2C(C)(C)C(O)CCC2(C)[C+]1C",
                     "CC1=C(C)C2(C)CCC(O)C(C)(C)C2C[CH+]1"
+                  ],
+                  "hint": [
+                    14,
+                    15
                   ]
                 },
                 {
                   "label": "Exocyclic 1,3-diene 37 (isolated, 95%): loss of a proton from the C9 methyl group",
                   "forms": [
                     "CC1=CCC2C(C)(C)C(O)CCC2(C)C1=C"
+                  ],
+                  "hint": [
+                    14
                   ]
                 }
               ]
@@ -4111,6 +4572,11 @@
                   "forms": [
                     "COc1cc2C(=O)OCc2c(O)c1CC1([Pd]I)C(C)=CCC2C(C)(C)C(O)CCC21C",
                     "COc1cc2C(=O)OCc2c(O)c1CC1=C(C)C([Pd]I)CC2C(C)(C)C(O)CCC12C"
+                  ],
+                  "hint": [
+                    11,
+                    14,
+                    15
                   ]
                 }
               ]
@@ -4171,10 +4637,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              7
+              7.0
             ],
             "uncommonReagents": 1,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -4225,6 +4691,9 @@
                     "[O-]C(C#N)c1ccccc1",
                     "O[C-](C#N)c1ccccc1",
                     "OC(=C=[N-])c1ccccc1"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
@@ -4232,6 +4701,10 @@
                   "forms": [
                     "[O-]C(c1ccccc1)C(O)(C#N)c1ccccc1",
                     "OC(c1ccccc1)C([O-])(C#N)c1ccccc1"
+                  ],
+                  "hint": [
+                    8,
+                    10
                   ]
                 }
               ]
@@ -4310,6 +4783,9 @@
                   "forms": [
                     "CCOC([O-])=CC[N+]12CCN(CC1)CC2",
                     "CCOC(=O)[CH-]C[N+]12CCN(CC1)CC2"
+                  ],
+                  "hint": [
+                    5
                   ]
                 },
                 {
@@ -4317,6 +4793,10 @@
                   "forms": [
                     "CCOC(=O)C(C[N+]12CCN(CC1)CC2)C(C)[O-]",
                     "CCOC([O-])=C(C[N+]12CCN(CC1)CC2)C(C)O"
+                  ],
+                  "hint": [
+                    6,
+                    7
                   ]
                 }
               ]
@@ -4392,6 +4872,9 @@
                   "forms": [
                     "O=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3=O",
                     "[O-]C1=CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3=O"
+                  ],
+                  "hint": [
+                    1
                   ]
                 }
               ]
@@ -4412,12 +4895,19 @@
                   "forms": [
                     "ONC1(O)CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3=O",
                     "ONC1([O-])CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3=O"
+                  ],
+                  "hint": [
+                    2,
+                    3
                   ]
                 },
                 {
                   "label": "C2 oxime (water lost, C–O broken)",
                   "forms": [
                     "ON=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3=O"
+                  ],
+                  "hint": [
+                    19
                   ]
                 }
               ]
@@ -4440,6 +4930,9 @@
                   "forms": [
                     "ON=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3O",
                     "ON=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3[O-]"
+                  ],
+                  "hint": [
+                    0
                   ]
                 }
               ]
@@ -4463,18 +4956,33 @@
                   "label": "Oxime nonaflate (O–S formed)",
                   "forms": [
                     "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)S(=O)(=O)ON=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3O"
+                  ],
+                  "hint": [
+                    16,
+                    17,
+                    34
                   ]
                 },
                 {
                   "label": "Sulfonyl imidate after the 1,2-dyotropic (Beckmann-type) rearrangement: C1 moved from C2 to N, the nonaflate from N to C2",
                   "forms": [
                     "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)S(=O)(=O)OC1=NC23CCC(OC(C)=O)C(C)(CCC2C(C)C1)C3O"
+                  ],
+                  "hint": [
+                    16,
+                    17,
+                    19
                   ]
                 },
                 {
                   "label": "Tertiary C1 carbocation and nitrile after imidate fragmentation (nonaflate lost, C1–N broken)",
                   "forms": [
                     "N#CCC(C)C1CCC2(C)C(OC(C)=O)CC[C+]1C2O"
+                  ],
+                  "hint": [
+                    8,
+                    17,
+                    18
                   ]
                 }
               ]
@@ -4532,13 +5040,13 @@
             "sigmaBondEvents": 12,
             "textbookLevel": "specialized",
             "stepScores": [
-              2,
+              2.0,
               1,
               1,
-              11
+              11.0
             ],
             "uncommonReagents": 1,
-            "score": 16
+            "score": 16.0
           }
         }
       ]
@@ -4578,18 +5086,30 @@
                   "label": "Tetrahedral aluminium hemiacetal: hydride delivered to the carbonyl carbon of the Al-coordinated ester (C–H formed, O–Al formed)",
                   "forms": [
                     "COC(O[Al](CC(C)C)CC(C)C)/C=C/c1ccc2OCOc2c1"
+                  ],
+                  "hint": [
+                    0,
+                    1,
+                    2
                   ]
                 },
                 {
                   "label": "α,β-Unsaturated aldehyde: the tetrahedral intermediate collapses and methoxide leaves on aluminium (C–OMe broken)",
                   "forms": [
                     "O=C/C=C/c1ccc2OCOc2c1"
+                  ],
+                  "hint": [
+                    0
                   ]
                 },
                 {
                   "label": "Aluminium alkoxide: a second hydride adds to the aldehyde carbon (C–H formed, O–Al formed)",
                   "forms": [
                     "CC(C)C[Al](CC(C)C)OC/C=C/c1ccc2OCOc2c1"
+                  ],
+                  "hint": [
+                    4,
+                    9
                   ]
                 }
               ]
@@ -4682,6 +5202,10 @@
                   "forms": [
                     "CN(C)C(Cl)c1c[nH]c2ccccc12",
                     "CN(C)C(Cl)C1C=[NH+]c2ccccc21"
+                  ],
+                  "hint": [
+                    3,
+                    4
                   ]
                 },
                 {
@@ -4689,6 +5213,9 @@
                   "forms": [
                     "C[N+](C)=Cc1c[nH]c2ccccc12",
                     "CN(C)C=C1C=Nc2ccccc21"
+                  ],
+                  "hint": [
+                    3
                   ]
                 }
               ]
@@ -4709,6 +5236,10 @@
                   "forms": [
                     "CN(C)C(O)c1c[nH]c2ccccc12",
                     "CN(C)C([O-])c1c[nH]c2ccccc12"
+                  ],
+                  "hint": [
+                    1,
+                    3
                   ]
                 }
               ]
@@ -4750,11 +5281,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "graduate",
             "stepScores": [
-              4,
+              4.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -4793,12 +5324,20 @@
                   "label": "Spirocyclic O-methyl oxocarbenium ion: C6 of the iminoquinone added to the ipso carbon of the oxidised methoxyarene (C–C formed, dearomatised)",
                   "forms": [
                     "C[O+]=C1C=C(SC(=O)C(C)(C)C)C2(C=C1Br)CCNC1=C2C2=NCCc3c[nH]c(C1=O)c32"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 },
                 {
                   "label": "Spiro-cyclohexadienone (crude product of the first operation): the methyl group is removed from the oxocarbenium oxygen (O–CH₃ broken)",
                   "forms": [
                     "O=C1C=C(SC(=O)C(C)(C)C)C2(C=C1Br)CCNC1=C2C2=NCCc3c[nH]c(C1=O)c32"
+                  ],
+                  "hint": [
+                    4,
+                    5
                   ]
                 }
               ]
@@ -4822,6 +5361,10 @@
                     "O=C1C=C([S-])C2(C=C1Br)CCNC1=C2C2=NCCc3c[nH]c(C1=O)c32",
                     "O=C1C=C(S)C2(C=C1Br)CCNC1=C2C2=NCCc3c[nH]c(C1=O)c32",
                     "[O-]C1=CC(=S)C2(C=C1Br)CCNC1=C2C2=NCCc3c[nH]c(C1=O)c32"
+                  ],
+                  "hint": [
+                    10,
+                    11
                   ]
                 },
                 {
@@ -4829,6 +5372,10 @@
                   "forms": [
                     "O=C1C=C(S)C2(C=C1Br)CC=NC1=C2C2=NCCc3c[nH]c(C1=O)c32",
                     "O=C1C=C([S-])C2(C=C1Br)CC=[NH+]C1=C2C2=NCCc3c[nH]c(C1=O)c32"
+                  ],
+                  "hint": [
+                    4,
+                    10
                   ]
                 }
               ]
@@ -4887,11 +5434,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              6,
-              6
+              6.0,
+              6.0
             ],
             "uncommonReagents": 1,
-            "score": 13
+            "score": 13.0
           }
         }
       ]
@@ -4939,12 +5486,19 @@
                   "forms": [
                     "CC(=O)CC(O)c1ccccc1",
                     "CC(=O)CC([O-])c1ccccc1"
+                  ],
+                  "hint": [
+                    4,
+                    5
                   ]
                 },
                 {
                   "label": "Benzalacetone (4-phenylbut-3-en-2-one): enolate formation and loss of hydroxide (E1cB, C–O broken)",
                   "forms": [
                     "CC(=O)C=Cc1ccccc1"
+                  ],
+                  "hint": [
+                    0
                   ]
                 },
                 {
@@ -4952,6 +5506,10 @@
                   "forms": [
                     "O=C(CC(O)c1ccccc1)C=Cc1ccccc1",
                     "O=C(CC([O-])c1ccccc1)C=Cc1ccccc1"
+                  ],
+                  "hint": [
+                    3,
+                    4
                   ]
                 }
               ]
@@ -5031,12 +5589,20 @@
                   "forms": [
                     "[Li]N=NC1=CC2CCC1(C)C2(C)C",
                     "[N-]=NC1=CC2CCC1(C)C2(C)C"
+                  ],
+                  "hint": [
+                    2,
+                    3
                   ]
                 },
                 {
                   "label": "2-Bornenyllithium: loss of N₂ (C–N broken, C–Li formed)",
                   "forms": [
                     "[Li]C1=CC2CCC1(C)C2(C)C"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 }
               ]
@@ -5082,11 +5648,11 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              4,
+              4.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -5127,6 +5693,10 @@
                   "forms": [
                     "[K]CC(C)=CCCC1(C)C2CCC(C2)C1=C",
                     "C=C(C)C([K])CCC1(C)C2CCC(C2)C1=C"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 }
               ]
@@ -5146,6 +5716,10 @@
                   "label": "Allylboronic ester: the primary allylic carbon added to boron (C–B formed, C–K broken) to give the allyltriisopropoxyborate, which loses KOiPr",
                   "forms": [
                     "CC(C)OB(CC(C)=CCCC1(C)C2CCC(C2)C1=C)OC(C)C"
+                  ],
+                  "hint": [
+                    4,
+                    5
                   ]
                 }
               ]
@@ -5165,6 +5739,10 @@
                   "label": "Allyl borate ester: hydroperoxide added to boron (peroxyborate), then the allyl group migrated from boron to oxygen (C–B and O–O broken, C–O formed)",
                   "forms": [
                     "CC(C)OB(OCC(C)=CCCC1(C)C2CCC(C2)C1=C)OC(C)C"
+                  ],
+                  "hint": [
+                    4,
+                    5
                   ]
                 }
               ]
@@ -5205,7 +5783,7 @@
               1
             ],
             "uncommonReagents": 0,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -5253,6 +5831,10 @@
                   "label": "Hemiketal: one OH of ethylene glycol added to the protonated ketone carbonyl (C–O formed), then proton transfer",
                   "forms": [
                     "CCOC(=O)CC(C)(O)OCCO"
+                  ],
+                  "hint": [
+                    6,
+                    8
                   ]
                 },
                 {
@@ -5260,6 +5842,10 @@
                   "forms": [
                     "CCOC(=O)CC(C)=[O+]CCO",
                     "CCOC(=O)C[C+](C)OCCO"
+                  ],
+                  "hint": [
+                    6,
+                    11
                   ]
                 }
               ]
@@ -5341,12 +5927,21 @@
                   "forms": [
                     "COc1ccc(cc1)C(C(O)COCc1ccccc1)C(=O)N=[N+]=[N-]",
                     "COc1ccc(cc1)C(C(O)COCc1ccccc1)C(=O)[N-][N+]#N"
+                  ],
+                  "hint": [
+                    8,
+                    20,
+                    22
                   ]
                 },
                 {
                   "label": "Isocyanate: loss of N₂ with migration of the benzylic carbon from carbon to nitrogen (Curtius rearrangement; C–C and N–N broken, C–N formed)",
                   "forms": [
                     "COc1ccc(cc1)C(N=C=O)C(O)COCc1ccccc1"
+                  ],
+                  "hint": [
+                    10,
+                    13
                   ]
                 }
               ]
@@ -5442,6 +6037,10 @@
                   "label": "Formal tertiary cyclopropyl radical: hydrogen atom transferred from Co–H to the exocyclic CH₂ (C–H formed)",
                   "forms": [
                     "O=C(CC12C(C)CCC1[C]2C)C1=CCC2C(C(C)C)CCC2(C)C1"
+                  ],
+                  "hint": [
+                    9,
+                    12
                   ]
                 },
                 {
@@ -5449,6 +6048,9 @@
                   "forms": [
                     "O=C1CC23C(C)CCC3C2(C)C2[C]1CC1(C)CCC(C(C)C)C1C2",
                     "[O]C1=C2CC3(C)CCC(C(C)C)C3CC2C2(C)C3CCC(C)C23C1"
+                  ],
+                  "hint": [
+                    0
                   ]
                 }
               ]
@@ -5471,6 +6073,10 @@
                   "label": "Metal enolate: hydride added to the β-carbon of the ATPH-bound enone from the upper face (C–H formed); drawn as the lithium enolate",
                   "forms": [
                     "[Li]OC1=C2CC3(C)CCC(C(C)C)C3CC2C2(C)C3CCC(C)C23C1"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 }
               ]
@@ -5506,7 +6112,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               5.5,
-              3
+              3.0
             ],
             "uncommonReagents": 3,
             "score": 10.5
@@ -5556,6 +6162,10 @@
                     "CC(C)COC1=CC([O-])(CCCC2(C)OCCO2)CC1",
                     "CC(C)COC1=CC(O[Mg]Cl)(CCCC2(C)OCCO2)CC1",
                     "CC(C)COC1=CC(O)(CCCC2(C)OCCO2)CC1"
+                  ],
+                  "hint": [
+                    7,
+                    8
                   ]
                 }
               ]
@@ -5576,18 +6186,29 @@
                     "CC(C)C[O+]=C1C=C(CCCC2(C)OCCO2)CC1",
                     "CC(C)CO[C+]1C=C(CCCC2(C)OCCO2)CC1",
                     "CC(C)COC1=C[C+](CCCC2(C)OCCO2)CC1"
+                  ],
+                  "hint": [
+                    5
                   ]
                 },
                 {
                   "label": "Hemiacetal: water adds to the oxocarbenium carbon (C–O formed)",
                   "forms": [
                     "CC(C)COC1(O)C=C(CCCC2(C)OCCO2)CC1"
+                  ],
+                  "hint": [
+                    4,
+                    5
                   ]
                 },
                 {
                   "label": "Transposed enone, ketal still present: isobutanol is lost (C–O broken)",
                   "forms": [
                     "O=C1C=C(CCCC2(C)OCCO2)CC1"
+                  ],
+                  "hint": [
+                    7,
+                    12
                   ]
                 },
                 {
@@ -5595,12 +6216,19 @@
                   "forms": [
                     "O=C1C=C(CCCC(C)=[O+]CCO)CC1",
                     "O=C1C=C(CCC[C+](C)OCCO)CC1"
+                  ],
+                  "hint": [
+                    7
                   ]
                 },
                 {
                   "label": "Hemiketal: water adds to the oxocarbenium carbon (C–O formed); ethylene glycol is then lost (C–O broken)",
                   "forms": [
                     "O=C1C=C(CCCC(C)(O)OCCO)CC1"
+                  ],
+                  "hint": [
+                    7,
+                    10
                   ]
                 }
               ]
@@ -5682,6 +6310,11 @@
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C(O[Al](CC(C)C)CC(C)C)OCC",
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C([O-])OCC",
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C(O)OCC"
+                  ],
+                  "hint": [
+                    30,
+                    31,
+                    32
                   ]
                 }
               ]
@@ -5701,6 +6334,9 @@
                   "label": "α-Amino aldehyde released as the hemiacetal collapses on warming (C–OEt broken)",
                   "forms": [
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C=O"
+                  ],
+                  "hint": [
+                    30
                   ]
                 },
                 {
@@ -5708,12 +6344,21 @@
                   "forms": [
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C([O-])C(C(=O)OCC)P(=O)(OCC)OCC",
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C(O)C(C(=O)OCC)P(=O)(OCC)OCC"
+                  ],
+                  "hint": [
+                    31,
+                    38
                   ]
                 },
                 {
                   "label": "Oxaphosphetane: the alkoxide adds to phosphorus (O–P formed)",
                   "forms": [
                     "CC(C)(C)OC(=O)NCCCC(NC(=O)OCC1c2ccccc2-c2ccccc21)C1OP([O-])(OCC)(OCC)C1C(=O)OCC"
+                  ],
+                  "hint": [
+                    30,
+                    31,
+                    32
                   ]
                 }
               ]
@@ -5762,10 +6407,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              5
+              5.0
             ],
             "uncommonReagents": 0,
-            "score": 6
+            "score": 6.0
           }
         },
         {
@@ -5804,6 +6449,9 @@
                   "forms": [
                     "COC(=O)C1(C)CCCC2(C)C1[CH]C(=O)c1cc3c(cc12)C(OC)=CC=C3OC",
                     "COC(=O)C1(C)CCCC2(C)C1C=C([O])c1cc3c(cc12)C(OC)=CC=C3OC"
+                  ],
+                  "hint": [
+                    12
                   ]
                 },
                 {
@@ -5817,6 +6465,10 @@
                   "forms": [
                     "COC(=O)C1(C)CCCC2(C)C1C(OO)C(=O)c1cc3c(cc12)C(OC)=CC=C3OC",
                     "COC(=O)C1(C)CCCC2(C)C1C(O[O-])C(=O)c1cc3c(cc12)C(OC)=CC=C3OC"
+                  ],
+                  "hint": [
+                    13,
+                    14
                   ]
                 },
                 {
@@ -5825,6 +6477,9 @@
                     "COC(=O)C1(C)CCCC2(C)C1=C(O)C(=O)c1cc3c(cc12)C(OC)=CC=C3OC",
                     "COC(=O)C1(C)CCCC2(C)C1C(=O)C(=O)c1cc3c(cc12)C(OC)=CC=C3OC",
                     "COC(=O)C1(C)CCCC2(C)C1=C([O-])C(=O)c1cc3c(cc12)C(OC)=CC=C3OC"
+                  ],
+                  "hint": [
+                    2
                   ]
                 }
               ]
@@ -5847,6 +6502,10 @@
                   "forms": [
                     "COC([O-])(O)C1(C)CCCC2(C)C1=C(O)C(=O)c1cc3c(cc12)C(OC)=CC=C3OC",
                     "COC(O)(O)C1(C)CCCC2(C)C1=C(O)C(=O)c1cc3c(cc12)C(OC)=CC=C3OC"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 }
               ]
@@ -5892,11 +6551,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              8,
+              8.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -5940,12 +6599,19 @@
                   "label": "Cyclohexene oxide (epoxidation by performic acid formed in situ; two C–O formed)",
                   "forms": [
                     "C12OC1CCCC2"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 },
                 {
                   "label": "trans-2-Hydroxycyclohexyl formate (formic acid opens the protonated epoxide from the back face: C–O formed, epoxide C–O broken)",
                   "forms": [
                     "C1CCC(OC=O)C(O)C1"
+                  ],
+                  "hint": [
+                    5
                   ]
                 }
               ]
@@ -5966,6 +6632,10 @@
                   "forms": [
                     "C1CCC(OC(O)[O-])C(O)C1",
                     "C1CCC(OC(O)O)C(O)C1"
+                  ],
+                  "hint": [
+                    4,
+                    5
                   ]
                 }
               ]
@@ -6047,6 +6717,10 @@
                   "forms": [
                     "CC1=C([O-])CCC12CCCC2(C)[C+]=C(C)[Si](C)(C)C",
                     "CC1C(=O)CCC12CCCC2(C)[C+]=C(C)[Si](C)(C)C"
+                  ],
+                  "hint": [
+                    12,
+                    15
                   ]
                 },
                 {
@@ -6054,6 +6728,10 @@
                   "forms": [
                     "CC1=C([O-])CCC12CCCC2(C)C([Si](C)(C)C)=[C+]C",
                     "CC1C(=O)CCC12CCCC2(C)C([Si](C)(C)C)=[C+]C"
+                  ],
+                  "hint": [
+                    1,
+                    17
                   ]
                 }
               ]
@@ -6092,10 +6770,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -6134,12 +6812,20 @@
                   "forms": [
                     "CC12C([O-])(CBr)C3(C)CCCC13CCC2O",
                     "CC12C(O)(CBr)C3(C)CCCC13CCC2O"
+                  ],
+                  "hint": [
+                    2,
+                    4,
+                    6
                   ]
                 },
                 {
                   "label": "3-Hydroxy ketone 40 after ring expansion (cyclobutane C–C bond migrates to CH₂ with loss of bromide: C–C broken, C–C formed, C–Br broken) — isolated",
                   "forms": [
                     "CC12C(=O)CC3(C)CCCC13CCC2O"
+                  ],
+                  "hint": [
+                    14
                   ]
                 }
               ]
@@ -6159,6 +6845,10 @@
                   "label": "Alkoxy-λ⁵-iodane (ligand exchange of the alcohol with the I–OH of IBX: O–I formed, I–O broken)",
                   "forms": [
                     "CC12C(=O)CC3(C)CCCC13CCC2OI4(=O)OC(=O)c5ccccc54"
+                  ],
+                  "hint": [
+                    14,
+                    15
                   ]
                 }
               ]
@@ -6207,7 +6897,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 11
+            "score": 11.0
           }
         }
       ]
@@ -6251,12 +6941,19 @@
                   "label": "Carbinolamine (hydrazine adds to the ketone carbon: C–N formed)",
                   "forms": [
                     "OC(=O)CCC(O)(NN)c1ccc(Oc2ccccc2)cc1"
+                  ],
+                  "hint": [
+                    5,
+                    6
                   ]
                 },
                 {
                   "label": "Hydrazone (C–O broken, water lost)",
                   "forms": [
                     "OC(=O)CCC(=NN)c1ccc(Oc2ccccc2)cc1"
+                  ],
+                  "hint": [
+                    5
                   ]
                 }
               ]
@@ -6339,6 +7036,9 @@
                   "label": "Bicyclo[3.1.0]hexan-6-one (cyclopropanone; C–H and C–Cl broken, C–C formed)",
                   "forms": [
                     "O=C1C2CCCC12"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
@@ -6346,6 +7046,10 @@
                   "forms": [
                     "[O-]C1(OC)C2CCCC12",
                     "OC1(OC)C2CCCC12"
+                  ],
+                  "hint": [
+                    1,
+                    8
                   ]
                 }
               ]
@@ -6396,10 +7100,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -6439,12 +7143,21 @@
                   "forms": [
                     "[O-]C1(C(C(=O)OC)[N+]#N)C=CC(C)(CC=C)CC1",
                     "OC1(C(C(=O)OC)[N+]#N)C=CC(C)(CC=C)CC1"
+                  ],
+                  "hint": [
+                    1,
+                    2,
+                    9
                   ]
                 },
                 {
                   "label": "Seven-membered β,γ-unsaturated 1,3-ketoester 20 (ring C–C broken, C–C formed, N₂ lost) — isolated as a 9:1 mixture with the regioisomer",
                   "forms": [
                     "O=C1CCC(C)(CC=C)C=CC1C(=O)OC"
+                  ],
+                  "hint": [
+                    10,
+                    11
                   ]
                 }
               ]
@@ -6463,6 +7176,9 @@
                   "label": "α,β-Unsaturated 1,3-ketoester 12 (C–H broken at the carbon between the two carbonyls, C–H formed at the far end of the allylic system) — isolated",
                   "forms": [
                     "O=C1CCC(C)(CC=C)CC=C1C(=O)OC"
+                  ],
+                  "hint": [
+                    10
                   ]
                 }
               ]
@@ -6488,6 +7204,10 @@
                   "forms": [
                     "[O-]C1=C(C(=O)OC)C(C[C+](C[Si](C)(C)C)CO[Si](C)(C)C)CC(C)(CC=C)CC1",
                     "OC1=C(C(=O)OC)C(C[C+](C[Si](C)(C)C)CO[Si](C)(C)C)CC(C)(CC=C)CC1"
+                  ],
+                  "hint": [
+                    10,
+                    11
                   ]
                 }
               ]
@@ -6549,12 +7269,12 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              7,
-              2,
-              5
+              7.0,
+              2.0,
+              5.0
             ],
             "uncommonReagents": 3,
-            "score": 16
+            "score": 16.0
           }
         }
       ]
@@ -6598,12 +7318,20 @@
                   "forms": [
                     "CCOC([O-])(C)CC(=O)c1c(O)cc(OC)c(C)c1OC",
                     "CCOC(O)(C)CC(=O)c1c(O)cc(OC)c(C)c1OC"
+                  ],
+                  "hint": [
+                    2,
+                    3
                   ]
                 },
                 {
                   "label": "Aryl 1,3-diketone after loss of ethoxide (C–O broken); present as its enolate under the basic conditions",
                   "forms": [
                     "CC(=O)CC(=O)c1c(O)cc(OC)c(C)c1OC"
+                  ],
+                  "hint": [
+                    1,
+                    8
                   ]
                 }
               ]
@@ -6622,6 +7350,10 @@
                   "label": "Cyclic hemiketal, 2-hydroxy-2-methylchroman-4-one (phenol O added to the acetyl C=O; C–O formed)",
                   "forms": [
                     "CC1(O)CC(=O)c2c(OC)c(C)c(OC)cc2O1"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 }
               ]
@@ -6707,12 +7439,21 @@
                   "label": "Mixed orthoester: the allylic alcohol has replaced one ethoxy group (C–O formed, C–O broken, EtOH lost)",
                   "forms": [
                     "CCOC(C)(OCC)OC1CCCC(c2ccc(OC)c(OC)c2)=C1"
+                  ],
+                  "hint": [
+                    3,
+                    5
                   ]
                 },
                 {
                   "label": "Ketene acetal (allyl vinyl ether) after loss of a second EtOH (C–O and C–H broken)",
                   "forms": [
                     "C=C(OCC)OC1CCCC(c2ccc(OC)c(OC)c2)=C1"
+                  ],
+                  "hint": [
+                    0,
+                    5,
+                    6
                   ]
                 }
               ]
@@ -6808,6 +7549,11 @@
                   "label": "TMS ether 19 (O–Si formed)",
                   "forms": [
                     "C[Si](C)(C)OC1CCC2(COS(=O)(=O)CCl)C(C(C)CC#N)CCC12C"
+                  ],
+                  "hint": [
+                    9,
+                    10,
+                    19
                   ]
                 }
               ]
@@ -6826,6 +7572,10 @@
                   "label": "Tricyclic nitrile, still as the TMS ether: the carbanion α to the nitrile has displaced the chloromethanesulfonate (C–C formed, C–O broken)",
                   "forms": [
                     "C[Si](C)(C)OC1CCC23CC(C#N)C(C)C2CCC13C"
+                  ],
+                  "hint": [
+                    1,
+                    4
                   ]
                 }
               ]
@@ -6844,6 +7594,9 @@
                   "label": "Hydroxy nitrile 20 after cleavage of the TMS ether (O–Si broken); isolated",
                   "forms": [
                     "OC1CCC23CC(C#N)C(C)C2CCC13C"
+                  ],
+                  "hint": [
+                    7
                   ]
                 }
               ]
@@ -6866,6 +7619,10 @@
                   "label": "Nitrile radical anion after electron transfer",
                   "forms": [
                     "OC1CCC23CC([C]=[N-])C(C)C2CCC13C"
+                  ],
+                  "hint": [
+                    6,
+                    7
                   ]
                 },
                 {
@@ -6961,12 +7718,21 @@
                   "label": "Bromonium ion on the cyclopentene C=C (C–Br bonds formed)",
                   "forms": [
                     "OC1(CCC2(C)OCCO2)C(C)(C)CC1C1CC(O[Si](C)(C)C(C)(C)C)C2[Br+]C12"
+                  ],
+                  "hint": [
+                    0,
+                    27,
+                    28
                   ]
                 },
                 {
                   "label": "Bromo ether: the cyclobutanol O has opened the bromonium ion (C–O formed, one C–Br broken), closing the tetrahydrofuran; ketal and TBS ether still present",
                   "forms": [
                     "CC1(CCC23OC4C(Br)C(O[Si](C)(C)C(C)(C)C)CC4C2CC3(C)C)OCCO1"
+                  ],
+                  "hint": [
+                    1,
+                    28
                   ]
                 }
               ]
@@ -6987,18 +7753,29 @@
                   "forms": [
                     "CC(=[O+]CCO)CCC12OC3C(Br)C(O[Si](C)(C)C(C)(C)C)CC3C1CC2(C)C",
                     "C[C+](OCCO)CCC12OC3C(Br)C(O[Si](C)(C)C(C)(C)C)CC3C1CC2(C)C"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
                   "label": "Hemiketal after addition of water (C–O formed)",
                   "forms": [
                     "CC(O)(OCCO)CCC12OC3C(Br)C(O[Si](C)(C)C(C)(C)C)CC3C1CC2(C)C"
+                  ],
+                  "hint": [
+                    1,
+                    3
                   ]
                 },
                 {
                   "label": "Methyl ketone after loss of ethylene glycol; TBS ether not yet cleaved",
                   "forms": [
                     "CC(=O)CCC12OC3C(Br)C(O[Si](C)(C)C(C)(C)C)CC3C1CC2(C)C"
+                  ],
+                  "hint": [
+                    11,
+                    12
                   ]
                 }
               ]
@@ -7084,12 +7861,20 @@
                   "forms": [
                     "O=C1OCC2C=C(N4CCCC4)C3CC(C)CC(C)C3C12C",
                     "O=C1OCC2CC(=[N+]4CCCC4)C3CC(C)CC(C)C3C12C"
+                  ],
+                  "hint": [
+                    5,
+                    7
                   ]
                 },
                 {
                   "label": "Mannich adduct: the enamine has added to CH₂=N⁺(CH₂)₄ (from formaldehyde and pyrrolidine) at the α-carbon (C–C formed), giving the iminium ion of the β-(pyrrolidin-1-ylmethyl) ketone",
                   "forms": [
                     "O=C1OCC2C(CN4CCCC4)C(=[N+]4CCCC4)C3CC(C)CC(C)C3C12C"
+                  ],
+                  "hint": [
+                    6,
+                    12
                   ]
                 }
               ]
@@ -7161,6 +7946,11 @@
                   "label": "Aryl boronate complex (B–C(aryl) formed), drawn with the Li⁺ counterion on a pinacolate oxygen",
                   "forms": [
                     "CC(C/C=C\\Br)[B-]1(c2cc(OC)cc(OC)c2)OC(C)(C)C(C)(C)[O+]1[Li]"
+                  ],
+                  "hint": [
+                    1,
+                    6,
+                    7
                   ]
                 }
               ]
@@ -7188,6 +7978,10 @@
                   "label": "1-Boryl cyclohexa-2,5-diene: the arene carbon para to boron has attacked the π-allyl iridium complex (C–C formed) and the secondary alkyl group has migrated from boron to the ipso carbon (B–C broken, C–C formed); cf. isolated 4a",
                   "forms": [
                     "CC(C/C=C\\Br)C1(B2OC(C)(C)C(C)(C)O2)C=C(OC)C(C(C=C)c2cccs2)C(OC)=C1"
+                  ],
+                  "hint": [
+                    6,
+                    7
                   ]
                 }
               ]
@@ -7210,6 +8004,10 @@
                   "label": "Bis-allylic tertiary alcohol after oxidation of the C–B bond (HOO⁻ adds to boron, C–B broken, C–O formed); loss of water with the C4–H then restores the arene",
                   "forms": [
                     "CC(C/C=C\\Br)C1(O)C=C(OC)C(C(C=C)c2cccs2)C(OC)=C1"
+                  ],
+                  "hint": [
+                    6,
+                    7
                   ]
                 }
               ]
@@ -7328,6 +8126,10 @@
                   "forms": [
                     "CCCCC(C(C)=O)C([O-])(O)OCC",
                     "CCCCC(C(C)=O)C(O)(O)OCC"
+                  ],
+                  "hint": [
+                    8,
+                    11
                   ]
                 },
                 {
@@ -7335,6 +8137,10 @@
                   "forms": [
                     "CCCCC(C(C)=O)C(=O)[O-]",
                     "CCCCC(C(C)=O)C(=O)O"
+                  ],
+                  "hint": [
+                    4,
+                    8
                   ]
                 }
               ]
@@ -7425,6 +8231,11 @@
                   "label": "Primary ozonide (1,2,3-trioxolane): ozone added across the C=C (two C–O formed)",
                   "forms": [
                     "C1CCC2OOOC2C1"
+                  ],
+                  "hint": [
+                    3,
+                    4,
+                    5
                   ]
                 },
                 {
@@ -7432,12 +8243,18 @@
                   "forms": [
                     "O=CCCCCC=[O+][O-]",
                     "O=CCCCC[CH+]O[O-]"
+                  ],
+                  "hint": [
+                    6
                   ]
                 },
                 {
                   "label": "α-Methoxy hydroperoxide (methanol added to the carbonyl oxide carbon, C–O formed)",
                   "forms": [
                     "O=CCCCCC(OC)OO"
+                  ],
+                  "hint": [
+                    10
                   ]
                 }
               ]
@@ -7460,6 +8277,10 @@
                   "label": "Peroxyacetate: the hydroperoxide acylated by Ac₂O (O–C(acyl) formed)",
                   "forms": [
                     "O=CCCCCC(OC)OOC(C)=O"
+                  ],
+                  "hint": [
+                    9,
+                    10
                   ]
                 }
               ]
@@ -7513,7 +8334,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 8
+            "score": 8.0
           }
         },
         {
@@ -7552,6 +8373,9 @@
                   "forms": [
                     "C[Si](C)(C)CCS(=O)(=O)NCC(OC)OC",
                     "C[Si](C)(C)CCS(=O)(=O)[NH2+]CC(OC)OC"
+                  ],
+                  "hint": [
+                    9
                   ]
                 }
               ]
@@ -7576,18 +8400,30 @@
                   "forms": [
                     "C[Si](C)(C)C(N(CC(OC)OC)S(=O)(=O)CC[Si](C)(C)C)=[C-]I1OC(=O)c2ccccc21",
                     "C[Si](C)(C)C(N(CC(OC)OC)S(=O)(=O)CC[Si](C)(C)C)=CI1OC(=O)c2ccccc21"
+                  ],
+                  "hint": [
+                    21,
+                    22
                   ]
                 },
                 {
                   "label": "Alkylidene carbene after α-elimination of 2-iodobenzoate (C–I broken)",
                   "forms": [
                     "C[Si](C)(C)C(N(CC(OC)OC)S(=O)(=O)CC[Si](C)(C)C)=[C]"
+                  ],
+                  "hint": [
+                    1,
+                    4
                   ]
                 },
                 {
                   "label": "2-Trimethylsilyl ynamide after the 1,2-silyl shift (C–Si broken and formed)",
                   "forms": [
                     "C[Si](C)(C)C#CN(CC(OC)OC)S(=O)(=O)CC[Si](C)(C)C"
+                  ],
+                  "hint": [
+                    1,
+                    4
                   ]
                 }
               ]
@@ -7705,12 +8541,19 @@
                   "forms": [
                     "Cc1ccccc1NN=O",
                     "Cc1ccccc1N=NO"
+                  ],
+                  "hint": [
+                    8
                   ]
                 },
                 {
                   "label": "2-Methylbenzenediazonium ion after protonation of the diazohydroxide and loss of water (N–O broken)",
                   "forms": [
                     "Cc1ccccc1[N+]#N"
+                  ],
+                  "hint": [
+                    6,
+                    7
                   ]
                 }
               ]
@@ -7730,6 +8573,9 @@
                   "label": "2-Methylphenyl radical after electron transfer from Cu(I) and loss of N₂ (C–N broken)",
                   "forms": [
                     "Cc1cccc[c]1"
+                  ],
+                  "hint": [
+                    6
                   ]
                 }
               ]
@@ -7812,6 +8658,10 @@
                   "forms": [
                     "CCOC(=O)CC(C(=O)OCC)C([O-])(c1ccccc1)c1ccccc1",
                     "CCOC(=O)CC(C(=O)OCC)C(O)(c1ccccc1)c1ccccc1"
+                  ],
+                  "hint": [
+                    3,
+                    13
                   ]
                 },
                 {
@@ -7819,12 +8669,20 @@
                   "forms": [
                     "CCOC1([O-])CC(C(=O)OCC)C(c2ccccc2)(c2ccccc2)O1",
                     "CCOC1(O)CC(C(=O)OCC)C(c2ccccc2)(c2ccccc2)O1"
+                  ],
+                  "hint": [
+                    2,
+                    3
                   ]
                 },
                 {
                   "label": "γ-Lactone (paraconic ester) after loss of ethoxide (C–OEt broken); its enolate (deprotonated α to the ester) opens the ring to the carboxylate of the product",
                   "forms": [
                     "O=C1CC(C(=O)OCC)C(c2ccccc2)(c2ccccc2)O1"
+                  ],
+                  "hint": [
+                    9,
+                    22
                   ]
                 }
               ]
@@ -7933,12 +8791,19 @@
                     "O=C1CCC2(C)CC(C[C](CO)C=C2)C1C(=O)OC",
                     "OC1=C(C(=O)OC)C2CC(CO)=C[CH]C(C)(C2)CC1",
                     "OC1=C(C(=O)OC)C2C[C](CO)C=CC(C)(C2)CC1"
+                  ],
+                  "hint": [
+                    13,
+                    14
                   ]
                 },
                 {
                   "label": "α-Hydroxy radical after addition of the allylic radical carbon to the enol carbon (C–C formed, new six-membered ring)",
                   "forms": [
                     "O[C]1CCC2(C)CC3CC(CO)=CC2C13C(=O)OC"
+                  ],
+                  "hint": [
+                    11
                   ]
                 }
               ]
@@ -7958,6 +8823,10 @@
                   "label": "Alkoxyperiodinane: the primary alcohol has replaced one acetate on iodine (O–I formed, I–OAc broken)",
                   "forms": [
                     "O=C1CCC2(C)CC3CC(COI4(OC(C)=O)(OC(C)=O)OC(=O)c5ccccc54)=CC2C13C(=O)OC"
+                  ],
+                  "hint": [
+                    11,
+                    12
                   ]
                 }
               ]
@@ -8040,6 +8909,10 @@
                   "forms": [
                     "OC(c1ccccc1)N1CCCCC1",
                     "[O-]C(c1ccccc1)[NH+]1CCCCC1"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 },
                 {
@@ -8047,12 +8920,19 @@
                   "forms": [
                     "C(=[N+]1CCCCC1)c1ccccc1",
                     "[CH+](N1CCCCC1)c1ccccc1"
+                  ],
+                  "hint": [
+                    0
                   ]
                 },
                 {
                   "label": "β-Amino diester: the malonate carbon has bonded to the former carbonyl carbon (C–C formed); piperidine then leaves (C–N broken) to give the C=C",
                   "forms": [
                     "CCOC(=O)C(C(=O)OCC)C(c1ccccc1)N1CCCCC1"
+                  ],
+                  "hint": [
+                    11,
+                    18
                   ]
                 }
               ]
@@ -8133,18 +9013,29 @@
                   "label": "N-Acetylalanine: the amino group has been acetylated (N–C formed)",
                   "forms": [
                     "CC(NC(C)=O)C(=O)O"
+                  ],
+                  "hint": [
+                    3,
+                    8
                   ]
                 },
                 {
                   "label": "Azlactone 2,4-dimethyl-5(4H)-oxazolone: after activation of the acid as the mixed anhydride with acetic anhydride, the amide oxygen has attacked the activated carbonyl (C–O formed, acetate lost); deprotonated at C4 it is acetylated next",
                   "forms": [
                     "CC1N=C(C)OC1=O"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
                   "label": "4-Acetyl-2,4-dimethyl-5(4H)-oxazolone after C-acetylation at C4 (C–C formed); acetate then opens the ring at C5",
                   "forms": [
                     "CC(=O)C1(C)N=C(C)OC1=O"
+                  ],
+                  "hint": [
+                    6,
+                    8
                   ]
                 },
                 {
@@ -8152,6 +9043,10 @@
                   "forms": [
                     "CC(=O)C(C)(NC(C)=O)C(=O)O",
                     "CC(=O)C(C)(NC(C)=O)C(=O)[O-]"
+                  ],
+                  "hint": [
+                    3,
+                    9
                   ]
                 }
               ]
@@ -8248,6 +9143,9 @@
                   "forms": [
                     "COC(=O)C(F)(C1CCCCN1)C(=O)OC",
                     "COC(=O)C(F)(C1CCCC[NH2+]1)C(=O)OC"
+                  ],
+                  "hint": [
+                    11
                   ]
                 }
               ]
@@ -8270,6 +9168,10 @@
                   "label": "Aminal: the piperidine nitrogen has added to the pyrroline imine carbon (N–C formed)",
                   "forms": [
                     "COC(=O)C(F)(C1CCCCN1C1CCCN1)C(=O)OC"
+                  ],
+                  "hint": [
+                    16,
+                    17
                   ]
                 },
                 {
@@ -8277,6 +9179,10 @@
                   "forms": [
                     "COC(=O)C1(F)C2CCCCN2C2CCCN2C1(O)OC",
                     "COC(=O)C1(F)C2CCCCN2C2CCCN2C1([O-])OC"
+                  ],
+                  "hint": [
+                    17,
+                    19
                   ]
                 }
               ]
@@ -8384,12 +9290,21 @@
                   "label": "Acylpyridinium ion: the pyridine nitrogen has bonded to one carbonyl carbon (C-N formed) and tert-butyl carbonate has left (C-O broken)",
                   "forms": [
                     "CC(C)(C)OC(=O)[n+]1ccc(N(C)C)cc1"
+                  ],
+                  "hint": [
+                    5,
+                    11
                   ]
                 },
                 {
                   "label": "Tetrahedral intermediate: the pyrrole nitrogen has added to that carbonyl carbon (C-N formed); DMAP leaves next (C-N broken)",
                   "forms": [
                     "COC(=O)c1cc(C(C)=O)cn1C([O-])(OC(C)(C)C)[n+]1ccc(N(C)C)cc1"
+                  ],
+                  "hint": [
+                    12,
+                    19,
+                    22
                   ]
                 }
               ]
@@ -8469,6 +9384,10 @@
                   "label": "Cationic adduct: the diazo carbon has bonded to the iminium carbon (C-C formed); the diazo group is now a diazonium and the chloride is still on the new carbon",
                   "forms": [
                     "CCOC(=O)C([N+]#N)C(Cl)N(C)C"
+                  ],
+                  "hint": [
+                    8,
+                    9
                   ]
                 },
                 {
@@ -8476,6 +9395,9 @@
                   "forms": [
                     "CCOC(=O)C(=[N+]=[N-])C=[N+](C)C",
                     "CCOC(=O)C([N+]#N)=CN(C)C"
+                  ],
+                  "hint": [
+                    8
                   ]
                 }
               ]
@@ -8495,6 +9417,10 @@
                   "label": "Hemiaminal: water has added to the iminium carbon (C-O formed); dimethylamine leaves next (C-N broken)",
                   "forms": [
                     "CCOC(=O)C(=[N+]=[N-])C(O)N(C)C"
+                  ],
+                  "hint": [
+                    8,
+                    10
                   ]
                 }
               ]
@@ -8544,11 +9470,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               1
             ],
             "uncommonReagents": 1,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -8585,6 +9511,10 @@
                   "label": "Vicinal diol: both carbons of the (E)-alkene now carry OH (two C-O formed); the C-C bond between them is broken next",
                   "forms": [
                     "CCOC(=O)C12N=NC(CO[Si](C)(C)C(C)(C)C)C1C(C(O)C(O)CO[Si](C)(C)C(C)(C)C)C(C(=O)OC)C2O"
+                  ],
+                  "hint": [
+                    20,
+                    22
                   ]
                 }
               ]
@@ -8604,6 +9534,9 @@
                   "label": "Aldehyde on the ring after cleavage of the bond between the two carbinol carbons (C-C broken); the amine adds to its carbonyl carbon next",
                   "forms": [
                     "CCOC(=O)C12N=NC(CO[Si](C)(C)C(C)(C)C)C1C(C=O)C(C(=O)OC)C2O"
+                  ],
+                  "hint": [
+                    20
                   ]
                 }
               ]
@@ -8623,6 +9556,10 @@
                   "label": "Carbinolamine: the amine nitrogen has bonded to the aldehyde carbon (C-N formed); water is lost next (C-O broken)",
                   "forms": [
                     "CCOC(=O)C12N=NC(CO[Si](C)(C)C(C)(C)C)C1C(C(O)N(Cc1ccccc1)Cc1ccccc1)C(C(=O)OC)C2O"
+                  ],
+                  "hint": [
+                    20,
+                    21
                   ]
                 }
               ]
@@ -8641,6 +9578,9 @@
                   "label": "Iminium ion after loss of water (C-O broken); hydride is delivered to its carbon next (C-H formed)",
                   "forms": [
                     "CCOC(=O)C12N=NC(CO[Si](C)(C)C(C)(C)C)C1C(C=[N+](Cc1ccccc1)Cc1ccccc1)C(C(=O)OC)C2O"
+                  ],
+                  "hint": [
+                    20
                   ]
                 }
               ]
@@ -8676,7 +9616,7 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               2.5,
               1,
               1
@@ -8725,12 +9665,20 @@
                   "label": "Oxaphosphetane: the ylide carbon has bonded to the ketone carbon (C-C formed) and the carbonyl oxygen to phosphorus (O-P formed); the ring fragments next (C-O and C-P broken)",
                   "forms": [
                     "COC(=O)C1OC(C)(C)OC1C1(C)CP(c2ccccc2)(c2ccccc2)(c2ccccc2)O1"
+                  ],
+                  "hint": [
+                    11,
+                    13,
+                    14
                   ]
                 },
                 {
                   "label": "Isopropenyl methyl ester after loss of triphenylphosphine oxide; hydroxide adds to the ester carbonyl next",
                   "forms": [
                     "COC(=O)C1OC(C)(C)OC1C(C)=C"
+                  ],
+                  "hint": [
+                    2
                   ]
                 }
               ]
@@ -8752,6 +9700,10 @@
                   "label": "Tetrahedral intermediate: hydroxide has bonded to the ester carbon (C-O formed); methoxide is expelled next (C-O broken)",
                   "forms": [
                     "CC(=C)C1OC(C)(C)OC1C([O-])(O)OC"
+                  ],
+                  "hint": [
+                    10,
+                    13
                   ]
                 }
               ]
@@ -8830,12 +9782,20 @@
                   "label": "Tosylhydrazide: hydride has bonded to the former hydrazone carbon (C-H formed); p-toluenesulfinate leaves from nitrogen next (N-S broken)",
                   "forms": [
                     "CC(=C)C1OC(C)(C)OC1C1C(CO)(CNNS(=O)(=O)c2ccc(C)cc2)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C"
+                  ],
+                  "hint": [
+                    16,
+                    17
                   ]
                 },
                 {
                   "label": "Alkyl diazene after loss of p-toluenesulfinate (N-S broken); N2 is lost next with hydrogen delivered to carbon (C-N broken, C-H formed)",
                   "forms": [
                     "CC(=C)C1OC(C)(C)OC1C1C(CO)(CN=N)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C"
+                  ],
+                  "hint": [
+                    14,
+                    15
                   ]
                 }
               ]
@@ -8869,10 +9829,10 @@
             "sigmaBondEvents": 2,
             "textbookLevel": "graduate",
             "stepScores": [
-              3
+              3.0
             ],
             "uncommonReagents": 0,
-            "score": 3
+            "score": 3.0
           }
         },
         {
@@ -8909,12 +9869,19 @@
                   "label": "cis-Enedione (hydroxy keto aldehyde): the furan has been oxidised and opened (C-O of the furan broken); the side-chain hydroxyl adds to the aldehyde next (O-C formed)",
                   "forms": [
                     "CC(C)C1CCC(C)(CCC(C)=C)C1C(O)C(=O)C=CC=O"
+                  ],
+                  "hint": [
+                    15,
+                    20
                   ]
                 },
                 {
                   "label": "6-Hydroxy-2H-pyran-3(6H)-one (lactol) formed by addition of the alcohol to the aldehyde (O-C formed); its hydroxyl is acetylated next",
                   "forms": [
                     "CC(C)C1CCC(C)(CCC(C)=C)C1C1OC(O)C=CC1=O"
+                  ],
+                  "hint": [
+                    17
                   ]
                 }
               ]
@@ -8940,6 +9907,10 @@
                   "label": "6-Acetoxypyranone 17 (O-acetyl formed, isolated); in the next operation acetate leaves from the acetal carbon (C-O broken)",
                   "forms": [
                     "CC(=O)OC1OC(C2C(C(C)C)CCC2(C)CCC(C)=C)C(=O)C=C1"
+                  ],
+                  "hint": [
+                    3,
+                    4
                   ]
                 }
               ]
@@ -8959,6 +9930,11 @@
                   "forms": [
                     "CC(C)C1CCC(C)(CCC(C)=C)C1c1[o+]cccc1[O-]",
                     "CC(C)C1CCC(C)(CCC(C)=C)C1[C-]1[O+]=CC=CC1=O"
+                  ],
+                  "hint": [
+                    10,
+                    14,
+                    16
                   ]
                 }
               ]
@@ -9012,7 +9988,7 @@
               5.5
             ],
             "uncommonReagents": 0,
-            "score": 10
+            "score": 10.0
           }
         }
       ]
@@ -9056,6 +10032,10 @@
                   "label": "Acyl dichlorophosphite: the acid oxygen has attacked phosphorus (O–P formed, P–Cl broken); chloride attacks the carbonyl carbon next",
                   "forms": [
                     "CC(C)CC(=O)OP(Cl)Cl"
+                  ],
+                  "hint": [
+                    4,
+                    6
                   ]
                 },
                 {
@@ -9063,6 +10043,9 @@
                   "forms": [
                     "CC(C)CC(=O)Cl",
                     "CC(C)CC(=O)Br"
+                  ],
+                  "hint": [
+                    3
                   ]
                 },
                 {
@@ -9070,6 +10053,10 @@
                   "forms": [
                     "CC(C)C(Br)C(=O)Cl",
                     "CC(C)C(Br)C(=O)Br"
+                  ],
+                  "hint": [
+                    5,
+                    7
                   ]
                 }
               ]
@@ -9157,6 +10144,10 @@
                   "label": "Hemiaminal from addition of the amine to formaldehyde (N–C formed); it loses water next (C–O broken)",
                   "forms": [
                     "OCNCCc1ccccc1"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 },
                 {
@@ -9164,24 +10155,37 @@
                   "forms": [
                     "C=[NH+]CCc1ccccc1",
                     "C=NCCc1ccccc1"
+                  ],
+                  "hint": [
+                    0
                   ]
                 },
                 {
                   "label": "Secondary amine N-methyl-2-phenylethylamine after the first hydride transfer; it adds to a second formaldehyde next (N–C formed)",
                   "forms": [
                     "CNCCc1ccccc1"
+                  ],
+                  "hint": [
+                    1
                   ]
                 },
                 {
                   "label": "Second hemiaminal (N–C formed); it loses water next (C–O broken)",
                   "forms": [
                     "CN(CO)CCc1ccccc1"
+                  ],
+                  "hint": [
+                    2,
+                    3
                   ]
                 },
                 {
                   "label": "N-Methyl-N-methyleneiminium ion (C–O broken); the second hydride transfer from formate gives the tertiary amine (C–H formed)",
                   "forms": [
                     "C=[N+](C)CCc1ccccc1"
+                  ],
+                  "hint": [
+                    0
                   ]
                 }
               ]
@@ -9223,10 +10227,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -9268,12 +10272,20 @@
                   "label": "Alkoxyphosphonium ion: the alcohol oxygen has attacked the iodophosphonium salt (O–P formed); iodide attacks the primary carbon next (C–I formed, C–O broken)",
                   "forms": [
                     "C(CO[P+](c1ccccc1)(c1ccccc1)c1ccccc1)C1C(C)C(C)=CC2CC(C)C3CCC=CC3C12"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 },
                 {
                   "label": "Primary iodide 15 (C–I formed, C–O broken; isolated at the end of the first operation); under blue light its C–I bond is cleaved next",
                   "forms": [
                     "ICCC1C(C)C(C)=CC2CC(C)C3CCC=CC3C12"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 }
               ]
@@ -9298,24 +10310,39 @@
                   "label": "Primary alkyl radical IN1 (C–I broken); it adds to the ring alkene next (C–C formed, 6-exo)",
                   "forms": [
                     "[CH2]CC1C(C)C(C)=CC2CC(C)C3CCC=CC3C12"
+                  ],
+                  "hint": [
+                    0,
+                    16
                   ]
                 },
                 {
                   "label": "Secondary radical IN2 at C7 after 6-exo cyclization (C–C formed); it is trapped by O₂ or by B₂cat₂ next",
                   "forms": [
                     "[CH]1CCC2C(C)CC3C=C(C)C(C)C4CCC1C2C34"
+                  ],
+                  "hint": [
+                    0
                   ]
                 },
                 {
                   "label": "Alkyl boronic ester IN2-Bcat from trapping of IN2 by B₂cat₂ (C–B formed, B–B broken); oxidised by O₂ to the C7 alcohol (C–O formed, C–B broken)",
                   "forms": [
                     "C1(B2Oc3ccccc3O2)CCC2C(C)CC3C=C(C)C(C)C4CCC1C2C34"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 },
                 {
                   "label": "Peroxyl radical IN2-OO from direct trapping of IN2 by O₂ (C–O formed); converted to the C7 alcohol",
                   "forms": [
                     "[O]OC1CCC2C(C)CC3C=C(C)C(C)C4CCC1C2C34"
+                  ],
+                  "hint": [
+                    0,
+                    1
                   ]
                 }
               ]
@@ -9364,7 +10391,7 @@
               10.5
             ],
             "uncommonReagents": 1,
-            "score": 15
+            "score": 15.0
           }
         }
       ]
@@ -9411,6 +10438,9 @@
                   "label": "Secondary alcohol 32 (alkoxide before protonation): hydride added to the ring ketone (C–H formed); the acetate is cleaved next",
                   "forms": [
                     "O=C1OC2(CC3O)CC(OC(C)=O)CC2C4C=C(C)C(C=CCCCCCCC)OC134"
+                  ],
+                  "hint": [
+                    10
                   ]
                 }
               ]
@@ -9429,6 +10459,10 @@
                   "label": "Tetrahedral intermediate: methoxide added to the acetate carbonyl (O–C formed); it expels the ring alkoxide next (C–O broken)",
                   "forms": [
                     "O=C1OC2(CC3O)CC(OC(C)([O-])OC)CC2C4C=C(C)C(C=CCCCCCCC)OC134"
+                  ],
+                  "hint": [
+                    9,
+                    10
                   ]
                 }
               ]
@@ -9503,6 +10537,9 @@
                   "label": "Acetoacetate ester: the alcohol has added to acetylketene released from the dioxinone with loss of acetone (O–C formed); its CH₂ is deprotonated and attacks the sulfonyl azide next",
                   "forms": [
                     "CCC1C(OC(=O)CC(C)=O)CC2CCN3CCCCC1C23"
+                  ],
+                  "hint": [
+                    7
                   ]
                 }
               ]
@@ -9526,6 +10563,10 @@
                   "forms": [
                     "CCC1C(OC(=O)C(C(C)=O)N=N[N-]S(=O)(=O)c4ccc(CCCCCCCCCCCC)cc4)CC2CCN3CCCCC1C23",
                     "CCC1C(OC(=O)C(C(C)=O)N=NNS(=O)(=O)c4ccc(CCCCCCCCCCCC)cc4)CC2CCN3CCCCC1C23"
+                  ],
+                  "hint": [
+                    12,
+                    13
                   ]
                 }
               ]
@@ -9586,7 +10627,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               3.5,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
             "score": 6.5
@@ -9630,12 +10671,21 @@
                   "label": "Alkyl bromide 17: bromide has displaced the tosylate (C–Br formed, C–O broken); HBr is eliminated toward nitrogen next",
                   "forms": [
                     "COC(=C)C1CCCC[N+]12CC(Br)CC2"
+                  ],
+                  "hint": [
+                    11,
+                    12
                   ]
                 },
                 {
                   "label": "Enammonium 18 (C–Br and C–H broken, C=C next to N⁺); its N-vinyl and methoxyvinyl groups undergo a [3,3] shift next",
                   "forms": [
                     "COC(=C)C1CCCC[N+]12C=CCC2"
+                  ],
+                  "hint": [
+                    3,
+                    4,
+                    9
                   ]
                 },
                 {
@@ -9643,6 +10693,10 @@
                   "forms": [
                     "COC1=CCCCC[N+]2=CC(C1)CC2",
                     "COC1=CCCCCN2[CH+]C(C1)CC2"
+                  ],
+                  "hint": [
+                    3,
+                    9
                   ]
                 },
                 {
@@ -9650,12 +10704,19 @@
                   "forms": [
                     "C[O+]=C1CC2CCN3CCCCC1C23",
                     "CO[C+]1CC2CCN3CCCCC1C23"
+                  ],
+                  "hint": [
+                    2,
+                    3
                   ]
                 },
                 {
                   "label": "Tricyclic methyl enol ether 20 (proton lost); it is hydrolysed next",
                   "forms": [
                     "COC1=CC2CCN3CCCCC1C23"
+                  ],
+                  "hint": [
+                    2
                   ]
                 }
               ]
@@ -9675,6 +10736,10 @@
                   "label": "Hemiketal: the enol ether was protonated on carbon and water added to the oxocarbenium (O–C formed); methanol is lost next",
                   "forms": [
                     "COC1(O)CC2CCN3CCCCC1C23"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 }
               ]
@@ -9737,11 +10802,11 @@
             "sigmaBondEvents": 8,
             "textbookLevel": "specialized",
             "stepScores": [
-              11,
+              11.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 12
+            "score": 12.0
           }
         }
       ]
@@ -9784,18 +10849,31 @@
                   "label": "Alkoxide adduct: the phosphonate carbanion carbon has bonded to the ketone carbon (C–C formed); the alkoxide attacks phosphorus next (O–P formed)",
                   "forms": [
                     "CCOC(=O)C(P(=O)(OCC)OCC)C(C)([O-])CCC(CC(OC)OC)C(C)C"
+                  ],
+                  "hint": [
+                    6,
+                    16
                   ]
                 },
                 {
                   "label": "Oxaphosphetane (O–P formed); it fragments next (C–P and C–O broken)",
                   "forms": [
                     "CCOC(=O)C1C(C)(CCC(CC(OC)OC)C(C)C)OP1([O-])(OCC)OCC"
+                  ],
+                  "hint": [
+                    5,
+                    6,
+                    20
                   ]
                 },
                 {
                   "label": "α,β-Unsaturated ethyl ester (C=C formed, diethyl phosphate released); the acetal is protonated on work-up next",
                   "forms": [
                     "CCOC(=O)C=C(C)CCC(CC(OC)OC)C(C)C"
+                  ],
+                  "hint": [
+                    12,
+                    15
                   ]
                 }
               ]
@@ -9816,12 +10894,19 @@
                   "forms": [
                     "CCOC(=O)C=C(C)CCC(CC=[O+]C)C(C)C",
                     "CCOC(=O)C=C(C)CCC(C[CH+]OC)C(C)C"
+                  ],
+                  "hint": [
+                    12
                   ]
                 },
                 {
                   "label": "Hemiacetal (C–O formed); it loses the second methanol next (C–O broken)",
                   "forms": [
                     "CCOC(=O)C=C(C)CCC(CC(O)OC)C(C)C"
+                  ],
+                  "hint": [
+                    12,
+                    14
                   ]
                 }
               ]
@@ -9904,6 +10989,10 @@
                   "label": "Mixed orthoester: the alcohol oxygen has bonded to the orthoester carbon (O–C formed, C–OMe broken); a second methanol leaves next",
                   "forms": [
                     "CC(C)(C)[Si](C)(C)OCC(OC(C)(OC)OC)C=CC=CCO[Si](C)(C)C(C)(C)C"
+                  ],
+                  "hint": [
+                    11,
+                    15
                   ]
                 },
                 {
@@ -9912,12 +11001,21 @@
                     "CC(C)(C)[Si](C)(C)OCC(OC(C)=[O+]C)C=CC=CCO[Si](C)(C)C(C)(C)C",
                     "CC(C)(C)[Si](C)(C)OCC(O[C+](C)OC)C=CC=CCO[Si](C)(C)C(C)(C)C",
                     "CC(C)(C)[Si](C)(C)OCC([O+]=C(C)OC)C=CC=CCO[Si](C)(C)C(C)(C)C"
+                  ],
+                  "hint": [
+                    11,
+                    12
                   ]
                 },
                 {
                   "label": "Ketene acetal (C=C formed); the [3,3]-sigmatropic rearrangement follows (C–C formed at C4, allylic C–O broken)",
                   "forms": [
                     "CC(C)(C)[Si](C)(C)OCC(OC(=C)OC)C=CC=CCO[Si](C)(C)C(C)(C)C"
+                  ],
+                  "hint": [
+                    9,
+                    10,
+                    12
                   ]
                 }
               ]
@@ -10023,6 +11121,9 @@
                   "forms": [
                     "CC(=C)C1OC(C)(C)OC1C1C(C=O)(C[O-])CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C",
                     "CC(=C)C1OC(C)(C)OC1C1C(C=O)(CO)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C"
+                  ],
+                  "hint": [
+                    15
                   ]
                 },
                 {
@@ -10030,6 +11131,11 @@
                   "forms": [
                     "CC(=C)C1OC(C)(C)OC1C1C(C=O)(COC[O-])CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C",
                     "CC(=C)C1OC(C)(C)OC1C1C(C=O)(COCO)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C"
+                  ],
+                  "hint": [
+                    12,
+                    16,
+                    17
                   ]
                 },
                 {
@@ -10037,6 +11143,9 @@
                   "forms": [
                     "CC(=C)C1OC(C)(C)OC1C1C(C[O-])(COC=O)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C",
                     "CC(=C)C1OC(C)(C)OC1C1C(CO)(COC=O)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C"
+                  ],
+                  "hint": [
+                    16
                   ]
                 }
               ]
@@ -10057,6 +11166,10 @@
                   "forms": [
                     "CC(=C)C1OC(C)(C)OC1C1C(CO)(COC([O-])N)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C",
                     "CC(=C)C1OC(C)(C)OC1C1C(CO)(COC(O)N)CC(O[Si](C)(C)C(C)(C)C)C1=C(C)C"
+                  ],
+                  "hint": [
+                    15,
+                    16
                   ]
                 }
               ]
@@ -10099,11 +11212,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              8,
+              8.0,
               1
             ],
             "uncommonReagents": 1,
-            "score": 10
+            "score": 10.0
           }
         }
       ]
@@ -10148,12 +11261,19 @@
                   "forms": [
                     "COC([O-])(c1ccccc1)c1ccccc1",
                     "COC(O[Mg]Br)(c1ccccc1)c1ccccc1"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 },
                 {
                   "label": "Benzophenone (C–O broken, methoxide lost); it adds the second equivalent of phenylmagnesium bromide next (C–C formed)",
                   "forms": [
                     "O=C(c1ccccc1)c1ccccc1"
+                  ],
+                  "hint": [
+                    1
                   ]
                 }
               ]
@@ -10261,6 +11381,10 @@
                   "label": "Epoxide (two C–O formed from the dioxirane oxygen); its benzylic C–O bond breaks next (C–O broken)",
                   "forms": [
                     "OC1CCC(C)(C)C2C3OC3c3ccc(OC)cc3C12C"
+                  ],
+                  "hint": [
+                    9,
+                    10
                   ]
                 },
                 {
@@ -10268,6 +11392,10 @@
                   "forms": [
                     "OC1CCC(C)(C)C2C(O)[CH+]c3ccc(OC)cc3C12C",
                     "OC1CCC(C)(C)C2C(O)C=C3C=CC(=[O+]C)C=C3C12C"
+                  ],
+                  "hint": [
+                    9,
+                    10
                   ]
                 }
               ]
@@ -10303,10 +11431,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 1,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -10346,24 +11474,39 @@
                   "label": "Carbamic acid (tert-butyl cation lost, O–C broken); it loses CO2 next (N–C broken)",
                   "forms": [
                     "O=C1CC(Cc2ccc(C)n2C(=O)O)c2c3ccccc3c(OC)cc12"
+                  ],
+                  "hint": [
+                    10,
+                    11
                   ]
                 },
                 {
                   "label": "Free NH pyrrole (N–C broken, CO2 lost); its C3 carbon adds to the activated ketone next (C–C formed), through a cationic σ-complex that loses the C3 proton",
                   "forms": [
                     "O=C1CC(Cc2ccc(C)[nH]2)c2c3ccccc3c(OC)cc12"
+                  ],
+                  "hint": [
+                    1,
+                    6
                   ]
                 },
                 {
                   "label": "Tertiary bridgehead alcohol (C–C formed at the pyrrole C3, bridged ring closed; pyrrole rearomatised); the alcohol is converted into its methanesulfonate next (O–S formed)",
                   "forms": [
                     "Cc1cc2c([nH]1)CC1c3c4ccccc4c(OC)cc3C2(O)C1"
+                  ],
+                  "hint": [
+                    21
                   ]
                 },
                 {
                   "label": "Methanesulfonate 28 (O–S formed), end of the first operation",
                   "forms": [
                     "Cc1cc2c([nH]1)CC1c3c4ccccc4c(OC)cc3C2(OS(C)(=O)=O)C1"
+                  ],
+                  "hint": [
+                    1,
+                    2
                   ]
                 }
               ]
@@ -10387,6 +11530,11 @@
                   "label": "Dichlorocyclopropane fused at the former pyrrole C4–C5 bond (two C–C formed); the ring-fusion C–C bond breaks with loss of chloride next (C–C and C–Cl broken)",
                   "forms": [
                     "CC12C(C1(Cl)Cl)C1=C(N2)CC2c3c4ccccc4c(OC)cc3C1(OS(C)(=O)=O)C2"
+                  ],
+                  "hint": [
+                    1,
+                    2,
+                    3
                   ]
                 }
               ]
@@ -10459,7 +11607,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               9.5,
-              5
+              5.0
             ],
             "uncommonReagents": 3,
             "score": 16.5
