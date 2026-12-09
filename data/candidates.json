@@ -33947,10 +33947,132 @@
   {
    "doi": "10.1002/anie.8336123",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Table 1 entry 9, dimethyl malonate and pyrroline to the tricycle 3a",
+     "summary": "A cinchona-derived squaramide adds a malonate to the carbon of a cyclic imine, the amine that results condenses with a second molecule of the imine to an aminal, and one ester then acylates that nitrogen, so a 5-6-5 tricycle with three new rings is assembled in one operation.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-09",
+      "parts": "Scheme 1 and Table 1 with its ten entries and footnotes, read from page 2 at 150 dpi; main text of the reaction development section",
+      "substrate": {
+       "name": "dimethyl malonate (2, R = OMe)",
+       "smiles": "COC(=O)CC(=O)OC"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "1-pyrroline (3,4-dihydro-2H-pyrrole, 1a), distilled before use",
+        "amount": "4 equiv",
+        "smiles": "C1CC=NC1",
+        "uncommon": true
+       },
+       {
+        "step": 1,
+        "name": "the cinchona squaramide catalyst C4, bearing a 3,5-bis(trifluoromethyl)phenyl group",
+        "amount": "10 mol %",
+        "uncommon": true
+       },
+       {
+        "step": 1,
+        "name": "1,1,2,2-tetrachloroethane",
+        "amount": "1 equiv, additive",
+        "smiles": "ClC(Cl)C(Cl)Cl"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "CH2Cl2 at 170 mM, room temperature, 48 h, 0.1 mmol scale; over 95% conversion, 97% isolated, 92% ee, single diastereomer"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "COC(=O)C(C(=O)OC)C1CCCN1",
+        "where": "Scheme 1c, the open-chain addition product drawn in brackets; the step the catalyst controls",
+        "source": "paper"
+       },
+       {
+        "step": 1,
+        "smiles": "COC(=O)C(C(=O)OC)C1CCCN1C1CCCN1",
+        "where": "the aminal from condensation with a second molecule of the imine, before the ester acylates the second nitrogen",
+        "source": "established mechanism"
+       }
+      ],
+      "product": {
+       "name": "5-6-5 tricycle 3a",
+       "smiles": "COC(=O)C1C(=O)N2CCCC2N2CCCC12",
+       "yield": "97%, 92% ee"
+      },
+      "mechanism": [
+       "Main text: pyrroline exists as an equilibrium between the monomer and its trimer; in CD2Cl2 and CDCl3 the trimer falls apart to the monomer within a few hours, much more slowly in THF (Scheme 2).",
+       "Main text: the uncatalysed background reaction is fast. With a monothiomalonate and no catalyst at all the tricyclic core already forms in over 95% conversion (entry 1), so the catalysed reaction has to outrun it.",
+       "Main text: the stereochemistry is set by the first step, the catalyst-controlled addition to the imine, not by the ring closures that follow.",
+       "Table 1: the squaramide C4 beats the thioureas C1 to C3 (93% ee against 90, 62 and 84); toluene drops the ee to 66%; leaving out the tetrachloroethane additive costs both conversion and ee (51%, 77%).",
+       "Main text: the method gives 5-6-5 and 6-6-5 tricycles and the shortest total synthesis of the natural product tetraponerine T-1; the tetraponerines are themselves made in nature from cyclic imines."
+      ],
+      "stereo": "SMILES without stereodescriptors; up to three stereocentres are set, 92% ee and a single diastereomer",
+      "checks": {
+       "checkedOn": "2026-12-09",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "dimethyl malonate (2, R = OMe)",
+         "rdkit": "parses",
+         "formula": "C5H8O4",
+         "inchikey14": "BEPAFCGSDWSTEL",
+         "pubchem": "connectivity match, CID 7943, 15554777, 15554778"
+        },
+        {
+         "role": "reagent",
+         "name": "1-pyrroline (3,4-dihydro-2H-pyrrole, 1a), distilled before use",
+         "rdkit": "parses",
+         "formula": "C4H7N",
+         "inchikey14": "ZVJHJDDKYZXRJI",
+         "pubchem": "connectivity match, CID 79803, 12439012, 90686720"
+        },
+        {
+         "role": "reagent",
+         "name": "1,1,2,2-tetrachloroethane",
+         "rdkit": "parses",
+         "formula": "C2H2Cl4",
+         "inchikey14": "QPFMBZIOSGYJDE",
+         "pubchem": "connectivity match, CID 6591, 118531, 22841437"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 1c, the open-chain addition product drawn in brackets; the step the catalyst controls",
+         "rdkit": "parses",
+         "formula": "C9H15NO4",
+         "inchikey14": "NPUWSYYWRMUVRB"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "the aminal from condensation with a second molecule of the imine, before the ester acylates the second nitrogen",
+         "rdkit": "parses",
+         "formula": "C13H22N2O4",
+         "inchikey14": "YAGUYHZWBQERDB"
+        },
+        {
+         "role": "product",
+         "name": "5-6-5 tricycle 3a",
+         "rdkit": "parses",
+         "formula": "C12H18N2O3",
+         "inchikey14": "AAVPVAGNVFENLS",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-09: read through the Wiley text-and-data-mining API. Text with pdftotext -layout; Scheme 1 and Table 1 read from page 2 rendered at 150 dpi. SI not read. One sequence recorded, the model reaction of the optimization table. The later schemes, including the total synthesis of tetraponerine T-1, were not opened.",
    "foundBy": [
     "abstract",
     "concept",
@@ -38822,9 +38944,118 @@
    "doi": "10.1002/anie.6899304",
    "firstSeen": "2026-12-03",
    "screen": "methodology",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Table 1 entry 11, 3-methyl-3-phenylcyclopropene and allenyl boronate to the enallene 4a",
+     "summary": "A ruthenium carbene opens the strained cyclopropene and the resulting alkylidene meets an allene, so the two partners are stitched together with every atom kept, giving a product that carries a vinyl group and an allene on either side of a quaternary carbon.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-09",
+      "parts": "Table 1 with its eleven entries, five catalysts and footnotes, read from page 3; the header structures at 350 dpi; main text of the development and mechanism sections",
+      "substrate": {
+       "name": "3-methyl-3-phenylcyclopropene (1a)",
+       "smiles": "CC1(c2ccccc2)C=C1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "allenyl boronic acid pinacol ester (2f)",
+        "amount": "3 equiv",
+        "smiles": "C=C=CB1OC(C)(C)C(C)(C)O1",
+        "uncommon": true
+       },
+       {
+        "step": 1,
+        "name": "Grubbs second-generation catalyst (G2)",
+        "amount": "5.0 mol %",
+        "uncommon": true
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "DCE (0.2 M), 25 degC, 16 h, 0.2 mmol scale; 82%, d.r. above 20:1"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "C=CC(C)(c1ccccc1)C=[Ru]",
+        "where": "Scheme 2A, the ruthenium alkylidene Ru-I from ring-opening metathesis of the cyclopropene, drawn without its ligands",
+        "source": "paper"
+       },
+       {
+        "step": 1,
+        "smiles": "C=CC(C)(c1ccccc1)C1[Ru]CC1=C",
+        "where": "Scheme 2A, the alkylidene ruthenacyclobutane Ru-II from [2+2] cycloaddition with the allene, written here without ligands and with the boron-bearing terminus left off",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "1,4-enallene 4a",
+       "smiles": "C=CC(C)(c1ccccc1)C=C=CB1OC(C)(C)C(C)(C)O1",
+       "yield": "82%, d.r. above 20:1"
+      },
+      "mechanism": [
+       "Main text: N-heterocyclic carbene catalysts are needed. The phosphine catalysts G1 and HG1 give under 5%, while G2 gives 62%, HG2 57% and the CAAC catalyst 15%; raising the allene to three equivalents takes G2 to 82% without more homo-coupling.",
+       "Main text: the allene partner matters more than the catalyst. Alkyl, benzyl ether, free alcohol and aroyl allenes (2a to 2d) gave no product at all, phenyl gave 9%, and only the boronate 2f worked well.",
+       "Main text: two catalytic cycles are proposed, differing in which partner the catalyst meets first. In cycle 1 the strain of the cyclopropene drives ring-opening metathesis first; in cycle 2 the catalyst reacts with the allene first, through a ruthenium vinylidene.",
+       "Main text: the main side reaction is oligomerization of the cyclopropene.",
+       "Main text: a 1,3,3-trisubstituted or 1,3-disubstituted cyclopropene kills the reactivity, which is what stopped the authors testing an enantioselective version at this stage.",
+       "Main text: the related allenylsilanes tolerate coordinating groups better than the boronate, and one substrate shows the cyclopropene reacting at the allene in preference to an ordinary alkene."
+      ],
+      "stereo": "SMILES without stereodescriptors; the product is racemic and formed with above 20:1 diastereoselectivity about the allene axis",
+      "checks": {
+       "checkedOn": "2026-12-09",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "3-methyl-3-phenylcyclopropene (1a)",
+         "rdkit": "parses",
+         "formula": "C10H10",
+         "inchikey14": "QPQKDBYTARBUDX",
+         "pubchem": "connectivity match, CID 522153, 129859241"
+        },
+        {
+         "role": "reagent",
+         "name": "allenyl boronic acid pinacol ester (2f)",
+         "rdkit": "parses",
+         "formula": "C9H15BO2",
+         "inchikey14": "CJAOMXUZZONOSD",
+         "pubchem": "connectivity match, CID 11679867, 135018771"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 2A, the ruthenium alkylidene Ru-I from ring-opening metathesis of the cyclopropene, drawn without its ligands",
+         "rdkit": "parses",
+         "formula": "C11H12Ru",
+         "inchikey14": "SOKWLARCPRNBCP"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Scheme 2A, the alkylidene ruthenacyclobutane Ru-II from [2+2] cycloaddition with the allene, written here without ligands and with the boron-bearing terminus left off",
+         "rdkit": "parses",
+         "formula": "C14H16Ru",
+         "inchikey14": "UOEVLLLRCTWCLB"
+        },
+        {
+         "role": "product",
+         "name": "1,4-enallene 4a",
+         "rdkit": "parses",
+         "formula": "C19H25BO2",
+         "inchikey14": "SRGOBKJREZMABT",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-09: read through the Wiley text-and-data-mining API. Text with pdftotext -layout; Table 1 read from page 3 at 150 dpi and its header structures at 350 dpi. SI not read. One sequence recorded, the model cross-metathesis of the optimization table. The scope tables and the two proposed catalytic cycles of Scheme 2 were read in the text but not recorded.",
    "foundBy": [
     "concept"
    ],
