@@ -20616,9 +20616,221 @@
    "doi": "10.1002/anie.8290035",
    "firstSeen": "2026-12-03",
    "screen": "methodology",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Scheme 2a entry 4, macrocyclization of 1a to the atropisomeric 15-membered ring 2a",
+     "summary": "A fluoride catalyst and a silylating agent turn an indole NH into a nucleophile strong enough to displace an aryl fluoride, and because the indole and the fluoroarene sit at the two ends of one chain, the substitution ties the molecule into a strained ring whose aryl-nitrogen bond is a stereogenic axis.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-09",
+      "parts": "Scheme 1c, Scheme 2 panels a, b, c, e and f with the footnotes, read from pages 2 and 4; main text of the design and mechanism discussion",
+      "substrate": {
+       "name": "6-[2-(1H-indol-2-yl)phenoxy]hexyl 2-fluoro-3-nitrobenzoate (1a)",
+       "smiles": "O=C(OCCCCCCOc1ccccc1-c1cc2ccccc2[nH]1)c1cccc([N+](=O)[O-])c1F"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "tetrabutylammonium difluorotriphenylsilicate (TBAT), the fluoride catalyst",
+        "amount": "10 mol %",
+        "uncommon": true
+       },
+       {
+        "step": 1,
+        "name": "N,O-bis(trimethylsilyl)acetamide (BSA)",
+        "amount": "1.5 equiv",
+        "smiles": "CC(=N[Si](C)(C)C)O[Si](C)(C)C",
+        "uncommon": true
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "THF at 10 mM, 22 degC, 30 min; over 98% conversion, 80% of the macrocycle and 17% of the cyclic dimer"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "O=C(OCCCCCCOc1ccccc1-c1cc2ccccc2n1[Si](C)(C)C)c1cccc([N+](=O)[O-])c1F",
+        "where": "Scheme 2e, Int-Si, the N-silylated indole seen experimentally at 0.1 M and in fast equilibrium with the anion",
+        "source": "paper"
+       },
+       {
+        "step": 1,
+        "smiles": "O=C(OCCCCCCOc1ccccc1-c1cc2ccccc2[n-]1)c1cccc([N+](=O)[O-])c1F",
+        "where": "Scheme 2e, Int-DA, the resting state; the indolide anion, which DFT says is held near the fluoroarene by a stabilizing intramolecular interaction",
+        "source": "paper"
+       },
+       {
+        "step": 1,
+        "smiles": "O=C1OCCCCCCOc2ccccc2-c2cc3ccccc3n2C2(F)[C-]([N+](=O)[O-])C=CC=C12",
+        "where": "Scheme 2e, Int-M, the anionic complex after the nitrogen has added to the carbon bearing fluorine, before fluoride leaves",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "15-membered macrocyclic atropisomer 2a",
+       "smiles": "O=C1OCCCCCCOc2ccccc2-c2cc3ccccc3n2-c2c([N+](=O)[O-])cccc21",
+       "yield": "80%, about 50:50 mixture of the two atropisomers"
+      },
+      "mechanism": [
+       "Scheme 2e: fluoride and BSA generate the nucleophile catalytically. BSA silylates the indole nitrogen, the silyl species and the indolide anion are in fast equilibrium, the anion adds to the fluoroarene, and the fluoride released is taken up by triphenylsilyl fluoride to return the catalyst.",
+       "Main text and Scheme 2e: making the nucleophile catalytically keeps its effective concentration low, which is what favours the unimolecular closure over oligomerization. Raising the catalyst loading at 0.1 M does the opposite: 50 mol% gives 35% of the ring and 45% of the cyclic dimer, while 2 mol% gives 63% and 37%.",
+       "Scheme 2c: the corresponding intermolecular reaction of the two halves at 0.1 M gives only 33% in 20 min with starting materials recovered, so the macrocyclization is the faster process.",
+       "Main text: a catalytic Bronsted base is hard to use for this substitution because good leaving groups are poorly basic, which normally stops the catalyst turning over.",
+       "Main text: the authors chose SNAr because it is less sensitive to steric repulsion than cross-coupling and can be switched on electronically, which suits the hindered bond of an atropisomer; the method is orthogonal to cross-coupling, so the rings can be diversified afterwards.",
+       "Scheme 2a and 2d: an aliphatic linker closes faster, 70% in 10 min, against 55% in 2 h for the aromatic one under the entry 2 conditions."
+      ],
+      "stereo": "SMILES without stereodescriptors; the product is a mixture of the two atropisomers in roughly equal amounts, the axis being the aryl-nitrogen bond",
+      "checks": {
+       "checkedOn": "2026-12-09",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "6-[2-(1H-indol-2-yl)phenoxy]hexyl 2-fluoro-3-nitrobenzoate (1a)",
+         "rdkit": "parses",
+         "formula": "C27H25FN2O5",
+         "inchikey14": "FKINNDLRGXAZDH",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "N,O-bis(trimethylsilyl)acetamide (BSA)",
+         "rdkit": "parses",
+         "formula": "C8H21NOSi2",
+         "inchikey14": "SIOVKLKJSOKLIF",
+         "pubchem": "connectivity match, CID 25248, 5372922, 6913588"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Scheme 2e, Int-Si, the N-silylated indole seen experimentally at 0.1 M and in fast equilibrium with the anion",
+         "rdkit": "parses",
+         "formula": "C30H33FN2O5Si",
+         "inchikey14": "RCTQFTWELTZGLB"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Scheme 2e, Int-DA, the resting state; the indolide anion, which DFT says is held near the fluoroarene by a stabilizing intramolecular interaction",
+         "rdkit": "parses",
+         "formula": "C27H24FN2O5-",
+         "inchikey14": "GSSLORAMDYMIEL"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "Scheme 2e, Int-M, the anionic complex after the nitrogen has added to the carbon bearing fluorine, before fluoride leaves",
+         "rdkit": "parses",
+         "formula": "C27H24FN2O5-",
+         "inchikey14": "QNZVNQAOUFLNJJ"
+        },
+        {
+         "role": "product",
+         "name": "15-membered macrocyclic atropisomer 2a",
+         "rdkit": "parses",
+         "formula": "C27H24N2O5",
+         "inchikey14": "LCWLKBGWFLQKSD",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "ref": "Scheme 2c, intermolecular control reaction of 5 and 6",
+     "summary": "The same fluoride and silylating agent join a simple aryl fluoride and a free indole NH through the nitrogen, which shows what the reaction does when the two partners are not tied together.",
+     "fit": "graduate",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-09",
+      "parts": "Scheme 2c with its caption, read from page 4",
+      "substrate": {
+       "name": "butyl 2-fluoro-3-nitrobenzoate (5)",
+       "smiles": "CCCCOC(=O)c1cccc([N+](=O)[O-])c1F"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "2-(2-butoxyphenyl)-1H-indole (6)",
+        "amount": "1.0 equiv",
+        "smiles": "CCCCOc1ccccc1-c1cc2ccccc2[nH]1"
+       },
+       {
+        "step": 1,
+        "name": "tetrabutylammonium difluorotriphenylsilicate (TBAT)",
+        "amount": "10 mol %",
+        "uncommon": true
+       },
+       {
+        "step": 1,
+        "name": "N,O-bis(trimethylsilyl)acetamide (BSA)",
+        "amount": "1.5 equiv",
+        "smiles": "CC(=N[Si](C)(C)C)O[Si](C)(C)C",
+        "uncommon": true
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "THF at 0.1 M, 22 degC, 20 min; 33%, with both starting materials recovered"
+       }
+      ],
+      "intermediates": [],
+      "product": {
+       "name": "N-aryl indole 7",
+       "smiles": "CCCCOC(=O)c1cccc([N+](=O)[O-])c1-n1c(-c2ccccc2OCCCC)cc2ccccc21",
+       "yield": "33%"
+      },
+      "mechanism": [
+       "Scheme 2c: this experiment is the comparison that shows the macrocyclization at the same concentration is the faster of the two."
+      ],
+      "stereo": "SMILES without stereodescriptors; the aryl-nitrogen bond is a stereogenic axis and the product was made as the racemate here",
+      "checks": {
+       "checkedOn": "2026-12-09",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "butyl 2-fluoro-3-nitrobenzoate (5)",
+         "rdkit": "parses",
+         "formula": "C11H12FNO4",
+         "inchikey14": "VMCIBCCLBTWXJH",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "2-(2-butoxyphenyl)-1H-indole (6)",
+         "rdkit": "parses",
+         "formula": "C18H19NO",
+         "inchikey14": "ZVNSQTSXDHROCA",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "N,O-bis(trimethylsilyl)acetamide (BSA)",
+         "rdkit": "parses",
+         "formula": "C8H21NOSi2",
+         "inchikey14": "SIOVKLKJSOKLIF",
+         "pubchem": "connectivity match, CID 25248, 5372922, 6913588"
+        },
+        {
+         "role": "product",
+         "name": "N-aryl indole 7",
+         "rdkit": "parses",
+         "formula": "C29H30N2O5",
+         "inchikey14": "QNMAUEQSDBFVPK",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-09: read through the Wiley text-and-data-mining API. Text with pdftotext -layout; Scheme 1 read from page 2 and Scheme 2 from page 4 at 150 dpi, substrate 1a at 400 dpi. SI not read. Two sequences recorded: the macrocyclization of the optimization table and the intermolecular control reaction. The peptide substrates and the rest of the scope were read in the text but not recorded.",
    "foundBy": [
     "epmc",
     "fulltext",
@@ -34891,9 +35103,158 @@
    "doi": "10.1002/anie.3070390",
    "firstSeen": "2026-12-03",
    "screen": "other",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Figure 5A and 5C, in vitro FshA-FshF assay on cis-8-hexadecenoic acid",
+     "summary": "A methyltransferase delivers the methyl group of SAM to a cis alkene in a fatty acid chain, and the carbocation that results either closes to a cyclopropane or undergoes a 1,2-alkyl shift and loses a proton, which leaves a vinyl branch in the middle of the chain.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-09",
+      "parts": "Figure 5 panels A, B and C with the caption, read from page 8; main text sections 2.5 and the mechanism discussion; abstract",
+      "substrate": {
+       "name": "cis-8-hexadecenoic acid (FA-5)",
+       "smiles": "OC(=O)CCCCCCC=CCCCCCCC"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "FshA (fatty acyl-AMP ligase) and the carrier protein FshE, with ATP, which load the acid as a thioester",
+        "amount": "stoichiometric protein",
+        "uncommon": true
+       },
+       {
+        "step": 2,
+        "name": "FshF, a SAM-dependent methyltransferase related to cyclopropane fatty acid synthases",
+        "amount": "His-tagged enzyme",
+        "uncommon": true
+       },
+       {
+        "step": 2,
+        "name": "S-adenosyl methionine, the methyl source",
+        "amount": "cofactor",
+        "uncommon": true
+       },
+       {
+        "step": 3,
+        "name": "the thioesterase 'TesA, which cuts the chain off the carrier protein",
+        "amount": "enzyme"
+       },
+       {
+        "step": 4,
+        "name": "methanol, to make the fatty acid methyl esters for GC-MS",
+        "amount": "excess",
+        "smiles": "CO"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "in vitro assay with ATP, loading the acid onto FshE as its thioester"
+       },
+       {
+        "step": 2,
+        "text": "overnight with FshF and SAM"
+       },
+       {
+        "step": 3,
+        "text": "thioester hydrolysis by 'TesA, giving a mixture of free fatty acids"
+       },
+       {
+        "step": 4,
+        "text": "esterification to the methyl esters, then GC-MS; the vinyl ester FAME-6 and the cyclopropane ester FAME-7 separate cleanly and both appear in the full assay, the cyclopropane in the greater amount"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 2,
+        "smiles": "OC(=O)CCCCCC[CH+]C(C)CCCCCCC",
+        "where": "Figure 5C, the common carbocation intermediate: the SAM methyl has added to one carbon of the alkene and the charge sits on the other. The figure draws the two forms in equilibrium, so which of C8 and C9 carries which is left open. Written here as the free acid rather than the protein thioester.",
+        "source": "paper"
+       },
+       {
+        "step": 2,
+        "smiles": "OC(=O)CCCCCCC(CCCCCCC)[CH+]C",
+        "where": "Figure 5C, the rearranged cation after the 1,2-alkyl shift, which carries the SAM methyl on the cation centre",
+        "source": "paper"
+       },
+       {
+        "step": 4,
+        "smiles": "COC(=O)CCCCCCC1CC1CCCCCCC",
+        "where": "Figure 5A, FAME-7, the cyclopropane product of the competing CFAS-type closure, made as a synthetic standard",
+        "source": "paper"
+       }
+      ],
+      "product": {
+       "name": "FAME-6, methyl 8-vinylpentadecanoate",
+       "smiles": "COC(=O)CCCCCCC(C=C)CCCCCCC",
+       "yield": "not quantified; identified against a synthetic standard by retention time and EI fragmentation"
+      },
+      "mechanism": [
+       "Figure 5C: the SAM methyl adds to the cis-8 alkene to give a common carbocation. From it, deprotonation of that methyl and closure onto the cation gives the cyclopropane, the ordinary CFAS route; a 1,2-alkyl shift followed by loss of a proton from the methyl gives the vinyl group instead.",
+       "Abstract and Figure 5: the branched carbon ends up as part of the vinyl group together with the SAM-derived carbon, so the terminal CH2 of the vinyl comes from SAM.",
+       "Figure 4E: with methyl-d3 SAM, two deuterons are carried into the carrier-protein-bound product, which is what the loss of one proton from a CD3 group predicts.",
+       "Main text: a theoretical study of CMAS cyclopropanation argued that a 1,2-hydride shift has a lower barrier, and CFAS active-site mutants were later found to give such rearranged products; 1,2-alkyl shifts had not been proposed for these enzymes before. The authors state that a concerted mechanism has not been ruled out.",
+       "Main text: the in vitro conditions do not give full selectivity toward the vinyl product, and the natural substrate probably carries further functional groups."
+      ],
+      "stereo": "SMILES without stereodescriptors; the substrate alkene is cis and the product branch carbon is a stereocentre whose configuration was not established here",
+      "checks": {
+       "checkedOn": "2026-12-09",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "cis-8-hexadecenoic acid (FA-5)",
+         "rdkit": "parses",
+         "formula": "C16H30O2",
+         "inchikey14": "NJTVGRDDFBKQLU",
+         "pubchem": "connectivity match, CID 119631, 6430788, 6438176"
+        },
+        {
+         "role": "reagent",
+         "name": "methanol, to make the fatty acid methyl esters for GC-MS",
+         "rdkit": "parses",
+         "formula": "CH4O",
+         "inchikey14": "OKKJLVBELUTLKV",
+         "pubchem": "connectivity match, CID 887, 71568, 123113"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "Figure 5C, the common carbocation intermediate: the SAM methyl has added to one carbon of the alkene and the charge sits on the other. The figure draws the two forms in equilibrium, so which of C8 and C9 carries which is left open. Written here as the free acid rather than the protein thioester.",
+         "rdkit": "parses",
+         "formula": "C17H33O2+",
+         "inchikey14": "YHJDPGGNMAOUAG"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "Figure 5C, the rearranged cation after the 1,2-alkyl shift, which carries the SAM methyl on the cation centre",
+         "rdkit": "parses",
+         "formula": "C17H33O2+",
+         "inchikey14": "HAEUAPADQBEUMZ"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "Figure 5A, FAME-7, the cyclopropane product of the competing CFAS-type closure, made as a synthetic standard",
+         "rdkit": "parses",
+         "formula": "C18H34O2",
+         "inchikey14": "PMHOQSGSWGXZJW"
+        },
+        {
+         "role": "product",
+         "name": "FAME-6, methyl 8-vinylpentadecanoate",
+         "rdkit": "parses",
+         "formula": "C18H34O2",
+         "inchikey14": "QDTQLURERCFLKQ",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-09: read through the Wiley text-and-data-mining API (the article is in fact open access, CC BY-NC-ND). Text with pdftotext -layout; Figure 5 panels A and C read from page 8 at 200 and 220 dpi. SI not read. A biosynthesis paper: one enzymatic sequence recorded. The fatty acid is carried on the protein FshE through the whole reaction, so the species between substrate and product are protein-bound and cannot be drawn as free molecules; a problem would have to put the chain on a simple thioester instead.",
    "foundBy": [
     "abstract",
     "epmc",
@@ -42068,10 +42429,102 @@
   {
    "doi": "10.1002/anie.6697490",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Table 1 entry 1, hydrosilylation of the enyne 1aa to the axially chiral diene 3aa",
+     "summary": "A platinum catalyst with a chiral phosphine adds a silicon hydride across the triple bond of an enyne, and because the new alkene is forced out of plane by the groups around it, the single bond joining the two alkenes becomes a stereogenic axis that the catalyst sets.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-09",
+      "parts": "Table 1 with its fifteen entries, seven ligands and footnotes, read from page 3; main text of the introduction and design discussion",
+      "substrate": {
+       "name": "the 1,3-enyne amide 1aa",
+       "smiles": "CC(C)(C)C#CC(=C(c1ccccc1)c1ccccc1)C(=O)NC(C)(C)C"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "triethylsilane (2a)",
+        "amount": "2.0 equiv",
+        "smiles": "CC[SiH](CC)CC"
+       },
+       {
+        "step": 1,
+        "name": "tris(dibenzylideneacetone)diplatinum, Pt(dba)3",
+        "amount": "10 mol %",
+        "uncommon": true
+       },
+       {
+        "step": 1,
+        "name": "the chiral benzoxaphosphole ligand L1, carrying a tert-butyl group on phosphorus and a 2-methoxyphenyl group on the ring",
+        "amount": "12 mol %",
+        "uncommon": true
+       },
+       {
+        "step": 1,
+        "name": "potassium phosphate",
+        "amount": "30 mol %"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "1,4-dioxane, room temperature, 80 h, 0.1 mmol scale; 83%, er 97.5:2.5. On 1.0 mmol: 83%, er 96.5:3.5"
+       }
+      ],
+      "intermediates": [],
+      "product": {
+       "name": "the axially chiral 1,3-diene 3aa",
+       "smiles": "CC(C)(C)C=C([Si](CC)(CC)CC)C(=C(c1ccccc1)c1ccccc1)C(=O)NC(C)(C)C",
+       "yield": "83%, er 97.5:2.5"
+      },
+      "mechanism": [
+       "Main text: hydrofunctionalization of a 1,3-enyne can follow the ene-path or the yne-path. The ene-path gives 1,2- or 1,4-products with central or axial chirality, while the yne-path gives achiral multi-substituted dienes, so the catalyst has to steer the reaction along the yne-path.",
+       "Main text: of the two ways of adding across the triple bond, only the 4,3-addition twists the diene out of plane, which is what the axis needs; the bulky amide acts as the directing group and gives both the 4,3-selectivity and the E-selectivity. DFT points to the amide group.",
+       "Main text: acyclic 1,3-dienes have a low barrier to rotation, so the conditions have to stay mild for the axis to survive; this is why the reaction is run at room temperature. Entry 14 shows the cost of heating: 40 degC for 24 h gives a similar 87% yield but the er falls from 97.5:2.5 to 81.5:18.5.",
+       "Table 1: the ligand carries the selectivity. L2 gives a higher yield, 95%, at er 82:18; L4, L5 and L6 are near-racemic; the bisphosphine L7 gives no reaction at all.",
+       "Table 1: dioxane is the best solvent (toluene and Et2O give er about 93:7, DCM 59.5:40.5), and the base is close to optional, since leaving out the phosphate still gives 75% at er 96:4.",
+       "Main text: no asymmetric hydrosilylation of enynes had been reported before this work."
+      ],
+      "stereo": "SMILES without stereodescriptors; the product is an atropisomer formed at er 97.5:2.5, with the axis the single bond between the two alkenes, and the new alkene is E",
+      "checks": {
+       "checkedOn": "2026-12-09",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "the 1,3-enyne amide 1aa",
+         "rdkit": "parses",
+         "formula": "C25H29NO",
+         "inchikey14": "UYECYCMZYUAUOY",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "triethylsilane (2a)",
+         "rdkit": "parses",
+         "formula": "C6H16Si",
+         "inchikey14": "AQRLNPVMDITEJU",
+         "pubchem": "connectivity match, CID 12052, 10986198, 11457684"
+        },
+        {
+         "role": "product",
+         "name": "the axially chiral 1,3-diene 3aa",
+         "rdkit": "parses",
+         "formula": "C31H45NOSi",
+         "inchikey14": "OBQDSXFUDGYEKZ",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-09: read through the Wiley text-and-data-mining API. Text with pdftotext -layout; Table 1 with its seven ligands read from page 3 at 150 dpi. SI not read. One sequence recorded, the model reaction of the optimization table; the scope tables and the derivatizations of Schemes 2 and 3 were not opened.",
    "foundBy": [
     "abstract",
     "epmc"
