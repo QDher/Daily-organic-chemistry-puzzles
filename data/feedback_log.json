@@ -30,7 +30,7 @@
     }
    },
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "status": "proposed",
    "proposal": "Add a rule for the undergraduate level: the problem covers one textbook transformation; a preliminary or follow-up operation (e.g. a saponification before the key step, or hydrolysis of the product of the key step) is left out unless it is part of the same named textbook reaction.",
    "proposedOn": "2026-11-06"
@@ -46,7 +46,7 @@
    "evidence": {
     "ratings": 2,
     "distinctProblems": 2,
-    "meanStars": 3.0,
+    "meanStars": 3,
     "results": 3,
     "medianScore": {
      "nature2026-acetal-hydrolysis-pyridine-rupestine-d": 10,
@@ -54,7 +54,7 @@
     }
    },
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "status": "proposed",
    "proposal": "Add a rule for the advanced level: at least half of the difficulty score must come from specialized steps and uncommon reagents, and a problem whose specialized character rests on a deprotection or hydrolysis step is not used at that level.",
    "proposedOn": "2026-11-06"
@@ -69,14 +69,14 @@
    "evidence": {
     "ratings": 2,
     "distinctProblems": 1,
-    "meanStars": 2.0,
+    "meanStars": 2,
     "results": 2,
     "medianScore": {
      "jacs2026-danheiser-benzannulation-pde-i": 16
     }
    },
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "status": "observing"
   },
   {
@@ -89,14 +89,14 @@
    "evidence": {
     "ratings": 1,
     "distinctProblems": 1,
-    "meanStars": 1.0,
+    "meanStars": 1,
     "results": 1,
     "medianScore": {
      "jacs2026-rh-hydrosilylation-protonation-narbomycin": 2
     }
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "status": "proposed",
    "proposal": "Add a rule for the advanced level: the product must differ from the substrate by at least two skeletal bonds (C–C or ring C–heteroatom bonds made or broken, protecting-group atoms not counted), so that a one-site reduction or deprotection cannot carry an advanced problem.",
    "proposedOn": "2026-11-10"
@@ -112,7 +112,7 @@
    "evidence": {
     "ratings": 2,
     "distinctProblems": 2,
-    "meanStars": 3.0,
+    "meanStars": 3,
     "results": 3,
     "medianScore": {
      "nature2026-acetal-hydrolysis-pyridine-rupestine-d": 10,
@@ -120,7 +120,7 @@
     }
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "status": "proposed",
    "proposal": "Change the advanced-level shape rule: an undergraduate-level step (deprotection, hydrolysis, work-up) may be part of the sequence but does not count toward the minimum of 2 steps, and its intermediates are optional (shown after solving rather than required).",
    "proposedOn": "2026-11-10"
@@ -143,7 +143,7 @@
     "results": 6
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "status": "proposed",
    "proposal": "For the advanced level, require that specialized steps and uncommon reagents provide at least two thirds of the difficulty score (undergraduate steps contributing at most one third), so that advanced problems rest on the specialized chemistry that was rated well (4 stars for the Pd-catalysed ring expansion).",
    "proposedOn": "2026-11-10"
@@ -172,7 +172,7 @@
     "results": 21
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "status": "proposed",
    "proposal": "Set an upper limit for the graduate difficulty score (for example 7) and no uncommon reagent at the graduate level, so that graduate problems stay below the advanced level in complexity.",
    "proposedOn": "2026-11-10"
@@ -202,7 +202,7 @@
     }
    },
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "status": "proposed",
    "proposal": "Add to the selection rules of the procedure a preference for undergraduate problems consisting of one core textbook transformation whose intermediates all belong to that transformation (no preliminary deprotection, separate work-up step or further reaction of a reagent-derived fragment); this is the positive counterpart of the earlier proposal undergraduate-problems-include-extra-steps and could be decided together with it.",
    "proposedOn": "2026-11-12"
@@ -226,7 +226,7 @@
     }
    },
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-08",
    "status": "proposed",
    "proposal": "Treat a step whose key event is a silicon-specific process (beta-silicon effect, 1,2-silyl shift, halodesilylation) as at least \"graduate\" in the stepLevel guidance of this procedure, and avoid such a step in undergraduate problems; the remarks come from two different problems (one undergraduate, one graduate).",
    "proposedOn": "2026-11-26"
@@ -868,6 +868,48 @@
      "notReadable": 0,
      "shape": 0,
      "score": 1,
+     "other": 0
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "targetDate": "2026-12-11",
+   "store": "ok",
+   "results": 128,
+   "ratings": 36,
+   "remarks": 28,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "note": "One new rating with a remark since the previous run (undergraduate problem os1931-hell-volhard-zelinsky-isovaleric-acid, 2 stars): it questions the accepted halide forms of the acyl halide intermediates and says the work-up was not clear; a single rating, so no new observation; judged 'wrong' (part: intermediates) in step 3d, so the problem stays unverified until a person reviews it. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Advanced and graduate problems written from sequences with details recorded from the institutional readings of 2026-12-08; undergraduate problem from Organic Syntheses (procedure not readable, written as remembered). Candidates screened from titles only (no abstracts fetched).",
+   "tierA": {
+    "applied": [],
+    "skipped": 1
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 1
+   },
+   "published": true,
+   "search": {
+    "candidates": 1077,
+    "readable": 355,
+    "readableUnused": 333,
+    "readableMethod": 216,
+    "screened": 25,
+    "read": 0,
+    "open": {
+     "advanced": 92,
+     "graduate": 27,
+     "undergraduate": 0
+    },
+    "rejected": {
+     "used": 2,
+     "notReadable": 0,
+     "shape": 0,
+     "score": 0,
      "other": 0
     }
    }

@@ -6,373 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-05",
-      "problems": [
-        {
-          "id": "jlac1850-strecker-alanine",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Strecker amino acid synthesis: addition of ammonia to acetaldehyde (hemiaminal), dehydration to the imine/iminium ion, addition of cyanide (α-aminonitrile), then acid hydrolysis of the nitrile via the amide to the α-amino acid",
-          "source": {
-            "citation": "A. Strecker. Ueber die künstliche Bildung der Milchsäure und einen neuen, dem Glycocoll homologen Körper. Justus Liebigs Ann. Chem. 1850, 75, 27–45.",
-            "doi": "10.1002/jlac.18500750103",
-            "context": "First laboratory synthesis of an α-amino acid (alanine): acetaldehyde (used as aldehyde-ammonia) was treated with aqueous hydrogen cyanide and then with hydrochloric acid, and the aminonitrile formed was hydrolysed in the same mixture on heating to give alanine (isolated after neutralisation)."
-          },
-          "verified": true,
-          "verifiedBy": {
-            "rule": "visitors",
-            "visitors": 3,
-            "date": "2026-12-06"
-          },
-          "verificationNote": "Original paper not read (only the Crossref record was checked); the procedure is reconstructed from the well-known historical account of Strecker's alanine synthesis (aldehyde-ammonia + HCN, then HCl, heat). The intermediates follow the textbook Strecker mechanism; under the acidic conditions the amine/imine are protonated (the key ignores this). PubChem (connectivity layer of the InChIKey): acetaldehyde CID 177, ammonia CID 222, hydrogen cyanide CID 768 and alanine CID 5950 (L-alanine; same connectivity) all match. A chemist should check against the original that the hydrolysis was carried out in the same pot and the exact conditions (solvent water, heating).",
-          "substrate": {
-            "label": "Acetaldehyde",
-            "smiles": "CC=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "NH₃ (as aldehyde-ammonia)",
-                  "smiles": "N"
-                },
-                {
-                  "text": "HCN (aq.)",
-                  "smiles": "C#N"
-                }
-              ],
-              "conditions": "water",
-              "intermediates": [
-                {
-                  "label": "Hemiaminal (N–C formed by addition of NH₃ to C=O)",
-                  "forms": [
-                    "CC(N)O"
-                  ]
-                },
-                {
-                  "label": "Imine / iminium ion after loss of water (C–O broken)",
-                  "forms": [
-                    "CC=N",
-                    "CC=[NH2+]"
-                  ]
-                },
-                {
-                  "label": "α-Aminonitrile (C–C formed by addition of cyanide)",
-                  "forms": [
-                    "CC(N)C#N"
-                  ]
-                }
-              ],
-              "stepLevel": "undergraduate"
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "HCl (aq.)"
-                }
-              ],
-              "conditions": "same pot, heat; then neutralisation",
-              "intermediates": [
-                {
-                  "label": "α-Aminoamide (water added to the protonated nitrile; imidic acid tautomerised)",
-                  "forms": [
-                    "CC(N)C(N)=O",
-                    "CC(N)C(O)=N"
-                  ]
-                }
-              ],
-              "stepLevel": "undergraduate"
-            }
-          ],
-          "product": {
-            "label": "Alanine (racemic)",
-            "smiles": "CC(N)C(=O)O"
-          },
-          "byproducts": "H₂O; NH₄Cl (from the amide hydrolysis)",
-          "mechanismRefs": [
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 11 (imines; Strecker synthesis of amino acids) and ch. 10 (nitrile hydrolysis).",
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, 'Strecker reaction'."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "NH₃ (as aldehyde-ammonia)",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "HCN (aq.)",
-              "atom": 0
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 4,
-            "sigmaBondEvents": 6,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 2
-          }
-        },
-        {
-          "id": "ber1909-hofmann-loffler-freytag-nicotine",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "reaction": "Hofmann–Löffler–Freytag reaction: in strong acid the N-bromoammonium ion undergoes N–Br homolysis to an aminium radical cation, 1,5-hydrogen atom transfer from the δ-carbon (benzylic to the pyridine) gives a carbon radical, which abstracts Br from another N-bromoammonium ion (chain); basification then lets the free amine displace bromide intramolecularly to close the pyrrolidine",
-          "source": {
-            "citation": "K. Löffler, S. Kober. Über die Bildung des i-Nicotins aus N-Methyl-p-pyridyl-butylamin (Dihydrometanicotin). Ber. Dtsch. Chem. Ges. 1909, 42, 3431–3438.",
-            "doi": "10.1002/cber.19090420378",
-            "context": "Synthesis of racemic nicotine: the N-bromo derivative of N-methyl-4-(3-pyridyl)butylamine (dihydrometanicotine) was heated in concentrated sulfuric acid and the mixture was then made basic, giving nicotine in one pot."
-          },
-          "verified": false,
-          "verificationNote": "Original paper not read (title and bibliographic data checked on Crossref only). Substrate and conditions follow the standard account of this synthesis in reviews of the Hofmann–Löffler–Freytag reaction (Wolff, Chem. Rev. 1963). The halogen of the N-haloamine (Br assumed; Cl in some later work) and the exact conditions (temperature, irradiation, base) should be checked against the original. The pyridine nitrogen is also protonated in H₂SO₄ (not drawn). PubChem (connectivity layer of the InChIKey): nicotine matches CID 89594 and the N-bromoamine substrate matches CID 162413051.",
-          "substrate": {
-            "label": "N-Bromo-N-methyl-4-(3-pyridyl)butan-1-amine (N-bromodihydrometanicotine)",
-            "smiles": "CN(Br)CCCCc1cccnc1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "conc. H₂SO₄"
-                }
-              ],
-              "conditions": "heat",
-              "intermediates": [
-                {
-                  "label": "Aminium radical cation after homolysis of the N–Br bond of the N-bromoammonium ion",
-                  "forms": [
-                    "C[NH+]CCCCc1cccnc1"
-                  ]
-                },
-                {
-                  "label": "Benzylic carbon radical after 1,5-hydrogen atom transfer to nitrogen",
-                  "forms": [
-                    "C[NH2+]CCC[CH]c1cccnc1"
-                  ]
-                },
-                {
-                  "label": "δ-Bromoammonium ion (C–Br formed by Br transfer from another N-bromoammonium ion; chain propagation)",
-                  "forms": [
-                    "C[NH2+]CCCC(Br)c1cccnc1"
-                  ]
-                }
-              ],
-              "stepLevel": "graduate"
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "NaOH (aq.)"
-                }
-              ],
-              "conditions": "same pot",
-              "intermediates": [],
-              "stepLevel": "undergraduate"
-            }
-          ],
-          "product": {
-            "label": "(±)-Nicotine (N–C formed, Br⁻ displaced)",
-            "smiles": "CN1CCCC1c1cccnc1"
-          },
-          "byproducts": "NaBr; Na₂SO₄",
-          "mechanismRefs": [
-            "M. E. Wolff, Chem. Rev. 1963, 63, 55–64 (cyclization of N-halogenated amines: the Hofmann–Löffler reaction).",
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, 'Hofmann–Löffler–Freytag reaction'.",
-            "E. J. Corey, W. R. Hertler, J. Am. Chem. Soc. 1960, 82, 1657–1668 (radical-chain mechanism, 1,5-H transfer)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 6
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 3,
-            "sigmaBondEvents": 4,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              3.0,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 4.0
-          },
-          "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Hofmann–Löffler–Freytag reaction"
-        },
-        {
-          "id": "jacs2026-can-aerobic-decarboxylation-orhalquinone",
-          "level": "advanced",
-          "textbookLevel": "specialized",
-          "reaction": "Oxidative demethylation of a 1,4-dimethoxyarene with ceric ammonium nitrate (single-electron oxidation to the arene radical cation, water addition, second oxidation, hemiketal collapse with loss of methanol, twice) to the naphthoquinone, then aerobic oxidative decarboxylation of the diosphenol (vinylogous β-keto acid) carboxylic acid: loss of CO₂ to the enediol, O₂ oxidation to the ene-1,2-dione/diosphenol with an exocyclic methylene, and acid-catalysed isomerization of the alkene into ring A (orhalquinone)",
-          "source": {
-            "citation": "J. D. Hart, J. K. Lawrence, P. N. Franqui, D. R. Perrott, B. Yi, Y. Xi, C. J. Sumby, C. G. Newton, J. H. George. Biomimetic Synthesis of Seven Halenaquinone Meroterpenoids. J. Am. Chem. Soc. 2026, 148, 23316–23324.",
-            "doi": "10.1021/jacs.6c06760",
-            "context": "Route to (−)-orhalquinone (first total synthesis) from (+)-podocarpic acid: the C4 carboxylic acid bearing the ring-B diosphenol and the 1,4-dimethoxynaphthalene (protected naphthoquinone) was first deprotected oxidatively to the quinone, which on aerobic decarboxylation in the presence of acid gave orhalquinone. Two sequential operations shown consecutively in the same scheme (oxidative deprotection, then aerobic decarboxylation); the authors report that the reverse order (decarboxylation first) gave a low yield in the final oxidation."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, text only); the schemes, their condition footnotes and the SI were not accessible (ACS and Europe PMC blocked), so no reagent amounts, solvents or temperatures were read. Structures were reconstructed from the text and from PubChem: the product is orhalquinone (PubChem CID 46927876; InChIKey connectivity layer QDENTZCNQRGGAZ matched, C20H16O4); the substrate is the corresponding C4 carboxylic acid (vinylogous β-keto acid) with the quinone protected as the 1,4-dimethyl ether, as implied by the text ('global methylation' after the aryne Diels–Alder of podocarpic acid-derived aryne with 2-methoxyfuran, 'CAN-promoted deprotection' elsewhere, ring-B diosphenol from aerobic enolate oxidation and ester saponification); the substrate has no PubChem entry (searched by structure). Assumptions a chemist should check against Scheme 3 and the SI: (1) the oxidant of the 'oxidative deprotection' is CAN (used for the other deprotections in the paper; not stated for this step); (2) the acid, solvent and temperature of the aerobic decarboxylation (the related protected series used O₂, toluene, heating and Amberlyst 15); (3) the order of the two demethylations and the CAN intermediates follow the generally accepted mechanism, not the paper; (4) the decarboxylation mechanism (enediol, O₂ oxidation, exocyclic-then-endocyclic alkene) follows the authors' biosynthetic proposal and their observations on the protected series (exocyclic alkene under neutral conditions, isomerization into ring A in acid); the 1,2-dione tautomer is not listed separately because the page treats it as the same species as the diosphenols. Stereochemistry omitted.",
-          "substrate": {
-            "label": "C4 carboxylic acid with the ring-B diosphenol and the 1,4-dimethoxynaphthalene unit (from (+)-podocarpic acid)",
-            "smiles": "CC12CCCC(C)(C(=O)O)C1=C(O)C(=O)c1cc3c(cc12)C(OC)=CC=C3OC"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "ceric ammonium nitrate (CAN)"
-                },
-                {
-                  "text": "H₂O"
-                }
-              ],
-              "conditions": "MeCN/H₂O (details in SI)",
-              "intermediates": [
-                {
-                  "label": "Arene radical cation after single-electron oxidation by Ce(IV) (one localized form drawn)",
-                  "forms": [
-                    "CC12CCCC(C)(C(=O)O)C1=C(O)C(=O)c1cc3c(cc12)[C](OC)C=CC3=[O+]C",
-                    "CC12CCCC(C)(C(=O)O)C1=C(O)C(=O)c1cc3c(cc12)[C+](OC)C=C[C]3OC"
-                  ]
-                },
-                {
-                  "label": "Water added at one methoxy-bearing carbon (hemiketal); second oxidation gives the oxocarbenium ion at the other (order of the two positions assumed)",
-                  "forms": [
-                    "CC12CCCC(C)(C(=O)O)C1=C(O)C(=O)c1cc3c(cc12)C(O)(OC)C=CC3=[O+]C",
-                    "CC12CCCC(C)(C(=O)O)C1=C(O)C(=O)c1cc3c(cc12)C(O)(OC)C=C[C+]3OC"
-                  ]
-                },
-                {
-                  "label": "Quinone monoketal hemiketal: first methanol lost (C=O formed), water added to the oxocarbenium carbon",
-                  "forms": [
-                    "CC12CCCC(C)(C(=O)O)C1=C(O)C(=O)c1cc3c(cc12)C(=O)C=CC3(O)OC"
-                  ]
-                },
-                {
-                  "label": "Naphthoquinone carboxylic acid after loss of the second methanol",
-                  "forms": [
-                    "CC12CCCC(C)(C(=O)O)C1=C(O)C(=O)c1cc3c(cc12)C(=O)C=CC3=O"
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "specialized",
-              "reagents": [
-                {
-                  "text": "O₂"
-                },
-                {
-                  "text": "acid (identity in SI)"
-                }
-              ],
-              "conditions": "heated under O₂ (solvent and temperature in SI)",
-              "intermediates": [
-                {
-                  "label": "Enediol after loss of CO₂ (C4–C bond broken; the diosphenol carbonyl acts as a vinylogous β-keto acid carbonyl), C4=C5 alkene formed",
-                  "forms": [
-                    "CC12CCCC(C)=C1C(O)=C(O)c1cc3c(cc12)C(=O)C=CC3=O"
-                  ]
-                },
-                {
-                  "label": "Diosphenol with an exocyclic methylene after O₂ oxidation of the enediol to the ene-1,2-dione and its tautomerization (proton from the C4 methyl group)",
-                  "forms": [
-                    "C=C1CCCC2(C)C1=C(O)C(=O)c1cc3c(cc12)C(=O)C=CC3=O"
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Orhalquinone (alkene isomerized into ring A by acid)",
-            "smiles": "CC1=CCCC2(C)C1=C(O)C(=O)c1cc3c(cc12)C(=O)C=CC3=O"
-          },
-          "byproducts": "2 MeOH, Ce(III) (step 1); CO₂, H₂O₂ or H₂O from O₂ (step 2)",
-          "mechanismRefs": [
-            "P. Jacob III, P. S. Callery, A. T. Shulgin, N. Castagnoli Jr., J. Org. Chem. 1976, 41, 3627 (CAN oxidation of 1,4-dimethoxyarenes to quinones; mechanism).",
-            "J. D. Hart et al., J. Am. Chem. Soc. 2026, 148, 23316 (biosynthetic proposal: heterolytic decarboxylation of the axial C4 acid facilitated by the diosphenol to an enediol, oxidation and tautomerization to exocyclic and endocyclic alkenes; acid-catalysed isomerization observed).",
-            "Decarboxylation of β-keto acids and their vinylogues through the enol: J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford, 2012, ch. 26."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 21
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 26
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 27
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 22
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 5
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 7
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 6,
-            "sigmaBondEvents": 5,
-            "textbookLevel": "specialized",
-            "stepScores": [
-              4.0,
-              5.5
-            ],
-            "uncommonReagents": 0,
-            "score": 9.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-06",
       "problems": [
         {
@@ -623,7 +256,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               4.5,
-              3.0,
+              3,
               1
             ],
             "uncommonReagents": 1,
@@ -770,10 +403,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         }
       ]
@@ -1328,10 +961,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -2145,7 +1778,7 @@
               1
             ],
             "uncommonReagents": 1,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -2374,7 +2007,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               2.5,
-              3.0
+              3
             ],
             "uncommonReagents": 0,
             "score": 5.5
@@ -2699,10 +2332,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -2875,12 +2508,12 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "graduate",
             "stepScores": [
-              5.0,
+              5,
               1,
               1
             ],
             "uncommonReagents": 1,
-            "score": 8.0
+            "score": 8
           }
         }
       ]
@@ -3079,10 +2712,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -3246,7 +2879,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              3.0,
+              3,
               1,
               5.5
             ],
@@ -3575,7 +3208,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 12.0
+            "score": 12
           }
         }
       ]
@@ -3747,10 +3380,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -3883,7 +3516,7 @@
               7.5
             ],
             "uncommonReagents": 1,
-            "score": 13.0
+            "score": 13
           }
         }
       ]
@@ -4442,10 +4075,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              3.0
+              3
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -4607,7 +4240,7 @@
             "sigmaBondEvents": 11,
             "textbookLevel": "specialized",
             "stepScores": [
-              7.0,
+              7,
               5.5
             ],
             "uncommonReagents": 1,
@@ -4813,10 +4446,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -4944,10 +4577,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              7.0
+              7
             ],
             "uncommonReagents": 1,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -5305,13 +4938,13 @@
             "sigmaBondEvents": 12,
             "textbookLevel": "specialized",
             "stepScores": [
-              2.0,
+              2,
               1,
               1,
-              11.0
+              11
             ],
             "uncommonReagents": 1,
-            "score": 16.0
+            "score": 16
           }
         }
       ]
@@ -5523,11 +5156,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0,
+              4,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -5660,11 +5293,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              6.0,
-              6.0
+              6,
+              6
             ],
             "uncommonReagents": 1,
-            "score": 13.0
+            "score": 13
           }
         }
       ]
@@ -5855,11 +5488,11 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0,
+              4,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -5978,7 +5611,7 @@
               1
             ],
             "uncommonReagents": 0,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -6279,7 +5912,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               5.5,
-              3.0
+              3
             ],
             "uncommonReagents": 3,
             "score": 10.5
@@ -6535,10 +6168,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              5.0
+              5
             ],
             "uncommonReagents": 0,
-            "score": 6.0
+            "score": 6
           }
         },
         {
@@ -6665,11 +6298,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              8.0,
+              8,
               1
             ],
             "uncommonReagents": 0,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -6865,10 +6498,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -6980,7 +6613,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 11.0
+            "score": 11
           }
         }
       ]
@@ -7169,10 +6802,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -7322,12 +6955,12 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              7.0,
-              2.0,
-              5.0
+              7,
+              2,
+              5
             ],
             "uncommonReagents": 3,
-            "score": 16.0
+            "score": 16
           }
         }
       ]
@@ -8286,7 +7919,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 8.0
+            "score": 8
           }
         },
         {
@@ -9317,11 +8950,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3.0,
+              3,
               1
             ],
             "uncommonReagents": 1,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -9449,7 +9082,7 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              3.0,
+              3,
               2.5,
               1,
               1
@@ -9642,10 +9275,10 @@
             "sigmaBondEvents": 2,
             "textbookLevel": "graduate",
             "stepScores": [
-              3.0
+              3
             ],
             "uncommonReagents": 0,
-            "score": 3.0
+            "score": 3
           }
         },
         {
@@ -9785,7 +9418,7 @@
               5.5
             ],
             "uncommonReagents": 0,
-            "score": 10.0
+            "score": 10
           }
         }
       ]
@@ -9996,10 +9629,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -10137,7 +9770,7 @@
               10.5
             ],
             "uncommonReagents": 1,
-            "score": 15.0
+            "score": 15
           }
         }
       ]
@@ -10359,7 +9992,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               3.5,
-              3.0
+              3
             ],
             "uncommonReagents": 0,
             "score": 6.5
@@ -10510,11 +10143,11 @@
             "sigmaBondEvents": 8,
             "textbookLevel": "specialized",
             "stepScores": [
-              11.0,
+              11,
               1
             ],
             "uncommonReagents": 0,
-            "score": 12.0
+            "score": 12
           }
         }
       ]
@@ -10872,11 +10505,370 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              8.0,
+              8,
               1
             ],
             "uncommonReagents": 1,
-            "score": 10.0
+            "score": 10
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "problems": [
+        {
+          "id": "os1943-grignard-methyl-benzoate-triphenylcarbinol",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Double addition of a Grignard reagent to an ester. Phenylmagnesium bromide adds to the ester carbonyl (C–C formed) to give a tetrahedral alkoxide; this collapses, expelling methoxide (C–O broken), to give benzophenone, which is more reactive than the ester and adds a second equivalent of phenylmagnesium bromide (C–C formed) to give the magnesium triphenylmethoxide. Acidic work-up protonates the alkoxide to triphenylcarbinol (triphenylmethanol).",
+          "source": {
+            "citation": "W. E. Bachmann, H. P. Hetzner. Triphenylcarbinol. Org. Synth. 1943, 23, 98 (Coll. Vol. 3, 839).",
+            "doi": "10.15227/orgsyn.023.0098",
+            "context": "Organic Syntheses procedure: phenylmagnesium bromide is prepared from bromobenzene and magnesium in dry ether, the benzoate ester in dry benzene is added and the mixture is heated; the complex is decomposed with ice and dilute sulfuric acid, the solvents and biphenyl are removed (steam distillation) and the carbinol is recrystallised."
+          },
+          "verified": false,
+          "verificationNote": "Procedure not read in this run (orgsyn.org showed a browser check to automated access; a web search returned no excerpt of the procedure); title, volume, page and year were checked on Crossref (DOI 10.15227/orgsyn.023.0098, 'Triphenylcarbinol', 1943, vol. 23, p. 98); authors from secondary listings of Coll. Vol. 3, p. 839. The ester used (methyl benzoate), the solvents and the work-up are as remembered: a chemist should check the ester (methyl or ethyl benzoate), amounts, temperatures and work-up against the procedure. Intermediates follow the textbook mechanism of Grignard addition to esters (Clayden ch. 10; Klein ch. 20): the tetrahedral alkoxide and benzophenone; phenylmagnesium bromide is listed twice because two phenyl groups end up in the product. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-08): methyl benzoate matches CID 7150 and triphenylmethanol CID 6457; phenylmagnesium bromide is CID 66852 (same formula C6H5BrMg; PubChem stores the ionic form, so its InChIKey differs from that of the covalent Br[Mg]c1ccccc1 drawing).",
+          "substrate": {
+            "label": "Methyl benzoate",
+            "smiles": "COC(=O)c1ccccc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Phenylmagnesium bromide (from bromobenzene and magnesium, in dry ether)",
+                  "smiles": "Br[Mg]c1ccccc1"
+                },
+                {
+                  "text": "Phenylmagnesium bromide (same charge, second equivalent)",
+                  "smiles": "Br[Mg]c1ccccc1"
+                }
+              ],
+              "conditions": "Diethyl ether/benzene, ester added to the reagent, then heated under reflux",
+              "intermediates": [
+                {
+                  "label": "Tetrahedral alkoxide: phenyl has added to the ester carbonyl carbon (C–C formed); it expels methoxide next (C–O broken)",
+                  "forms": [
+                    "COC([O-])(c1ccccc1)c1ccccc1",
+                    "COC(O[Mg]Br)(c1ccccc1)c1ccccc1"
+                  ]
+                },
+                {
+                  "label": "Benzophenone (C–O broken, methoxide lost); it adds the second equivalent of phenylmagnesium bromide next (C–C formed)",
+                  "forms": [
+                    "O=C(c1ccccc1)c1ccccc1"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Ice and dilute sulfuric acid"
+                }
+              ],
+              "conditions": "Poured on to ice/acid; solvents and biphenyl removed by steam distillation; product recrystallised",
+              "intermediates": []
+            }
+          ],
+          "product": {
+            "label": "Triphenylcarbinol (triphenylmethanol)",
+            "smiles": "OC(c1ccccc1)(c1ccccc1)c1ccccc1"
+          },
+          "byproducts": "Methanol (as magnesium methoxide, then MgSO4 salts); biphenyl from the Grignard preparation",
+          "mechanismRefs": [
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, chapter 10 (addition of organometallics to esters).",
+            "D. R. Klein, Organic Chemistry, Wiley, chapter 20 (reactions of esters with Grignard reagents)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 2
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Phenylmagnesium bromide (from bromobenzene and magnesium, in dry ether)",
+              "atom": 2
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Phenylmagnesium bromide (same charge, second equivalent)",
+              "atom": 2
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 5,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 2
+          }
+        },
+        {
+          "id": "jacs2026-dioxirane-epoxidation-hydrolytic-opening-diterpenoid-diol",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 12 (epoxidation by dioxiranes); L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, entry 'Shi asymmetric epoxidation' (dioxirane from a ketone and Oxone).",
+          "reaction": "Epoxidation by a dioxirane formed in situ, then acid-mediated opening of the benzylic epoxide. Oxone (KHSO5) adds to 1,1,1-trifluoroacetone and the adduct closes to methyl(trifluoromethyl)dioxirane, which transfers an oxygen atom to the styrene double bond (two C–O formed) and returns the ketone. In the acidic aqueous medium the epoxide C–O bond at the benzylic carbon breaks (C–O broken): the benzylic cation is stabilised by the para-methoxy group (quinone-methide oxocarbenium form). Water adds to that carbon (C–O formed) and loss of a proton gives the vicinal diol 21.",
+          "source": {
+            "citation": "W. Wang, J. Zhang, J. Yin, Y. Wei, H. Wang, Y. Li. A Unified Asymmetric Approach to Tetracyclic Diterpenoids via Ring Reconstruction Strategy. J. Am. Chem. Soc. 2026, 148, 51622-51632 (published online 19 Nov 2026).",
+            "doi": "10.1021/jacs.6c17661",
+            "context": "Scheme 3, styrene 16 to diol 21, one operation: 1,1,1-trifluoroacetone (5.5 equiv), Oxone (1.85 equiv) and NaHCO3 (2.75 equiv) in MeCN with aqueous Na2EDTA (0.1 M) at 0 °C for 12 h; the epoxide is opened in situ and diol 21 is obtained in 65% on gram scale."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-08 (main text, Results and Discussion, second paragraph; Scheme 3 image and its footnote a; SI not read). The paper states that the epoxide is opened in the same aqueous medium; it is not isolated or drawn. The benzylic cation is drawn from the established mechanism of acid-mediated opening of electron-rich styrene oxides; the paper does not state the mechanism of the opening. Structures without stereochemistry (the epoxidation is diastereoselective; both diol diastereomers were assigned by X-ray). A chemist should check the positions of the methoxy group (para to the alkene-bearing carbon), the gem-dimethyl group and the secondary alcohol in 16 and 21 against Scheme 3. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-08): 1,1,1-trifluoroacetone matches CID 9871, potassium peroxymonosulfate CID 23712892 and diol 21 (connectivity) CID 146167121; styrene 16 has no PubChem entry.",
+          "substrate": {
+            "label": "Styrene 16 (a tricyclic aryl alkene with a secondary alcohol)",
+            "smiles": "OC1CCC(C)(C)C2C=Cc3ccc(OC)cc3C12C"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "1,1,1-Trifluoroacetone (5.5 equiv)",
+                  "smiles": "CC(=O)C(F)(F)F",
+                  "uncommon": true
+                },
+                {
+                  "text": "Oxone (KHSO5·0.5KHSO4·0.5K2SO4, 1.85 equiv)",
+                  "smiles": "OOS(=O)(=O)[O-].[K+]"
+                },
+                {
+                  "text": "NaHCO3 (2.75 equiv)"
+                },
+                {
+                  "text": "Aqueous Na2EDTA (0.1 M)"
+                },
+                {
+                  "text": "Water (co-solvent)",
+                  "smiles": "O"
+                }
+              ],
+              "conditions": "MeCN/H₂O, 0 °C, 12 h",
+              "intermediates": [
+                {
+                  "label": "Epoxide (two C–O formed from the dioxirane oxygen); its benzylic C–O bond breaks next (C–O broken)",
+                  "forms": [
+                    "OC1CCC(C)(C)C2C3OC3c3ccc(OC)cc3C12C"
+                  ]
+                },
+                {
+                  "label": "Benzylic cation stabilised by the para-methoxy group (C–O broken); water adds to it next (C–O formed)",
+                  "forms": [
+                    "OC1CCC(C)(C)C2C(O)[CH+]c3ccc(OC)cc3C12C",
+                    "OC1CCC(C)(C)C2C(O)C=C3C=CC(=[O+]C)C=C3C12C"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Diol 21",
+            "smiles": "OC1CCC(C)(C)C2C(O)C(O)c3ccc(OC)cc3C12C"
+          },
+          "byproducts": "1,1,1-Trifluoroacetone (regenerated), KHSO4",
+          "mechanismRefs": [
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., 2007, chapter 12 (dioxirane epoxidation).",
+            "W. Adam, R. Curci, J. O. Edwards, Acc. Chem. Res. 1989, 22, 205-211 (dioxiranes).",
+            "D. Yang, M.-K. Wong, Y.-C. Yip, J. Org. Chem. 1995, 60, 3887-3889 (in situ dioxirane from trifluoroacetone and Oxone)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 8
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Water (co-solvent)",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 4,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              4
+            ],
+            "uncommonReagents": 1,
+            "score": 5
+          }
+        },
+        {
+          "id": "jacs2026-pyrrole-ketone-cyclization-dichlorocarbene-ring-expansion-gb22",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Two sequential reactions. (1) In P2O5/methanesulfonic acid with B(C6F5)3 in HFIP/C6F6 at 80 °C the Boc group is cleaved (tert-butyl cation and CO2 lost, N–C broken), and the free pyrrole adds through its C3 carbon to the activated indanone carbonyl (C–C formed), through a cationic σ-complex (an iminium tautomer of the protonated pyrrole, not counted as a separate species) that loses the C3 proton to rearomatise; the tertiary bridgehead alcohol of the new bicyclo[3.2.1]octane is converted in the same operation into its methanesulfonate 28 (O–S formed). (2) Sodium trichloroacetate loses CO2 and chloride at 90 °C (with benzyltriethylammonium chloride) to give dichlorocarbene, which adds across the C4=C5 bond of the pyrrole (two C–C formed) to give a dichlorocyclopropane; the cyclopropane bond between the former C4 and C5 breaks with loss of chloride (C–C and C–Cl broken), expanding the ring to the 3-chloropyridinium, which loses a proton to give the 3-chloropyridine 29 (Ciamician–Dennstedt-type one-carbon insertion; 11:1 with the isomer in which the methyl and chlorine positions are exchanged; the authors also consider addition of the carbene to an imine tautomer).",
+          "source": {
+            "citation": "Y. Wu, J. Hellmig, T. Yuan, A. Zhao, M. Dai. Enantioselective Total Synthesis of (+)-GB22 Enabled by Skeletal Editing. J. Am. Chem. Soc. 2026 (published online 7 Dec 2026).",
+            "doi": "10.1021/jacs.6c21160",
+            "context": "Scheme 1A, two consecutive steps of the route, carried out as separate operations: indanone 27 with Eaton's reagent (P2O5 in MsOH) and B(C6F5)3 in HFIP/C6F6 at 80 °C gives mesylate 28 (57%; Boc lost, tertiary alcohol mesylated in the same operation); 28 with sodium trichloroacetate and benzyltriethylammonium chloride in CHCl3 at 90 °C gives 3-chloropyridine 29 (61%, 11:1 regioisomers, X-ray). Red-Al then removes the mesylate to give alcohol 12 (not part of this problem)."
+          },
+          "verified": false,
+          "verificationNote": "Two separate operations (two consecutive steps of Scheme 1A), each with its own conditions. Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-08 (main text paragraphs on the pyrrole-ketone cyclization and the one-carbon insertion; Scheme 1A image, structures 27, 28 and 29 read at 4800 pixels; SI not read, so amounts and times are not given). Compounds 27, 28 and 29 are drawn in the paper (29 confirmed by X-ray, CCDC 2592791). The carbamic acid, the free NH pyrrole, the tertiary alcohol and the dichlorocyclopropane are drawn from established mechanisms (acidic Boc cleavage, electrophilic substitution of pyrroles, dichlorocarbene ring expansion of pyrroles); the paper states that the Boc group is lost and the alcohol is mesylated in the same operation, but not the order of these events, and proposes for step 2 either cyclopropanation or addition of the carbene to an imine tautomer followed by aziridine expansion. Structures without stereochemistry. A chemist should check the attachment of the pyrrole C3 to the former carbonyl carbon, the bridged ring system of 28 and 29, and the position of chlorine (next to the methyl-bearing carbon) against Scheme 1A. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-08): methanesulfonic acid matches CID 6395 and sodium trichloroacetate CID 23681045; indanone 27 and 3-chloropyridine 29 have no PubChem entry.",
+          "substrate": {
+            "label": "Indanone 27 (N-Boc pyrrole)",
+            "smiles": "O=C1CC(Cc2ccc(C)n2C(=O)OC(C)(C)C)c2c3ccccc3c(OC)cc12"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "P₂O₅ in methanesulfonic acid",
+                  "smiles": "CS(=O)(=O)O",
+                  "uncommon": true
+                },
+                {
+                  "text": "B(C₆F₅)₃",
+                  "uncommon": true
+                }
+              ],
+              "conditions": "HFIP/C₆F₆, 80 °C",
+              "intermediates": [
+                {
+                  "label": "Carbamic acid (tert-butyl cation lost, O–C broken); it loses CO2 next (N–C broken)",
+                  "forms": [
+                    "O=C1CC(Cc2ccc(C)n2C(=O)O)c2c3ccccc3c(OC)cc12"
+                  ]
+                },
+                {
+                  "label": "Free NH pyrrole (N–C broken, CO2 lost); its C3 carbon adds to the activated ketone next (C–C formed), through a cationic σ-complex that loses the C3 proton",
+                  "forms": [
+                    "O=C1CC(Cc2ccc(C)[nH]2)c2c3ccccc3c(OC)cc12"
+                  ]
+                },
+                {
+                  "label": "Tertiary bridgehead alcohol (C–C formed at the pyrrole C3, bridged ring closed; pyrrole rearomatised); the alcohol is converted into its methanesulfonate next (O–S formed)",
+                  "forms": [
+                    "Cc1cc2c([nH]1)CC1c3c4ccccc4c(OC)cc3C2(O)C1"
+                  ]
+                },
+                {
+                  "label": "Methanesulfonate 28 (O–S formed), end of the first operation",
+                  "forms": [
+                    "Cc1cc2c([nH]1)CC1c3c4ccccc4c(OC)cc3C2(OS(C)(=O)=O)C1"
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Sodium trichloroacetate",
+                  "smiles": "[Na+].[O-]C(=O)C(Cl)(Cl)Cl",
+                  "uncommon": true
+                },
+                {
+                  "text": "Benzyltriethylammonium chloride"
+                }
+              ],
+              "conditions": "CHCl₃, 90 °C",
+              "intermediates": [
+                {
+                  "label": "Dichlorocyclopropane fused at the former pyrrole C4–C5 bond (two C–C formed); the ring-fusion C–C bond breaks with loss of chloride next (C–C and C–Cl broken)",
+                  "forms": [
+                    "CC12C(C1(Cl)Cl)C1=C(N2)CC2c3c4ccccc4c(OC)cc3C1(OS(C)(=O)=O)C2"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "3-Chloropyridine 29",
+            "smiles": "Cc1c(Cl)cc2c(n1)CC1c3c4ccccc4c(OC)cc3C2(OS(C)(=O)=O)C1"
+          },
+          "byproducts": "Step 1: isobutylene (or tert-butyl mesylate), CO2, water; step 2: CO2, NaCl, HCl",
+          "mechanismRefs": [
+            "Y. Wu, J. Hellmig, T. Yuan, A. Zhao, M. Dai, J. Am. Chem. Soc. 2026, DOI 10.1021/jacs.6c21160, Scheme 1A and main text (Boc loss and mesylation in the cyclization; mechanisms considered for the carbon insertion).",
+            "G. Ciamician, M. Dennstedt, Ber. Dtsch. Chem. Ges. 1881, 14, 1153 (ring expansion of pyrroles by dichlorocarbene); B. D. Dherange, P. Q. Kelly, J. P. Liles, M. S. Sigman, M. D. Levin, J. Am. Chem. Soc. 2021, 143, 11337-11344 (carbon-atom insertion into pyrroles).",
+            "J. A. Joule, K. Mills, Heterocyclic Chemistry, 5th ed., Wiley, 2010, chapter 16 (electrophilic substitution of pyrroles at C3 when C2 and C5 are substituted)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 10
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 4",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "P₂O₅ in methanesulfonic acid",
+              "atom": 4
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "substrate",
+              "atom": 7
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Sodium trichloroacetate",
+              "atom": 2
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Sodium trichloroacetate",
+              "atom": 4
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Sodium trichloroacetate",
+              "atom": 6
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 5,
+            "sigmaBondEvents": 11,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              9.5,
+              5
+            ],
+            "uncommonReagents": 3,
+            "score": 16.5
           }
         }
       ]

@@ -5003,6 +5003,134 @@
    "heavyAtomChange": 2,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "jacs2026-dioxirane-epoxidation-hydrolytic-opening-diterpenoid-diol",
+   "date": "2026-12-11",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Epoxidation by a dioxirane formed in situ, then acid-mediated opening of the benzylic epoxide. Oxone (KHSO5) adds to 1,1,1-trifluoroacetone and the adduct closes to methyl(trifluoromethyl)dioxirane, which transfers an oxygen atom to the styrene double bond (two C–O formed) and returns the ketone. In the acidic aqueous medium the epoxide C–O bond at the benzylic carbon breaks (C–O broken): the benzylic cation is stabilised by the para-methoxy group (quinone-methide oxocarbenium form). Water adds to that carbon (C–O formed) and loss of a proton gives the vicinal diol 21.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 3,
+   "stepLevels": [
+    "graduate"
+   ],
+   "reagents": 5,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 1,
+   "hints": 2,
+   "difficultyScore": 5,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 20,
+    "rings": 3,
+    "aromaticRings": 1,
+    "heteroatoms": 2,
+    "stereocentres": 3,
+    "fsp3": 0.56,
+    "mw": 272.2
+   },
+   "product": {
+    "heavyAtoms": 22,
+    "rings": 3,
+    "aromaticRings": 1,
+    "heteroatoms": 4,
+    "stereocentres": 5,
+    "fsp3": 0.67,
+    "mw": 306.2
+   },
+   "heavyAtomChange": 2,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-pyrrole-ketone-cyclization-dichlorocarbene-ring-expansion-gb22",
+   "date": "2026-12-11",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two sequential reactions. (1) In P2O5/methanesulfonic acid with B(C6F5)3 in HFIP/C6F6 at 80 °C the Boc group is cleaved (tert-butyl cation and CO2 lost, N–C broken), and the free pyrrole adds through its C3 carbon to the activated indanone carbonyl (C–C formed), through a cationic σ-complex (an iminium tautomer of the protonated pyrrole, not counted as a separate species) that loses the C3 proton to rearomatise; the tertiary bridgehead alcohol of the new bicyclo[3.2.1]octane is converted in the same operation into its methanesulfonate 28 (O–S formed). (2) Sodium trichloroacetate loses CO2 and chloride at 90 °C (with benzyltriethylammonium chloride) to give dichlorocarbene, which adds across the C4=C5 bond of the pyrrole (two C–C formed) to give a dichlorocyclopropane; the cyclopropane bond between the former C4 and C5 breaks with loss of chloride (C–C and C–Cl broken), expanding the ring to the 3-chloropyridinium, which loses a proton to give the 3-chloropyridine 29 (Ciamician–Dennstedt-type one-carbon insertion; 11:1 with the isomer in which the methyl and chlorine positions are exchanged; the authors also consider addition of the carbene to an imine tautomer).",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 5,
+   "forms": 5,
+   "stepLevels": [
+    "specialized",
+    "graduate"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 3,
+   "hints": 8,
+   "difficultyScore": 16.5,
+   "sigmaBondEvents": 11,
+   "substrate": {
+    "heavyAtoms": 30,
+    "rings": 4,
+    "aromaticRings": 3,
+    "heteroatoms": 5,
+    "stereocentres": 1,
+    "fsp3": 0.36,
+    "mw": 405.2
+   },
+   "product": {
+    "heavyAtoms": 29,
+    "rings": 5,
+    "aromaticRings": 3,
+    "heteroatoms": 7,
+    "stereocentres": 2,
+    "fsp3": 0.32,
+    "mw": 429.1
+   },
+   "heavyAtomChange": -1,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "os1943-grignard-methyl-benzoate-triphenylcarbinol",
+   "date": "2026-12-11",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Double addition of a Grignard reagent to an ester. Phenylmagnesium bromide adds to the ester carbonyl (C–C formed) to give a tetrahedral alkoxide; this collapses, expelling methoxide (C–O broken), to give benzophenone, which is more reactive than the ester and adds a second equivalent of phenylmagnesium bromide (C–C formed) to give the magnesium triphenylmethoxide. Acidic work-up protonates the alkoxide to triphenylcarbinol (triphenylmethanol).",
+   "source": "os",
+   "sourceYear": 1943,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 3,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 10,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.13,
+    "mw": 136.1
+   },
+   "product": {
+    "heavyAtoms": 20,
+    "rings": 3,
+    "aromaticRings": 3,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.05,
+    "mw": 260.1
+   },
+   "heavyAtomChange": 10,
+   "ringChange": 2,
+   "verified": false
   }
  ]
 }

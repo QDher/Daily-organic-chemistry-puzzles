@@ -329,6 +329,15 @@
    },
    "examples": []
   },
+  "os1931-hell-volhard-zelinsky-isovaleric-acid": {
+   "rejected": 5,
+   "visitors": 5,
+   "categories": {
+    "other": 1,
+    "fragment_difference": 4
+   },
+   "examples": []
+  },
   "os1932-claisen-schmidt-dibenzalacetone": {
    "rejected": 1,
    "visitors": 1,
@@ -344,6 +353,14 @@
     "fragment_difference": 2,
     "other": 1,
     "same_skeleton": 1
+   },
+   "examples": []
+  },
+  "os1945-eschweiler-clarke-phenethylamine-dimethylamine": {
+   "rejected": 2,
+   "visitors": 2,
+   "categories": {
+    "fragment_difference": 2
    },
    "examples": []
   },

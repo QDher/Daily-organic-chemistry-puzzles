@@ -10,6 +10,11 @@
       "problem": "jacs2026-dibal-hemiacetal-hwe-olefination-rhabdobranin",
       "part": "intermediates",
       "date": "2026-12-06"
+    },
+    {
+      "problem": "os1931-hell-volhard-zelinsky-isovaleric-acid",
+      "part": "intermediates",
+      "date": "2026-12-08"
     }
   ],
   "read": {
@@ -35,6 +40,7 @@
     "nature2026-pd-decarboxylative-ring-expansion-rupestine-d": "2026-11-09T17:30:30.529Z",
     "oprd1999-haloform-veratric-acid": "2026-11-11T00:47:39.919Z",
     "os1927-acetoacetic-ester-ketonic-cleavage-methyl-amyl-ketone": "2026-12-01T20:31:25.560Z",
+    "os1931-hell-volhard-zelinsky-isovaleric-acid": "2026-12-08T20:41:55.536Z",
     "os1986-schreiber-ozonolysis-cyclohexene-methyl-oxohexanoate": "2026-12-01T20:25:29.920Z"
   }
 }
