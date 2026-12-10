@@ -9,6 +9,11 @@ them into data/candidates.json. Standard library only. Sources (no key):
       "concept"   the OpenAlex concept "Total synthesis";
   - Europe PMC (www.ebi.ac.uk/europepmc): the same journals, phrase in the abstract or in the deposited full
     text ("epmc"); it also tells which papers have a full text (PMC id) and supplementary files there.
+Source needing a key, skipped without one (so the scheduled cloud runs are unaffected):
+  - Springer Nature Meta API (api.springernature.com): Nature, Nature Chemistry and Nature Synthesis, route
+    "springer". The free plan covers issn: and the online-date range but not title:, so the window is fetched
+    per journal and TERMS/METHOD_TERMS are matched here. Key from SPRINGER_API_KEY, or the file named by
+    SPRINGER_API_KEY_FILE; it is never stored in the repository and is scrubbed from error text.
 Methodology papers (a new reaction, usually with a proposed mechanism and a substrate table) of the same journals
 come from Europe PMC: "reaction" = one of METHOD_TERMS in the title or the abstract, "mechanism" = in addition the
 phrase "proposed mechanism" (or a close wording) in the deposited full text.
@@ -32,7 +37,7 @@ Options: --days N (default 183), --today YYYY-MM-DD (default: date in America/Ne
 data/candidates.json: {"version": 1, "searches": [...], "candidates": [...]}; a candidate:
   doi, title, journal, published (online date), foundBy [routes], firstSeen, lastSeen,
   oa {status, url}, pmcid, fullText (Europe PMC has the full text), suppl (it has supplementary files),
-  usedIn [problem ids with this DOI], priority (0 to 11: order of screening as a synthesis paper),
+  usedIn [problem ids with this DOI], priority (0 to 13: order of screening as a synthesis paper),
   method (0 to 3: order of screening as a methodology paper)                    -- written by this script
   screen  "unscreened" | "total-synthesis" | "methodology" | "other"
   access  "unread" | "full-text" | "full-text+si" | "abstract-only" | "blocked"
@@ -80,6 +85,22 @@ CONCEPT = "C35753019"  # OpenAlex concept "Total synthesis"
 SKIP_TITLES = ("correction", "erratum", "retraction", "addition and correction", "corrigendum")
 RUN_FIELDS = {"screen": "unscreened", "access": "unread", "sequences": [], "note": ""}
 UA = "onepot-puzzles-discovery/1 (python-urllib)"
+
+# Springer Nature Meta API. issn: and the online-date range are on the free plan; title: is not.
+SPRINGER_API = "https://api.springernature.com/meta/v2/json"
+SPRINGER_ISSNS = {"0028-0836": "Nature", "1755-4330": "Nature Chemistry", "2731-0582": "Nature Synthesis"}
+SPRINGER_PAGE = 100
+SPRINGER_MAX_PAGES = 25  # 2500 records per journal, well above a 183-day window
+_SECRETS = []
+
+
+def scrub(text):
+    """Error text with any API key replaced; these strings reach the public feedback log."""
+    out = str(text)
+    for secret in _SECRETS:
+        if secret:
+            out = out.replace(secret, "<key>").replace(urllib.parse.quote(secret), "<key>")
+    return out
 
 
 BUDGET = 480  # seconds for all requests of one run; later queries are skipped with a warning
@@ -147,6 +168,45 @@ def epmc(query):
         cursor = nxt if res and nxt and nxt != cursor else None
 
 
+def springer_key():
+    """Meta API key from SPRINGER_API_KEY, or from the file named by SPRINGER_API_KEY_FILE; None when unset."""
+    key = (os.environ.get("SPRINGER_API_KEY") or "").strip()
+    if not key:
+        path = (os.environ.get("SPRINGER_API_KEY_FILE") or "").strip()
+        if path and os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                key = f.read().strip()
+    if key and key not in _SECRETS:
+        _SECRETS.append(key)
+    return key or None
+
+
+def springer(issn, since, today, key):
+    """One journal's articles in the date window, from the Meta API; yields record dicts."""
+    q = "issn:%s type:Journal onlinedatefrom:%s onlinedateto:%s" % (issn, since, today)
+    start = 1
+    for _ in range(SPRINGER_MAX_PAGES):
+        url = "%s?q=%s&s=%d&p=%d&api_key=%s" % (
+            SPRINGER_API, urllib.parse.quote(q), start, SPRINGER_PAGE, urllib.parse.quote(key))
+        recs = get_json(url).get("records") or []
+        for r in recs:
+            yield r
+        if len(recs) < SPRINGER_PAGE:
+            return
+        start += SPRINGER_PAGE
+
+
+def springer_routes(title, abstract):
+    """Routes a Meta API record earns; matched here because title: needs the paid plan."""
+    text = ((title or "") + " " + (abstract or "")).lower()
+    routes = []
+    if any(t in text for t in TERMS):
+        routes.append("springer")
+    if any(t in text for t in METHOD_TERMS):
+        routes.append("reaction")
+    return routes
+
+
 def used_dois():
     """DOI -> problem ids, from data/problems.json and the archive."""
     out = {}
@@ -189,7 +249,8 @@ def priority(c):
     """Order of screening (higher first): how specifically the routes point to a synthesis paper."""
     by = set(c.get("foundBy", []))
     title = (c.get("title") or "").lower()
-    return (3 * ("concept" in by) + 2 * ("epmc" in by) + ("abstract" in by) + ("fulltext" in by)
+    return (3 * ("concept" in by) + 2 * ("epmc" in by) + 2 * ("springer" in by)
+            + ("abstract" in by) + ("fulltext" in by)
             + 2 * ("synthes" in title) + 2 * ("total synthes" in title))
 
 
@@ -279,6 +340,19 @@ def discover(since, today):
                 rec["suppl"] = r.get("hasSuppl") == "Y"
     except Exception as e:
         errors.append("epmc full-text listing (fullText, pmcid, suppl not refreshed): %s" % e)
+    # Springer Nature's own index, last: a slow or failing query here cannot starve the routes above,
+    # and without a key the whole block is skipped.
+    key = springer_key()
+    if key:
+        for issn, journal in SPRINGER_ISSNS.items():
+            try:
+                for r in springer(issn, since, today, key):
+                    title = r.get("title") or ""
+                    for route in springer_routes(title, r.get("abstract")):
+                        add(r.get("doi"), route, title=title, journal=journal,
+                            published=(r.get("publicationDate") or "")[:10])
+            except Exception as e:
+                errors.append("springer %s: %s" % (journal, scrub(e)))
     return found, errors
 
 
@@ -385,8 +459,21 @@ def self_test():
     finish(store)
     a = next(c for c in store["candidates"] if c["doi"] == "10.1/a")
     b = next(c for c in store["candidates"] if c["doi"] == "10.1/b")
+    os.environ.pop("SPRINGER_API_KEY", None)
+    os.environ.pop("SPRINGER_API_KEY_FILE", None)
+    no_key = springer_key() is None
+    os.environ["SPRINGER_API_KEY"] = "SEKRIT"
+    got_key = springer_key() == "SEKRIT"
+    scrubbed = scrub("GET %s?api_key=SEKRIT failed" % SPRINGER_API) == "GET %s?api_key=<key> failed" % SPRINGER_API
+    os.environ.pop("SPRINGER_API_KEY", None)
     checks = [
         n == 1,
+        no_key and got_key and scrubbed,
+        springer_routes("Total synthesis of X", None) == ["springer"],
+        springer_routes("A cascade annulation", "") == ["reaction"],
+        springer_routes("Enantioselective synthesis of Y by ring expansion", "") == ["springer", "reaction"],
+        springer_routes("A quantum dot laser", "nothing of interest here") == [],
+        priority({"foundBy": ["springer"], "title": "T"}) == 2,
         a["screen"] == "total-synthesis" and a["note"] == "kept" and len(a["sequences"]) == 1,
         a["foundBy"] == ["abstract", "epmc"] and a["fullText"] is True and a["firstSeen"] == "2026-01-01",
         b["screen"] == "unscreened" and b["access"] == "unread" and b["sequences"] == [] and b["fullText"] is False,
