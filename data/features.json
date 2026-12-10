@@ -5131,6 +5131,137 @@
    "heavyAtomChange": 10,
    "ringChange": 2,
    "verified": false
+  },
+  {
+   "id": "jacs2026-9bbn-hydroboration-oxidation-peduncularine",
+   "date": "2026-12-14",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Hydroboration–oxidation. 9-BBN adds across the monosubstituted terminal alkene of the allyl group, boron on the terminal carbon and hydrogen on the internal one (anti-Markovnikov; C–B and C–H formed in one concerted four-centre step); the more hindered disubstituted ring alkene does not react. Hydroperoxide anion adds to the boron (O–B formed) to give a borate complex, the alkyl group migrates from boron to the adjacent oxygen with loss of hydroxide (C–B and O–O broken, C–O formed, configuration retained), and hydrolysis of the borinate ester (O–B broken) releases the primary alcohol.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 39,
+    "rings": 4,
+    "aromaticRings": 2,
+    "heteroatoms": 6,
+    "stereocentres": 4,
+    "fsp3": 0.48,
+    "mw": 561.3
+   },
+   "product": {
+    "heavyAtoms": 40,
+    "rings": 4,
+    "aromaticRings": 2,
+    "heteroatoms": 7,
+    "stereocentres": 4,
+    "fsp3": 0.55,
+    "mw": 579.3
+   },
+   "heavyAtomChange": 1,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-mno2-fe-hat-giese-friedel-crafts-dehydration-diterpenoid",
+   "date": "2026-12-14",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two consecutive operations of the route. 1) MnO2 oxidises only the allylic primary alcohol to the enal (the secondary homoallylic alcohol is untouched). In the next pot, Fe(acac)3 and PhSiH3 form an iron hydride that gives a hydrogen atom to the terminal CH2 of the isopropenyl group (C–H formed), leaving a tertiary radical; it adds to the β-carbon of the enal in a 6-exo Giese addition (C–C formed), closing the cyclohexane with the gem-dimethyl group and giving an α-formyl radical (delocalised on to oxygen); reduction and protonation (C–H formed) give aldehyde 20. 2) BBr3 activates the aldehyde, which is attacked by the arene carbon para to the methoxy group (intramolecular Friedel–Crafts hydroxyalkylation, C–C formed) through an oxocarbenium-stabilised σ-complex; loss of the ring proton gives the benzylic alcohol. p-TsOH then ionises the benzylic alcohol (C–O broken) to the benzylic cation (stabilised by the para-methoxy group) and loss of a proton (C–H broken) gives styrene 16.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 4,
+   "intermediates": 7,
+   "forms": 12,
+   "stepLevels": [
+    "undergraduate",
+    "specialized",
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 5,
+   "reagentsWithSmiles": 0,
+   "uncommonReagents": 2,
+   "hints": 5,
+   "difficultyScore": 11.5,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 21,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 3,
+    "stereocentres": 2,
+    "fsp3": 0.44,
+    "mw": 290.2
+   },
+   "product": {
+    "heavyAtoms": 20,
+    "rings": 3,
+    "aromaticRings": 1,
+    "heteroatoms": 2,
+    "stereocentres": 3,
+    "fsp3": 0.56,
+    "mw": 272.2
+   },
+   "heavyAtomChange": -1,
+   "ringChange": 2,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-ticl4-fries-rearrangement-methoxynaphthol-gb22",
+   "date": "2026-12-14",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "O-Acetylation followed by Lewis-acid-promoted Fries rearrangement. Acetyl chloride acylates the naphthol oxygen (O–C formed) to the aryl acetate. TiCl4 binds the ester and the acyl–oxygen bond breaks (O–C broken), giving an acylium ion and the titanium aryloxide (O–Ti formed). The acylium ion attacks the ring carbon ortho to the aryloxide oxygen (C–C formed; the para position is occupied by the methoxy group), giving a cationic σ-complex stabilised by the oxygen, which loses the ring proton to rearomatise (C–H broken). Aqueous work-up cleaves the O–Ti bond and gives the o-hydroxy aryl ketone 21.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 4,
+   "forms": 5,
+   "stepLevels": [
+    "graduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 7,
+   "sigmaBondEvents": 9,
+   "substrate": {
+    "heavyAtoms": 13,
+    "rings": 2,
+    "aromaticRings": 2,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.09,
+    "mw": 174.1
+   },
+   "product": {
+    "heavyAtoms": 16,
+    "rings": 2,
+    "aromaticRings": 2,
+    "heteroatoms": 3,
+    "stereocentres": 0,
+    "fsp3": 0.15,
+    "mw": 216.1
+   },
+   "heavyAtomChange": 3,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }

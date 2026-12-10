@@ -17,6 +17,16 @@
    },
    "examples": []
   },
+  "anie2026-luche-reduction-k2co3-methanolysis-penostatin-g": {
+   "rejected": 5,
+   "visitors": 5,
+   "categories": {
+    "fragment_difference": 3,
+    "other": 1,
+    "same_skeleton": 1
+   },
+   "examples": []
+  },
   "anie2026-mn-oac3-transannular-hat-cyclization-dmp-pestalustaine": {
    "rejected": 11,
    "visitors": 11,

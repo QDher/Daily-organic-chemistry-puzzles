@@ -14038,6 +14038,1241 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "problems": [
+        {
+          "id": "jacs2026-9bbn-hydroboration-oxidation-peduncularine",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Hydroboration–oxidation. 9-BBN adds across the monosubstituted terminal alkene of the allyl group, boron on the terminal carbon and hydrogen on the internal one (anti-Markovnikov; C–B and C–H formed in one concerted four-centre step); the more hindered disubstituted ring alkene does not react. Hydroperoxide anion adds to the boron (O–B formed) to give a borate complex, the alkyl group migrates from boron to the adjacent oxygen with loss of hydroxide (C–B and O–O broken, C–O formed, configuration retained), and hydrolysis of the borinate ester (O–B broken) releases the primary alcohol.",
+          "source": {
+            "citation": "S. H. Jung, J. H. Baek, S. Y. Jang, Y. Kwon, H.-g. Park. Enantioselective Organocatalytic Construction of N-Bridged Tricyclic Normorphan Skeleton: Application to the Total Synthesis of (+)-Peduncularine. J. Am. Chem. Soc. 2026, 148, 38864-38877 (published online 28 Aug 2026).",
+            "doi": "10.1021/jacs.6c09975",
+            "context": "Scheme 3, first step of the sequence from alkene 17 to amino acetal 28: hydroboration of the terminal allyl group of 17 with 9-BBN in THF followed by oxidative work-up with H2O2/NaOH gives the primary alcohol (92%), which is then oxidised (Swern) and protected as its 1,3-dioxane 27 on the way to the Fischer indolization."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-04 (main text; Scheme 3 image; SI not read, so amounts, temperature and time are not given). The paper shows 9-BBN then H2O2/NaOH in THF (92%) and describes the primary alcohol in the text; it is not drawn. The trialkylborane and the borinate ester are drawn from the textbook mechanism of hydroboration–oxidation. The tetracoordinate borate complex formed by addition of hydroperoxide to boron is not listed because the page's structure key cannot read tetracoordinate boron anions. Structures without stereochemistry. A chemist should check the normorphan skeleton of 17 (positions of the ring alkene, the CH2OTBDPS group, the Teoc carbamate and the allyl group) against Scheme 3. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-09): 9-BBN matches CID 78966 and hydrogen peroxide CID 784; alkene 17 and the primary alcohol have no PubChem entry (searched by structure).",
+          "substrate": {
+            "label": "Alkene 17 (normorphan with a TBDPS ether, a Teoc carbamate and an allyl group)",
+            "smiles": "C1(CO[Si](C(C)(C)C)(c3ccccc3)c3ccccc3)C2CC=CC1N(C(=O)OCC[Si](C)(C)C)C2CC=C"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "9-BBN (9-borabicyclo[3.3.1]nonane)",
+                  "smiles": "B1C2CCCC1CCC2"
+                }
+              ],
+              "conditions": "THF",
+              "intermediates": [
+                {
+                  "label": "Trialkylborane (C–B and C–H formed, boron on the terminal carbon); hydroperoxide adds to boron next (O–B formed)",
+                  "forms": [
+                    "C1(CO[Si](C(C)(C)C)(c3ccccc3)c3ccccc3)C2CC=CC1N(C(=O)OCC[Si](C)(C)C)C2CCCB4C5CCCC4CCC5"
+                  ],
+                  "hint": [
+                    38,
+                    39
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "H₂O₂ (aqueous)",
+                  "smiles": "OO"
+                },
+                {
+                  "text": "NaOH (aqueous)"
+                }
+              ],
+              "conditions": "aqueous NaOH, H₂O₂ (oxidative work-up)",
+              "intermediates": [
+                {
+                  "label": "Borinate ester: hydroperoxide adds to boron (O–B formed) and the alkyl group migrates from boron to oxygen (C–B and O–O broken, C–O formed); hydroxide cleaves the O–B bond next",
+                  "forms": [
+                    "C1(CO[Si](C(C)(C)C)(c3ccccc3)c3ccccc3)C2CC=CC1N(C(=O)OCC[Si](C)(C)C)C2CCCOB4C5CCCC4CCC5"
+                  ],
+                  "hint": [
+                    39,
+                    40
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Primary alcohol (hydroboration–oxidation product of the allyl group)",
+            "smiles": "C1(CO[Si](C(C)(C)C)(c3ccccc3)c3ccccc3)C2CC=CC1N(C(=O)OCC[Si](C)(C)C)C2CCCO"
+          },
+          "byproducts": "cis-Cycloocta-1,5-diol (from the 9-BBN skeleton), sodium borate, water",
+          "mechanismRefs": [
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 27 (hydroboration of alkenes and oxidation of organoboranes).",
+            "D. Klein, Organic Chemistry, 4th ed., Wiley, 2021, ch. 8 (hydroboration–oxidation).",
+            "E. F. Knights, H. C. Brown, J. Am. Chem. Soc. 1968, 90, 5280-5281 (9-BBN, selective hydroboration).",
+            "S. H. Jung et al., J. Am. Chem. Soc. 2026, 148, 38864, Scheme 3 (source)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 38
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "9-BBN (9-borabicyclo[3.3.1]nonane)",
+              "atom": 0
+            }
+          ],
+          "layouts": {
+            "C1(CO[Si](C(C)(C)C)(c3ccccc3)c3ccccc3)C2CC=CC1N(C(=O)OCC[Si](C)(C)C)C2CC=C": [
+              [
+                -0.526,
+                -0.332
+              ],
+              [
+                1.125,
+                -0.235
+              ],
+              [
+                1.725,
+                0.239
+              ],
+              [
+                2.468,
+                0.122
+              ],
+              [
+                3.602,
+                0.515
+              ],
+              [
+                3.991,
+                -0.384
+              ],
+              [
+                4.583,
+                0.318
+              ],
+              [
+                3.858,
+                1.427
+              ],
+              [
+                2.425,
+                1.295
+              ],
+              [
+                3.328,
+                1.709
+              ],
+              [
+                3.429,
+                2.701
+              ],
+              [
+                2.62,
+                3.282
+              ],
+              [
+                1.711,
+                2.873
+              ],
+              [
+                1.614,
+                1.878
+              ],
+              [
+                2.786,
+                -0.796
+              ],
+              [
+                2.164,
+                -1.578
+              ],
+              [
+                2.527,
+                -2.502
+              ],
+              [
+                3.515,
+                -2.651
+              ],
+              [
+                4.136,
+                -1.869
+              ],
+              [
+                3.771,
+                -0.945
+              ],
+              [
+                -0.533,
+                0.378
+              ],
+              [
+                0.364,
+                0.388
+              ],
+              [
+                0.664,
+                -0.828
+              ],
+              [
+                -0.333,
+                -1.512
+              ],
+              [
+                -1.004,
+                -0.904
+              ],
+              [
+                -1.868,
+                -0.412
+              ],
+              [
+                -2.724,
+                -0.876
+              ],
+              [
+                -2.71,
+                -1.903
+              ],
+              [
+                -3.545,
+                -0.415
+              ],
+              [
+                -4.384,
+                -0.923
+              ],
+              [
+                -5.219,
+                -0.412
+              ],
+              [
+                -6.091,
+                -0.864
+              ],
+              [
+                -5.635,
+                -1.754
+              ],
+              [
+                -6.636,
+                -1.698
+              ],
+              [
+                -6.924,
+                -0.315
+              ],
+              [
+                -1.533,
+                0.54
+              ],
+              [
+                -2.151,
+                1.32
+              ],
+              [
+                -1.915,
+                2.236
+              ],
+              [
+                -2.672,
+                2.893
+              ]
+            ],
+            "C1(CO[Si](C(C)(C)C)(c3ccccc3)c3ccccc3)C2CC=CC1N(C(=O)OCC[Si](C)(C)C)C2CCCO": [
+              [
+                -0.393,
+                0.541
+              ],
+              [
+                0.596,
+                -0.785
+              ],
+              [
+                1.318,
+                -1.029
+              ],
+              [
+                1.629,
+                -1.713
+              ],
+              [
+                2.58,
+                -2.446
+              ],
+              [
+                2.043,
+                -3.264
+              ],
+              [
+                2.954,
+                -3.374
+              ],
+              [
+                3.483,
+                -2.159
+              ],
+              [
+                2.587,
+                -1.033
+              ],
+              [
+                3.428,
+                -1.562
+              ],
+              [
+                4.313,
+                -1.102
+              ],
+              [
+                4.355,
+                -0.107
+              ],
+              [
+                3.515,
+                0.429
+              ],
+              [
+                2.63,
+                -0.036
+              ],
+              [
+                1.037,
+                -2.483
+              ],
+              [
+                0.042,
+                -2.392
+              ],
+              [
+                -0.531,
+                -3.203
+              ],
+              [
+                -0.114,
+                -4.11
+              ],
+              [
+                0.88,
+                -4.2
+              ],
+              [
+                1.453,
+                -3.388
+              ],
+              [
+                0.197,
+                0.937
+              ],
+              [
+                0.699,
+                0.193
+              ],
+              [
+                -0.153,
+                -0.726
+              ],
+              [
+                -1.272,
+                -0.269
+              ],
+              [
+                -1.133,
+                0.626
+              ],
+              [
+                -1.197,
+                1.618
+              ],
+              [
+                -2.075,
+                2.088
+              ],
+              [
+                -2.145,
+                3.057
+              ],
+              [
+                -2.935,
+                1.497
+              ],
+              [
+                -3.845,
+                1.926
+              ],
+              [
+                -4.7,
+                1.385
+              ],
+              [
+                -5.581,
+                1.878
+              ],
+              [
+                -5.085,
+                2.747
+              ],
+              [
+                -6.083,
+                2.746
+              ],
+              [
+                -6.448,
+                1.377
+              ],
+              [
+                -0.217,
+                1.861
+              ],
+              [
+                0.09,
+                2.801
+              ],
+              [
+                0.977,
+                3.107
+              ],
+              [
+                1.099,
+                4.093
+              ],
+              [
+                2.004,
+                4.473
+              ]
+            ],
+            "C1(CO[Si](C(C)(C)C)(c3ccccc3)c3ccccc3)C2CC=CC1N(C(=O)OCC[Si](C)(C)C)C2CCCB4C5CCCC4CCC5": [
+              [
+                0.39,
+                0.76
+              ],
+              [
+                2.013,
+                1.173
+              ],
+              [
+                2.59,
+                0.195
+              ],
+              [
+                3.296,
+                -0.036
+              ],
+              [
+                4.213,
+                -0.494
+              ],
+              [
+                3.842,
+                -1.362
+              ],
+              [
+                4.791,
+                -1.303
+              ],
+              [
+                5.032,
+                0.072
+              ],
+              [
+                3.107,
+                -1.629
+              ],
+              [
+                3.973,
+                -2.13
+              ],
+              [
+                3.978,
+                -3.13
+              ],
+              [
+                3.113,
+                -3.63
+              ],
+              [
+                2.244,
+                -3.133
+              ],
+              [
+                2.242,
+                -2.132
+              ],
+              [
+                3.751,
+                0.866
+              ],
+              [
+                3.234,
+                1.725
+              ],
+              [
+                3.722,
+                2.598
+              ],
+              [
+                4.722,
+                2.615
+              ],
+              [
+                5.233,
+                1.755
+              ],
+              [
+                4.749,
+                0.881
+              ],
+              [
+                0.267,
+                1.465
+              ],
+              [
+                1.144,
+                1.621
+              ],
+              [
+                1.634,
+                0.476
+              ],
+              [
+                0.764,
+                -0.364
+              ],
+              [
+                0.01,
+                0.121
+              ],
+              [
+                -0.923,
+                0.469
+              ],
+              [
+                -1.725,
+                -0.102
+              ],
+              [
+                -2.632,
+                0.279
+              ],
+              [
+                -1.583,
+                -1.119
+              ],
+              [
+                -2.362,
+                -1.743
+              ],
+              [
+                -2.231,
+                -2.743
+              ],
+              [
+                -3.043,
+                -3.335
+              ],
+              [
+                -3.624,
+                -2.523
+              ],
+              [
+                -4.039,
+                -3.429
+              ],
+              [
+                -2.947,
+                -4.332
+              ],
+              [
+                -0.745,
+                1.461
+              ],
+              [
+                -1.575,
+                2.077
+              ],
+              [
+                -2.59,
+                1.467
+              ],
+              [
+                -3.723,
+                2.012
+              ],
+              [
+                -4.334,
+                1.692
+              ],
+              [
+                -4.802,
+                2.252
+              ],
+              [
+                -5.752,
+                1.947
+              ],
+              [
+                -5.853,
+                0.915
+              ],
+              [
+                -4.959,
+                0.393
+              ],
+              [
+                -4.153,
+                0.987
+              ],
+              [
+                -3.232,
+                1.129
+              ],
+              [
+                -3.087,
+                2.343
+              ],
+              [
+                -4.141,
+                2.923
+              ]
+            ],
+            "C1(CO[Si](C(C)(C)C)(c3ccccc3)c3ccccc3)C2CC=CC1N(C(=O)OCC[Si](C)(C)C)C2CCCOB4C5CCCC4CCC5": [
+              [
+                0.577,
+                -0.409
+              ],
+              [
+                1.375,
+                -1.855
+              ],
+              [
+                0.685,
+                -2.678
+              ],
+              [
+                0.819,
+                -3.46
+              ],
+              [
+                0.733,
+                -4.466
+              ],
+              [
+                -0.173,
+                -4.416
+              ],
+              [
+                0.183,
+                -5.295
+              ],
+              [
+                1.563,
+                -5.027
+              ],
+              [
+                -0.642,
+                -3.808
+              ],
+              [
+                -1.37,
+                -3.122
+              ],
+              [
+                -2.329,
+                -3.408
+              ],
+              [
+                -2.559,
+                -4.382
+              ],
+              [
+                -1.833,
+                -5.069
+              ],
+              [
+                -0.875,
+                -4.78
+              ],
+              [
+                1.902,
+                -3.571
+              ],
+              [
+                2.294,
+                -4.489
+              ],
+              [
+                3.287,
+                -4.606
+              ],
+              [
+                3.888,
+                -3.806
+              ],
+              [
+                3.493,
+                -2.888
+              ],
+              [
+                2.5,
+                -2.768
+              ],
+              [
+                1.23,
+                -0.113
+              ],
+              [
+                1.601,
+                -0.93
+              ],
+              [
+                0.615,
+                -1.685
+              ],
+              [
+                -0.419,
+                -1.052
+              ],
+              [
+                -0.133,
+                -0.194
+              ],
+              [
+                -0.026,
+                0.794
+              ],
+              [
+                -0.782,
+                1.426
+              ],
+              [
+                -0.66,
+                2.412
+              ],
+              [
+                -1.711,
+                0.994
+              ],
+              [
+                -2.561,
+                1.507
+              ],
+              [
+                -3.438,
+                0.999
+              ],
+              [
+                -4.301,
+                1.497
+              ],
+              [
+                -3.795,
+                2.355
+              ],
+              [
+                -4.791,
+                2.366
+              ],
+              [
+                -5.173,
+                1.001
+              ],
+              [
+                0.985,
+                0.864
+              ],
+              [
+                1.525,
+                1.782
+              ],
+              [
+                0.94,
+                2.705
+              ],
+              [
+                1.343,
+                3.714
+              ],
+              [
+                0.494,
+                4.728
+              ],
+              [
+                0.601,
+                5.294
+              ],
+              [
+                -0.091,
+                5.547
+              ],
+              [
+                -0.123,
+                6.542
+              ],
+              [
+                0.813,
+                6.99
+              ],
+              [
+                1.611,
+                6.326
+              ],
+              [
+                1.338,
+                5.371
+              ],
+              [
+                1.521,
+                4.474
+              ],
+              [
+                0.381,
+                3.893
+              ],
+              [
+                -0.508,
+                4.693
+              ]
+            ]
+          },
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 5,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 2
+          }
+        },
+        {
+          "id": "jacs2026-ticl4-fries-rearrangement-methoxynaphthol-gb22",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, entry 'Fries rearrangement'; F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 11 (Friedel–Crafts acylation; Fries rearrangement).",
+          "reaction": "O-Acetylation followed by Lewis-acid-promoted Fries rearrangement. Acetyl chloride acylates the naphthol oxygen (O–C formed) to the aryl acetate. TiCl4 binds the ester and the acyl–oxygen bond breaks (O–C broken), giving an acylium ion and the titanium aryloxide (O–Ti formed). The acylium ion attacks the ring carbon ortho to the aryloxide oxygen (C–C formed; the para position is occupied by the methoxy group), giving a cationic σ-complex stabilised by the oxygen, which loses the ring proton to rearomatise (C–H broken). Aqueous work-up cleaves the O–Ti bond and gives the o-hydroxy aryl ketone 21.",
+          "source": {
+            "citation": "Y. Wu, J. Hellmig, T. Yuan, A. Zhao, M. Dai. Enantioselective Total Synthesis of (+)-GB22 Enabled by Skeletal Editing. J. Am. Chem. Soc. 2026 (published online 7 Dec 2026).",
+            "doi": "10.1021/jacs.6c21160",
+            "context": "Scheme 1A, first operation of the route: 4-methoxynaphthalen-1-ol (20) in neat acetyl chloride with TiCl4 at 120 °C gives 1-(1-hydroxy-4-methoxynaphthalen-2-yl)ethanone 21 (72%; acetylation and rearrangement in one pot); 21 is then converted into its triflate 18 with Tf2O and pyridine (not part of this problem)."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-08 (main text, first paragraph of the synthesis; Scheme 1A image; SI not read, so amounts, time and the work-up are not given; the aqueous work-up of step 2 is assumed, as for any TiCl4 reaction). Substrate 20 and ketone 21 are drawn in Scheme 1A; the aryl acetate, the titanium aryloxides and the σ-complex are drawn from the established acylium mechanism of the Fries rearrangement (the paper states only that acetylation and rearrangement are run in one pot). A chemist should check the position of the acetyl group (C2, ortho to the OH) in 21 against Scheme 1A and whether the titanium-bound species are drawn appropriately. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-09): 4-methoxynaphthalen-1-ol matches CID 66542, acetyl chloride CID 6367, titanium tetrachloride CID 24193, water CID 962 and ketone 21 (searched by structure) CID 10900040.",
+          "substrate": {
+            "label": "4-Methoxynaphthalen-1-ol",
+            "smiles": "COc1ccc(O)c2ccccc12"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Acetyl chloride (neat)",
+                  "smiles": "CC(=O)Cl"
+                },
+                {
+                  "text": "TiCl₄",
+                  "smiles": "Cl[Ti](Cl)(Cl)Cl"
+                }
+              ],
+              "conditions": "neat, 120 °C",
+              "intermediates": [
+                {
+                  "label": "Aryl acetate (O–C formed); TiCl4 binds it and the acyl–oxygen bond breaks next (O–C broken)",
+                  "forms": [
+                    "COc1ccc(OC(C)=O)c2ccccc12"
+                  ],
+                  "hint": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "label": "Titanium aryloxide (O–C broken, O–Ti formed) and acylium ion; the acylium ion attacks the ring carbon ortho to oxygen next (C–C formed)",
+                  "forms": [
+                    "COc1ccc(O[Ti](Cl)(Cl)Cl)c2ccccc12"
+                  ],
+                  "hint": [
+                    4
+                  ]
+                },
+                {
+                  "label": "Cationic σ-complex (C–C formed at C2); it loses the C2 proton next (C–H broken)",
+                  "forms": [
+                    "CC(=O)C1C=C(OC)c2ccccc2C1=[O+][Ti](Cl)(Cl)Cl",
+                    "CC(=O)C1C=C(OC)c2ccccc2[C+]1O[Ti](Cl)(Cl)Cl"
+                  ],
+                  "hint": [
+                    3,
+                    4,
+                    14
+                  ]
+                },
+                {
+                  "label": "Titanium aryloxide of the o-acetyl naphthol (C–H broken, ring rearomatised); the O–Ti bond is hydrolysed on work-up",
+                  "forms": [
+                    "CC(=O)c1cc(OC)c2ccccc2c1O[Ti](Cl)(Cl)Cl"
+                  ],
+                  "hint": [
+                    15,
+                    16
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "H₂O (work-up)",
+                  "smiles": "O"
+                }
+              ],
+              "conditions": "aqueous work-up",
+              "intermediates": []
+            }
+          ],
+          "product": {
+            "label": "1-(1-Hydroxy-4-methoxynaphthalen-2-yl)ethanone (21)",
+            "smiles": "CC(=O)c1cc(OC)c2ccccc2c1O"
+          },
+          "byproducts": "HCl, TiCl3(OH) and titanium oxides after work-up",
+          "mechanismRefs": [
+            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, 2005, 'Fries rearrangement' (acylium mechanism, ortho/para selectivity).",
+            "K. Fries, G. Finck, Ber. Dtsch. Chem. Ges. 1908, 41, 4271-4284 (Fries rearrangement).",
+            "Y. Wu et al., J. Am. Chem. Soc. 2026, DOI 10.1021/jacs.6c21160, Scheme 1A (source)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Acetyl chloride (neat)",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Acetyl chloride (neat)",
+              "atom": 3
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 4
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 4,
+            "sigmaBondEvents": 9,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              6.0,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 7.0
+          }
+        },
+        {
+          "id": "jacs2026-mno2-fe-hat-giese-friedel-crafts-dehydration-diterpenoid",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Two consecutive operations of the route. 1) MnO2 oxidises only the allylic primary alcohol to the enal (the secondary homoallylic alcohol is untouched). In the next pot, Fe(acac)3 and PhSiH3 form an iron hydride that gives a hydrogen atom to the terminal CH2 of the isopropenyl group (C–H formed), leaving a tertiary radical; it adds to the β-carbon of the enal in a 6-exo Giese addition (C–C formed), closing the cyclohexane with the gem-dimethyl group and giving an α-formyl radical (delocalised on to oxygen); reduction and protonation (C–H formed) give aldehyde 20. 2) BBr3 activates the aldehyde, which is attacked by the arene carbon para to the methoxy group (intramolecular Friedel–Crafts hydroxyalkylation, C–C formed) through an oxocarbenium-stabilised σ-complex; loss of the ring proton gives the benzylic alcohol. p-TsOH then ionises the benzylic alcohol (C–O broken) to the benzylic cation (stabilised by the para-methoxy group) and loss of a proton (C–H broken) gives styrene 16.",
+          "source": {
+            "citation": "W. Wang, J. Zhang, J. Yin, Y. Wei, H. Wang, Y. Li. A Unified Asymmetric Approach to Tetracyclic Diterpenoids via Ring Reconstruction Strategy. J. Am. Chem. Soc. 2026, 148, 51622-51632 (published online 19 Nov 2026).",
+            "doi": "10.1021/jacs.6c17661",
+            "context": "Scheme 3, diol 17 to styrene 16, two consecutive steps of the route carried out as separate operations: (a) MnO2 (12.0 equiv), DCM, rt, 12 h, then Fe(acac)3 (0.6 equiv) and PhSiH3 (2.0 equiv) in DCE/EtOH (4:1) at 60 °C for 12 h give aldehyde 20 (82% over the two steps, decagram scale; the enal is not isolated); (b) BBr3 (0.35 equiv), DCM, −78 °C, 1 h, then p-TsOH·H2O (3.0 equiv), rt, 12 h, in one pot give styrene 16 (89%, gram scale)."
+          },
+          "verified": false,
+          "verificationNote": "Two separate operations (two consecutive steps of Scheme 3), each with its own conditions. Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-08 (main text, Results and Discussion, first paragraph; Scheme 3 image, structures 17, TS2, 20 and 16 read at 4800 and 9600 pixels, and its footnote a; SI not read, so work-ups are not given). Compounds 17, 20 and 16 are drawn in the paper; the enal is drawn as the substrate of TS2 and the tertiary radical inside TS2. The α-formyl radical, the σ-complex, the benzylic alcohol and the benzylic cation are drawn from established mechanisms (Giese addition, Friedel–Crafts hydroxyalkylation, E1 dehydration); the paper calls the last operation a Friedel–Crafts/elimination cascade but does not show these species, and does not say whether the α-formyl radical is reduced by iron or by hydrogen atom transfer. Structures without stereochemistry. A chemist should check the position of the methoxy group (meta to the quaternary carbon in 17, para to the new C–C bond in 16), the ring fusion of 20 and 16 and the position of the secondary alcohol against Scheme 3. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-09): diol 17 and styrene 16 have no PubChem entry (searched by structure); no reagent of this problem has a SMILES.",
+          "substrate": {
+            "label": "Allylic diol 17",
+            "smiles": "OCC=CC(C)(c1cccc(OC)c1)C(O)CCC(C)=C"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "MnO₂ (12.0 equiv)"
+                }
+              ],
+              "conditions": "CH₂Cl₂, rt, 12 h; filtration",
+              "intermediates": [
+                {
+                  "label": "Enal (allylic primary alcohol oxidised; O–H and C–H broken, C=O formed); it is the radical acceptor in the next step",
+                  "forms": [
+                    "O=CC=CC(C)(c1cccc(OC)c1)C(O)CCC(C)=C"
+                  ],
+                  "hint": [
+                    18
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "Fe(acac)₃ (0.6 equiv)",
+                  "uncommon": true
+                },
+                {
+                  "text": "PhSiH₃ (2.0 equiv)",
+                  "uncommon": true
+                }
+              ],
+              "conditions": "DCE/EtOH (4:1), 60 °C, 12 h",
+              "intermediates": [
+                {
+                  "label": "Tertiary radical (hydrogen atom from the iron hydride added to the terminal CH2; C–H formed); it adds to the enal β-carbon next (C–C formed)",
+                  "forms": [
+                    "O=CC=CC(C)(c1cccc(OC)c1)C(O)CC[C](C)C"
+                  ],
+                  "hint": [
+                    3,
+                    18
+                  ]
+                },
+                {
+                  "label": "α-Formyl radical after 6-exo addition (C–C formed, cyclohexane closed); it is reduced and protonated next (C–H formed)",
+                  "forms": [
+                    "O=C[CH]C1C(C)(c2cccc(OC)c2)C(O)CCC1(C)C",
+                    "[O]C=CC1C(C)(c2cccc(OC)c2)C(O)CCC1(C)C"
+                  ]
+                },
+                {
+                  "label": "Aldehyde 20 (C–H formed); end of the first operation; the arene attacks the activated aldehyde in the next step (C–C formed)",
+                  "forms": [
+                    "O=CCC1C(C)(c2cccc(OC)c2)C(O)CCC1(C)C"
+                  ],
+                  "hint": [
+                    1,
+                    7
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "BBr₃ (0.35 equiv)"
+                }
+              ],
+              "conditions": "CH₂Cl₂, −78 °C, 1 h",
+              "intermediates": [
+                {
+                  "label": "σ-Complex (C–C formed para to the methoxy group, six-membered ring closed), stabilised as the oxocarbenium ion; it loses the ring proton next (C–H broken)",
+                  "forms": [
+                    "OC1C2C=CC(=[O+]C)C=C2C3(C)C(O)CCC(C)(C)C3C1",
+                    "OC1C2C=C[C+](OC)C=C2C3(C)C(O)CCC(C)(C)C3C1",
+                    "OC1C2[CH+]C=C(OC)C=C2C3(C)C(O)CCC(C)(C)C3C1",
+                    "OC1C2C=CC(OC)=C[C+]2C3(C)C(O)CCC(C)(C)C3C1"
+                  ],
+                  "hint": [
+                    2,
+                    3,
+                    5
+                  ]
+                },
+                {
+                  "label": "Benzylic alcohol (ring rearomatised, C–H broken); it ionises in the next step (C–O broken)",
+                  "forms": [
+                    "OC1c2ccc(OC)cc2C3(C)C(O)CCC(C)(C)C3C1"
+                  ],
+                  "hint": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 4,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "p-TsOH·H₂O (3.0 equiv)"
+                }
+              ],
+              "conditions": "rt, 12 h",
+              "intermediates": [
+                {
+                  "label": "Benzylic cation stabilised by the para-methoxy group (C–O broken, water lost); it loses the adjacent proton next (C–H broken)",
+                  "forms": [
+                    "[CH+]1c2ccc(OC)cc2C3(C)C(O)CCC(C)(C)C3C1",
+                    "C1=C2C=CC(=[O+]C)C=C2C3(C)C(O)CCC(C)(C)C3C1"
+                  ],
+                  "hint": [
+                    0,
+                    19
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Styrene 16",
+            "smiles": "OC1CCC(C)(C)C2C=Cc3ccc(OC)cc3C12C"
+          },
+          "byproducts": "Step 1: MnO and water; step 2: silanol/siloxane by-products and iron species; steps 3–4: water",
+          "mechanismRefs": [
+            "W. Wang et al., J. Am. Chem. Soc. 2026, 148, 51622, Scheme 3 and main text (selective MnO2 oxidation; iron-catalysed hydrogen atom transfer and diastereoselective Giese addition through TS2; BBr3/p-TsOH Friedel–Crafts/elimination cascade).",
+            "J. C. Lo, Y. Yabe, P. S. Baran, J. Am. Chem. Soc. 2014, 136, 1304-1307 (Fe(acac)3/PhSiH3 olefin coupling with electron-poor alkenes); S. W. M. Crossley, C. Obradors, R. M. Martinez, R. A. Shenvi, Chem. Rev. 2016, 116, 8912-9000 (metal hydride hydrogen atom transfer).",
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., 2012, ch. 21 (Friedel–Crafts alkylation, E1 elimination of benzylic alcohols)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "substrate",
+              "atom": 18
+            },
+            {
+              "transition": "step 2 int 2",
+              "mol": "substrate",
+              "atom": 3
+            },
+            {
+              "transition": "step 3 int 1",
+              "mol": "substrate",
+              "atom": 7
+            }
+          ],
+          "layouts": {
+            "OC1CCC(C)(C)C2C=Cc3ccc(OC)cc3C12C": [
+              [
+                -0.411,
+                1.789
+              ],
+              [
+                0.454,
+                1.288
+              ],
+              [
+                1.321,
+                1.787
+              ],
+              [
+                2.186,
+                1.287
+              ],
+              [
+                2.185,
+                0.287
+              ],
+              [
+                2.527,
+                -0.653
+              ],
+              [
+                3.17,
+                0.459
+              ],
+              [
+                1.319,
+                -0.213
+              ],
+              [
+                1.318,
+                -1.213
+              ],
+              [
+                0.452,
+                -1.712
+              ],
+              [
+                -0.414,
+                -1.211
+              ],
+              [
+                -1.28,
+                -1.711
+              ],
+              [
+                -2.146,
+                -1.21
+              ],
+              [
+                -2.145,
+                -0.21
+              ],
+              [
+                -3.011,
+                0.291
+              ],
+              [
+                -3.877,
+                -0.209
+              ],
+              [
+                -1.279,
+                0.289
+              ],
+              [
+                -0.413,
+                -0.211
+              ],
+              [
+                0.453,
+                0.288
+              ],
+              [
+                -0.412,
+                0.789
+              ]
+            ]
+          },
+          "difficulty": {
+            "steps": 4,
+            "intermediates": 7,
+            "sigmaBondEvents": 3,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              1,
+              6.5,
+              1,
+              1
+            ],
+            "uncommonReagents": 2,
+            "score": 11.5
+          }
+        }
+      ]
     }
   ]
 }
