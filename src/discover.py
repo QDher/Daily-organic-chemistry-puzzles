@@ -11,8 +11,8 @@ them into data/candidates.json. Standard library only. Sources (no key):
     text ("epmc"); it also tells which papers have a full text (PMC id) and supplementary files there.
 Source needing a key, skipped without one (so the scheduled cloud runs are unaffected):
   - Springer Nature Meta API (api.springernature.com): Nature, Nature Chemistry and Nature Synthesis, route
-    "springer". The free plan covers issn: and the online-date range but not title:, so the window is fetched
-    per journal and TERMS/METHOD_TERMS are matched here. Key from SPRINGER_API_KEY, or the file named by
+    "springer". The free plan has no title: and no OR, and refuses a page above 25, so a small journal is
+    fetched whole and matched here while Nature is queried one phrase at a time. Key from SPRINGER_API_KEY, or the file named by
     SPRINGER_API_KEY_FILE; it is never stored in the repository and is scrubbed from error text.
 Methodology papers (a new reaction, usually with a proposed mechanism and a substrate table) of the same journals
 come from Europe PMC: "reaction" = one of METHOD_TERMS in the title or the abstract, "mechanism" = in addition the
@@ -89,8 +89,9 @@ UA = "onepot-puzzles-discovery/1 (python-urllib)"
 # Springer Nature Meta API. issn: and the online-date range are on the free plan; title: is not.
 SPRINGER_API = "https://api.springernature.com/meta/v2/json"
 SPRINGER_ISSNS = {"0028-0836": "Nature", "1755-4330": "Nature Chemistry", "2731-0582": "Nature Synthesis"}
-SPRINGER_PAGE = 100
-SPRINGER_MAX_PAGES = 25  # 2500 records per journal, well above a 183-day window
+SPRINGER_PAGE = 25       # the free plan refuses a larger page (403)
+SPRINGER_MAX_PAGES = 24  # 600 records per query
+SPRINGER_SCAN_MAX = 500  # fetch a journal's whole window up to this many records, else query phrase by phrase
 _SECRETS = []
 
 
@@ -181,19 +182,65 @@ def springer_key():
     return key or None
 
 
-def springer(issn, since, today, key):
-    """One journal's articles in the date window, from the Meta API; yields record dicts."""
-    q = "issn:%s type:Journal onlinedatefrom:%s onlinedateto:%s" % (issn, since, today)
-    start = 1
+def springer_url(q, key, start, page):
+    return "%s?q=%s&s=%d&p=%d&api_key=%s" % (
+        SPRINGER_API, urllib.parse.quote(q), start, page, urllib.parse.quote(key))
+
+
+def springer_total(q, key):
+    """How many records a query matches, in one request; 0 when the API reports none."""
+    try:
+        res = (get_json(springer_url(q, key, 1, 1)).get("result") or [{}])[0]
+    except urllib.error.HTTPError as e:
+        if e.code == 404:  # "No data was found for the given query"
+            return 0
+        raise
+    try:
+        return int(res.get("total") or 0)
+    except (TypeError, ValueError):
+        return 0
+
+
+def springer(q, key):
+    """Records of one Meta API query; yields record dicts.
+
+    The API answers both an empty result and a start past the end with 404 rather than an empty
+    page, so that code ends the query; paging also stops on the reported total.
+    """
+    start, total = 1, None
     for _ in range(SPRINGER_MAX_PAGES):
-        url = "%s?q=%s&s=%d&p=%d&api_key=%s" % (
-            SPRINGER_API, urllib.parse.quote(q), start, SPRINGER_PAGE, urllib.parse.quote(key))
-        recs = get_json(url).get("records") or []
+        try:
+            d = get_json(springer_url(q, key, start, SPRINGER_PAGE))
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return
+            raise
+        if total is None:
+            res = (d.get("result") or [{}])[0]
+            try:
+                total = int(res.get("total") or 0)
+            except (TypeError, ValueError):
+                total = 0
+        recs = d.get("records") or []
         for r in recs:
             yield r
-        if len(recs) < SPRINGER_PAGE:
-            return
         start += SPRINGER_PAGE
+        if len(recs) < SPRINGER_PAGE or (total and start > total):
+            return
+
+
+def springer_queries(issn, since, today, key):
+    """Queries covering one journal's window.
+
+    A small journal is fetched whole. A large one (Nature carries over two thousand items in half a
+    year, most of them not research papers) is narrowed phrase by phrase first, since the free plan has
+    no OR. Either way springer_routes decides what counts, so the phrase queries only reduce what is
+    fetched: a free-text hit alone proves nothing, because the API matches reference lists too.
+    """
+    window = "issn:%s onlinedatefrom:%s onlinedateto:%s" % (issn, since, today)
+    if springer_total(window, key) <= SPRINGER_SCAN_MAX:
+        return [window]
+    return ['%s "%s"' % (window, t) for t in TERMS + METHOD_TERMS]
 
 
 def springer_routes(title, abstract):
@@ -346,11 +393,12 @@ def discover(since, today):
     if key:
         for issn, journal in SPRINGER_ISSNS.items():
             try:
-                for r in springer(issn, since, today, key):
-                    title = r.get("title") or ""
-                    for route in springer_routes(title, r.get("abstract")):
-                        add(r.get("doi"), route, title=title, journal=journal,
-                            published=(r.get("publicationDate") or "")[:10])
+                for q in springer_queries(issn, since, today, key):
+                    for r in springer(q, key):
+                        title = r.get("title") or ""
+                        for route in springer_routes(title, r.get("abstract")):
+                            add(r.get("doi"), route, title=title, journal=journal,
+                                published=(r.get("publicationDate") or "")[:10])
             except Exception as e:
                 errors.append("springer %s: %s" % (journal, scrub(e)))
     return found, errors
@@ -474,6 +522,8 @@ def self_test():
         springer_routes("Enantioselective synthesis of Y by ring expansion", "") == ["springer", "reaction"],
         springer_routes("A quantum dot laser", "nothing of interest here") == [],
         priority({"foundBy": ["springer"], "title": "T"}) == 2,
+        SPRINGER_PAGE <= 25 and "&p=25" in springer_url("q", "K", 1, SPRINGER_PAGE),
+        springer_url("issn:1", "K", 26, 25).endswith("&s=26&p=25&api_key=K"),
         a["screen"] == "total-synthesis" and a["note"] == "kept" and len(a["sequences"]) == 1,
         a["foundBy"] == ["abstract", "epmc"] and a["fullText"] is True and a["firstSeen"] == "2026-01-01",
         b["screen"] == "unscreened" and b["access"] == "unread" and b["sequences"] == [] and b["fullText"] is False,
