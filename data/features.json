@@ -5262,6 +5262,134 @@
    "heavyAtomChange": 3,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "jacs2026-dcc-dmap-esterification-trimethylsilylethyl-mutanolin",
+   "date": "2026-12-15",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Steglich esterification. The carboxylic acid adds across the carbodiimide C=N (O-C formed, the proton going to nitrogen) to give the O-acylisourea; 2-(trimethylsilyl)ethanol then adds to that activated carbonyl (O-C formed), and the tetrahedral intermediate expels the urea oxygen (C-O broken), leaving the 2-(trimethylsilyl)ethyl ester and N,N'-dicyclohexylurea. 4-(Dimethylamino)pyridine speeds the acyl transfer by nucleophilic catalysis.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 1,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 20,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 4,
+    "stereocentres": 1,
+    "fsp3": 0.81,
+    "mw": 284.2
+   },
+   "product": {
+    "heavyAtoms": 26,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 1,
+    "fsp3": 0.86,
+    "mw": 384.3
+   },
+   "heavyAtomChange": 6,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-l-selectride-reduction-acyl-migration-ezomycin",
+   "date": "2026-12-15",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "1,2-Reduction of a ketone by a hindered trialkylborohydride with an ensuing 1,3-acyl migration. Hydride adds to the ketone carbonyl (C-H formed, C=O becomes C-O) to give the alkoxide; the alkoxide oxygen attacks the carbonyl of the acetate on the neighbouring ring carbon (O-C formed), and the cyclic orthoester anion collapses the other way (C-O broken), so the acetyl group ends up on the new carbinol oxygen and the ring oxygen is left as the alkoxide, which gives the free hydroxyl on aqueous work-up. Acetic anhydride with pyridine then acetylates that hydroxyl: the oxygen adds to a carbonyl of the anhydride (O-C formed) and acetate leaves (C-O broken).",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 4,
+   "forms": 4,
+   "stepLevels": [
+    "graduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 4,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 31,
+    "rings": 2,
+    "aromaticRings": 1,
+    "heteroatoms": 10,
+    "stereocentres": 5,
+    "fsp3": 0.48,
+    "mw": 431.2
+   },
+   "product": {
+    "heavyAtoms": 34,
+    "rings": 2,
+    "aromaticRings": 1,
+    "heteroatoms": 11,
+    "stereocentres": 6,
+    "fsp3": 0.52,
+    "mw": 475.2
+   },
+   "heavyAtomChange": 3,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-thianthrenation-azole-cascade-cyclopropanation-acrylate",
+   "date": "2026-12-15",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two sequential reactions of a methodology paper. (1) Thianthrene 5-oxide activated by trifluoroacetic anhydride and triflic acid gives the thianthrene dication, which adds across the electron-poor alkene (two C-S bonds formed) to the dicationic adduct; trifluoroacetate released in the activation removes the proton on the carbon bearing the ester (C-H broken), so the alkenyl thianthrenium salt forms as a single regioisomer. (2) The azole nitrogen adds to the far carbon of that activated alkene (N-C formed) and loss of the N-H proton gives an ester-stabilised sulfonium ylide; the ylide carbon adds to a second equivalent of the salt (C-C formed), and the new ylide carbon then displaces thianthrene from the first unit (C-C formed, C-S broken), closing a cyclopropane with two adjacent quaternary carbons.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 4,
+   "forms": 5,
+   "stepLevels": [
+    "specialized",
+    "specialized"
+   ],
+   "reagents": 6,
+   "reagentsWithSmiles": 5,
+   "uncommonReagents": 1,
+   "hints": 3,
+   "difficultyScore": 15,
+   "sigmaBondEvents": 8,
+   "substrate": {
+    "heavyAtoms": 6,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.25,
+    "mw": 86
+   },
+   "product": {
+    "heavyAtoms": 37,
+    "rings": 6,
+    "aromaticRings": 4,
+    "heteroatoms": 8,
+    "stereocentres": 2,
+    "fsp3": 0.28,
+    "mw": 531.1
+   },
+   "heavyAtomChange": 31,
+   "ringChange": 6,
+   "verified": false
   }
  ]
 }

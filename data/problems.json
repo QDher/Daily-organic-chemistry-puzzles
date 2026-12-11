@@ -6,526 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-07",
-      "problems": [
-        {
-          "id": "anie2026-saponification-decarboxylation-tetraponerine",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Saponification of a methyl ester (hydroxide addition: tetrahedral intermediate, loss of methoxide to the carboxylate), then acidification and heating: decarboxylation of the β-amido carboxylic acid through a cyclic six-membered transition state to the enol of the lactam, which tautomerises to the lactam",
-          "source": {
-            "citation": "F. Kölblin, H. Wennemers. Organocatalytic Enantioselective Addition of Malonates to Cyclic Imines: A Short Total Synthesis of Tetraponerine T-1. Angew. Chem. Int. Ed. 2026, 65, e8336123.",
-            "doi": "10.1002/anie.8336123",
-            "context": "Second step of the three-step route to tetraponerine T-1 (Scheme 7a): the 5-6-5 tricyclic lactam ester obtained from 1-pyrroline and dimethyl malonate was treated with 1 M aq. NaOH in THF (1 h, rt), then 1 M aq. HCl was added and the mixture heated at 80 °C for 1 h, giving the decarboxylated tricyclic lactam (70% over the two operations in one pot); Ir-catalysed reductive propylation then gave tetraponerine T-1."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, PMC13573027) without schemes or SI; conditions taken from the legend of Scheme 7. The substrate is the tricyclic lactam ester already used for the 2026-10-30 problem from this paper; the product is that ester without the CO2Me group. Intermediates follow the textbook mechanisms of ester hydrolysis (BAc2) and β-carbonyl acid decarboxylation; the enol of the lactam is not listed because it has the same comparison key as the product. A chemist should check that the acid step decarboxylates at 80 °C as written and that the aminal survives. PubChem (InChIKey connectivity layer, RDKit vs PubChem structure search): the product matches CID 72805286 (1,6-diazatricyclo[7.3.0.0²,⁶]dodecan-7-one, C10H16N2O); the ester substrate has no PubChem entry; hydroxide drawn as [OH-] (NaOH CID 14798).",
-          "substrate": {
-            "label": "5-6-5 Tricyclic lactam methyl ester",
-            "smiles": "COC(=O)C1C2CCCN2C2CCCN2C1=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "NaOH (1 M, aq.)",
-                  "smiles": "[OH-]"
-                }
-              ],
-              "conditions": "THF, rt, 1 h",
-              "intermediates": [
-                {
-                  "label": "Tetrahedral intermediate (HO⁻ adds to the ester C=O; C–O formed)",
-                  "forms": [
-                    "COC([O-])(O)C1C2CCCN2C2CCCN2C1=O",
-                    "COC(O)(O)C1C2CCCN2C2CCCN2C1=O"
-                  ],
-                  "hint": [
-                    1,
-                    2
-                  ]
-                },
-                {
-                  "label": "Carboxylate after loss of methoxide (C–OMe broken)",
-                  "forms": [
-                    "[O-]C(=O)C1C2CCCN2C2CCCN2C1=O",
-                    "OC(=O)C1C2CCCN2C2CCCN2C1=O"
-                  ],
-                  "hint": [
-                    1,
-                    3
-                  ]
-                }
-              ],
-              "stepLevel": "undergraduate"
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "HCl (1 M, aq.)"
-                }
-              ],
-              "conditions": "80 °C, 1 h",
-              "intermediates": [],
-              "stepLevel": "undergraduate"
-            }
-          ],
-          "product": {
-            "label": "5-6-5 Tricyclic lactam",
-            "smiles": "O=C1CC2CCCN2C2CCCN12"
-          },
-          "byproducts": "MeOH; CO₂; NaCl",
-          "mechanismRefs": [
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 10 (ester hydrolysis) and ch. 25 (decarboxylation of β-keto acids and malonic acid derivatives).",
-            "F. Kölblin, H. Wennemers, Angew. Chem. Int. Ed. 2026, 65, e8336123 (Scheme 7)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "product",
-              "mol": "substrate",
-              "atom": 4
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 2,
-            "sigmaBondEvents": 3,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 2
-          }
-        },
-        {
-          "id": "jacs2019-pictet-spengler-diketone-arborisidine",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "reaction": "Pictet–Spengler reaction of tryptamine with 2,3-butanedione: hemiaminal, ketiminium ion, attack of indole C2 on the iminium carbon (cationic σ-complex), loss of H⁺ to rearomatise — 1-acetyl-1-methyl-tetrahydro-β-carboline with a quaternary C1",
-          "source": {
-            "citation": "Z. Zhou, A. X. Gao, S. A. Snyder. Total Synthesis of (+)-Arborisidine. J. Am. Chem. Soc. 2019, 141, 7715–7720.",
-            "doi": "10.1021/jacs.9b03248",
-            "context": "First step of the racemic route to arborisidine: tryptamine and 2,3-butanedione stirred in acidic MeOH at 60 °C gave the 1,1-disubstituted tetrahydro-β-carboline aminoketone (50%, gram scale), which was then advanced by propyne addition, dehydration, Au/Ag-catalysed 6-endo-dig cyclisation and later steps."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, PMC7104416) without schemes or SI. The acid used is not named in the text (\"acidic MeOH\"); a chemist should check it in the SI. The product structure (1-acetyl-1-methyl-2,3,4,9-tetrahydro-1H-pyrido[3,4-b]indole) follows from the text (aminoketone with an α-quaternary C1 from a Pictet–Spengler reaction with the diketone). Intermediates follow the established mechanism (direct attack of C2; the alternative spiroindolenine pathway via C3 attack and 1,2-migration is not listed). PubChem (InChIKey connectivity layer): tryptamine CID 1150, 2,3-butanedione CID 650 and the product CID 72642209 (1-(1-methyl-2,3,4,9-tetrahydropyrido[3,4-b]indol-1-yl)ethanone, C14H16N2O) match.",
-          "substrate": {
-            "label": "Tryptamine",
-            "smiles": "NCCc1c[nH]c2ccccc12"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "2,3-butanedione",
-                  "smiles": "CC(=O)C(C)=O"
-                }
-              ],
-              "conditions": "MeOH with acid (see SI), 60 °C",
-              "intermediates": [
-                {
-                  "label": "Hemiaminal (amine adds to one C=O of the diketone; N–C formed)",
-                  "forms": [
-                    "CC(=O)C(C)(O)NCCc1c[nH]c2ccccc12",
-                    "CC(=O)C(C)([O-])[NH2+]CCc1c[nH]c2ccccc12"
-                  ],
-                  "hint": [
-                    3,
-                    5
-                  ]
-                },
-                {
-                  "label": "Ketiminium ion after loss of water (C–O broken)",
-                  "forms": [
-                    "CC(=O)C(C)=[NH+]CCc1c[nH]c2ccccc12",
-                    "CC(=O)C(C)=NCCc1c[nH]c2ccccc12"
-                  ],
-                  "hint": [
-                    3,
-                    9
-                  ]
-                },
-                {
-                  "label": "Cationic σ-complex after attack of indole C2 on the iminium carbon (C–C formed; six-membered ring closed)",
-                  "forms": [
-                    "CC(=O)C1(C)NCC[C+]2c3ccccc3NC21",
-                    "CC(=O)C1(C)NCCC2=C3C=CC=CC3=[NH+]C21"
-                  ],
-                  "hint": [
-                    8,
-                    15,
-                    16
-                  ]
-                }
-              ],
-              "stepLevel": "graduate"
-            }
-          ],
-          "product": {
-            "label": "1-Acetyl-1-methyl-tetrahydro-β-carboline (aminoketone)",
-            "smiles": "CC(=O)C1(C)NCCc2c1[nH]c1ccccc21"
-          },
-          "byproducts": "H₂O",
-          "mechanismRefs": [
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, Pictet–Spengler tetrahydroisoquinoline synthesis.",
-            "E. D. Cox, J. M. Cook, Chem. Rev. 1995, 95, 1797–1842 (the Pictet–Spengler condensation: mechanism and applications).",
-            "Z. Zhou, A. X. Gao, S. A. Snyder, J. Am. Chem. Soc. 2019, 141, 7715."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "2,3-butanedione",
-              "atom": 3
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 4
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 3,
-            "sigmaBondEvents": 3,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              3.5
-            ],
-            "uncommonReagents": 0,
-            "score": 3.5
-          },
-          "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis (Elsevier, 2005): Pictet–Spengler tetrahydroisoquinoline synthesis"
-        },
-        {
-          "id": "jacs2026-thioketalization-wittig-arnicenone",
-          "level": "advanced",
-          "textbookLevel": "graduate",
-          "reaction": "Regioselective thioketalization of one carbonyl of the angular triquinane 1,3-diketone with 1,2-ethanedithiol/BF₃·OEt₂ (hemithioketal, thionium ion, ring closure to the 1,3-dithiolane), then Wittig methylenation of the remaining ketone (oxaphosphetane from the methylene ylide, cycloreversion to the exocyclic alkene and Ph₃PO)",
-          "source": {
-            "citation": "C.-H. Liu, H.-T. Huang, H.-J. Li, S. A. Dighe, D.-L. Hou, L.-Y. Wu, Y.-W. Huang. Diastereodivergent Access to cis,cis- and cis,trans-Angular Triquinanes: Total Synthesis of (±)-Arnicenone. J. Am. Chem. Soc. 2026, 148, 41724–41732.",
-            "doi": "10.1021/jacs.6c09019",
-            "context": "Scheme 4 ([2+2] cycloaddition / ring-expansion route to arnicenone): IBX oxidation gave the 1,3-diketone (98%); regioselective conversion of one carbonyl into the dithiolane with 1,2-ethanedithiol and BF₃·OEt₂ (86%, structure confirmed by X-ray), then Wittig olefination with CH₃PPh₃Br/t-BuOK installed the exocyclic alkene, which was isomerised with TsOH (65% over two steps) before MeI/CaCO₃ removal of the thioketal. Two sequential reactions of the same scheme, carried out as separate operations: (1) 1,2-ethanedithiol, BF₃·OEt₂; (2) CH₃PPh₃Br, t-BuOK (solvents and temperatures in the SI)."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, PMC13651531) without schemes or SI; online publication 2026-09-22 (Crossref), so the window had to be extended beyond 31 days (the papers found within 31 days were either already used or could not be read with structures). Two separate operations (thioketalization; Wittig olefination), not a one-pot process. Structures reconstructed, not read from the scheme: consistent with the 2026-11-05 problem from this paper (whose substrate is the TsOH-isomerised product of this sequence) and with the structure of arnicenone. A chemist should check against Scheme 4/SI which carbonyl of the 1,3-diketone is thioketalized (assumed: the ketone in the ring without the methyl-bearing alkene of arnicenone), the solvents and temperatures. Intermediates follow textbook mechanisms (Lewis acid activation, hemithioketal, thionium ion; Wittig via the oxaphosphetane, no betaine). PubChem: 1,2-ethanedithiol CID 10902 and methyltriphenylphosphonium bromide CID 74505 match; the 1,3-diketone substrate, the dithiolane ketone and the exocyclic alkene product have no PubChem entry.",
-          "substrate": {
-            "label": "Angular triquinane 1,3-diketone",
-            "smiles": "CC12C(=O)CC3(C)CCCC13CCC2=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "reagents": [
-                {
-                  "text": "1,2-ethanedithiol",
-                  "smiles": "SCCS"
-                },
-                {
-                  "text": "BF₃·OEt₂"
-                }
-              ],
-              "conditions": "see SI",
-              "intermediates": [
-                {
-                  "label": "Hemithioketal (thiol adds to the activated C=O; C–S formed)",
-                  "forms": [
-                    "CC12C(=O)CC3(C)CCCC13CCC2(O)SCCS"
-                  ],
-                  "hint": [
-                    13,
-                    14
-                  ]
-                },
-                {
-                  "label": "Thionium ion after loss of water (C–O broken)",
-                  "forms": [
-                    "CC12C(=O)CC3(C)CCCC13CCC2=[S+]CCS",
-                    "CC12C(=O)CC3(C)CCCC13CC[C+]2SCCS"
-                  ],
-                  "hint": [
-                    13,
-                    17
-                  ]
-                },
-                {
-                  "label": "1,3-Dithiolane after attack of the second SH (C–S formed) — isolated",
-                  "forms": [
-                    "CC12C(=O)CC3(C)CCCC13CCC24SCCS4"
-                  ],
-                  "hint": [
-                    2
-                  ]
-                }
-              ],
-              "stepLevel": "undergraduate"
-            },
-            {
-              "n": 2,
-              "reagents": [
-                {
-                  "text": "CH₃PPh₃Br",
-                  "smiles": "C[P+](c1ccccc1)(c1ccccc1)c1ccccc1.[Br-]"
-                },
-                {
-                  "text": "KOt-Bu"
-                }
-              ],
-              "conditions": "THF (see SI)",
-              "intermediates": [
-                {
-                  "label": "Oxaphosphetane ([2+2] of the methylene ylide with the C=O; C–C and P–O formed)",
-                  "forms": [
-                    "CC12C5(CP(c6ccccc6)(c6ccccc6)(c6ccccc6)O5)CC3(C)CCCC13CCC24SCCS4"
-                  ],
-                  "hint": [
-                    2,
-                    3,
-                    4
-                  ]
-                }
-              ],
-              "stepLevel": "undergraduate"
-            }
-          ],
-          "product": {
-            "label": "Exocyclic alkene (dithiolane intact)",
-            "smiles": "CC12C(=C)CC3(C)CCCC13CCC24SCCS4"
-          },
-          "byproducts": "H₂O; Ph₃PO; KBr; t-BuOH",
-          "mechanismRefs": [
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 11 (thioacetals) and ch. 11/27 (Wittig reaction).",
-            "E. Vedejs, M. J. Peterson, Top. Stereochem. 1994, 21, 1 (Wittig mechanism: oxaphosphetane intermediates).",
-            "C.-H. Liu et al., J. Am. Chem. Soc. 2026, 148, 41724 (Scheme 4)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 13
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "1,2-ethanedithiol",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "1,2-ethanedithiol",
-              "atom": 3
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "CH₃PPh₃Br",
-              "atom": 0
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "CH₃PPh₃Br",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 4,
-            "sigmaBondEvents": 7,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              1,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 2
-          },
-          "layouts": {
-            "CC12C5(CP(c6ccccc6)(c6ccccc6)(c6ccccc6)O5)CC3(C)CCCC13CCC24SCCS4": [
-              [
-                -0.395,
-                -0.97
-              ],
-              [
-                -0.958,
-                -1.31
-              ],
-              [
-                -0.973,
-                -0.299
-              ],
-              [
-                0.027,
-                -0.418
-              ],
-              [
-                0.145,
-                0.581
-              ],
-              [
-                -0.132,
-                1.546
-              ],
-              [
-                0.57,
-                2.259
-              ],
-              [
-                0.304,
-                3.222
-              ],
-              [
-                -0.664,
-                3.474
-              ],
-              [
-                -1.366,
-                2.762
-              ],
-              [
-                -1.1,
-                1.798
-              ],
-              [
-                1.39,
-                1.564
-              ],
-              [
-                2.317,
-                1.189
-              ],
-              [
-                3.11,
-                1.801
-              ],
-              [
-                2.974,
-                2.792
-              ],
-              [
-                2.048,
-                3.171
-              ],
-              [
-                1.257,
-                2.555
-              ],
-              [
-                1.033,
-                0.165
-              ],
-              [
-                1.035,
-                -0.829
-              ],
-              [
-                1.899,
-                -1.332
-              ],
-              [
-                2.765,
-                -0.831
-              ],
-              [
-                2.76,
-                0.165
-              ],
-              [
-                1.896,
-                0.664
-              ],
-              [
-                -0.855,
-                0.7
-              ],
-              [
-                -1.938,
-                -0.013
-              ],
-              [
-                -2.501,
-                -0.84
-              ],
-              [
-                -3.109,
-                -0.048
-              ],
-              [
-                -3.441,
-                -1.167
-              ],
-              [
-                -3.422,
-                -2.174
-              ],
-              [
-                -2.457,
-                -2.456
-              ],
-              [
-                -1.899,
-                -1.631
-              ],
-              [
-                -1.872,
-                -2.632
-              ],
-              [
-                -0.917,
-                -2.932
-              ],
-              [
-                -0.356,
-                -2.107
-              ],
-              [
-                0.237,
-                -2.912
-              ],
-              [
-                1.184,
-                -2.601
-              ],
-              [
-                1.179,
-                -1.604
-              ],
-              [
-                0.227,
-                -1.301
-              ]
-            ]
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-08",
       "problems": [
         {
@@ -787,10 +267,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -1703,7 +1183,7 @@
               1
             ],
             "uncommonReagents": 1,
-            "score": 9.0
+            "score": 9
           },
           "layouts": {
             "CCC1OC(=O)C(C)C(=O)C(C)C(OC2OC(C)CC(N(C)C)C2OC(=O)c2ccccc2)C(C)CC(=C)C(=O)C=CC1C": [
@@ -2315,7 +1795,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               2.5,
-              3.0
+              3
             ],
             "uncommonReagents": 0,
             "score": 5.5
@@ -2739,10 +2219,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -2938,12 +2418,12 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "graduate",
             "stepScores": [
-              5.0,
+              5,
               1,
               1
             ],
             "uncommonReagents": 1,
-            "score": 8.0
+            "score": 8
           }
         }
       ]
@@ -3157,10 +2637,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -3339,7 +2819,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              3.0,
+              3,
               1,
               5.5
             ],
@@ -3707,7 +3187,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 12.0
+            "score": 12
           }
         }
       ]
@@ -3893,10 +3373,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -4042,7 +3522,7 @@
               7.5
             ],
             "uncommonReagents": 1,
-            "score": 13.0
+            "score": 13
           }
         }
       ]
@@ -4793,10 +4273,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              3.0
+              3
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           },
           "layouts": {
             "CC12CCCC(C1CC(OC(=O)C(C)=CC)C34C2CCC(C3)C(=C)C4)(C)C(=O)OC": [
@@ -5102,7 +4582,7 @@
             "sigmaBondEvents": 11,
             "textbookLevel": "specialized",
             "stepScores": [
-              7.0,
+              7,
               5.5
             ],
             "uncommonReagents": 1,
@@ -5332,10 +4812,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -5475,10 +4955,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              7.0
+              7
             ],
             "uncommonReagents": 1,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -5878,13 +5358,13 @@
             "sigmaBondEvents": 12,
             "textbookLevel": "specialized",
             "stepScores": [
-              2.0,
+              2,
               1,
               1,
-              11.0
+              11
             ],
             "uncommonReagents": 1,
-            "score": 16.0
+            "score": 16
           },
           "layouts": {
             "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)S(=O)(=O)ON=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3O": [
@@ -6421,11 +5901,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0,
+              4,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -6574,11 +6054,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              6.0,
-              6.0
+              6,
+              6
             ],
             "uncommonReagents": 1,
-            "score": 13.0
+            "score": 13
           }
         }
       ]
@@ -6788,11 +6268,11 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0,
+              4,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           },
           "layouts": {
             "Cc1ccc(cc1)S(=O)(=O)NN=C1CC2CCC1(C)C2(C)C": [
@@ -7157,7 +6637,7 @@
               1
             ],
             "uncommonReagents": 0,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -7486,7 +6966,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               5.5,
-              3.0
+              3
             ],
             "uncommonReagents": 3,
             "score": 10.5
@@ -7781,10 +7261,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              5.0
+              5
             ],
             "uncommonReagents": 0,
-            "score": 6.0
+            "score": 6
           }
         },
         {
@@ -7925,11 +7405,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              8.0,
+              8,
               1
             ],
             "uncommonReagents": 0,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -8144,10 +7624,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -8271,7 +7751,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 11.0
+            "score": 11
           }
         }
       ]
@@ -8474,10 +7954,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -8643,12 +8123,12 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              7.0,
-              2.0,
-              5.0
+              7,
+              2,
+              5
             ],
             "uncommonReagents": 3,
-            "score": 16.0
+            "score": 16
           }
         }
       ]
@@ -9808,7 +9288,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 8.0
+            "score": 8
           }
         },
         {
@@ -11096,11 +10576,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3.0,
+              3,
               1
             ],
             "uncommonReagents": 1,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -11242,7 +10722,7 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              3.0,
+              3,
               2.5,
               1,
               1
@@ -11595,10 +11075,10 @@
             "sigmaBondEvents": 2,
             "textbookLevel": "graduate",
             "stepScores": [
-              3.0
+              3
             ],
             "uncommonReagents": 0,
-            "score": 3.0
+            "score": 3
           }
         },
         {
@@ -11754,7 +11234,7 @@
               5.5
             ],
             "uncommonReagents": 0,
-            "score": 10.0
+            "score": 10
           }
         }
       ]
@@ -11993,10 +11473,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -12157,7 +11637,7 @@
               10.5
             ],
             "uncommonReagents": 1,
-            "score": 15.0
+            "score": 15
           }
         }
       ]
@@ -12895,7 +12375,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               3.5,
-              3.0
+              3
             ],
             "uncommonReagents": 0,
             "score": 6.5
@@ -13070,11 +12550,11 @@
             "sigmaBondEvents": 8,
             "textbookLevel": "specialized",
             "stepScores": [
-              11.0,
+              11,
               1
             ],
             "uncommonReagents": 0,
-            "score": 12.0
+            "score": 12
           }
         }
       ]
@@ -13552,11 +13032,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              8.0,
+              8,
               1
             ],
             "uncommonReagents": 1,
-            "score": 10.0
+            "score": 10
           }
         }
       ]
@@ -13771,10 +13251,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 1,
-            "score": 5.0
+            "score": 5
           },
           "layouts": {
             "OC1CCC(C)(C)C2C=Cc3ccc(OC)cc3C12C": [
@@ -14031,7 +13511,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               9.5,
-              5.0
+              5
             ],
             "uncommonReagents": 3,
             "score": 16.5
@@ -14987,11 +14467,11 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "graduate",
             "stepScores": [
-              6.0,
+              6,
               1
             ],
             "uncommonReagents": 0,
-            "score": 7.0
+            "score": 7
           }
         },
         {
@@ -15270,6 +14750,1138 @@
             ],
             "uncommonReagents": 2,
             "score": 11.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "problems": [
+        {
+          "id": "jacs2026-dcc-dmap-esterification-trimethylsilylethyl-mutanolin",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Steglich esterification. The carboxylic acid adds across the carbodiimide C=N (O-C formed, the proton going to nitrogen) to give the O-acylisourea; 2-(trimethylsilyl)ethanol then adds to that activated carbonyl (O-C formed), and the tetrahedral intermediate expels the urea oxygen (C-O broken), leaving the 2-(trimethylsilyl)ethyl ester and N,N'-dicyclohexylurea. 4-(Dimethylamino)pyridine speeds the acyl transfer by nucleophilic catalysis.",
+          "source": {
+            "citation": "J. Zhang, A. L. Rheingold, N. Garg et al. Total Synthesis and Structure Determination of Mutanolins Detected in a Human Oral Microbiome Symbiont. J. Am. Chem. Soc. 2026 (published online 24 Sep 2026).",
+            "doi": "10.1021/jacs.6c12634",
+            "context": "Scheme 3A, step a: acid 19 is esterified with 2-(trimethylsilyl)ethanol (20), DCC and DMAP in CH2Cl2 (0 degC to rt, 3 h) to the TMSE ester 21 (91%), which is then carried into the sulfenylchlorination."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-08 (main text of the second-generation route and Scheme 3A with its lettered footnote, which carries reagents, solvent, temperature, time and yield; SI not read); the paper was not opened again in this run. The O-acylisourea and the tetrahedral intermediate are drawn from the established mechanism of the Steglich esterification (not drawn in the paper). Structures without stereochemistry. A chemist should check the substitution of acid 19 and of ester 21 (the nonyl chain and the 1,3-dioxolane of the masked ketone) against Scheme 3A. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-11): 2-(trimethylsilyl)ethanol matches CID 18013, N,N'-dicyclohexylcarbodiimide CID 10868 and 4-(dimethylamino)pyridine CID 14284; acid 19 and ester 21 have no PubChem entry.",
+          "substrate": {
+            "label": "Acid 19 (2-(2-nonyl-1,3-dioxolan-2-yl)but-3-enoic acid)",
+            "smiles": "OC(=O)C(C=C)C1(CCCCCCCCC)OCCO1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "2-(Trimethylsilyl)ethanol (20)",
+                  "smiles": "C[Si](C)(C)CCO"
+                },
+                {
+                  "text": "N,N'-Dicyclohexylcarbodiimide",
+                  "smiles": "C1CCCCC1N=C=NC1CCCCC1"
+                },
+                {
+                  "text": "4-(Dimethylamino)pyridine (cat.)"
+                }
+              ],
+              "conditions": "CH2Cl2, 0 °C to rt, 3 h",
+              "intermediates": [
+                {
+                  "label": "O-Acylisourea: the carboxyl oxygen has bonded to the carbodiimide carbon (O-C formed); the alcohol adds to the acyl carbon next",
+                  "forms": [
+                    "O=C(OC(=NC1CCCCC1)NC1CCCCC1)C(C=C)C1(CCCCCCCCC)OCCO1"
+                  ],
+                  "hint": [
+                    1
+                  ]
+                },
+                {
+                  "label": "Tetrahedral intermediate from addition of the alcohol (O-C formed); the urea oxygen leaves next (C-O broken)",
+                  "forms": [
+                    "C[Si](C)(C)CCOC([O-])(OC(=NC1CCCCC1)NC1CCCCC1)C(C=C)C1(CCCCCCCCC)OCCO1"
+                  ],
+                  "hint": [
+                    7,
+                    9
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "2-(Trimethylsilyl)ethyl ester 21",
+            "smiles": "C[Si](C)(C)CCOC(=O)C(C=C)C1(CCCCCCCCC)OCCO1"
+          },
+          "byproducts": [
+            "N,N'-dicyclohexylurea"
+          ],
+          "mechanismRefs": [
+            "Neises, B.; Steglich, W. Angew. Chem. Int. Ed. 1978, 17, 522 (esterification with DCC and DMAP)",
+            "Clayden, Greeves, Warren, Organic Chemistry, 2nd ed., Ch. 10 and Ch. 11 (nucleophilic catalysis and acyl substitution)"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "2-(Trimethylsilyl)ethanol (20)",
+              "atom": 6
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 3,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 1
+          },
+          "layouts": {
+            "C[Si](C)(C)CCOC([O-])(OC(=NC1CCCCC1)NC1CCCCC1)C(C=C)C1(CCCCCCCCC)OCCO1": [
+              [
+                2.857,
+                -1.783
+              ],
+              [
+                1.987,
+                -2.273
+              ],
+              [
+                2.848,
+                -2.782
+              ],
+              [
+                1.477,
+                -3.135
+              ],
+              [
+                1.495,
+                -1.398
+              ],
+              [
+                2.002,
+                -0.528
+              ],
+              [
+                1.5,
+                0.344
+              ],
+              [
+                0.502,
+                0.329
+              ],
+              [
+                1.039,
+                -0.493
+              ],
+              [
+                0.491,
+                1.322
+              ],
+              [
+                1.35,
+                1.82
+              ],
+              [
+                2.214,
+                1.319
+              ],
+              [
+                3.076,
+                1.814
+              ],
+              [
+                3.076,
+                2.815
+              ],
+              [
+                3.942,
+                3.315
+              ],
+              [
+                4.809,
+                2.815
+              ],
+              [
+                4.808,
+                1.815
+              ],
+              [
+                3.943,
+                1.315
+              ],
+              [
+                1.347,
+                2.817
+              ],
+              [
+                0.478,
+                3.314
+              ],
+              [
+                -0.387,
+                2.812
+              ],
+              [
+                -1.253,
+                3.313
+              ],
+              [
+                -1.256,
+                4.313
+              ],
+              [
+                -0.39,
+                4.813
+              ],
+              [
+                0.477,
+                4.314
+              ],
+              [
+                -0.405,
+                -0.207
+              ],
+              [
+                -1.264,
+                0.304
+              ],
+              [
+                -1.249,
+                1.306
+              ],
+              [
+                -0.43,
+                -1.244
+              ],
+              [
+                -1.41,
+                -1.126
+              ],
+              [
+                -1.997,
+                -1.918
+              ],
+              [
+                -2.98,
+                -1.802
+              ],
+              [
+                -3.566,
+                -2.602
+              ],
+              [
+                -4.554,
+                -2.495
+              ],
+              [
+                -5.139,
+                -3.301
+              ],
+              [
+                -6.131,
+                -3.198
+              ],
+              [
+                -6.716,
+                -4.007
+              ],
+              [
+                -7.71,
+                -3.904
+              ],
+              [
+                0.562,
+                -1.14
+              ],
+              [
+                0.97,
+                -2.052
+              ],
+              [
+                0.228,
+                -2.72
+              ],
+              [
+                -0.635,
+                -2.224
+              ]
+            ]
+          }
+        },
+        {
+          "id": "jacs2026-l-selectride-reduction-acyl-migration-ezomycin",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "Carey & Sundberg, Advanced Organic Chemistry, Part B, 5th ed., Ch. 5.2 (reduction of carbonyl compounds by hydride donors; trialkylborohydrides); intramolecular acyl transfer: Clayden, Organic Chemistry, 2nd ed., Ch. 36 (neighbouring-group participation)",
+          "reaction": "1,2-Reduction of a ketone by a hindered trialkylborohydride with an ensuing 1,3-acyl migration. Hydride adds to the ketone carbonyl (C-H formed, C=O becomes C-O) to give the alkoxide; the alkoxide oxygen attacks the carbonyl of the acetate on the neighbouring ring carbon (O-C formed), and the cyclic orthoester anion collapses the other way (C-O broken), so the acetyl group ends up on the new carbinol oxygen and the ring oxygen is left as the alkoxide, which gives the free hydroxyl on aqueous work-up. Acetic anhydride with pyridine then acetylates that hydroxyl: the oxygen adds to a carbonyl of the anhydride (O-C formed) and acetate leaves (C-O broken).",
+          "source": {
+            "citation": "Y. Wang, Q. Zhang et al. Total Synthesis of Complex Nucleoside Antibiotics Ezomycin A1 and A2. J. Am. Chem. Soc. 2026 (published online 29 Sep 2026).",
+            "doi": "10.1021/jacs.6c14230",
+            "context": "Scheme 2: the C-acyl glycoside enone 16bc is reduced with L-Selectride (1.4 equiv) in THF at -78 °C for 6 h and worked up with saturated aqueous NH4Cl, giving alcohol 18 (76%, dr > 20:1) with the acetate transferred to the new carbinol; the free ring hydroxyl is then acetylated with Ac2O (2.0 equiv) in pyridine (rt, 12 h) to acetate 21 (84%). These are two separate operations."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-08 (main text with the Table S3 discussion, Scheme 2 as an image showing Int 1 with the migration arrow, 18 and 21, and SI pages S30-S31 for the procedures); the paper was not opened again in this run. Two separate operations, the conditions of each as given above. The alkoxide Int 1 is drawn in the paper; the cyclic orthoester anion of the acyl migration and the tetrahedral intermediate of the acetylation are drawn from the established mechanisms. Structures without stereochemistry. A chemist should check which ring hydroxyl is free in 18 (drawn here on the ring carbon next to the C-acyl centre, as the 1,3 migration requires) and the protecting-group pattern of 16bc and 21 against Scheme 2. PubChem (InChIKey connectivity layer, 2026-12-11): acetic anhydride matches CID 7918; enone 16bc and acetate 21 have no PubChem entry.",
+          "substrate": {
+            "label": "C-Acyl glycoside 16bc",
+            "smiles": "CC=CC(=O)C1OC(COCc2ccccc2)C(OC(C)=O)C(N=[N+]=[N-])C1OC(C)=O"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Lithium tri-sec-butylborohydride (1.4 equiv, 1.0 M in THF)"
+                }
+              ],
+              "conditions": "THF, -78 °C, 6 h; then saturated aqueous NH4Cl",
+              "intermediates": [
+                {
+                  "label": "Alkoxide after hydride addition to the ketone (C-H formed); its oxygen attacks the acetate carbonyl on the neighbouring ring carbon next",
+                  "forms": [
+                    "CC=CC([O-])C1OC(COCc2ccccc2)C(OC(C)=O)C(N=[N+]=[N-])C1OC(C)=O"
+                  ],
+                  "hint": [
+                    4,
+                    28
+                  ]
+                },
+                {
+                  "label": "Cyclic orthoester anion of the 1,3-acyl migration (O-C formed); it collapses the other way (C-O broken) next",
+                  "forms": [
+                    "CC=CC1OC(C)([O-])OC2C(N=[N+]=[N-])C(OC(C)=O)C(COCc3ccccc3)OC12"
+                  ],
+                  "hint": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "label": "Alcohol 18 after the migration and work-up: the acetate sits on the new carbinol and the ring oxygen carries the free hydroxyl, which is acetylated next",
+                  "forms": [
+                    "CC=CC(OC(C)=O)C1OC(COCc2ccccc2)C(OC(C)=O)C(N=[N+]=[N-])C1O"
+                  ],
+                  "hint": [
+                    30
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Acetic anhydride (2.0 equiv)",
+                  "smiles": "CC(=O)OC(C)=O"
+                },
+                {
+                  "text": "Pyridine"
+                }
+              ],
+              "conditions": "Pyridine, rt, 12 h",
+              "intermediates": [
+                {
+                  "label": "Tetrahedral intermediate from addition of the hydroxyl to the anhydride (O-C formed); acetate leaves next (C-O broken)",
+                  "forms": [
+                    "CC=CC(OC(C)=O)C1OC(COCc2ccccc2)C(OC(C)=O)C(N=[N+]=[N-])C1OC(C)([O-])OC(C)=O"
+                  ],
+                  "hint": [
+                    31,
+                    34
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Acetate 21",
+            "smiles": "CC=CC(OC(C)=O)C1OC(COCc2ccccc2)C(OC(C)=O)C(N=[N+]=[N-])C1OC(C)=O"
+          },
+          "byproducts": [
+            "tri-sec-butylborane",
+            "acetic acid / pyridinium acetate"
+          ],
+          "mechanismRefs": [
+            "Scheme 2 and the Table S3 discussion of the paper (Int 1 and the 1,3-acetyl migration giving alcohol 18 with a free ring hydroxyl)",
+            "Brown, H. C.; Krishnamurthy, S. J. Am. Chem. Soc. 1972, 94, 7159 (lithium tri-sec-butylborohydride)"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 4
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 28
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 27
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Acetic anhydride (2.0 equiv)",
+              "atom": 1
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Acetic anhydride (2.0 equiv)",
+              "atom": 3
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 4,
+            "sigmaBondEvents": 4,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              3,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 4
+          }
+        },
+        {
+          "id": "jacs2026-thianthrenation-azole-cascade-cyclopropanation-acrylate",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Two sequential reactions of a methodology paper. (1) Thianthrene 5-oxide activated by trifluoroacetic anhydride and triflic acid gives the thianthrene dication, which adds across the electron-poor alkene (two C-S bonds formed) to the dicationic adduct; trifluoroacetate released in the activation removes the proton on the carbon bearing the ester (C-H broken), so the alkenyl thianthrenium salt forms as a single regioisomer. (2) The azole nitrogen adds to the far carbon of that activated alkene (N-C formed) and loss of the N-H proton gives an ester-stabilised sulfonium ylide; the ylide carbon adds to a second equivalent of the salt (C-C formed), and the new ylide carbon then displaces thianthrene from the first unit (C-C formed, C-S broken), closing a cyclopropane with two adjacent quaternary carbons.",
+          "source": {
+            "citation": "Regioselective Thianthrenation of Electron-Deficient Alkenes Enables Divergent Synthesis via Cooperatively Activated Alkenyl Thianthrenium Salts. J. Am. Chem. Soc. 2026 (published online 2 Dec 2026).",
+            "doi": "10.1021/jacs.6c19043",
+            "context": "Table 1: methyl acrylate (1a) with thianthrene 5-oxide (1.03 equiv), TFAA (3.0 equiv) and TfOH (1.1 equiv) in CH3CN at 0 °C, then warming of the crude to 45 °C, gives the alkenyl thianthrenium triflate 2a (82% isolated, >99:1). Table 2 and Figure 3: 2a with 5,6-dimethyl-1H-benzimidazole (0.55 equiv) and K2CO3 (1.5 equiv) in CH3CN at 23 °C for 12 h gives cyclopropane 4a (70%, single diastereomer) through the ylides I and II. These are two separate operations, the salt being isolated by precipitation between them.",
+            "type": "methodology"
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-08 (main text with Tables 1 and 2 and the two control experiments; Figures 3 and 4 as images for the ylides I and II and the products; SI not read); the paper was not opened again in this run. Two separate operations, with the conditions of each as given above. The dicationic adduct, the ylide I and the ylide II are species drawn in the paper; cations are drawn without their triflate counterions. Structures without stereochemistry (cyclopropane 4a is a single diastereomer). A chemist should check the regiochemistry of the salt 2a (thianthrenium on the carbon bearing the ester), the azole nitrogen that reacts in 5,6-dimethylbenzimidazole, and the substitution pattern of cyclopropane 4a against Figure 3. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-11): methyl acrylate matches CID 7294, thianthrene 5-oxide CID 73220, trifluoroacetic anhydride CID 9845, trifluoromethanesulfonic acid CID 62406 and 5,6-dimethylbenzimidazole CID 675; the thianthrenium salt 2a and cyclopropane 4a have no PubChem entry.",
+          "substrate": {
+            "label": "Methyl acrylate (1a)",
+            "smiles": "C=CC(=O)OC"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "Thianthrene 5-oxide (1.03 equiv)",
+                  "smiles": "O=S1c2ccccc2Sc2ccccc21",
+                  "uncommon": true
+                },
+                {
+                  "text": "Trifluoroacetic anhydride (3.0 equiv)",
+                  "smiles": "O=C(OC(=O)C(F)(F)F)C(F)(F)F"
+                },
+                {
+                  "text": "Trifluoromethanesulfonic acid (1.1 equiv)",
+                  "smiles": "OS(=O)(=O)C(F)(F)F"
+                }
+              ],
+              "conditions": "CH3CN (0.25 M), 0 °C, 2 h, then 45 °C; precipitated with Et2O",
+              "intermediates": [
+                {
+                  "label": "Dicationic adduct: both sulfur atoms are bonded to the former alkene carbons (two C-S bonds formed); the proton on the carbon bearing the ester is removed next",
+                  "forms": [
+                    "COC(=O)C1C[S+]2c3ccccc3[S+]1c1ccccc1-2"
+                  ],
+                  "hint": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "label": "Alkenyl thianthrenium salt 2a (C-H and C-S broken, C=C restored; cation drawn): the azole adds to its terminal carbon next",
+                  "forms": [
+                    "C=C([S+]1c2ccccc2Sc2ccccc21)C(=O)OC"
+                  ],
+                  "hint": [
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "5,6-Dimethyl-1H-benzimidazole (0.55 equiv)",
+                  "smiles": "Cc1cc2[nH]cnc2cc1C"
+                },
+                {
+                  "text": "K2CO3 (1.5 equiv)"
+                },
+                {
+                  "text": "Methyl 2-(thianthren-5-ium-5-yl)acrylate triflate (1.0 equiv; cation drawn)",
+                  "smiles": "C=C([S+]1c2ccccc2Sc2ccccc21)C(=O)OC"
+                }
+              ],
+              "conditions": "CH3CN (0.25 M), 23 °C, 12 h",
+              "intermediates": [
+                {
+                  "label": "Ylide I: the azole nitrogen has bonded to the terminal carbon (N-C formed) and the N-H proton has been removed, leaving the carbanion next to the sulfonium; this carbon adds to a second equivalent of the salt next",
+                  "forms": [
+                    "COC(=O)[C-]([S+]1c2ccccc2Sc2ccccc21)Cn1cnc2cc(C)c(C)cc21",
+                    "COC([O-])=C([S+]1c2ccccc2Sc2ccccc21)Cn1cnc2cc(C)c(C)cc21"
+                  ],
+                  "hint": [
+                    4
+                  ]
+                },
+                {
+                  "label": "Ylide II after addition to the second salt (C-C formed): its carbanion displaces thianthrene from the first unit next (C-C formed, C-S broken)",
+                  "forms": [
+                    "COC(=O)C(Cn1cnc2cc(C)c(C)cc21)([S+]1c2ccccc2Sc2ccccc21)C[C-](C(=O)OC)[S+]1c2ccccc2Sc2ccccc21"
+                  ],
+                  "hint": [
+                    4,
+                    17,
+                    32
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Cyclopropane 4a (cation drawn)",
+            "smiles": "COC(=O)C1(Cn2cnc3cc(C)c(C)cc32)CC1(C(=O)OC)[S+]1c2ccccc2Sc2ccccc21"
+          },
+          "byproducts": [
+            "thianthrene",
+            "trifluoroacetic acid",
+            "KHCO3 / KOTf"
+          ],
+          "mechanismRefs": [
+            "Main text and Figure 3 of the paper (ylides I and II, cascade cyclopropanation of the alkenyl thianthrenium salt)",
+            "Main text and Table 1 of the paper (thianthrene dication from TTO/TFAA/TfOH, deprotonation by trifluoroacetate)"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "5,6-Dimethyl-1H-benzimidazole (0.55 equiv)",
+              "atom": 6
+            },
+            {
+              "transition": "step 2 int 2",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Methyl 2-(thianthren-5-ium-5-yl)acrylate triflate (1.0 equiv; cation drawn)",
+              "atom": 0
+            }
+          ],
+          "layouts": {
+            "COC(=O)C1(Cn2cnc3cc(C)c(C)cc32)CC1(C(=O)OC)[S+]1c2ccccc2Sc2ccccc21": [
+              [
+                -1.963,
+                -0.078
+              ],
+              [
+                -1.336,
+                0.674
+              ],
+              [
+                -0.351,
+                0.53
+              ],
+              [
+                0.147,
+                1.17
+              ],
+              [
+                0.062,
+                -0.283
+              ],
+              [
+                -0.801,
+                -0.856
+              ],
+              [
+                -0.803,
+                -1.838
+              ],
+              [
+                0.016,
+                -2.41
+              ],
+              [
+                -0.278,
+                -3.369
+              ],
+              [
+                -1.277,
+                -3.384
+              ],
+              [
+                -1.935,
+                -4.141
+              ],
+              [
+                -2.915,
+                -3.947
+              ],
+              [
+                -3.572,
+                -4.702
+              ],
+              [
+                -3.242,
+                -3.002
+              ],
+              [
+                -4.223,
+                -2.811
+              ],
+              [
+                -2.584,
+                -2.248
+              ],
+              [
+                -1.604,
+                -2.438
+              ],
+              [
+                0.818,
+                -0.936
+              ],
+              [
+                1.01,
+                0.048
+              ],
+              [
+                2.023,
+                -0.142
+              ],
+              [
+                2.686,
+                0.591
+              ],
+              [
+                2.343,
+                -1.123
+              ],
+              [
+                3.325,
+                -1.354
+              ],
+              [
+                1.034,
+                1.584
+              ],
+              [
+                1.896,
+                2.085
+              ],
+              [
+                2.759,
+                1.585
+              ],
+              [
+                3.626,
+                2.082
+              ],
+              [
+                3.625,
+                3.081
+              ],
+              [
+                2.764,
+                3.58
+              ],
+              [
+                1.895,
+                3.083
+              ],
+              [
+                1.026,
+                3.582
+              ],
+              [
+                0.162,
+                3.077
+              ],
+              [
+                -0.707,
+                3.565
+              ],
+              [
+                -1.567,
+                3.055
+              ],
+              [
+                -1.553,
+                2.054
+              ],
+              [
+                -0.684,
+                1.565
+              ],
+              [
+                0.175,
+                2.073
+              ]
+            ],
+            "COC(=O)C1C[S+]2c3ccccc3[S+]1c1ccccc1-2": [
+              [
+                -3.56,
+                -0.866
+              ],
+              [
+                -2.568,
+                -1.149
+              ],
+              [
+                -1.816,
+                -0.432
+              ],
+              [
+                -2.092,
+                0.542
+              ],
+              [
+                -0.743,
+                -0.705
+              ],
+              [
+                -0.247,
+                -1.575
+              ],
+              [
+                0.028,
+                -0.708
+              ],
+              [
+                1.413,
+                -1.438
+              ],
+              [
+                2.275,
+                -1.944
+              ],
+              [
+                3.143,
+                -1.447
+              ],
+              [
+                3.151,
+                -0.447
+              ],
+              [
+                2.286,
+                0.055
+              ],
+              [
+                1.416,
+                -0.438
+              ],
+              [
+                0.438,
+                0.041
+              ],
+              [
+                0.008,
+                0.904
+              ],
+              [
+                0.48,
+                1.786
+              ],
+              [
+                -0.05,
+                2.633
+              ],
+              [
+                -1.05,
+                2.601
+              ],
+              [
+                -1.52,
+                1.718
+              ],
+              [
+                -0.992,
+                0.869
+              ]
+            ],
+            "COC(=O)[C-]([S+]1c2ccccc2Sc2ccccc21)Cn1cnc2cc(C)c(C)cc21": [
+              [
+                2.342,
+                -1.784
+              ],
+              [
+                1.477,
+                -1.282
+              ],
+              [
+                1.479,
+                -0.282
+              ],
+              [
+                2.346,
+                0.216
+              ],
+              [
+                0.614,
+                0.219
+              ],
+              [
+                0.615,
+                1.219
+              ],
+              [
+                1.483,
+                1.717
+              ],
+              [
+                2.347,
+                1.215
+              ],
+              [
+                3.216,
+                1.714
+              ],
+              [
+                3.216,
+                2.713
+              ],
+              [
+                2.353,
+                3.216
+              ],
+              [
+                1.484,
+                2.717
+              ],
+              [
+                0.62,
+                3.22
+              ],
+              [
+                -0.248,
+                2.721
+              ],
+              [
+                -1.113,
+                3.224
+              ],
+              [
+                -1.981,
+                2.725
+              ],
+              [
+                -1.981,
+                1.726
+              ],
+              [
+                -1.118,
+                1.223
+              ],
+              [
+                -0.25,
+                1.721
+              ],
+              [
+                -0.252,
+                -0.279
+              ],
+              [
+                -0.254,
+                -1.278
+              ],
+              [
+                0.553,
+                -1.87
+              ],
+              [
+                0.242,
+                -2.819
+              ],
+              [
+                -0.759,
+                -2.817
+              ],
+              [
+                -1.429,
+                -3.557
+              ],
+              [
+                -2.408,
+                -3.349
+              ],
+              [
+                -3.078,
+                -4.09
+              ],
+              [
+                -2.713,
+                -2.396
+              ],
+              [
+                -3.691,
+                -2.186
+              ],
+              [
+                -2.044,
+                -1.654
+              ],
+              [
+                -1.064,
+                -1.865
+              ]
+            ],
+            "COC(=O)C(Cn1cnc2cc(C)c(C)cc21)([S+]1c2ccccc2Sc2ccccc21)C[C-](C(=O)OC)[S+]1c2ccccc2Sc2ccccc21": [
+              [
+                4.53,
+                -1.342
+              ],
+              [
+                3.495,
+                -1.418
+              ],
+              [
+                2.828,
+                -0.566
+              ],
+              [
+                3.396,
+                0.318
+              ],
+              [
+                0.955,
+                -0.52
+              ],
+              [
+                -0.13,
+                -1.064
+              ],
+              [
+                -1.115,
+                -0.537
+              ],
+              [
+                -1.143,
+                0.453
+              ],
+              [
+                -2.099,
+                0.737
+              ],
+              [
+                -2.659,
+                -0.075
+              ],
+              [
+                -3.645,
+                -0.198
+              ],
+              [
+                -4.034,
+                -1.107
+              ],
+              [
+                -5.024,
+                -1.231
+              ],
+              [
+                -3.437,
+                -1.897
+              ],
+              [
+                -3.825,
+                -2.819
+              ],
+              [
+                -2.45,
+                -1.779
+              ],
+              [
+                -2.06,
+                -0.867
+              ],
+              [
+                0.656,
+                -1.537
+              ],
+              [
+                1.502,
+                -2.04
+              ],
+              [
+                2.368,
+                -1.556
+              ],
+              [
+                3.222,
+                -2.065
+              ],
+              [
+                3.207,
+                -3.061
+              ],
+              [
+                2.344,
+                -3.547
+              ],
+              [
+                1.488,
+                -3.035
+              ],
+              [
+                0.635,
+                -3.524
+              ],
+              [
+                -0.211,
+                -3.03
+              ],
+              [
+                -1.065,
+                -3.531
+              ],
+              [
+                -1.916,
+                -3.04
+              ],
+              [
+                -1.922,
+                -2.049
+              ],
+              [
+                -1.065,
+                -1.546
+              ],
+              [
+                -0.212,
+                -2.032
+              ],
+              [
+                0.376,
+                0.36
+              ],
+              [
+                0.77,
+                1.212
+              ],
+              [
+                1.747,
+                1.224
+              ],
+              [
+                2.237,
+                0.353
+              ],
+              [
+                2.248,
+                2.072
+              ],
+              [
+                3.246,
+                2.044
+              ],
+              [
+                0.217,
+                2.112
+              ],
+              [
+                -0.784,
+                2.177
+              ],
+              [
+                -1.339,
+                1.362
+              ],
+              [
+                -2.335,
+                1.435
+              ],
+              [
+                -2.764,
+                2.328
+              ],
+              [
+                -2.209,
+                3.147
+              ],
+              [
+                -1.222,
+                3.074
+              ],
+              [
+                -0.674,
+                3.897
+              ],
+              [
+                0.316,
+                3.835
+              ],
+              [
+                0.862,
+                4.679
+              ],
+              [
+                1.855,
+                4.624
+              ],
+              [
+                2.307,
+                3.733
+              ],
+              [
+                1.761,
+                2.894
+              ],
+              [
+                0.769,
+                2.945
+              ]
+            ]
+          },
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 4,
+            "sigmaBondEvents": 8,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              7,
+              7
+            ],
+            "uncommonReagents": 1,
+            "score": 15
           }
         }
       ]

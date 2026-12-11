@@ -1,960 +1,1002 @@
 {
- "version": 1,
- "observations": [
-  {
-   "id": "undergraduate-problems-include-extra-steps",
-   "topic": "Undergraduate problems are judged too long or confusing when the sequence includes events beyond the core textbook transformation (a preliminary or follow-up step, or a further reaction of a reagent-derived fragment).",
-   "kind": "remark",
-   "problemIds": [
-    "jlac1850-strecker-alanine",
-    "jacs1969-corey-saponification-iodolactonization",
-    "oprd1999-haloform-veratric-acid",
-    "jacs2026-chloroformate-dmap-ethyl-ester-rhabdobranin",
-    "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane",
-    "jacs2026-grignard-vinylogous-ester-acid-transposition-arnicenone",
-    "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol"
-   ],
-   "evidence": {
-    "ratings": 9,
-    "distinctProblems": 7,
-    "meanStars": 2.89,
-    "results": 19,
-    "medianScore": {
-     "jlac1850-strecker-alanine": 2,
-     "jacs1969-corey-saponification-iodolactonization": 2,
-     "oprd1999-haloform-veratric-acid": 4,
-     "jacs2026-chloroformate-dmap-ethyl-ester-rhabdobranin": 1.5,
-     "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane": 1,
-     "jacs2026-grignard-vinylogous-ester-acid-transposition-arnicenone": 1,
-     "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol": 4.5
-    }
-   },
-   "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-08",
-   "status": "proposed",
-   "proposal": "Add a rule for the undergraduate level: the problem covers one textbook transformation; a preliminary or follow-up operation (e.g. a saponification before the key step, or hydrolysis of the product of the key step) is left out unless it is part of the same named textbook reaction.",
-   "proposedOn": "2026-11-06"
-  },
-  {
-   "id": "advanced-problems-built-on-deprotection-too-easy",
-   "topic": "Advanced problems whose sequence consists mainly of protecting-group removal or hydrolysis are judged too easy or better suited to a lower level.",
-   "kind": "remark",
-   "problemIds": [
-    "nature2026-acetal-hydrolysis-pyridine-rupestine-d",
-    "nature2026-pd-decarboxylative-ring-expansion-rupestine-d"
-   ],
-   "evidence": {
-    "ratings": 2,
-    "distinctProblems": 2,
-    "meanStars": 3,
-    "results": 3,
-    "medianScore": {
-     "nature2026-acetal-hydrolysis-pyridine-rupestine-d": 10,
-     "nature2026-pd-decarboxylative-ring-expansion-rupestine-d": 17
-    }
-   },
-   "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-08",
-   "status": "proposed",
-   "proposal": "Add a rule for the advanced level: at least half of the difficulty score must come from specialized steps and uncommon reagents, and a problem whose specialized character rests on a deprotection or hydrolysis step is not used at that level.",
-   "proposedOn": "2026-11-06"
-  },
-  {
-   "id": "graduate-danheiser-judged-too-hard",
-   "topic": "A graduate problem with a multi-step rearrangement sequence and an uncommon reagent was judged too hard for the graduate level.",
-   "kind": "remark",
-   "problemIds": [
-    "jacs2026-danheiser-benzannulation-pde-i"
-   ],
-   "evidence": {
-    "ratings": 2,
-    "distinctProblems": 1,
-    "meanStars": 2,
-    "results": 2,
-    "medianScore": {
-     "jacs2026-danheiser-benzannulation-pde-i": 16
-    }
-   },
-   "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-08",
-   "status": "observing"
-  },
-  {
-   "id": "advanced-problems-small-structural-change-too-easy",
-   "topic": "Advanced problems whose product differs little from the substrate (small structural change, common reagents) are judged too easy.",
-   "kind": "remark",
-   "problemIds": [
-    "jacs2026-rh-hydrosilylation-protonation-narbomycin"
-   ],
-   "evidence": {
-    "ratings": 1,
-    "distinctProblems": 1,
-    "meanStars": 1,
-    "results": 1,
-    "medianScore": {
-     "jacs2026-rh-hydrosilylation-protonation-narbomycin": 2
-    }
-   },
-   "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-08",
-   "status": "proposed",
-   "proposal": "Add a rule for the advanced level: the product must differ from the substrate by at least two skeletal bonds (C–C or ring C–heteroatom bonds made or broken, protecting-group atoms not counted), so that a one-site reduction or deprotection cannot carry an advanced problem.",
-   "proposedOn": "2026-11-10"
-  },
-  {
-   "id": "undergraduate-steps-should-not-require-intermediates",
-   "topic": "In graduate and advanced problems, undergraduate-level steps (deprotection, acetal hydrolysis) are felt to add work without difficulty; solvers suggest not asking for their intermediates or not counting them in the difficulty.",
-   "kind": "remark",
-   "problemIds": [
-    "nature2026-acetal-hydrolysis-pyridine-rupestine-d",
-    "nature2026-pd-decarboxylative-ring-expansion-rupestine-d"
-   ],
-   "evidence": {
-    "ratings": 2,
-    "distinctProblems": 2,
-    "meanStars": 3,
-    "results": 3,
-    "medianScore": {
-     "nature2026-acetal-hydrolysis-pyridine-rupestine-d": 10,
-     "nature2026-pd-decarboxylative-ring-expansion-rupestine-d": 17
-    }
-   },
-   "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-08",
-   "status": "proposed",
-   "proposal": "Change the advanced-level shape rule: an undergraduate-level step (deprotection, hydrolysis, work-up) may be part of the sequence but does not count toward the minimum of 2 steps, and its intermediates are optional (shown after solving rather than required).",
-   "proposedOn": "2026-11-10"
-  },
-  {
-   "id": "advanced-level-low-ratings",
-   "topic": "Ratings of advanced problems are low overall.",
-   "kind": "rating",
-   "problemIds": [
-    "nature2026-acetal-hydrolysis-pyridine-rupestine-d",
-    "nature2026-pd-decarboxylative-ring-expansion-rupestine-d",
-    "jacs2026-rh-hydrosilylation-protonation-narbomycin",
-    "jacs2026-ketone-autoxidation-diosphenol-saponification-halenaquinone",
-    "jacs2026-nitrile-anion-cyclization-k-crown-decyanation-triquinane"
-   ],
-   "evidence": {
-    "ratings": 5,
-    "distinctProblems": 5,
-    "meanStars": 2.6,
-    "results": 6
-   },
-   "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-08",
-   "status": "proposed",
-   "proposal": "For the advanced level, require that specialized steps and uncommon reagents provide at least two thirds of the difficulty score (undergraduate steps contributing at most one third), so that advanced problems rest on the specialized chemistry that was rated well (4 stars for the Pd-catalysed ring expansion).",
-   "proposedOn": "2026-11-10"
-  },
-  {
-   "id": "graduate-level-low-ratings",
-   "topic": "Ratings of graduate problems average a little above 3 (lower than undergraduate problems), pulled down by one long multi-step graduate problem with an uncommon reagent.",
-   "kind": "rating",
-   "problemIds": [
-    "jacs1951-loftfield-favorskii-chlorocyclohexanone",
-    "jacs1969-hwe-enone-corey-prostaglandin",
-    "jacs2026-aspartic-acid-diazotization-bromosuccinic-benthol",
-    "jacs2026-danheiser-benzannulation-pde-i",
-    "jacs2026-dibal-hemiacetal-hwe-olefination-rhabdobranin",
-    "jacs2026-seyferth-gilbert-ribose-alkyne-benthol",
-    "jacs2026-ticl4-allenylsilane-annulation-arnicenone",
-    "os1959-vilsmeier-haack-indole-3-aldehyde",
-    "os1971-shapiro-camphor-tosylhydrazone-bornene",
-    "os1986-schreiber-ozonolysis-cyclohexene-methyl-oxohexanoate",
-    "jacs2026-caglioti-lialh4-tosylhydrazone-damasterpene"
-   ],
-   "evidence": {
-    "ratings": 13,
-    "distinctProblems": 11,
-    "meanStars": 3.69,
-    "results": 21
-   },
-   "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-08",
-   "status": "proposed",
-   "proposal": "Set an upper limit for the graduate difficulty score (for example 7) and no uncommon reagent at the graduate level, so that graduate problems stay below the advanced level in complexity.",
-   "proposedOn": "2026-11-10"
-  },
-  {
-   "id": "undergraduate-single-transformation-rated-highly",
-   "topic": "Undergraduate problems built on one core textbook transformation with a short, direct sequence of intermediates receive the highest ratings, with solvers praising their clarity and level.",
-   "kind": "remark",
-   "problemIds": [
-    "hca1950-lialh4-sclareolide-ambradiol",
-    "ber1903-komppa-claisen-condensation-camphoric",
-    "os1933-friedel-crafts-succinic-anhydride-benzoylpropionic",
-    "os1948-performic-acid-trans-cyclohexanediol",
-    "os1927-acetoacetic-ester-ketonic-cleavage-methyl-amyl-ketone"
-   ],
-   "evidence": {
-    "ratings": 7,
-    "distinctProblems": 5,
-    "meanStars": 4.86,
-    "results": 15,
-    "medianScore": {
-     "hca1950-lialh4-sclareolide-ambradiol": 1,
-     "ber1903-komppa-claisen-condensation-camphoric": 2,
-     "os1933-friedel-crafts-succinic-anhydride-benzoylpropionic": 2,
-     "os1948-performic-acid-trans-cyclohexanediol": 2,
-     "os1927-acetoacetic-ester-ketonic-cleavage-methyl-amyl-ketone": 2
-    }
-   },
-   "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-08",
-   "status": "proposed",
-   "proposal": "Add to the selection rules of the procedure a preference for undergraduate problems consisting of one core textbook transformation whose intermediates all belong to that transformation (no preliminary deprotection, separate work-up step or further reaction of a reagent-derived fragment); this is the positive counterpart of the earlier proposal undergraduate-problems-include-extra-steps and could be decided together with it.",
-   "proposedOn": "2026-11-12"
-  },
-  {
-   "id": "silicon-steps-judged-unexpected",
-   "topic": "Two remarks on different problems say that the silicon-specific event of the step (loss of a silyl group with inversion of an alkene; a 1,2-shift of silicon) was not anticipated, although the rest of the step was judged to be at the right level.",
-   "kind": "remark",
-   "problemIds": [
-    "jacs2026-ticl4-allenylsilane-annulation-arnicenone",
-    "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane"
-   ],
-   "evidence": {
-    "ratings": 2,
-    "distinctProblems": 2,
-    "meanStars": 3.5,
-    "results": 3,
-    "medianScore": {
-     "jacs2026-ticl4-allenylsilane-annulation-arnicenone": 12.5,
-     "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane": 1
-    }
-   },
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-08",
-   "status": "proposed",
-   "proposal": "Treat a step whose key event is a silicon-specific process (beta-silicon effect, 1,2-silyl shift, halodesilylation) as at least \"graduate\" in the stepLevel guidance of this procedure, and avoid such a step in undergraduate problems; the remarks come from two different problems (one undergraduate, one graduate).",
-   "proposedOn": "2026-11-26"
-  }
- ],
- "runs": [
-  {
-   "date": "2026-11-05",
-   "targetDate": "2026-11-07",
-   "supabase": "unreachable",
-   "results": 0,
-   "ratings": 0,
-   "remarks": 0,
-   "newObservations": [],
-   "updated": [],
-   "newProposals": []
-  },
-  {
-   "date": "2026-11-06",
-   "targetDate": "2026-11-08",
-   "supabase": "ok",
-   "results": 14,
-   "ratings": 8,
-   "remarks": 8,
-   "newObservations": [
-    "undergraduate-problems-include-extra-steps",
-    "advanced-problems-built-on-deprotection-too-easy",
-    "graduate-danheiser-judged-too-hard"
-   ],
-   "updated": [],
-   "newProposals": [
-    "undergraduate-problems-include-extra-steps",
-    "advanced-problems-built-on-deprotection-too-easy"
-   ]
-  },
-  {
-   "date": "2026-11-07",
-   "targetDate": "2026-11-09",
-   "supabase": "ok",
-   "results": 14,
-   "ratings": 8,
-   "remarks": 8,
-   "newObservations": [],
-   "updated": [
-    "undergraduate-problems-include-extra-steps",
-    "advanced-problems-built-on-deprotection-too-easy",
-    "graduate-danheiser-judged-too-hard"
-   ],
-   "newProposals": [],
-   "note": "Same data as the 2026-11-06 run; evidence recounted, unchanged. difficulty_summary not available (function not found, HTTP 404), so no calibration check."
-  },
-  {
-   "date": "2026-11-08",
-   "targetDate": "2026-11-10",
-   "supabase": "ok",
-   "results": 14,
-   "ratings": 8,
-   "remarks": 8,
-   "newObservations": [],
-   "updated": [
-    "undergraduate-problems-include-extra-steps",
-    "advanced-problems-built-on-deprotection-too-easy",
-    "graduate-danheiser-judged-too-hard"
-   ],
-   "newProposals": [],
-   "note": "Same data as the 2026-11-06 and 2026-11-07 runs; evidence recounted, unchanged. difficulty_summary now responds but holds only one test answer (problem id outside the problem set), so no calibration check."
-  },
-  {
-   "date": "2026-11-10",
-   "targetDate": "2026-11-11",
-   "supabase": "ok",
-   "results": 26,
-   "ratings": 16,
-   "remarks": 15,
-   "newObservations": [
-    "advanced-problems-small-structural-change-too-easy",
-    "undergraduate-steps-should-not-require-intermediates",
-    "advanced-level-low-ratings",
-    "graduate-level-low-ratings"
-   ],
-   "updated": [
-    "undergraduate-problems-include-extra-steps",
-    "advanced-problems-built-on-deprotection-too-easy",
-    "graduate-danheiser-judged-too-hard"
-   ],
-   "newProposals": [
-    "advanced-problems-small-structural-change-too-easy",
-    "undergraduate-steps-should-not-require-intermediates",
-    "advanced-level-low-ratings",
-    "graduate-level-low-ratings"
-   ],
-   "note": "New data since the last run: ratings of the 2026-11-09 and 2026-11-10 sets. difficulty_summary: at most 1 answer per problem (plus one test entry outside the problem set), so no calibration check."
-  },
-  {
-   "date": "2026-11-11",
-   "targetDate": "2026-11-12",
-   "store": "ok",
-   "results": 30,
-   "ratings": 15,
-   "remarks": 14,
-   "newObservations": [],
-   "updated": [
-    "undergraduate-problems-include-extra-steps",
-    "advanced-problems-built-on-deprotection-too-easy",
-    "advanced-problems-small-structural-change-too-easy",
-    "advanced-level-low-ratings"
-   ],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Evidence recounted from the current data. Rows for jacs2026-dithiane-hydrolysis-arnicenone (2 results, 2 ratings) are ignored: that id is no longer in data/problems.json (the 2026-11-05 advanced problem was replaced) and there is no archive yet. One new remark (2026-11-11 undergraduate problem: a reagent-derived fragment reacting further judged too complex for the level) was merged into undergraduate-problems-include-extra-steps. difficulty_summary: at most 2 answers and 2 votes per problem, so no calibration check. check_clusters returned no clusters."
-  },
-  {
-   "date": "2026-11-12",
-   "targetDate": "2026-11-13",
-   "store": "ok",
-   "results": 38,
-   "ratings": 18,
-   "remarks": 17,
-   "newObservations": [
-    "undergraduate-single-transformation-rated-highly"
-   ],
-   "updated": [
-    "undergraduate-problems-include-extra-steps",
-    "graduate-level-low-ratings"
-   ],
-   "newProposals": [
-    "undergraduate-single-transformation-rated-highly"
-   ],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Evidence recounted from the current data. Rows for jacs2026-dithiane-hydrolysis-arnicenone (2 results, 2 ratings) are ignored (not in data/problems.json; no archive yet). New since the last run: two 5-star ratings of the 2026-11-12 undergraduate problem and one 4-star rating of the 2026-11-12 graduate problem; one remark (a reagent's anionic form hard to recognize in the drawing) is a single rating and is not an observation yet. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
-  },
-  {
-   "date": "2026-11-13",
-   "targetDate": "2026-11-14",
-   "store": "ok",
-   "results": 43,
-   "ratings": 19,
-   "remarks": 17,
-   "newObservations": [],
-   "updated": [
-    "undergraduate-single-transformation-rated-highly"
-   ],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Evidence recounted from the current data. Rows for jacs2026-dithiane-hydrolysis-arnicenone (2 results, 2 ratings) and zz-test-ignore are ignored (not in data/problems.json; no archive yet). New since the last run: one 5-star rating without remark of the 2026-11-13 undergraduate problem (a single textbook transformation), added to undergraduate-single-transformation-rated-highly; results of the 2026-11-13 problems (Friedel-Crafts 3, Favorskii 2). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
-  },
-  {
-   "date": "2026-11-14",
-   "targetDate": "2026-11-15",
-   "store": "ok",
-   "results": 45,
-   "ratings": 19,
-   "remarks": 17,
-   "newObservations": [],
-   "updated": [
-    "undergraduate-single-transformation-rated-highly"
-   ],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Evidence recounted from the current data. Rows for jacs2026-dithiane-hydrolysis-arnicenone (2 results, 2 ratings) and zz-test-ignore are ignored (not in data/problems.json; no archive yet). New since the last run: one more result each for the 2026-11-13 undergraduate (Friedel-Crafts) and graduate (Favorskii) problems; no new ratings or remarks. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
-  },
-  {
-   "date": "2026-11-15",
-   "targetDate": "2026-11-16",
-   "store": "ok",
-   "results": 49,
-   "ratings": 19,
-   "remarks": 17,
-   "newObservations": [],
-   "updated": [
-    "undergraduate-single-transformation-rated-highly"
-   ],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Evidence recounted from the current data. Rows for jacs2026-dithiane-hydrolysis-arnicenone and zz-test-ignore are ignored (not in data/problems.json; no archive yet). New since the last run: 4 results (one of them for the 2026-11-13 undergraduate problem, whose median score rose from 1 to 2); no new ratings or remarks. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
-  },
-  {
-   "date": "2026-11-16",
-   "targetDate": "2026-11-17",
-   "store": "ok",
-   "results": 55,
-   "ratings": 19,
-   "remarks": 17,
-   "newObservations": [],
-   "updated": [],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Evidence recounted from the current data. Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). Since the last run: 6 new results (55 in total for problems in data/problems.json), no new ratings or remarks. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
-  },
-  {
-   "date": "2026-11-17",
-   "targetDate": "2026-11-18",
-   "store": "ok",
-   "results": 59,
-   "ratings": 19,
-   "remarks": 17,
-   "newObservations": [],
-   "updated": [],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Evidence recounted from the current data; unchanged since the last run except 4 new results (59 in total for problems in data/problems.json); no new ratings or remarks. Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
-  },
-  {
-   "date": "2026-11-18",
-   "targetDate": "2026-11-19",
-   "store": "ok",
-   "results": 60,
-   "ratings": 20,
-   "remarks": 18,
-   "newObservations": [],
-   "updated": [
-    "undergraduate-problems-include-extra-steps"
-   ],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Evidence recounted from the current data. One new rating with a remark (undergraduate problem of 2026-11-18): an event beyond the core textbook transformation was felt to exceed the undergraduate level; merged into undergraduate-problems-include-extra-steps (already proposed; status unchanged). Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
-  },
-  {
-   "date": "2026-11-19",
-   "targetDate": "2026-11-20",
-   "store": "ok",
-   "results": 66,
-   "ratings": 20,
-   "remarks": 18,
-   "newObservations": [],
-   "updated": [],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Evidence recounted from the current data: unchanged for all observations (no new ratings or remarks since the last run; 6 new results, all on problems without observations, at most 4 results per problem, so no kind of problem stands out). Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters; 47 rejected structures classified into data/wrong_answers.json."
-  },
-  {
-   "date": "2026-11-20",
-   "targetDate": "2026-11-21",
-   "store": "ok",
-   "results": 70,
-   "ratings": 21,
-   "remarks": 18,
-   "newObservations": [],
-   "updated": [
-    "graduate-level-low-ratings"
-   ],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Evidence recounted from the current data. One new rating without remark (graduate problem of 2026-11-20, 5 stars) added to graduate-level-low-ratings (mean now 3.29 over 7 ratings; already proposed, status unchanged). 4 new results, at most 4 results per problem, so no kind of problem stands out. Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters (p_min default) returned no clusters; 49 rejected structures classified into data/wrong_answers.json."
-  },
-  {
-   "date": "2026-11-21",
-   "targetDate": "2026-11-22",
-   "store": "ok",
-   "results": 72,
-   "ratings": 22,
-   "remarks": 18,
-   "newObservations": [],
-   "updated": [
-    "graduate-level-low-ratings"
-   ],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Evidence recounted from the current data. One new rating without remark (graduate problem of 2026-11-21, 5 stars) added to graduate-level-low-ratings (mean now 3.5 over 8 ratings on 6 problems; already proposed, status unchanged). 2 new results; at most 4 results per problem, so no kind of problem stands out. Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters (p_min default) returned no clusters; 50 rejected structures classified into data/wrong_answers.json."
-  },
-  {
-   "date": "2026-11-23",
-   "targetDate": "2026-11-24",
-   "store": "ok",
-   "results": 73,
-   "ratings": 22,
-   "remarks": 18,
-   "newObservations": [],
-   "updated": [],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Evidence recounted from the current data and unchanged (same 22 ratings and 18 remarks as the previous run; one new result, 73 in total, at most 4 per problem, so no kind of problem stands out). Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters (p_min default) returned no clusters qualifying for Tier A; 50 rejected structures classified (data/wrong_answers.json unchanged). No set was published for 2026-11-24: no paper of the six-month window could be read in enough detail to write correct structures for an advanced problem (publisher sites and the Europe PMC supplementary-file service were not reachable from this run; PubMed Central gave text without schemes or SI)."
-  },
-  {
-   "date": "2026-11-23",
-   "targetDate": "2026-11-24",
-   "store": "ok",
-   "results": 79,
-   "ratings": 22,
-   "remarks": 18,
-   "newObservations": [],
-   "updated": [],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Evidence recounted from the current data and unchanged (same 22 ratings and 18 remarks as the previous run; 79 results on problems in data/problems.json, at most 4 per problem, so no kind of problem stands out). Rows whose problem_id is not in data/problems.json (test rows and a removed problem) are ignored. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters (p_min default) returned no clusters; 86 rejected structures (by visitor) classified into data/wrong_answers.json."
-  },
-  {
-   "date": "2026-11-24",
-   "targetDate": "2026-11-25",
-   "store": "ok",
-   "results": 86,
-   "ratings": 25,
-   "remarks": 20,
-   "newObservations": [],
-   "updated": [
-    "undergraduate-problems-include-extra-steps",
-    "advanced-level-low-ratings",
-    "graduate-level-low-ratings"
-   ],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Three new ratings since the previous run (all on the 2026-11-24 set). One remark on the undergraduate arnicenone problem (second step judged hard for the level) is merged into undergraduate-problems-include-extra-steps; one remark on the graduate rhabdobranin problem questions the step to which an intermediate is assigned (single rating, recorded here only). Level observations recounted (advanced: 4 ratings, mean 2.5; graduate: 9 ratings, mean 3.56). Results: 86 on problems in data/problems.json, at most 4 per problem, so no kind of problem stands out. Rows whose problem_id is not in data/problems.json (test rows and a removed problem) are ignored. difficulty_summary: at most 3 answers or votes per problem, so no calibration check. check_clusters returned no cluster qualifying for Tier A; 92 rejected structures (by visitor) classified into data/wrong_answers.json."
-  },
-  {
-   "date": "2026-11-26",
-   "targetDate": "2026-11-26",
-   "store": "ok",
-   "results": 91,
-   "ratings": 27,
-   "remarks": 21,
-   "newObservations": [
-    "silicon-steps-judged-unexpected"
-   ],
-   "updated": [
-    "undergraduate-problems-include-extra-steps",
-    "advanced-problems-built-on-deprotection-too-easy",
-    "graduate-danheiser-judged-too-hard",
-    "advanced-problems-small-structural-change-too-easy",
-    "undergraduate-steps-should-not-require-intermediates",
-    "advanced-level-low-ratings",
-    "graduate-level-low-ratings",
-    "undergraduate-single-transformation-rated-highly"
-   ],
-   "newProposals": [
-    "silicon-steps-judged-unexpected"
-   ],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Two new ratings since the previous run (2026-11-25 set): the undergraduate performic-acid problem (4 stars, no remark) and the graduate allenylsilane annulation (4 stars, remark that the 1,2-silyl shift was unexpected). That remark and the earlier one on the vinylsilane problem give a new observation (silicon-steps-judged-unexpected), proposed. Level counts recounted: undergraduate 13 ratings mean 3.62, graduate 10 ratings mean 3.6, advanced 4 ratings mean 2.5; 91 results on problems in data/problems.json or the archive, at most 4 per problem, so no kind of problem stands out on results alone. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is in neither file (test rows and a removed problem) are ignored. check_clusters returned no cluster qualifying for Tier A."
-  },
-  {
-   "date": "2026-11-26",
-   "targetDate": "2026-11-27",
-   "store": "ok",
-   "results": 93,
-   "ratings": 28,
-   "remarks": 21,
-   "newObservations": [],
-   "updated": [
-    "graduate-level-low-ratings"
-   ],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "One new rating since the previous run: the graduate Favorskii problem (2026-11-26 set), 5 stars, no remark; it is added to graduate-level-low-ratings (now 10 ratings on 8 listed problems, mean 3.7). Level counts over all problems: undergraduate 13 ratings mean 3.62, graduate 11 mean 3.73, advanced 4 mean 2.5; 93 results on problems in data/problems.json, at most 4 per problem, so no kind of problem stands out on results alone. Other observations: no new ratings or remarks on their problems; evidence unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is not in data/problems.json (test rows and a removed problem) are ignored. check_clusters returned no cluster qualifying for Tier A."
-  },
-  {
-   "date": "2026-11-28",
-   "targetDate": "2026-11-30",
-   "store": "ok",
-   "results": 97,
-   "ratings": 30,
-   "remarks": 23,
-   "newObservations": [],
-   "updated": [
-    "advanced-level-low-ratings"
-   ],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "Two new ratings since the previous run, both on the 2026-11-27 set and both 3 stars with a remark: the advanced problem (nitrile anion cyclization/decyanation) was judged closer to graduate level; it is added to advanced-level-low-ratings (now 5 ratings on 5 problems, mean 2.6). The undergraduate chromone problem drew a remark on the order of the first mechanistic events; a single rating, so no observation. Level counts over problems in data/problems.json: undergraduate 14 ratings mean 3.57, graduate 11 mean 3.73, advanced 5 mean 2.6; 97 results, at most 4 per problem, so no kind of problem stands out on results alone. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is not in data/problems.json are ignored. check_clusters returned no cluster (Tier A: nothing to apply)."
-  },
-  {
-   "date": "2026-11-29",
-   "targetDate": "2026-12-01",
-   "store": "ok",
-   "results": 97,
-   "ratings": 30,
-   "remarks": 23,
-   "newObservations": [],
-   "updated": [],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "No new results, ratings, remarks, difficulty answers or votes since the previous run (97 results, 30 ratings, 23 remarks over problems in data/problems.json); the evidence of every observation was recounted from the current export and is unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no cluster (Tier A: nothing to apply). Rows whose problem_id is not in data/problems.json are ignored."
-  },
-  {
-   "date": "2026-11-30",
-   "targetDate": "2026-12-02",
-   "store": "ok",
-   "results": 100,
-   "ratings": 31,
-   "remarks": 24,
-   "newObservations": [],
-   "updated": [
-    "undergraduate-problems-include-extra-steps",
-    "undergraduate-single-transformation-rated-highly"
-   ],
-   "newProposals": [],
-   "tierA": {
-    "applied": [],
-    "skipped": 0
-   },
-   "note": "One new rating since the previous run (3 stars, with a remark) on the 2026-11-30 undergraduate problem (NBS bromoetherification then aqueous HCl): the remark says undergraduates may not know that aqueous acid also removes the TBS group in the second step. It is merged into undergraduate-problems-include-extra-steps (now 9 ratings on 7 problems, mean 2.89); that observation was already proposed on an earlier run and is not presented again. undergraduate-single-transformation-rated-highly: os1948-performic-acid-trans-cyclohexanediol added to problemIds, as it was already counted in its evidence. Level counts over problems in data/problems.json and the archive: advanced 5 ratings mean 2.60; graduate 11 ratings mean 3.73; undergraduate 15 ratings mean 3.53; 100 results, at most 4 per problem, so no kind of problem stands out on results alone. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is in neither data/problems.json nor the archive are ignored. check_clusters returned no cluster that tier_a.py applied (Tier A: nothing to apply)."
-  },
-  {
-   "date": "2026-12-03",
-   "targetDate": "2026-12-04",
-   "store": "ok",
-   "results": 114,
-   "ratings": 34,
-   "remarks": 26,
-   "newObservations": [],
-   "updated": [
-    "graduate-level-low-ratings",
-    "undergraduate-single-transformation-rated-highly"
-   ],
-   "newProposals": [],
-   "note": "Three new ratings since the previous run, all on the 2026-12-01 set: two 5-star ratings of the undergraduate acetoacetic ester ketonic cleavage (one remark says the level was right), merged into undergraduate-single-transformation-rated-highly (now 7 ratings on 5 problems, mean 4.86); one 4-star rating of the graduate ozonolysis problem whose remark finds the sequence long for the graduate level (single rating, no new observation). Level counts over problems in data/problems.json and the archive: advanced 5 ratings mean 2.60; graduate 12 ratings mean 3.75; undergraduate 17 ratings mean 3.71; 114 results, at most 4 per problem. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is in neither data/problems.json nor the archive are ignored. Candidate queue: src/discover.py added 7 papers (1078 candidates). Two papers were read in full with their supporting information (massadine, JACS 2026; (+)-CC-1065, JACS 2026) and six were screened, fewer than the 15 the procedure asks for, because the two readings took most of the run.",
-   "tierA": {
-    "applied": [],
-    "skipped": 1
-   },
-   "published": true,
-   "search": {
-    "candidates": 1078,
-    "readable": 376,
-    "readableUnused": 355,
-    "readableMethod": 232,
-    "screened": 6,
-    "read": 2,
-    "open": {
-     "advanced": 2,
-     "graduate": 3,
-     "undergraduate": 0
+  "version": 1,
+  "observations": [
+    {
+      "id": "undergraduate-problems-include-extra-steps",
+      "topic": "Undergraduate problems are judged too long or confusing when the sequence includes events beyond the core textbook transformation (a preliminary or follow-up step, or a further reaction of a reagent-derived fragment).",
+      "kind": "remark",
+      "problemIds": [
+        "jlac1850-strecker-alanine",
+        "jacs1969-corey-saponification-iodolactonization",
+        "oprd1999-haloform-veratric-acid",
+        "jacs2026-chloroformate-dmap-ethyl-ester-rhabdobranin",
+        "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane",
+        "jacs2026-grignard-vinylogous-ester-acid-transposition-arnicenone",
+        "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol"
+      ],
+      "evidence": {
+        "ratings": 9,
+        "distinctProblems": 7,
+        "meanStars": 2.89,
+        "results": 19,
+        "medianScore": {
+          "jlac1850-strecker-alanine": 2,
+          "jacs1969-corey-saponification-iodolactonization": 2,
+          "oprd1999-haloform-veratric-acid": 4,
+          "jacs2026-chloroformate-dmap-ethyl-ester-rhabdobranin": 1.5,
+          "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane": 1,
+          "jacs2026-grignard-vinylogous-ester-acid-transposition-arnicenone": 1,
+          "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol": 4.5
+        }
+      },
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-12-08",
+      "status": "proposed",
+      "proposal": "Add a rule for the undergraduate level: the problem covers one textbook transformation; a preliminary or follow-up operation (e.g. a saponification before the key step, or hydrolysis of the product of the key step) is left out unless it is part of the same named textbook reaction.",
+      "proposedOn": "2026-11-06"
     },
-    "rejected": {
-     "used": 0,
-     "notReadable": 0,
-     "shape": 2,
-     "score": 0,
-     "other": 0
-    }
-   }
-  },
-  {
-   "date": "2026-12-04",
-   "targetDate": "2026-12-07",
-   "store": "ok",
-   "results": 118,
-   "ratings": 34,
-   "remarks": 26,
-   "newObservations": [],
-   "updated": [],
-   "newProposals": [],
-   "note": "No new ratings or remarks since the previous run (34 ratings, 26 remarks; 118 results, at most 4 per problem). Level means unchanged: advanced 5 ratings 2.60, graduate 12 ratings 3.75, undergraduate 17 ratings 3.71. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is in neither data/problems.json nor the archive are ignored. The three problems were written from sequences with details recorded from the institutional reading of 2026-12-04; 24 candidates screened from abstracts (Europe PMC).",
-   "tierA": {
-    "applied": [],
-    "skipped": 1
-   },
-   "published": true,
-   "search": {
-    "candidates": 1066,
-    "readable": 365,
-    "readableUnused": 343,
-    "readableMethod": 224,
-    "screened": 24,
-    "read": 0,
-    "open": {
-     "advanced": 48,
-     "graduate": 23,
-     "undergraduate": 1
+    {
+      "id": "advanced-problems-built-on-deprotection-too-easy",
+      "topic": "Advanced problems whose sequence consists mainly of protecting-group removal or hydrolysis are judged too easy or better suited to a lower level.",
+      "kind": "remark",
+      "problemIds": [
+        "nature2026-acetal-hydrolysis-pyridine-rupestine-d",
+        "nature2026-pd-decarboxylative-ring-expansion-rupestine-d"
+      ],
+      "evidence": {
+        "ratings": 2,
+        "distinctProblems": 2,
+        "meanStars": 3,
+        "results": 3,
+        "medianScore": {
+          "nature2026-acetal-hydrolysis-pyridine-rupestine-d": 10,
+          "nature2026-pd-decarboxylative-ring-expansion-rupestine-d": 17
+        }
+      },
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-12-08",
+      "status": "proposed",
+      "proposal": "Add a rule for the advanced level: at least half of the difficulty score must come from specialized steps and uncommon reagents, and a problem whose specialized character rests on a deprotection or hydrolysis step is not used at that level.",
+      "proposedOn": "2026-11-06"
     },
-    "rejected": {
-     "used": 4,
-     "notReadable": 0,
-     "shape": 0,
-     "score": 0,
-     "other": 0
-    }
-   }
-  },
-  {
-   "date": "2026-12-06",
-   "targetDate": "2026-12-08",
-   "store": "ok",
-   "results": 118,
-   "ratings": 34,
-   "remarks": 26,
-   "newObservations": [],
-   "updated": [],
-   "newProposals": [],
-   "note": "No new ratings, remarks or results since the previous run (34 ratings, 26 remarks, 118 results after ignoring rows whose problem_id is in neither data/problems.json nor the archive; at most 4 results per problem); evidence of the observations unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Undergraduate and graduate problems from Organic Syntheses (procedures not readable, conditions as remembered); advanced problem from a sequence with details recorded from the institutional reading of 2026-12-04; 24 candidates screened from abstracts (Europe PMC).",
-   "tierA": {
-    "applied": [],
-    "skipped": 1
-   },
-   "published": true,
-   "search": {
-    "candidates": 1070,
-    "readable": 363,
-    "readableUnused": 341,
-    "readableMethod": 221,
-    "screened": 24,
-    "read": 0,
-    "open": {
-     "advanced": 47,
-     "graduate": 23,
-     "undergraduate": 1
+    {
+      "id": "graduate-danheiser-judged-too-hard",
+      "topic": "A graduate problem with a multi-step rearrangement sequence and an uncommon reagent was judged too hard for the graduate level.",
+      "kind": "remark",
+      "problemIds": [
+        "jacs2026-danheiser-benzannulation-pde-i"
+      ],
+      "evidence": {
+        "ratings": 2,
+        "distinctProblems": 1,
+        "meanStars": 2,
+        "results": 2,
+        "medianScore": {
+          "jacs2026-danheiser-benzannulation-pde-i": 16
+        }
+      },
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-12-08",
+      "status": "observing"
     },
-    "rejected": {
-     "used": 1,
-     "notReadable": 0,
-     "shape": 0,
-     "score": 0,
-     "other": 0
-    }
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "targetDate": "2026-12-09",
-   "store": "ok",
-   "results": 120,
-   "ratings": 34,
-   "remarks": 26,
-   "newObservations": [],
-   "updated": [],
-   "newProposals": [],
-   "note": "No new ratings or remarks since the previous run (34 ratings, 26 remarks; 120 results after ignoring rows whose problem_id is in neither data/problems.json nor the archive, 2 more than in the previous run; at most 4 results per problem); evidence of the observations unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. All three problems written from sequences with details recorded from the institutional readings of 2026-12-04 (neostenine paper for the graduate and advanced problems, penostatin paper for the undergraduate problem); 15 synthesis-order and 15 methodology-order candidates screened from titles and Europe PMC abstracts.",
-   "tierA": {
-    "applied": [],
-    "skipped": 1
-   },
-   "verified": {
-    "added": [],
-    "removed": [],
-    "judged": 0
-   },
-   "published": true,
-   "search": {
-    "candidates": 1068,
-    "readable": 363,
-    "readableUnused": 341,
-    "readableMethod": 221,
-    "screened": 30,
-    "read": 0,
-    "open": {
-     "advanced": 46,
-     "graduate": 21,
-     "undergraduate": 1
+    {
+      "id": "advanced-problems-small-structural-change-too-easy",
+      "topic": "Advanced problems whose product differs little from the substrate (small structural change, common reagents) are judged too easy.",
+      "kind": "remark",
+      "problemIds": [
+        "jacs2026-rh-hydrosilylation-protonation-narbomycin"
+      ],
+      "evidence": {
+        "ratings": 1,
+        "distinctProblems": 1,
+        "meanStars": 1,
+        "results": 1,
+        "medianScore": {
+          "jacs2026-rh-hydrosilylation-protonation-narbomycin": 2
+        }
+      },
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-12-08",
+      "status": "proposed",
+      "proposal": "Add a rule for the advanced level: the product must differ from the substrate by at least two skeletal bonds (C–C or ring C–heteroatom bonds made or broken, protecting-group atoms not counted), so that a one-site reduction or deprotection cannot carry an advanced problem.",
+      "proposedOn": "2026-11-10"
     },
-    "rejected": {
-     "used": 3,
-     "notReadable": 0,
-     "shape": 0,
-     "score": 0,
-     "other": 0
-    }
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "targetDate": "2026-12-10",
-   "store": "ok",
-   "results": 124,
-   "ratings": 35,
-   "remarks": 27,
-   "newObservations": [],
-   "updated": [
-    "graduate-level-low-ratings"
-   ],
-   "newProposals": [],
-   "note": "One new rating with a short remark since the previous run (graduate problem jacs2026-caglioti-lialh4-tosylhydrazone-damasterpene, 3 stars; the remark gives no reason and names no structure, judged 'fine' in step 3d); it is counted in graduate-level-low-ratings (13 ratings on 11 graduate problems, mean 3.69). 124 results after ignoring rows whose problem_id is in neither data/problems.json nor the archive. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Undergraduate and advanced problems written from sequences with details recorded from the institutional readings of 2026-12-04; graduate problem from the Europe PMC full text and SI of the massadine paper. Candidates screened from titles only (no abstracts fetched).",
-   "tierA": {
-    "applied": [],
-    "skipped": 1
-   },
-   "verified": {
-    "added": [],
-    "removed": [],
-    "judged": 1
-   },
-   "published": true,
-   "search": {
-    "candidates": 1078,
-    "readable": 363,
-    "readableUnused": 341,
-    "readableMethod": 221,
-    "screened": 25,
-    "read": 1,
-    "open": {
-     "advanced": 44,
-     "graduate": 20,
-     "undergraduate": 0
+    {
+      "id": "undergraduate-steps-should-not-require-intermediates",
+      "topic": "In graduate and advanced problems, undergraduate-level steps (deprotection, acetal hydrolysis) are felt to add work without difficulty; solvers suggest not asking for their intermediates or not counting them in the difficulty.",
+      "kind": "remark",
+      "problemIds": [
+        "nature2026-acetal-hydrolysis-pyridine-rupestine-d",
+        "nature2026-pd-decarboxylative-ring-expansion-rupestine-d"
+      ],
+      "evidence": {
+        "ratings": 2,
+        "distinctProblems": 2,
+        "meanStars": 3,
+        "results": 3,
+        "medianScore": {
+          "nature2026-acetal-hydrolysis-pyridine-rupestine-d": 10,
+          "nature2026-pd-decarboxylative-ring-expansion-rupestine-d": 17
+        }
+      },
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-12-08",
+      "status": "proposed",
+      "proposal": "Change the advanced-level shape rule: an undergraduate-level step (deprotection, hydrolysis, work-up) may be part of the sequence but does not count toward the minimum of 2 steps, and its intermediates are optional (shown after solving rather than required).",
+      "proposedOn": "2026-11-10"
     },
-    "rejected": {
-     "used": 3,
-     "notReadable": 0,
-     "shape": 0,
-     "score": 1,
-     "other": 0
-    }
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "targetDate": "2026-12-11",
-   "store": "ok",
-   "results": 128,
-   "ratings": 36,
-   "remarks": 28,
-   "newObservations": [],
-   "updated": [],
-   "newProposals": [],
-   "note": "One new rating with a remark since the previous run (undergraduate problem os1931-hell-volhard-zelinsky-isovaleric-acid, 2 stars): it questions the accepted halide forms of the acyl halide intermediates and says the work-up was not clear; a single rating, so no new observation; judged 'wrong' (part: intermediates) in step 3d, so the problem stays unverified until a person reviews it. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Advanced and graduate problems written from sequences with details recorded from the institutional readings of 2026-12-08; undergraduate problem from Organic Syntheses (procedure not readable, written as remembered). Candidates screened from titles only (no abstracts fetched).",
-   "tierA": {
-    "applied": [],
-    "skipped": 1
-   },
-   "verified": {
-    "added": [],
-    "removed": [],
-    "judged": 1
-   },
-   "published": true,
-   "search": {
-    "candidates": 1077,
-    "readable": 355,
-    "readableUnused": 333,
-    "readableMethod": 216,
-    "screened": 25,
-    "read": 0,
-    "open": {
-     "advanced": 92,
-     "graduate": 27,
-     "undergraduate": 0
+    {
+      "id": "advanced-level-low-ratings",
+      "topic": "Ratings of advanced problems are low overall.",
+      "kind": "rating",
+      "problemIds": [
+        "nature2026-acetal-hydrolysis-pyridine-rupestine-d",
+        "nature2026-pd-decarboxylative-ring-expansion-rupestine-d",
+        "jacs2026-rh-hydrosilylation-protonation-narbomycin",
+        "jacs2026-ketone-autoxidation-diosphenol-saponification-halenaquinone",
+        "jacs2026-nitrile-anion-cyclization-k-crown-decyanation-triquinane"
+      ],
+      "evidence": {
+        "ratings": 5,
+        "distinctProblems": 5,
+        "meanStars": 2.6,
+        "results": 6
+      },
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-12-08",
+      "status": "proposed",
+      "proposal": "For the advanced level, require that specialized steps and uncommon reagents provide at least two thirds of the difficulty score (undergraduate steps contributing at most one third), so that advanced problems rest on the specialized chemistry that was rated well (4 stars for the Pd-catalysed ring expansion).",
+      "proposedOn": "2026-11-10"
     },
-    "rejected": {
-     "used": 2,
-     "notReadable": 0,
-     "shape": 0,
-     "score": 0,
-     "other": 0
-    }
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "targetDate": "2026-12-14",
-   "store": "ok",
-   "results": 134,
-   "ratings": 38,
-   "remarks": 30,
-   "newObservations": [],
-   "updated": [],
-   "newProposals": [],
-   "note": "No rating or remark since the previous run (newest remark 2026-12-08, already judged); observation evidence unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. All three problems written from sequences with details recorded from institutional readings (2026-12-04 and 2026-12-08). Candidates screened from titles only (no abstracts fetched).",
-   "tierA": {
-    "applied": [],
-    "skipped": 1
-   },
-   "verified": {
-    "added": [],
-    "removed": [],
-    "judged": 0
-   },
-   "published": true,
-   "search": {
-    "candidates": 1083,
-    "readable": 354,
-    "readableUnused": 332,
-    "readableMethod": 216,
-    "screened": 29,
-    "read": 0,
-    "open": {
-     "advanced": 96,
-     "graduate": 26,
-     "undergraduate": 0
+    {
+      "id": "graduate-level-low-ratings",
+      "topic": "Ratings of graduate problems average a little above 3 (lower than undergraduate problems), pulled down by one long multi-step graduate problem with an uncommon reagent.",
+      "kind": "rating",
+      "problemIds": [
+        "jacs1951-loftfield-favorskii-chlorocyclohexanone",
+        "jacs1969-hwe-enone-corey-prostaglandin",
+        "jacs2026-aspartic-acid-diazotization-bromosuccinic-benthol",
+        "jacs2026-danheiser-benzannulation-pde-i",
+        "jacs2026-dibal-hemiacetal-hwe-olefination-rhabdobranin",
+        "jacs2026-seyferth-gilbert-ribose-alkyne-benthol",
+        "jacs2026-ticl4-allenylsilane-annulation-arnicenone",
+        "os1959-vilsmeier-haack-indole-3-aldehyde",
+        "os1971-shapiro-camphor-tosylhydrazone-bornene",
+        "os1986-schreiber-ozonolysis-cyclohexene-methyl-oxohexanoate",
+        "jacs2026-caglioti-lialh4-tosylhydrazone-damasterpene"
+      ],
+      "evidence": {
+        "ratings": 13,
+        "distinctProblems": 11,
+        "meanStars": 3.69,
+        "results": 21
+      },
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-12-08",
+      "status": "proposed",
+      "proposal": "Set an upper limit for the graduate difficulty score (for example 7) and no uncommon reagent at the graduate level, so that graduate problems stay below the advanced level in complexity.",
+      "proposedOn": "2026-11-10"
     },
-    "rejected": {
-     "used": 3,
-     "notReadable": 0,
-     "shape": 0,
-     "score": 0,
-     "other": 0
+    {
+      "id": "undergraduate-single-transformation-rated-highly",
+      "topic": "Undergraduate problems built on one core textbook transformation with a short, direct sequence of intermediates receive the highest ratings, with solvers praising their clarity and level.",
+      "kind": "remark",
+      "problemIds": [
+        "hca1950-lialh4-sclareolide-ambradiol",
+        "ber1903-komppa-claisen-condensation-camphoric",
+        "os1933-friedel-crafts-succinic-anhydride-benzoylpropionic",
+        "os1948-performic-acid-trans-cyclohexanediol",
+        "os1927-acetoacetic-ester-ketonic-cleavage-methyl-amyl-ketone"
+      ],
+      "evidence": {
+        "ratings": 7,
+        "distinctProblems": 5,
+        "meanStars": 4.86,
+        "results": 15,
+        "medianScore": {
+          "hca1950-lialh4-sclareolide-ambradiol": 1,
+          "ber1903-komppa-claisen-condensation-camphoric": 2,
+          "os1933-friedel-crafts-succinic-anhydride-benzoylpropionic": 2,
+          "os1948-performic-acid-trans-cyclohexanediol": 2,
+          "os1927-acetoacetic-ester-ketonic-cleavage-methyl-amyl-ketone": 2
+        }
+      },
+      "firstSeen": "2026-11-12",
+      "lastSeen": "2026-12-08",
+      "status": "proposed",
+      "proposal": "Add to the selection rules of the procedure a preference for undergraduate problems consisting of one core textbook transformation whose intermediates all belong to that transformation (no preliminary deprotection, separate work-up step or further reaction of a reagent-derived fragment); this is the positive counterpart of the earlier proposal undergraduate-problems-include-extra-steps and could be decided together with it.",
+      "proposedOn": "2026-11-12"
+    },
+    {
+      "id": "silicon-steps-judged-unexpected",
+      "topic": "Two remarks on different problems say that the silicon-specific event of the step (loss of a silyl group with inversion of an alkene; a 1,2-shift of silicon) was not anticipated, although the rest of the step was judged to be at the right level.",
+      "kind": "remark",
+      "problemIds": [
+        "jacs2026-ticl4-allenylsilane-annulation-arnicenone",
+        "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane"
+      ],
+      "evidence": {
+        "ratings": 2,
+        "distinctProblems": 2,
+        "meanStars": 3.5,
+        "results": 3,
+        "medianScore": {
+          "jacs2026-ticl4-allenylsilane-annulation-arnicenone": 12.5,
+          "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane": 1
+        }
+      },
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-12-08",
+      "status": "proposed",
+      "proposal": "Treat a step whose key event is a silicon-specific process (beta-silicon effect, 1,2-silyl shift, halodesilylation) as at least \"graduate\" in the stepLevel guidance of this procedure, and avoid such a step in undergraduate problems; the remarks come from two different problems (one undergraduate, one graduate).",
+      "proposedOn": "2026-11-26"
     }
-   }
-  }
- ]
+  ],
+  "runs": [
+    {
+      "date": "2026-11-05",
+      "targetDate": "2026-11-07",
+      "supabase": "unreachable",
+      "results": 0,
+      "ratings": 0,
+      "remarks": 0,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": []
+    },
+    {
+      "date": "2026-11-06",
+      "targetDate": "2026-11-08",
+      "supabase": "ok",
+      "results": 14,
+      "ratings": 8,
+      "remarks": 8,
+      "newObservations": [
+        "undergraduate-problems-include-extra-steps",
+        "advanced-problems-built-on-deprotection-too-easy",
+        "graduate-danheiser-judged-too-hard"
+      ],
+      "updated": [],
+      "newProposals": [
+        "undergraduate-problems-include-extra-steps",
+        "advanced-problems-built-on-deprotection-too-easy"
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "targetDate": "2026-11-09",
+      "supabase": "ok",
+      "results": 14,
+      "ratings": 8,
+      "remarks": 8,
+      "newObservations": [],
+      "updated": [
+        "undergraduate-problems-include-extra-steps",
+        "advanced-problems-built-on-deprotection-too-easy",
+        "graduate-danheiser-judged-too-hard"
+      ],
+      "newProposals": [],
+      "note": "Same data as the 2026-11-06 run; evidence recounted, unchanged. difficulty_summary not available (function not found, HTTP 404), so no calibration check."
+    },
+    {
+      "date": "2026-11-08",
+      "targetDate": "2026-11-10",
+      "supabase": "ok",
+      "results": 14,
+      "ratings": 8,
+      "remarks": 8,
+      "newObservations": [],
+      "updated": [
+        "undergraduate-problems-include-extra-steps",
+        "advanced-problems-built-on-deprotection-too-easy",
+        "graduate-danheiser-judged-too-hard"
+      ],
+      "newProposals": [],
+      "note": "Same data as the 2026-11-06 and 2026-11-07 runs; evidence recounted, unchanged. difficulty_summary now responds but holds only one test answer (problem id outside the problem set), so no calibration check."
+    },
+    {
+      "date": "2026-11-10",
+      "targetDate": "2026-11-11",
+      "supabase": "ok",
+      "results": 26,
+      "ratings": 16,
+      "remarks": 15,
+      "newObservations": [
+        "advanced-problems-small-structural-change-too-easy",
+        "undergraduate-steps-should-not-require-intermediates",
+        "advanced-level-low-ratings",
+        "graduate-level-low-ratings"
+      ],
+      "updated": [
+        "undergraduate-problems-include-extra-steps",
+        "advanced-problems-built-on-deprotection-too-easy",
+        "graduate-danheiser-judged-too-hard"
+      ],
+      "newProposals": [
+        "advanced-problems-small-structural-change-too-easy",
+        "undergraduate-steps-should-not-require-intermediates",
+        "advanced-level-low-ratings",
+        "graduate-level-low-ratings"
+      ],
+      "note": "New data since the last run: ratings of the 2026-11-09 and 2026-11-10 sets. difficulty_summary: at most 1 answer per problem (plus one test entry outside the problem set), so no calibration check."
+    },
+    {
+      "date": "2026-11-11",
+      "targetDate": "2026-11-12",
+      "store": "ok",
+      "results": 30,
+      "ratings": 15,
+      "remarks": 14,
+      "newObservations": [],
+      "updated": [
+        "undergraduate-problems-include-extra-steps",
+        "advanced-problems-built-on-deprotection-too-easy",
+        "advanced-problems-small-structural-change-too-easy",
+        "advanced-level-low-ratings"
+      ],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Evidence recounted from the current data. Rows for jacs2026-dithiane-hydrolysis-arnicenone (2 results, 2 ratings) are ignored: that id is no longer in data/problems.json (the 2026-11-05 advanced problem was replaced) and there is no archive yet. One new remark (2026-11-11 undergraduate problem: a reagent-derived fragment reacting further judged too complex for the level) was merged into undergraduate-problems-include-extra-steps. difficulty_summary: at most 2 answers and 2 votes per problem, so no calibration check. check_clusters returned no clusters."
+    },
+    {
+      "date": "2026-11-12",
+      "targetDate": "2026-11-13",
+      "store": "ok",
+      "results": 38,
+      "ratings": 18,
+      "remarks": 17,
+      "newObservations": [
+        "undergraduate-single-transformation-rated-highly"
+      ],
+      "updated": [
+        "undergraduate-problems-include-extra-steps",
+        "graduate-level-low-ratings"
+      ],
+      "newProposals": [
+        "undergraduate-single-transformation-rated-highly"
+      ],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Evidence recounted from the current data. Rows for jacs2026-dithiane-hydrolysis-arnicenone (2 results, 2 ratings) are ignored (not in data/problems.json; no archive yet). New since the last run: two 5-star ratings of the 2026-11-12 undergraduate problem and one 4-star rating of the 2026-11-12 graduate problem; one remark (a reagent's anionic form hard to recognize in the drawing) is a single rating and is not an observation yet. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
+    },
+    {
+      "date": "2026-11-13",
+      "targetDate": "2026-11-14",
+      "store": "ok",
+      "results": 43,
+      "ratings": 19,
+      "remarks": 17,
+      "newObservations": [],
+      "updated": [
+        "undergraduate-single-transformation-rated-highly"
+      ],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Evidence recounted from the current data. Rows for jacs2026-dithiane-hydrolysis-arnicenone (2 results, 2 ratings) and zz-test-ignore are ignored (not in data/problems.json; no archive yet). New since the last run: one 5-star rating without remark of the 2026-11-13 undergraduate problem (a single textbook transformation), added to undergraduate-single-transformation-rated-highly; results of the 2026-11-13 problems (Friedel-Crafts 3, Favorskii 2). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
+    },
+    {
+      "date": "2026-11-14",
+      "targetDate": "2026-11-15",
+      "store": "ok",
+      "results": 45,
+      "ratings": 19,
+      "remarks": 17,
+      "newObservations": [],
+      "updated": [
+        "undergraduate-single-transformation-rated-highly"
+      ],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Evidence recounted from the current data. Rows for jacs2026-dithiane-hydrolysis-arnicenone (2 results, 2 ratings) and zz-test-ignore are ignored (not in data/problems.json; no archive yet). New since the last run: one more result each for the 2026-11-13 undergraduate (Friedel-Crafts) and graduate (Favorskii) problems; no new ratings or remarks. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
+    },
+    {
+      "date": "2026-11-15",
+      "targetDate": "2026-11-16",
+      "store": "ok",
+      "results": 49,
+      "ratings": 19,
+      "remarks": 17,
+      "newObservations": [],
+      "updated": [
+        "undergraduate-single-transformation-rated-highly"
+      ],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Evidence recounted from the current data. Rows for jacs2026-dithiane-hydrolysis-arnicenone and zz-test-ignore are ignored (not in data/problems.json; no archive yet). New since the last run: 4 results (one of them for the 2026-11-13 undergraduate problem, whose median score rose from 1 to 2); no new ratings or remarks. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
+    },
+    {
+      "date": "2026-11-16",
+      "targetDate": "2026-11-17",
+      "store": "ok",
+      "results": 55,
+      "ratings": 19,
+      "remarks": 17,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Evidence recounted from the current data. Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). Since the last run: 6 new results (55 in total for problems in data/problems.json), no new ratings or remarks. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
+    },
+    {
+      "date": "2026-11-17",
+      "targetDate": "2026-11-18",
+      "store": "ok",
+      "results": 59,
+      "ratings": 19,
+      "remarks": 17,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Evidence recounted from the current data; unchanged since the last run except 4 new results (59 in total for problems in data/problems.json); no new ratings or remarks. Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
+    },
+    {
+      "date": "2026-11-18",
+      "targetDate": "2026-11-19",
+      "store": "ok",
+      "results": 60,
+      "ratings": 20,
+      "remarks": 18,
+      "newObservations": [],
+      "updated": [
+        "undergraduate-problems-include-extra-steps"
+      ],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Evidence recounted from the current data. One new rating with a remark (undergraduate problem of 2026-11-18): an event beyond the core textbook transformation was felt to exceed the undergraduate level; merged into undergraduate-problems-include-extra-steps (already proposed; status unchanged). Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters."
+    },
+    {
+      "date": "2026-11-19",
+      "targetDate": "2026-11-20",
+      "store": "ok",
+      "results": 66,
+      "ratings": 20,
+      "remarks": 18,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Evidence recounted from the current data: unchanged for all observations (no new ratings or remarks since the last run; 6 new results, all on problems without observations, at most 4 results per problem, so no kind of problem stands out). Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no clusters; 47 rejected structures classified into data/wrong_answers.json."
+    },
+    {
+      "date": "2026-11-20",
+      "targetDate": "2026-11-21",
+      "store": "ok",
+      "results": 70,
+      "ratings": 21,
+      "remarks": 18,
+      "newObservations": [],
+      "updated": [
+        "graduate-level-low-ratings"
+      ],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Evidence recounted from the current data. One new rating without remark (graduate problem of 2026-11-20, 5 stars) added to graduate-level-low-ratings (mean now 3.29 over 7 ratings; already proposed, status unchanged). 4 new results, at most 4 results per problem, so no kind of problem stands out. Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters (p_min default) returned no clusters; 49 rejected structures classified into data/wrong_answers.json."
+    },
+    {
+      "date": "2026-11-21",
+      "targetDate": "2026-11-22",
+      "store": "ok",
+      "results": 72,
+      "ratings": 22,
+      "remarks": 18,
+      "newObservations": [],
+      "updated": [
+        "graduate-level-low-ratings"
+      ],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Evidence recounted from the current data. One new rating without remark (graduate problem of 2026-11-21, 5 stars) added to graduate-level-low-ratings (mean now 3.5 over 8 ratings on 6 problems; already proposed, status unchanged). 2 new results; at most 4 results per problem, so no kind of problem stands out. Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters (p_min default) returned no clusters; 50 rejected structures classified into data/wrong_answers.json."
+    },
+    {
+      "date": "2026-11-23",
+      "targetDate": "2026-11-24",
+      "store": "ok",
+      "results": 73,
+      "ratings": 22,
+      "remarks": 18,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Evidence recounted from the current data and unchanged (same 22 ratings and 18 remarks as the previous run; one new result, 73 in total, at most 4 per problem, so no kind of problem stands out). Rows for jacs2026-dithiane-hydrolysis-arnicenone are ignored (not in data/problems.json; no archive yet). difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters (p_min default) returned no clusters qualifying for Tier A; 50 rejected structures classified (data/wrong_answers.json unchanged). No set was published for 2026-11-24: no paper of the six-month window could be read in enough detail to write correct structures for an advanced problem (publisher sites and the Europe PMC supplementary-file service were not reachable from this run; PubMed Central gave text without schemes or SI)."
+    },
+    {
+      "date": "2026-11-23",
+      "targetDate": "2026-11-24",
+      "store": "ok",
+      "results": 79,
+      "ratings": 22,
+      "remarks": 18,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Evidence recounted from the current data and unchanged (same 22 ratings and 18 remarks as the previous run; 79 results on problems in data/problems.json, at most 4 per problem, so no kind of problem stands out). Rows whose problem_id is not in data/problems.json (test rows and a removed problem) are ignored. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters (p_min default) returned no clusters; 86 rejected structures (by visitor) classified into data/wrong_answers.json."
+    },
+    {
+      "date": "2026-11-24",
+      "targetDate": "2026-11-25",
+      "store": "ok",
+      "results": 86,
+      "ratings": 25,
+      "remarks": 20,
+      "newObservations": [],
+      "updated": [
+        "undergraduate-problems-include-extra-steps",
+        "advanced-level-low-ratings",
+        "graduate-level-low-ratings"
+      ],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Three new ratings since the previous run (all on the 2026-11-24 set). One remark on the undergraduate arnicenone problem (second step judged hard for the level) is merged into undergraduate-problems-include-extra-steps; one remark on the graduate rhabdobranin problem questions the step to which an intermediate is assigned (single rating, recorded here only). Level observations recounted (advanced: 4 ratings, mean 2.5; graduate: 9 ratings, mean 3.56). Results: 86 on problems in data/problems.json, at most 4 per problem, so no kind of problem stands out. Rows whose problem_id is not in data/problems.json (test rows and a removed problem) are ignored. difficulty_summary: at most 3 answers or votes per problem, so no calibration check. check_clusters returned no cluster qualifying for Tier A; 92 rejected structures (by visitor) classified into data/wrong_answers.json."
+    },
+    {
+      "date": "2026-11-26",
+      "targetDate": "2026-11-26",
+      "store": "ok",
+      "results": 91,
+      "ratings": 27,
+      "remarks": 21,
+      "newObservations": [
+        "silicon-steps-judged-unexpected"
+      ],
+      "updated": [
+        "undergraduate-problems-include-extra-steps",
+        "advanced-problems-built-on-deprotection-too-easy",
+        "graduate-danheiser-judged-too-hard",
+        "advanced-problems-small-structural-change-too-easy",
+        "undergraduate-steps-should-not-require-intermediates",
+        "advanced-level-low-ratings",
+        "graduate-level-low-ratings",
+        "undergraduate-single-transformation-rated-highly"
+      ],
+      "newProposals": [
+        "silicon-steps-judged-unexpected"
+      ],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Two new ratings since the previous run (2026-11-25 set): the undergraduate performic-acid problem (4 stars, no remark) and the graduate allenylsilane annulation (4 stars, remark that the 1,2-silyl shift was unexpected). That remark and the earlier one on the vinylsilane problem give a new observation (silicon-steps-judged-unexpected), proposed. Level counts recounted: undergraduate 13 ratings mean 3.62, graduate 10 ratings mean 3.6, advanced 4 ratings mean 2.5; 91 results on problems in data/problems.json or the archive, at most 4 per problem, so no kind of problem stands out on results alone. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is in neither file (test rows and a removed problem) are ignored. check_clusters returned no cluster qualifying for Tier A."
+    },
+    {
+      "date": "2026-11-26",
+      "targetDate": "2026-11-27",
+      "store": "ok",
+      "results": 93,
+      "ratings": 28,
+      "remarks": 21,
+      "newObservations": [],
+      "updated": [
+        "graduate-level-low-ratings"
+      ],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "One new rating since the previous run: the graduate Favorskii problem (2026-11-26 set), 5 stars, no remark; it is added to graduate-level-low-ratings (now 10 ratings on 8 listed problems, mean 3.7). Level counts over all problems: undergraduate 13 ratings mean 3.62, graduate 11 mean 3.73, advanced 4 mean 2.5; 93 results on problems in data/problems.json, at most 4 per problem, so no kind of problem stands out on results alone. Other observations: no new ratings or remarks on their problems; evidence unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is not in data/problems.json (test rows and a removed problem) are ignored. check_clusters returned no cluster qualifying for Tier A."
+    },
+    {
+      "date": "2026-11-28",
+      "targetDate": "2026-11-30",
+      "store": "ok",
+      "results": 97,
+      "ratings": 30,
+      "remarks": 23,
+      "newObservations": [],
+      "updated": [
+        "advanced-level-low-ratings"
+      ],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "Two new ratings since the previous run, both on the 2026-11-27 set and both 3 stars with a remark: the advanced problem (nitrile anion cyclization/decyanation) was judged closer to graduate level; it is added to advanced-level-low-ratings (now 5 ratings on 5 problems, mean 2.6). The undergraduate chromone problem drew a remark on the order of the first mechanistic events; a single rating, so no observation. Level counts over problems in data/problems.json: undergraduate 14 ratings mean 3.57, graduate 11 mean 3.73, advanced 5 mean 2.6; 97 results, at most 4 per problem, so no kind of problem stands out on results alone. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is not in data/problems.json are ignored. check_clusters returned no cluster (Tier A: nothing to apply)."
+    },
+    {
+      "date": "2026-11-29",
+      "targetDate": "2026-12-01",
+      "store": "ok",
+      "results": 97,
+      "ratings": 30,
+      "remarks": 23,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "No new results, ratings, remarks, difficulty answers or votes since the previous run (97 results, 30 ratings, 23 remarks over problems in data/problems.json); the evidence of every observation was recounted from the current export and is unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. check_clusters returned no cluster (Tier A: nothing to apply). Rows whose problem_id is not in data/problems.json are ignored."
+    },
+    {
+      "date": "2026-11-30",
+      "targetDate": "2026-12-02",
+      "store": "ok",
+      "results": 100,
+      "ratings": 31,
+      "remarks": 24,
+      "newObservations": [],
+      "updated": [
+        "undergraduate-problems-include-extra-steps",
+        "undergraduate-single-transformation-rated-highly"
+      ],
+      "newProposals": [],
+      "tierA": {
+        "applied": [],
+        "skipped": 0
+      },
+      "note": "One new rating since the previous run (3 stars, with a remark) on the 2026-11-30 undergraduate problem (NBS bromoetherification then aqueous HCl): the remark says undergraduates may not know that aqueous acid also removes the TBS group in the second step. It is merged into undergraduate-problems-include-extra-steps (now 9 ratings on 7 problems, mean 2.89); that observation was already proposed on an earlier run and is not presented again. undergraduate-single-transformation-rated-highly: os1948-performic-acid-trans-cyclohexanediol added to problemIds, as it was already counted in its evidence. Level counts over problems in data/problems.json and the archive: advanced 5 ratings mean 2.60; graduate 11 ratings mean 3.73; undergraduate 15 ratings mean 3.53; 100 results, at most 4 per problem, so no kind of problem stands out on results alone. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is in neither data/problems.json nor the archive are ignored. check_clusters returned no cluster that tier_a.py applied (Tier A: nothing to apply)."
+    },
+    {
+      "date": "2026-12-03",
+      "targetDate": "2026-12-04",
+      "store": "ok",
+      "results": 114,
+      "ratings": 34,
+      "remarks": 26,
+      "newObservations": [],
+      "updated": [
+        "graduate-level-low-ratings",
+        "undergraduate-single-transformation-rated-highly"
+      ],
+      "newProposals": [],
+      "note": "Three new ratings since the previous run, all on the 2026-12-01 set: two 5-star ratings of the undergraduate acetoacetic ester ketonic cleavage (one remark says the level was right), merged into undergraduate-single-transformation-rated-highly (now 7 ratings on 5 problems, mean 4.86); one 4-star rating of the graduate ozonolysis problem whose remark finds the sequence long for the graduate level (single rating, no new observation). Level counts over problems in data/problems.json and the archive: advanced 5 ratings mean 2.60; graduate 12 ratings mean 3.75; undergraduate 17 ratings mean 3.71; 114 results, at most 4 per problem. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is in neither data/problems.json nor the archive are ignored. Candidate queue: src/discover.py added 7 papers (1078 candidates). Two papers were read in full with their supporting information (massadine, JACS 2026; (+)-CC-1065, JACS 2026) and six were screened, fewer than the 15 the procedure asks for, because the two readings took most of the run.",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "published": true,
+      "search": {
+        "candidates": 1078,
+        "readable": 376,
+        "readableUnused": 355,
+        "readableMethod": 232,
+        "screened": 6,
+        "read": 2,
+        "open": {
+          "advanced": 2,
+          "graduate": 3,
+          "undergraduate": 0
+        },
+        "rejected": {
+          "used": 0,
+          "notReadable": 0,
+          "shape": 2,
+          "score": 0,
+          "other": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "targetDate": "2026-12-07",
+      "store": "ok",
+      "results": 118,
+      "ratings": 34,
+      "remarks": 26,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "note": "No new ratings or remarks since the previous run (34 ratings, 26 remarks; 118 results, at most 4 per problem). Level means unchanged: advanced 5 ratings 2.60, graduate 12 ratings 3.75, undergraduate 17 ratings 3.71. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Rows whose problem_id is in neither data/problems.json nor the archive are ignored. The three problems were written from sequences with details recorded from the institutional reading of 2026-12-04; 24 candidates screened from abstracts (Europe PMC).",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "published": true,
+      "search": {
+        "candidates": 1066,
+        "readable": 365,
+        "readableUnused": 343,
+        "readableMethod": 224,
+        "screened": 24,
+        "read": 0,
+        "open": {
+          "advanced": 48,
+          "graduate": 23,
+          "undergraduate": 1
+        },
+        "rejected": {
+          "used": 4,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 0,
+          "other": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "targetDate": "2026-12-08",
+      "store": "ok",
+      "results": 118,
+      "ratings": 34,
+      "remarks": 26,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "note": "No new ratings, remarks or results since the previous run (34 ratings, 26 remarks, 118 results after ignoring rows whose problem_id is in neither data/problems.json nor the archive; at most 4 results per problem); evidence of the observations unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Undergraduate and graduate problems from Organic Syntheses (procedures not readable, conditions as remembered); advanced problem from a sequence with details recorded from the institutional reading of 2026-12-04; 24 candidates screened from abstracts (Europe PMC).",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "published": true,
+      "search": {
+        "candidates": 1070,
+        "readable": 363,
+        "readableUnused": 341,
+        "readableMethod": 221,
+        "screened": 24,
+        "read": 0,
+        "open": {
+          "advanced": 47,
+          "graduate": 23,
+          "undergraduate": 1
+        },
+        "rejected": {
+          "used": 1,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 0,
+          "other": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "targetDate": "2026-12-09",
+      "store": "ok",
+      "results": 120,
+      "ratings": 34,
+      "remarks": 26,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "note": "No new ratings or remarks since the previous run (34 ratings, 26 remarks; 120 results after ignoring rows whose problem_id is in neither data/problems.json nor the archive, 2 more than in the previous run; at most 4 results per problem); evidence of the observations unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. All three problems written from sequences with details recorded from the institutional readings of 2026-12-04 (neostenine paper for the graduate and advanced problems, penostatin paper for the undergraduate problem); 15 synthesis-order and 15 methodology-order candidates screened from titles and Europe PMC abstracts.",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 0
+      },
+      "published": true,
+      "search": {
+        "candidates": 1068,
+        "readable": 363,
+        "readableUnused": 341,
+        "readableMethod": 221,
+        "screened": 30,
+        "read": 0,
+        "open": {
+          "advanced": 46,
+          "graduate": 21,
+          "undergraduate": 1
+        },
+        "rejected": {
+          "used": 3,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 0,
+          "other": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "targetDate": "2026-12-10",
+      "store": "ok",
+      "results": 124,
+      "ratings": 35,
+      "remarks": 27,
+      "newObservations": [],
+      "updated": [
+        "graduate-level-low-ratings"
+      ],
+      "newProposals": [],
+      "note": "One new rating with a short remark since the previous run (graduate problem jacs2026-caglioti-lialh4-tosylhydrazone-damasterpene, 3 stars; the remark gives no reason and names no structure, judged 'fine' in step 3d); it is counted in graduate-level-low-ratings (13 ratings on 11 graduate problems, mean 3.69). 124 results after ignoring rows whose problem_id is in neither data/problems.json nor the archive. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Undergraduate and advanced problems written from sequences with details recorded from the institutional readings of 2026-12-04; graduate problem from the Europe PMC full text and SI of the massadine paper. Candidates screened from titles only (no abstracts fetched).",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 1
+      },
+      "published": true,
+      "search": {
+        "candidates": 1078,
+        "readable": 363,
+        "readableUnused": 341,
+        "readableMethod": 221,
+        "screened": 25,
+        "read": 1,
+        "open": {
+          "advanced": 44,
+          "graduate": 20,
+          "undergraduate": 0
+        },
+        "rejected": {
+          "used": 3,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 1,
+          "other": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "targetDate": "2026-12-11",
+      "store": "ok",
+      "results": 128,
+      "ratings": 36,
+      "remarks": 28,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "note": "One new rating with a remark since the previous run (undergraduate problem os1931-hell-volhard-zelinsky-isovaleric-acid, 2 stars): it questions the accepted halide forms of the acyl halide intermediates and says the work-up was not clear; a single rating, so no new observation; judged 'wrong' (part: intermediates) in step 3d, so the problem stays unverified until a person reviews it. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Advanced and graduate problems written from sequences with details recorded from the institutional readings of 2026-12-08; undergraduate problem from Organic Syntheses (procedure not readable, written as remembered). Candidates screened from titles only (no abstracts fetched).",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 1
+      },
+      "published": true,
+      "search": {
+        "candidates": 1077,
+        "readable": 355,
+        "readableUnused": 333,
+        "readableMethod": 216,
+        "screened": 25,
+        "read": 0,
+        "open": {
+          "advanced": 92,
+          "graduate": 27,
+          "undergraduate": 0
+        },
+        "rejected": {
+          "used": 2,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 0,
+          "other": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "targetDate": "2026-12-14",
+      "store": "ok",
+      "results": 134,
+      "ratings": 38,
+      "remarks": 30,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "note": "No rating or remark since the previous run (newest remark 2026-12-08, already judged); observation evidence unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. All three problems written from sequences with details recorded from institutional readings (2026-12-04 and 2026-12-08). Candidates screened from titles only (no abstracts fetched).",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 0
+      },
+      "published": true,
+      "search": {
+        "candidates": 1083,
+        "readable": 354,
+        "readableUnused": 332,
+        "readableMethod": 216,
+        "screened": 29,
+        "read": 0,
+        "open": {
+          "advanced": 96,
+          "graduate": 26,
+          "undergraduate": 0
+        },
+        "rejected": {
+          "used": 3,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 0,
+          "other": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "targetDate": "2026-12-15",
+      "store": "ok",
+      "results": 135,
+      "ratings": 38,
+      "remarks": 30,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "note": "No rating or remark since the previous run (newest remark 2026-12-08, already judged); the evidence of every observation was recounted from the current data and is unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Undergraduate and graduate problems written from sequences with details recorded from institutional readings (2026-12-08); the advanced problem from a methodology paper read on 2026-12-08. Twenty candidates screened from titles (Europe PMC abstract requests timed out). Springer Nature sources refused by the proxy.",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 0
+      },
+      "published": true,
+      "search": {
+        "candidates": 1120,
+        "readable": 355,
+        "readableUnused": 333,
+        "readableMethod": 216,
+        "screened": 20,
+        "read": 0,
+        "open": {
+          "advanced": 93,
+          "graduate": 25,
+          "undergraduate": 0
+        },
+        "rejected": {
+          "used": 4,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 0,
+          "other": 0
+        }
+      }
+    }
+  ]
 }

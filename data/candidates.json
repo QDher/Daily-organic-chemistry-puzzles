@@ -102,12 +102,12 @@
   {
    "date": "2026-12-10",
    "since": "2026-06-10",
-   "new": 40,
-   "errors": 0,
-   "inWindow": 1116,
+   "new": 4,
+   "errors": 3,
+   "inWindow": 1120,
    "readable": 355,
    "readableUnused": 333,
-   "unscreened": 912,
+   "unscreened": 916,
    "readableUnscreened": 195,
    "readableMethod": 216,
    "readableMechanism": 45,
@@ -156,6 +156,46 @@
    "method": 1
   },
   {
+   "doi": "10.1021/jacs.6c20682",
+   "firstSeen": "2026-12-10",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Cyclic Block Copolymers via Ring-Expansion Metathesis Polymerization.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-10",
+   "fullText": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "suppl": false,
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c18587",
+   "firstSeen": "2026-12-10",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Fluorine-Enabled Photochemical Generation of Carbonyl Ylide 1,3-Dipoles.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-10",
+   "fullText": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "suppl": false,
+   "priority": 0,
+   "method": 1
+  },
+  {
    "doi": "10.1021/jacs.6c16934",
    "firstSeen": "2026-12-10",
    "screen": "unscreened",
@@ -166,6 +206,26 @@
     "reaction"
    ],
    "title": "An Iridium Photoredox Cycle Fueled by a Rhodium H2-Splitting Cycle.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-10",
+   "fullText": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "suppl": false,
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c16838",
+   "firstSeen": "2026-12-10",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Engineering Hemoprotein Nitrene Transferases for Asymmetric Aminative Semipinacol Rearrangement.",
    "journal": "J. Am. Chem. Soc.",
    "published": "2026-12-10",
    "fullText": false,
@@ -187,6 +247,26 @@
    ],
    "title": "Accelerating Polyethylene Depolymerization with Tandem Cross-Metathesis/Hydrogenolysis.",
    "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-10",
+   "fullText": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "suppl": false,
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1002/anie.6845671",
+   "firstSeen": "2026-12-10",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "A Phosphonium Ylide Based Photo-Bioorthogonal Reaction Enables Triple-Lock Turn-On Labeling.",
+   "journal": "Angew. Chem. Int. Ed.",
    "published": "2026-12-10",
    "fullText": false,
    "lastSeen": "2026-12-10",
@@ -2563,7 +2643,7 @@
      "ref": "Table 1, methyl acrylate 1a to alkenyl thianthrenium salt 2a",
      "summary": "Thianthrene S-oxide activated by trifluoroacetic anhydride and triflic acid gives the thianthrene dication, which adds across the electron-poor alkene in an inverse-electron-demand cycloaddition; trifluoroacetate released in situ then removes the proton next to the ester, so the salt forms as a single regioisomer without any external base.",
      "fit": "advanced",
-     "status": "open",
+     "status": "used",
      "details": {
       "readOn": "2026-12-08",
       "parts": "main text (Table 1 and the two control experiments); Figures 3 and 4 images for the structure of 2; SI not read",
@@ -2675,13 +2755,15 @@
         }
        ]
       }
-     }
+     },
+     "problemId": "jacs2026-thianthrenation-azole-cascade-cyclopropanation-acrylate",
+     "usedNote": "Used on 2026-12-15 as the first of the two sequential operations of the advanced problem (the cascade cyclopropanation of Table 2 is the second)."
     },
     {
      "ref": "Table 2 and Figure 3, salt 2a and 5,6-dimethylbenzimidazole to cyclopropane 4a",
      "summary": "An azole adds to the activated alkene to give an ester-stabilised sulfonium ylide, which adds to a second equivalent of the salt; the second ylide then displaces thianthrene from the first unit intramolecularly, closing a cyclopropane with two adjacent quaternary carbons and leaving one thianthrenium group in place.",
      "fit": "advanced",
-     "status": "open",
+     "status": "used",
      "details": {
       "readOn": "2026-12-08",
       "parts": "main text (cascade cyclopropanation section, Table 2 optimisation); Figure 3 image (ylides I and II, products 4a-4i); SI not read",
@@ -2779,7 +2861,9 @@
         }
        ]
       }
-     }
+     },
+     "problemId": "jacs2026-thianthrenation-azole-cascade-cyclopropanation-acrylate",
+     "usedNote": "Used on 2026-12-15 together with Table 1 (the thianthrenation of methyl acrylate), the two written as the two sequential operations of one advanced problem."
     }
    ],
    "note": "2026-12-08: read with institutional access (main text with Tables 1 and 2; Figures 3 and 4 as vector images for the products and the ylide mechanism; SI not read). Two sequences recorded: the regioselective thianthrenation of methyl acrylate and the cascade cyclopropanation of the resulting salt.",
@@ -2797,7 +2881,9 @@
    "fullText": false,
    "suppl": false,
    "lastSeen": "2026-12-10",
-   "usedIn": [],
+   "usedIn": [
+    "jacs2026-thianthrenation-azole-cascade-cyclopropanation-acrylate"
+   ],
    "priority": 3,
    "method": 1
   },
@@ -3118,6 +3204,27 @@
    "method": 1
   },
   {
+   "doi": "10.1021/jacs.6c22378",
+   "firstSeen": "2026-12-05",
+   "screen": "other",
+   "access": "unread",
+   "sequences": [],
+   "note": "2026-12-06: screened from the Europe PMC abstract.",
+   "foundBy": [
+    "epmc"
+   ],
+   "title": "Elucidation of the Final Step in the Biosynthesis of Bacillithiol Reveals tRNA-Dependent Ligation of Cysteine.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-01",
+   "pmcid": "PMC13833219",
+   "fullText": true,
+   "suppl": true,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "priority": 4,
+   "method": 0
+  },
+  {
    "doi": "10.1021/jacs.6c20189",
    "firstSeen": "2026-12-03",
    "screen": "unscreened",
@@ -3155,6 +3262,207 @@
    "lastSeen": "2026-12-10",
    "usedIn": [],
    "priority": 2,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c19717",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Spatiotemporally Decoupled Cascade Photocatalysis on Dual S-Scheme Heterostructure with Interfacial Polarization Fields and Proton Shuttle Channels.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-01",
+   "fullText": false,
+   "suppl": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c19550",
+   "firstSeen": "2026-12-03",
+   "screen": "methodology",
+   "access": "institutional",
+   "sequences": [
+    {
+     "ref": "Table 1, olefin 1 and alpha-bromoamide 11' to 1,5-dicarbonyl 11 (enantioselective neophyl rearrangement)",
+     "summary": "An organic photocatalyst generates an alpha-amido radical that adds to the 1,1-disubstituted alkene; the resulting tertiary radical attacks the ipso carbon of one pyridine of the neighbouring carbinol, and fragmentation of that spiro radical moves the pyridyl group one carbon, leaving an alkoxy radical that gives the ketone, with a SPINOL-derived chiral phosphoric acid setting the quaternary stereocentre.",
+     "fit": "advanced",
+     "status": "open",
+     "details": {
+      "readOn": "2026-12-04",
+      "parts": "main text (Table 1a and 1b optimisation, Scheme 2 derivatisations and the precursor-dependent inversion); SI not read; SI read 2026-12-08",
+      "substrate": {
+       "name": "2-benzyl-1,1-di(pyridin-2-yl)prop-2-en-1-ol (1)",
+       "smiles": "C=C(Cc1ccccc1)C(O)(c1ccccn1)c1ccccn1"
+      },
+      "reagents": [
+       {
+        "step": 1,
+        "name": "2-bromo-N-(2,6-dibromo-4-(trifluoromethyl)phenyl)acetamide 11'",
+        "amount": "radical precursor",
+        "smiles": "O=C(CBr)Nc1c(Br)cc(C(F)(F)F)cc1Br"
+       },
+       {
+        "step": 1,
+        "name": "4CzIPN",
+        "amount": "1.0 mol%"
+       },
+       {
+        "step": 1,
+        "name": "SPINOL-derived chiral phosphoric acid C1 (C2 in the stereodivergent runs)",
+        "amount": "15 mol%"
+       },
+       {
+        "step": 1,
+        "name": "NaHCO3",
+        "amount": "1.2 equiv"
+       }
+      ],
+      "conditions": [
+       {
+        "step": 1,
+        "text": "CH2Cl2, blue light, -20 degC (25 degC in the first screen); 11 67%, 92% ee; without the acid catalyst 11 still forms in 43%, and the ketone precursor 2' gives racemic product in 67% without acid; Et2O and THF give little or no conversion"
+       }
+      ],
+      "intermediates": [
+       {
+        "step": 1,
+        "smiles": "O=C([CH2])Nc1c(Br)cc(C(F)(F)F)cc1Br",
+        "where": "alpha-amido radical from the C-Br bond (photoredox)",
+        "source": "established mechanism"
+       },
+       {
+        "step": 1,
+        "smiles": "OC(c1ccccn1)(c1ccccn1)[C](Cc1ccccc1)CCC(=O)Nc1c(Br)cc(C(F)(F)F)cc1Br",
+        "where": "tertiary radical after addition to the alkene",
+        "source": "paper text"
+       },
+       {
+        "step": 1,
+        "smiles": "OC1(c2ccccn2)C2(N=CC=C[CH]2)C1(Cc2ccccc2)CCC(=O)Nc2c(Br)cc(C(F)(F)F)cc2Br",
+        "where": "spiro cyclohexadienyl radical of the 1,2-aryl migration (Scheme 1b)",
+        "source": "paper"
+       },
+       {
+        "step": 1,
+        "smiles": "[O]C(c1ccccn1)C(Cc1ccccc1)(c1ccccn1)CCC(=O)Nc1c(Br)cc(C(F)(F)F)cc1Br",
+        "where": "alkoxy radical after fragmentation, before hydrogen loss to the ketone",
+        "source": "established mechanism"
+       }
+      ],
+      "product": {
+       "name": "1,5-dicarbonyl 11",
+       "smiles": "O=C(Nc1c(Br)cc(C(F)(F)F)cc1Br)CCC(Cc1ccccc1)(c1ccccn1)C(=O)c1ccccn1",
+       "yield": "67%, 92% ee"
+      },
+      "mechanism": [
+       "Main text: the neophyl rearrangement needs an electron-poor migrating arene, so azaarenes were chosen; their basic nitrogen also lets the chiral phosphoric acid bind the substrate.",
+       "Main text: the radical precursor decides which binding mode dominates: secondary amides carry an N-H donor and give one enantiomer, while esters, ketones and N-Boc tertiary amides give the other with the same catalyst, as shown by converting 11 into ent-4 through the N-Boc amide 13.",
+       "Main text: there is a substantial uncatalysed background reaction (43% without the acid), so the catalyst has to outcompete it; racemic olefins also work, and experiments on the single enantiomers show the catalyst can override the substrate's own preference.",
+       "Main text: reduction of the ketone in 11 with ammonia borane gives alcohol 12 (78%, 91% ee, dr 19:1)."
+      ],
+      "stereo": "SMILES without stereodescriptors",
+      "checks": {
+       "checkedOn": "2026-12-04",
+       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
+       "allParse": true,
+       "structures": [
+        {
+         "role": "substrate",
+         "name": "2-benzyl-1,1-di(pyridin-2-yl)prop-2-en-1-ol (1)",
+         "rdkit": "parses",
+         "formula": "C20H18N2O",
+         "inchikey14": "QVDUEJWRYBLERK",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "reagent",
+         "name": "2-bromo-N-(2,6-dibromo-4-(trifluoromethyl)phenyl)acetamide 11'",
+         "rdkit": "parses",
+         "formula": "C9H5Br3F3NO",
+         "inchikey14": "QUAIDFVEPGFEKY",
+         "pubchem": "no compound with this connectivity"
+        },
+        {
+         "role": "intermediate 1",
+         "name": "alpha-amido radical from the C-Br bond (photoredox)",
+         "rdkit": "parses",
+         "formula": "C9H5Br2F3NO",
+         "inchikey14": "JJLCKCBLGTWHRQ"
+        },
+        {
+         "role": "intermediate 2",
+         "name": "tertiary radical after addition to the alkene",
+         "rdkit": "parses",
+         "formula": "C29H23Br2F3N3O2",
+         "inchikey14": "ZOSNHOJTLBATFC"
+        },
+        {
+         "role": "intermediate 3",
+         "name": "spiro cyclohexadienyl radical of the 1,2-aryl migration (Scheme 1b)",
+         "rdkit": "parses",
+         "formula": "C29H23Br2F3N3O2",
+         "inchikey14": "NTJAMCBHMUAVFI"
+        },
+        {
+         "role": "intermediate 4",
+         "name": "alkoxy radical after fragmentation, before hydrogen loss to the ketone",
+         "rdkit": "parses",
+         "formula": "C29H23Br2F3N3O2",
+         "inchikey14": "WCGNSPIITMFUHP"
+        },
+        {
+         "role": "product",
+         "name": "1,5-dicarbonyl 11",
+         "rdkit": "parses",
+         "formula": "C29H22Br2F3N3O2",
+         "inchikey14": "FWMGBRHWXIOEOJ",
+         "pubchem": "no compound with this connectivity"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "note": "2026-12-04: read with institutional access (main text with Table 1 and Scheme 2 discussion; scheme images not opened, so structures were drawn from the named compounds in the text; SI not read). One sequence recorded: the photoredox/chiral phosphoric acid neophyl rearrangement. 2026-12-08, second pass: the supporting information (ja6c19550_si_001.pdf) was read as text. It names the product as N-(2,6-dibromo-4-(trifluoromethyl)phenyl)-4-benzyl-5-oxo-4,5-di(pyridin-2-yl)pentanamide (11) and quotes C29H22Br2F3N3O2Na [M+Na]+, which matches the structure recorded here and, through the positions of the benzyl and the two pyridin-2-yl groups, confirms the alkenol substrate as well. The SI also characterizes the alcohol 12 and the Boc carbamate 13 from the same product. The structures drawn from the named compounds stand.",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Catalytic Enantiodivergent Neophyl Rearrangement.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-01",
+   "fullText": false,
+   "suppl": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c19432",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Autonomous AI-Robotics Design of High-Entropy Catalysts for the Urea Oxidation Reaction.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-01",
+   "fullText": false,
+   "suppl": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "priority": 0,
    "method": 1
   },
   {
@@ -3342,6 +3650,106 @@
    "lastSeen": "2026-12-10",
    "usedIn": [],
    "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c18155",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "A Bowl-Shaped B,N-Tetraquinane Organic Super-Reductant.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-01",
+   "fullText": false,
+   "suppl": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c18120",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Ligand Curvature Controls the Size of Self-Assembled Twisted Metallacycles.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-01",
+   "fullText": false,
+   "suppl": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c18112",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Water-Soluble Pd12 Multicomponent Cage Enables Selective Separation of 1,4-Dibromonaphthalene from 1,5-Dibromonaphthalene and Regioselective Bromination of Naphthalene.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-01",
+   "fullText": false,
+   "suppl": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c17129",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Isomerization of Polyenes to Conjugated Carbenes Using Bimetallic Complexes.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-01",
+   "fullText": false,
+   "suppl": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c16715",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Cascade Synthesis of Alternating Thiolactone-Episulfide Copolymers via Multi-Site Single-Unit Monomer Insertion.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-01",
+   "fullText": false,
+   "suppl": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "priority": 2,
    "method": 1
   },
   {
@@ -3544,6 +3952,46 @@
    "method": 1
   },
   {
+   "doi": "10.1021/jacs.6c14545",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "A Cu-Modified Layered Thiostannate for Selective Pb Capture from Strongly Acidic Media.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-01",
+   "fullText": false,
+   "suppl": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c13957",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Coverage Effects in Heterogeneous Catalysis: From Fundamental Understanding to Predictive Modeling.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-01",
+   "fullText": false,
+   "suppl": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "priority": 0,
+   "method": 1
+  },
+  {
    "doi": "10.1021/jacs.6c13285",
    "firstSeen": "2026-12-03",
    "screen": "unscreened",
@@ -3554,6 +4002,26 @@
     "reaction"
    ],
    "title": "Liquid-Phase Deep Carbon Elongation from C1 to Crystalline Graphite.",
+   "journal": "J. Am. Chem. Soc.",
+   "published": "2026-12-01",
+   "fullText": false,
+   "suppl": false,
+   "lastSeen": "2026-12-10",
+   "usedIn": [],
+   "priority": 0,
+   "method": 1
+  },
+  {
+   "doi": "10.1021/jacs.6c13215",
+   "firstSeen": "2026-12-03",
+   "screen": "unscreened",
+   "access": "unread",
+   "sequences": [],
+   "note": "",
+   "foundBy": [
+    "reaction"
+   ],
+   "title": "Photoaffinity Capture of Unit-Resolved Ubiquitin-Decoder Contacts Underlying Topology-Selective Recognition of Heterotypic Chains.",
    "journal": "J. Am. Chem. Soc.",
    "published": "2026-12-01",
    "fullText": false,
@@ -3598,26 +4066,6 @@
    "title": "N-Atom Transfer Reactivity of Terminal Cobalt Nitrides.",
    "journal": "J. Am. Chem. Soc.",
    "published": "2026-12-01",
-   "fullText": false,
-   "suppl": false,
-   "lastSeen": "2026-12-10",
-   "usedIn": [],
-   "priority": 0,
-   "method": 1
-  },
-  {
-   "doi": "10.1021/jacs.6c17129",
-   "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
-   "foundBy": [
-    "reaction"
-   ],
-   "title": "Isomerization of Polyenes to Conjugated Carbenes Using Bimetallic Complexes.",
-   "journal": "J. Am. Chem. Soc.",
-   "published": "2026-11-30",
    "fullText": false,
    "suppl": false,
    "lastSeen": "2026-12-10",
@@ -4955,46 +5403,6 @@
    "method": 1
   },
   {
-   "doi": "10.1021/jacs.6c18155",
-   "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
-   "foundBy": [
-    "reaction"
-   ],
-   "title": "A Bowl-Shaped B,N-Tetraquinane Organic Super-Reductant.",
-   "journal": "J. Am. Chem. Soc.",
-   "published": "2026-11-25",
-   "fullText": false,
-   "suppl": false,
-   "lastSeen": "2026-12-10",
-   "usedIn": [],
-   "priority": 0,
-   "method": 1
-  },
-  {
-   "doi": "10.1021/jacs.6c14545",
-   "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
-   "foundBy": [
-    "reaction"
-   ],
-   "title": "A Cu-Modified Layered Thiostannate for Selective Pb Capture from Strongly Acidic Media.",
-   "journal": "J. Am. Chem. Soc.",
-   "published": "2026-11-25",
-   "fullText": false,
-   "suppl": false,
-   "lastSeen": "2026-12-10",
-   "usedIn": [],
-   "priority": 0,
-   "method": 1
-  },
-  {
    "doi": "10.1002/anie.7148966",
    "firstSeen": "2026-12-03",
    "screen": "unscreened",
@@ -5256,167 +5664,6 @@
    "method": 1
   },
   {
-   "doi": "10.1021/jacs.6c19550",
-   "firstSeen": "2026-12-03",
-   "screen": "methodology",
-   "access": "institutional",
-   "sequences": [
-    {
-     "ref": "Table 1, olefin 1 and alpha-bromoamide 11' to 1,5-dicarbonyl 11 (enantioselective neophyl rearrangement)",
-     "summary": "An organic photocatalyst generates an alpha-amido radical that adds to the 1,1-disubstituted alkene; the resulting tertiary radical attacks the ipso carbon of one pyridine of the neighbouring carbinol, and fragmentation of that spiro radical moves the pyridyl group one carbon, leaving an alkoxy radical that gives the ketone, with a SPINOL-derived chiral phosphoric acid setting the quaternary stereocentre.",
-     "fit": "advanced",
-     "status": "open",
-     "details": {
-      "readOn": "2026-12-04",
-      "parts": "main text (Table 1a and 1b optimisation, Scheme 2 derivatisations and the precursor-dependent inversion); SI not read; SI read 2026-12-08",
-      "substrate": {
-       "name": "2-benzyl-1,1-di(pyridin-2-yl)prop-2-en-1-ol (1)",
-       "smiles": "C=C(Cc1ccccc1)C(O)(c1ccccn1)c1ccccn1"
-      },
-      "reagents": [
-       {
-        "step": 1,
-        "name": "2-bromo-N-(2,6-dibromo-4-(trifluoromethyl)phenyl)acetamide 11'",
-        "amount": "radical precursor",
-        "smiles": "O=C(CBr)Nc1c(Br)cc(C(F)(F)F)cc1Br"
-       },
-       {
-        "step": 1,
-        "name": "4CzIPN",
-        "amount": "1.0 mol%"
-       },
-       {
-        "step": 1,
-        "name": "SPINOL-derived chiral phosphoric acid C1 (C2 in the stereodivergent runs)",
-        "amount": "15 mol%"
-       },
-       {
-        "step": 1,
-        "name": "NaHCO3",
-        "amount": "1.2 equiv"
-       }
-      ],
-      "conditions": [
-       {
-        "step": 1,
-        "text": "CH2Cl2, blue light, -20 degC (25 degC in the first screen); 11 67%, 92% ee; without the acid catalyst 11 still forms in 43%, and the ketone precursor 2' gives racemic product in 67% without acid; Et2O and THF give little or no conversion"
-       }
-      ],
-      "intermediates": [
-       {
-        "step": 1,
-        "smiles": "O=C([CH2])Nc1c(Br)cc(C(F)(F)F)cc1Br",
-        "where": "alpha-amido radical from the C-Br bond (photoredox)",
-        "source": "established mechanism"
-       },
-       {
-        "step": 1,
-        "smiles": "OC(c1ccccn1)(c1ccccn1)[C](Cc1ccccc1)CCC(=O)Nc1c(Br)cc(C(F)(F)F)cc1Br",
-        "where": "tertiary radical after addition to the alkene",
-        "source": "paper text"
-       },
-       {
-        "step": 1,
-        "smiles": "OC1(c2ccccn2)C2(N=CC=C[CH]2)C1(Cc2ccccc2)CCC(=O)Nc2c(Br)cc(C(F)(F)F)cc2Br",
-        "where": "spiro cyclohexadienyl radical of the 1,2-aryl migration (Scheme 1b)",
-        "source": "paper"
-       },
-       {
-        "step": 1,
-        "smiles": "[O]C(c1ccccn1)C(Cc1ccccc1)(c1ccccn1)CCC(=O)Nc1c(Br)cc(C(F)(F)F)cc1Br",
-        "where": "alkoxy radical after fragmentation, before hydrogen loss to the ketone",
-        "source": "established mechanism"
-       }
-      ],
-      "product": {
-       "name": "1,5-dicarbonyl 11",
-       "smiles": "O=C(Nc1c(Br)cc(C(F)(F)F)cc1Br)CCC(Cc1ccccc1)(c1ccccn1)C(=O)c1ccccn1",
-       "yield": "67%, 92% ee"
-      },
-      "mechanism": [
-       "Main text: the neophyl rearrangement needs an electron-poor migrating arene, so azaarenes were chosen; their basic nitrogen also lets the chiral phosphoric acid bind the substrate.",
-       "Main text: the radical precursor decides which binding mode dominates: secondary amides carry an N-H donor and give one enantiomer, while esters, ketones and N-Boc tertiary amides give the other with the same catalyst, as shown by converting 11 into ent-4 through the N-Boc amide 13.",
-       "Main text: there is a substantial uncatalysed background reaction (43% without the acid), so the catalyst has to outcompete it; racemic olefins also work, and experiments on the single enantiomers show the catalyst can override the substrate's own preference.",
-       "Main text: reduction of the ketone in 11 with ammonia borane gives alcohol 12 (78%, 91% ee, dr 19:1)."
-      ],
-      "stereo": "SMILES without stereodescriptors",
-      "checks": {
-       "checkedOn": "2026-12-04",
-       "tool": "RDKit 2026.09.1; PubChem PUG-REST fastidentity (same connectivity)",
-       "allParse": true,
-       "structures": [
-        {
-         "role": "substrate",
-         "name": "2-benzyl-1,1-di(pyridin-2-yl)prop-2-en-1-ol (1)",
-         "rdkit": "parses",
-         "formula": "C20H18N2O",
-         "inchikey14": "QVDUEJWRYBLERK",
-         "pubchem": "no compound with this connectivity"
-        },
-        {
-         "role": "reagent",
-         "name": "2-bromo-N-(2,6-dibromo-4-(trifluoromethyl)phenyl)acetamide 11'",
-         "rdkit": "parses",
-         "formula": "C9H5Br3F3NO",
-         "inchikey14": "QUAIDFVEPGFEKY",
-         "pubchem": "no compound with this connectivity"
-        },
-        {
-         "role": "intermediate 1",
-         "name": "alpha-amido radical from the C-Br bond (photoredox)",
-         "rdkit": "parses",
-         "formula": "C9H5Br2F3NO",
-         "inchikey14": "JJLCKCBLGTWHRQ"
-        },
-        {
-         "role": "intermediate 2",
-         "name": "tertiary radical after addition to the alkene",
-         "rdkit": "parses",
-         "formula": "C29H23Br2F3N3O2",
-         "inchikey14": "ZOSNHOJTLBATFC"
-        },
-        {
-         "role": "intermediate 3",
-         "name": "spiro cyclohexadienyl radical of the 1,2-aryl migration (Scheme 1b)",
-         "rdkit": "parses",
-         "formula": "C29H23Br2F3N3O2",
-         "inchikey14": "NTJAMCBHMUAVFI"
-        },
-        {
-         "role": "intermediate 4",
-         "name": "alkoxy radical after fragmentation, before hydrogen loss to the ketone",
-         "rdkit": "parses",
-         "formula": "C29H23Br2F3N3O2",
-         "inchikey14": "WCGNSPIITMFUHP"
-        },
-        {
-         "role": "product",
-         "name": "1,5-dicarbonyl 11",
-         "rdkit": "parses",
-         "formula": "C29H22Br2F3N3O2",
-         "inchikey14": "FWMGBRHWXIOEOJ",
-         "pubchem": "no compound with this connectivity"
-        }
-       ]
-      }
-     }
-    }
-   ],
-   "note": "2026-12-04: read with institutional access (main text with Table 1 and Scheme 2 discussion; scheme images not opened, so structures were drawn from the named compounds in the text; SI not read). One sequence recorded: the photoredox/chiral phosphoric acid neophyl rearrangement. 2026-12-08, second pass: the supporting information (ja6c19550_si_001.pdf) was read as text. It names the product as N-(2,6-dibromo-4-(trifluoromethyl)phenyl)-4-benzyl-5-oxo-4,5-di(pyridin-2-yl)pentanamide (11) and quotes C29H22Br2F3N3O2Na [M+Na]+, which matches the structure recorded here and, through the positions of the benzyl and the two pyridin-2-yl groups, confirms the alkenol substrate as well. The SI also characterizes the alcohol 12 and the Boc carbamate 13 from the same product. The structures drawn from the named compounds stand.",
-   "foundBy": [
-    "reaction"
-   ],
-   "title": "Catalytic Enantiodivergent Neophyl Rearrangement.",
-   "journal": "J. Am. Chem. Soc.",
-   "published": "2026-11-24",
-   "fullText": false,
-   "suppl": false,
-   "lastSeen": "2026-12-10",
-   "usedIn": [],
-   "priority": 0,
-   "method": 1
-  },
-  {
    "doi": "10.1002/anie.6380455",
    "firstSeen": "2026-12-03",
    "screen": "unscreened",
@@ -5550,26 +5797,6 @@
    "method": 1
   },
   {
-   "doi": "10.1021/jacs.6c19432",
-   "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
-   "foundBy": [
-    "reaction"
-   ],
-   "title": "Autonomous AI-Robotics Design of High-Entropy Catalysts for the Urea Oxidation Reaction.",
-   "journal": "J. Am. Chem. Soc.",
-   "published": "2026-11-23",
-   "fullText": false,
-   "suppl": false,
-   "lastSeen": "2026-12-10",
-   "usedIn": [],
-   "priority": 0,
-   "method": 1
-  },
-  {
    "doi": "10.1021/jacs.6c19159",
    "firstSeen": "2026-12-03",
    "screen": "unscreened",
@@ -5592,26 +5819,6 @@
    "usedIn": [],
    "priority": 1,
    "method": 0
-  },
-  {
-   "doi": "10.1021/jacs.6c13957",
-   "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
-   "foundBy": [
-    "reaction"
-   ],
-   "title": "Coverage Effects in Heterogeneous Catalysis: From Fundamental Understanding to Predictive Modeling.",
-   "journal": "J. Am. Chem. Soc.",
-   "published": "2026-11-23",
-   "fullText": false,
-   "suppl": false,
-   "lastSeen": "2026-12-10",
-   "usedIn": [],
-   "priority": 0,
-   "method": 1
   },
   {
    "doi": "10.1002/anie.8795143",
@@ -5873,107 +6080,6 @@
    "method": 0
   },
   {
-   "doi": "10.1021/jacs.6c22378",
-   "firstSeen": "2026-12-05",
-   "screen": "other",
-   "access": "unread",
-   "sequences": [],
-   "note": "2026-12-06: screened from the Europe PMC abstract.",
-   "foundBy": [
-    "epmc"
-   ],
-   "title": "Elucidation of the Final Step in the Biosynthesis of Bacillithiol Reveals tRNA-Dependent Ligation of Cysteine.",
-   "journal": "J. Am. Chem. Soc.",
-   "published": "2026-11-21",
-   "pmcid": "PMC13833219",
-   "fullText": true,
-   "suppl": true,
-   "lastSeen": "2026-12-10",
-   "usedIn": [],
-   "priority": 4,
-   "method": 0
-  },
-  {
-   "doi": "10.1021/jacs.6c18120",
-   "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
-   "foundBy": [
-    "reaction"
-   ],
-   "title": "Ligand Curvature Controls the Size of Self-Assembled Twisted Metallacycles.",
-   "journal": "J. Am. Chem. Soc.",
-   "published": "2026-11-21",
-   "fullText": false,
-   "suppl": false,
-   "lastSeen": "2026-12-10",
-   "usedIn": [],
-   "priority": 0,
-   "method": 1
-  },
-  {
-   "doi": "10.1021/jacs.6c18112",
-   "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
-   "foundBy": [
-    "reaction"
-   ],
-   "title": "Water-Soluble Pd12 Multicomponent Cage Enables Selective Separation of 1,4-Dibromonaphthalene from 1,5-Dibromonaphthalene and Regioselective Bromination of Naphthalene.",
-   "journal": "J. Am. Chem. Soc.",
-   "published": "2026-11-21",
-   "fullText": false,
-   "suppl": false,
-   "lastSeen": "2026-12-10",
-   "usedIn": [],
-   "priority": 0,
-   "method": 1
-  },
-  {
-   "doi": "10.1021/jacs.6c16715",
-   "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
-   "foundBy": [
-    "reaction"
-   ],
-   "title": "Cascade Synthesis of Alternating Thiolactone-Episulfide Copolymers via Multi-Site Single-Unit Monomer Insertion.",
-   "journal": "J. Am. Chem. Soc.",
-   "published": "2026-11-21",
-   "fullText": false,
-   "suppl": false,
-   "lastSeen": "2026-12-10",
-   "usedIn": [],
-   "priority": 2,
-   "method": 1
-  },
-  {
-   "doi": "10.1021/jacs.6c13215",
-   "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
-   "foundBy": [
-    "reaction"
-   ],
-   "title": "Photoaffinity Capture of Unit-Resolved Ubiquitin-Decoder Contacts Underlying Topology-Selective Recognition of Heterotypic Chains.",
-   "journal": "J. Am. Chem. Soc.",
-   "published": "2026-11-21",
-   "fullText": false,
-   "suppl": false,
-   "lastSeen": "2026-12-10",
-   "usedIn": [],
-   "priority": 0,
-   "method": 1
-  },
-  {
    "doi": "10.1002/anie.7739029",
    "firstSeen": "2026-12-03",
    "screen": "unscreened",
@@ -6075,26 +6181,6 @@
    "usedIn": [],
    "fullText": false,
    "suppl": false,
-   "priority": 0,
-   "method": 1
-  },
-  {
-   "doi": "10.1021/jacs.6c19717",
-   "firstSeen": "2026-12-03",
-   "screen": "unscreened",
-   "access": "unread",
-   "sequences": [],
-   "note": "",
-   "foundBy": [
-    "reaction"
-   ],
-   "title": "Spatiotemporally Decoupled Cascade Photocatalysis on Dual S-Scheme Heterostructure with Interfacial Polarization Fields and Proton Shuttle Channels.",
-   "journal": "J. Am. Chem. Soc.",
-   "published": "2026-11-20",
-   "fullText": false,
-   "suppl": false,
-   "lastSeen": "2026-12-10",
-   "usedIn": [],
    "priority": 0,
    "method": 1
   },
@@ -8886,10 +8972,10 @@
   {
    "doi": "10.1002/anie.1737876",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "other",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "reaction"
    ],
@@ -9613,10 +9699,10 @@
   {
    "doi": "10.1002/anie.8657432",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "methodology",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "fulltext",
     "mechanism",
@@ -9684,10 +9770,10 @@
   {
    "doi": "10.1002/anie.1660388",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "other",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "reaction"
    ],
@@ -17254,10 +17340,10 @@
   {
    "doi": "10.1002/anie.9477381",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "other",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "reaction"
    ],
@@ -17849,7 +17935,7 @@
      "ref": "Scheme 2, enone 16bc to alcohol 18 (L-Selectride, 1,3-acyl migration), then acetate 21",
      "summary": "L-Selectride gives a 1,2-reduction of the C-acyl glycoside enone with high facial selectivity (dr > 20:1); the alkoxide formed triggers a 1,3-acetyl migration from the neighbouring ring oxygen, so the product carries the acetate on the new carbinol and a free ring hydroxyl, which is then acetylated.",
      "fit": "graduate",
-     "status": "open",
+     "status": "used",
      "details": {
       "readOn": "2026-12-04",
       "parts": "main text (Table S3 discussion); Scheme 2 (image: Int 1 with the migration arrow, 18, 21); SI S30-S31 (procedures)",
@@ -17937,7 +18023,8 @@
         }
        ]
       }
-     }
+     },
+     "problemId": "jacs2026-l-selectride-reduction-acyl-migration-ezomycin"
     },
     {
      "ref": "Scheme 2, acetate 21 to trans-fused bicyclic thioglycoside 4",
@@ -18307,7 +18394,9 @@
    "fullText": false,
    "suppl": false,
    "lastSeen": "2026-12-10",
-   "usedIn": [],
+   "usedIn": [
+    "jacs2026-l-selectride-reduction-acyl-migration-ezomycin"
+   ],
    "priority": 11,
    "method": 0
   },
@@ -19577,10 +19666,10 @@
   {
    "doi": "10.1002/anie.8666577",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "methodology",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "reaction"
    ],
@@ -19668,10 +19757,10 @@
   {
    "doi": "10.1002/anie.4231597",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "other",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "reaction"
    ],
@@ -19738,10 +19827,10 @@
   {
    "doi": "10.1002/anie.5220236",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "methodology",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "reaction"
    ],
@@ -20246,7 +20335,7 @@
      "ref": "Scheme 3A, 19 to 24",
      "summary": "The acid is esterified with a silyl ethanol, the alkene is then opened by a sulfenyl chloride made in situ from a protected cysteine and N-chlorosuccinimide, which puts the sulfur on the inner carbon and chlorine on the outer one, azide replaces that chlorine and fluoride finally frees the acid.",
      "fit": "advanced",
-     "status": "open",
+     "status": "used",
      "details": {
       "readOn": "2026-12-08",
       "parts": "main text (Second-Generation Route and the paragraph on the diastereoselectivity); Scheme 3A, 3B and 3C (SVG image) and footnote a",
@@ -20398,7 +20487,9 @@
         }
        ]
       }
-     }
+     },
+     "problemId": "jacs2026-dcc-dmap-esterification-trimethylsilylethyl-mutanolin",
+     "usedNote": "Used in part on 2026-12-15: only the first operation (DCC/DMAP esterification of acid 19 with 2-(trimethylsilyl)ethanol to ester 21) became the undergraduate problem; the sulfenylchlorination, the azide displacement and the TBAF step remain unused."
     }
    ],
    "note": "2026-12-08: read with institutional access (main text through the second-generation route; Scheme 1 and Scheme 3 read as SVG images, and the reagents, solvents, temperatures, times and yields come from the lettered footnotes of those schemes, which carry them in full; SI not read, and not needed for these sequences). The solid-phase peptide part (Schemes 2 and 4) is resin chemistry and is not recorded. Four sequences recorded.",
@@ -20418,7 +20509,9 @@
    "fullText": false,
    "suppl": false,
    "lastSeen": "2026-12-10",
-   "usedIn": [],
+   "usedIn": [
+    "jacs2026-dcc-dmap-esterification-trimethylsilylethyl-mutanolin"
+   ],
    "priority": 11,
    "method": 0
   },
@@ -21206,10 +21299,10 @@
   {
    "doi": "10.1038/s41586-026-11046-w",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "other",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "reaction"
    ],
@@ -21881,10 +21974,10 @@
   {
    "doi": "10.1002/anie.3185665",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "other",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "reaction"
    ],
@@ -21975,10 +22068,10 @@
   {
    "doi": "10.1002/anie.8252739",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "other",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "reaction"
    ],
@@ -32804,10 +32897,10 @@
   {
    "doi": "10.1038/s41586-026-10834-8",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "other",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "abstract",
     "springer"
@@ -36813,10 +36906,10 @@
   {
    "doi": "10.1002/anie.7825023",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "other",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "reaction"
    ],
@@ -36856,10 +36949,10 @@
   {
    "doi": "10.1002/anie.3596438",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "methodology",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "abstract",
     "fulltext",
@@ -38096,10 +38189,10 @@
   {
    "doi": "10.1002/anie.8624415",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "other",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "reaction"
    ],
@@ -39122,10 +39215,10 @@
   {
    "doi": "10.1021/jacs.6c09846",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "methodology",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "abstract",
     "fulltext"
@@ -39313,10 +39406,10 @@
   {
    "doi": "10.1021/jacs.6c05395",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "other",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "epmc"
    ],
@@ -40632,10 +40725,10 @@
   {
    "doi": "10.1002/anie.2472486",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "methodology",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "abstract",
     "fulltext"
@@ -41158,10 +41251,10 @@
   {
    "doi": "10.1021/jacs.6c00671",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "methodology",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "abstract",
     "fulltext",
@@ -41295,10 +41388,10 @@
   {
    "doi": "10.1002/anie.7784249",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "other",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "epmc"
    ],
@@ -41741,10 +41834,10 @@
   {
    "doi": "10.1002/anie.3006166",
    "firstSeen": "2026-12-03",
-   "screen": "unscreened",
+   "screen": "other",
    "access": "unread",
    "sequences": [],
-   "note": "",
+   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
    "foundBy": [
     "reaction"
    ],
