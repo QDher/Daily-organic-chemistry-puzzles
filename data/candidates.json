@@ -17340,10 +17340,10 @@
   {
    "doi": "10.1002/anie.9477381",
    "firstSeen": "2026-12-03",
-   "screen": "other",
+   "screen": "methodology",
    "access": "unread",
    "sequences": [],
-   "note": "2026-12-11: screened from the title (Europe PMC abstract requests timed out except for 10.1002/anie.3596438).",
+   "note": "2026-12-11: abstract arrived after the first screening pass (Europe PMC); it reports photochemical sigmatropic rearrangements of small molecules with a stereochemical (torquoselectivity-type) analysis, so the screen was changed from other to methodology.",
    "foundBy": [
     "reaction"
    ],
