@@ -997,6 +997,48 @@
           "other": 0
         }
       }
+    },
+    {
+      "date": "2026-12-12",
+      "targetDate": "2026-12-16",
+      "store": "ok",
+      "results": 135,
+      "ratings": 36,
+      "remarks": 28,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "note": "No rating or remark since the previous run (newest remark 2026-12-08, already judged); the evidence of every observation was recounted from the current data and is unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Graduate and advanced problems written from sequences with details recorded from institutional readings (2026-12-08); the undergraduate problem from an Organic Syntheses procedure whose page refused automated access. Fifteen methodology candidates screened from titles. Springer Nature sources refused by the proxy.",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 0
+      },
+      "published": true,
+      "search": {
+        "candidates": 1117,
+        "readable": 350,
+        "readableUnused": 328,
+        "readableMethod": 213,
+        "screened": 15,
+        "read": 0,
+        "open": {
+          "advanced": 92,
+          "graduate": 24,
+          "undergraduate": 0
+        },
+        "rejected": {
+          "used": 2,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 0,
+          "other": 0
+        }
+      }
     }
   ]
 }

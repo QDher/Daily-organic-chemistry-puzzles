@@ -5390,6 +5390,135 @@
    "heavyAtomChange": 31,
    "ringChange": 6,
    "verified": false
+  },
+  {
+   "id": "jacs2026-barton-iododecarboxylation-bridgehead-iodide-aconicarmichinium",
+   "date": "2026-12-16",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Acid chloride formation, then Barton iododecarboxylation. Step 1: oxalyl chloride with catalytic DMF (chloroiminium activation) converts the bridgehead carboxylic acid into its acid chloride (C–O broken, C–Cl formed). Step 2: the pyrithione anion attacks the acid chloride (O–C formed, C–Cl broken) to give the Barton (thiohydroxamate) ester; on heating under irradiation the weak N–O bond breaks homolytically to give the acyloxy radical, which loses CO₂ (C–C broken) to give the bridgehead alkyl radical; this radical abstracts an iodine atom from 2,2,2-trifluoroethyl iodide (C–I formed), and the trifluoroethyl radical adds to the thione sulfur of another Barton ester to carry the chain.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 4,
+   "forms": 5,
+   "stepLevels": [
+    "undergraduate",
+    "graduate"
+   ],
+   "reagents": 5,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 5.5,
+   "sigmaBondEvents": 7,
+   "substrate": {
+    "heavyAtoms": 13,
+    "rings": 2,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 2,
+    "fsp3": 0.6,
+    "mw": 180.1
+   },
+   "product": {
+    "heavyAtoms": 11,
+    "rings": 2,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 2,
+    "fsp3": 0.67,
+    "mw": 262
+   },
+   "heavyAtomChange": -2,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-lioh-saponification-cobaloxime-photoredox-decarboxyolefination-burpitide",
+   "date": "2026-12-16",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two sequential reactions of the route (separate operations). (1) Saponification: hydroxide adds to the methyl ester carbonyl (C–O formed) to give the tetrahedral intermediate, which expels methoxide (C–O broken) to give the carboxylic acid 21 (carboxylate before work-up). (2) Dehydrogenative decarboxyolefination: the excited iridium photocatalyst oxidises the carboxylate to the acyloxy radical, which loses CO₂ (C–C broken) to give an α-amido alkyl radical in the macrocycle; the cobaloxime removes a hydrogen atom from the adjacent benzylic carbon (C–H broken), forming the C=C of the styrenyl enamide (the Co–H formed releases H₂ and the catalysts are regenerated).",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 4,
+   "forms": 5,
+   "stepLevels": [
+    "undergraduate",
+    "specialized"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 2,
+   "hints": 2,
+   "difficultyScore": 8.5,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 36,
+    "rings": 4,
+    "aromaticRings": 1,
+    "heteroatoms": 10,
+    "stereocentres": 5,
+    "fsp3": 0.62,
+    "mw": 503.3
+   },
+   "product": {
+    "heavyAtoms": 32,
+    "rings": 4,
+    "aromaticRings": 1,
+    "heteroatoms": 8,
+    "stereocentres": 4,
+    "fsp3": 0.54,
+    "mw": 443.2
+   },
+   "heavyAtomChange": -4,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "os1928-diazotization-hydrolysis-m-nitroaniline-nitrophenol",
+   "date": "2026-12-16",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Diazotization of an aromatic amine and hydrolysis of the diazonium salt (phenol formation). Step 1: in cold aqueous sulfuric acid, nitrous acid from sodium nitrite gives the nitrosating species; the amine nitrogen attacks it (N–N formed) to give the N-nitrosamine, which tautomerises to the diazohydroxide; protonation and loss of water (N–O broken) give the arenediazonium ion. Step 2: added to boiling aqueous sulfuric acid, the diazonium ion loses N₂ (C–N broken) to give an aryl cation, which is captured by water (C–O formed); loss of a proton gives m-nitrophenol. The hot acid keeps the phenol protonated and the diazonium ion dilute, which suppresses azo coupling.",
+   "source": "os",
+   "sourceYear": 1928,
+   "steps": 2,
+   "intermediates": 3,
+   "forms": 4,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 10,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 4,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 138
+   },
+   "product": {
+    "heavyAtoms": 10,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 4,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 139
+   },
+   "heavyAtomChange": 0,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }
