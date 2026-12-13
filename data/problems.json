@@ -6,394 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-09",
-      "problems": [
-        {
-          "id": "ber1903-komppa-claisen-condensation-camphoric",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Double Claisen condensation (Dieckmann-type ring closure): the ester enolate of diethyl 3,3-dimethylglutarate adds to diethyl oxalate (tetrahedral alkoxide, loss of ethoxide), then the second ester enolate attacks the remaining oxalyl ester intramolecularly (cyclic tetrahedral alkoxide, loss of ethoxide), giving the cyclopentane-1,2-dione diester (diketoapocamphoric ester) of Komppa's camphor synthesis",
-          "source": {
-            "citation": "G. Komppa. Die vollständige Synthese der Camphersäure und Dehydrocamphersäure. Ber. Dtsch. Chem. Ges. 1903, 36, 4332–4335.",
-            "doi": "10.1002/cber.190303604115",
-            "context": "First step of Komppa's total synthesis of camphoric acid (and, later, camphor): condensation of diethyl oxalate with diethyl β,β-dimethylglutarate by sodium ethoxide gives diethyl diketoapocamphorate (diethyl 3,3-dimethyl-4,5-dioxocyclopentane-1,2-dicarboxylate), which is then C-methylated with methyl iodide to diketocamphoric ester."
-          },
-          "verified": true,
-          "verifiedBy": {
-            "rule": "visitors",
-            "visitors": 3,
-            "date": "2026-12-06"
-          },
-          "verificationNote": "Original paper not read (Crossref record only: title, journal, pages). Reaction and structures taken from the standard textbook account of Komppa's camphoric acid synthesis; solvent and temperature are not checked against the paper (given here as ethanol, heating). The double condensation follows the textbook Claisen/Dieckmann mechanism; the order (intermolecular acylation first, then ring closure) is the usual description. The product is drawn as the diketo tautomer (in reality largely enolized). A chemist should check the conditions in the original paper. PubChem (InChIKey connectivity layer): diethyl 3,3-dimethylglutarate CID 87314 and diethyl oxalate CID 7268 match (name and structure); the cyclopentanedione diester product has no PubChem entry.",
-          "substrate": {
-            "label": "Diethyl 3,3-dimethylpentanedioate (diethyl β,β-dimethylglutarate)",
-            "smiles": "CCOC(=O)CC(C)(C)CC(=O)OCC"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "Diethyl oxalate",
-                  "smiles": "CCOC(=O)C(=O)OCC"
-                },
-                {
-                  "text": "NaOEt"
-                }
-              ],
-              "conditions": "EtOH, heat",
-              "intermediates": [
-                {
-                  "label": "Tetrahedral alkoxide: the ester enolate adds to one carbonyl of diethyl oxalate (C–C formed)",
-                  "forms": [
-                    "CCOC(=O)C([O-])(OCC)C(C(=O)OCC)C(C)(C)CC(=O)OCC"
-                  ],
-                  "hint": [
-                    5,
-                    7
-                  ]
-                },
-                {
-                  "label": "α-Oxalyl ester after loss of ethoxide (C–O broken); deprotonated to its stabilized enolate under the conditions",
-                  "forms": [
-                    "CCOC(=O)C(=O)C(C(=O)OCC)C(C)(C)CC(=O)OCC"
-                  ],
-                  "hint": [
-                    3,
-                    16
-                  ]
-                },
-                {
-                  "label": "Cyclic tetrahedral alkoxide: the enolate of the second ester attacks the remaining oxalyl ester carbonyl (five-membered ring, C–C formed)",
-                  "forms": [
-                    "CCOC(=O)C1C(=O)C([O-])(OCC)C(C(=O)OCC)C1(C)C"
-                  ],
-                  "hint": [
-                    8,
-                    10
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Diethyl 3,3-dimethyl-4,5-dioxocyclopentane-1,2-dicarboxylate (diketoapocamphoric ester; loss of the second ethoxide, C–O broken)",
-            "smiles": "CCOC(=O)C1C(=O)C(=O)C(C(=O)OCC)C1(C)C"
-          },
-          "byproducts": "2 EtOH (from the two ethoxide leaving groups, after protonation)",
-          "mechanismRefs": [
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 26 (acylation of enolates by esters: Claisen and Dieckmann condensations, diethyl oxalate as a non-enolizable acylating ester).",
-            "D. Klein, Organic Chemistry, Wiley, chapter on alpha-carbon chemistry (Claisen condensation mechanism).",
-            "G. Komppa, Ber. Dtsch. Chem. Ges. 1903, 36, 4332 (source)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 5
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Diethyl oxalate",
-              "atom": 7
-            },
-            {
-              "transition": "product",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Diethyl oxalate",
-              "atom": 2
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 3,
-            "sigmaBondEvents": 4,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 1
-          }
-        },
-        {
-          "id": "jacs2026-aspartic-acid-diazotization-bromosuccinic-benthol",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "courseRef": "Clayden, Greeves, Warren, Organic Chemistry, 2nd ed. (2012), ch. 36 'Participation, rearrangement and fragmentation' (diazotization of α-amino acids: substitution with retention through an α-lactone formed by neighbouring carboxylate participation)",
-          "reaction": "Diazotization of an α-amino acid with retention of configuration: N-nitrosation of the amine by nitrous acid, dehydration to the alkyldiazonium ion, displacement of N₂ by the neighbouring α-carboxylate (α-lactone, first inversion) and ring opening of the α-lactone by bromide (second inversion), giving (S)-2-bromosuccinic acid",
-          "source": {
-            "citation": "G. Huang, A. Tomio, T. Varlet, C. Wirtz, A. Fürstner. Total Synthesis of Benthol A: The Nominal and the Actual Natural Product. J. Am. Chem. Soc. 2026, 148, 30731–30743.",
-            "doi": "10.1021/jacs.6c05583",
-            "context": "Synthesis of the top fragment (Scheme 2, step a): L-aspartic acid is treated with NaNO₂ and KBr in aqueous H₂SO₄ at −5 °C (88%, 13 g scale) to give (S)-2-bromosuccinic acid, which is reduced with BH₃·THF and converted into the PMB-protected epoxide used for the rest of the route."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, PMC13426268) without schemes or SI; conditions for this step taken from the reagent list of Scheme 2 (NaNO₂, KBr, H₂SO₄, H₂O, −5 °C, 88%). Product identity ((S)-2-bromosuccinic acid) inferred from the next steps (borane reduction, epoxide formation) and the cited literature route; the scheme was not seen. Mechanism: textbook diazotization (nitrosamine, diazonium) with α-lactone participation (Clayden ch. 36); the diazohydroxide is omitted because it is a tautomer (N–H/O–H) of the nitrosamine. A chemist should check the product of step a in Scheme 2. PubChem (InChIKey connectivity layer): L-aspartic acid CID 5960 (name; structure search CID 424), sodium nitrite CID 23668193, potassium bromide CID 253877 and bromosuccinic acid CID 73557 match.",
-          "substrate": {
-            "label": "L-Aspartic acid",
-            "smiles": "NC(CC(=O)O)C(=O)O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "NaNO₂",
-                  "smiles": "O=N[O-].[Na+]"
-                },
-                {
-                  "text": "KBr",
-                  "smiles": "[K+].[Br-]"
-                },
-                {
-                  "text": "H₂SO₄"
-                }
-              ],
-              "conditions": "H₂O, −5 °C",
-              "intermediates": [
-                {
-                  "label": "N-Nitrosamine (the amine attacks the nitrosating species from nitrous acid; N–N formed)",
-                  "forms": [
-                    "O=NNC(CC(=O)O)C(=O)O"
-                  ],
-                  "hint": [
-                    0
-                  ]
-                },
-                {
-                  "label": "Alkyldiazonium ion after tautomerization to the diazohydroxide and loss of water (N–O broken)",
-                  "forms": [
-                    "N#[N+]C(CC(=O)O)C(=O)O"
-                  ],
-                  "hint": [
-                    1,
-                    2,
-                    9
-                  ]
-                },
-                {
-                  "label": "α-Lactone: the neighbouring α-carboxylate displaces N₂ (C–N broken, C–O formed; first inversion)",
-                  "forms": [
-                    "O=C1OC1CC(=O)O"
-                  ],
-                  "hint": [
-                    2,
-                    3
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "(S)-2-Bromosuccinic acid (bromide opens the α-lactone at the α-carbon: C–O broken, C–Br formed; second inversion, overall retention)",
-            "smiles": "OC(=O)CC(Br)C(=O)O"
-          },
-          "byproducts": "N₂, H₂O, Na⁺/K⁺ sulfates",
-          "mechanismRefs": [
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 36 (retention in the diazotization of amino acids through α-lactones) and ch. 22 (diazotization of amines).",
-            "P. Brewster, F. Hiron, E. D. Hughes, C. K. Ingold, P. A. D. S. Rao, Nature 1950, 166, 179 (configuration and mechanism of the deamination of α-amino acids).",
-            "G. Huang et al., J. Am. Chem. Soc. 2026, 148, 30731 (source), Scheme 2."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 3,
-            "sigmaBondEvents": 7,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              5.5
-            ],
-            "uncommonReagents": 0,
-            "score": 5.5
-          }
-        },
-        {
-          "id": "nature2026-pd-decarboxylative-ring-expansion-rupestine-d",
-          "level": "advanced",
-          "textbookLevel": "specialized",
-          "reaction": "Pd(II)/Pd(IV)-catalysed decarboxylative semipinacol rearrangement (one-carbon ring expansion): the β-hydroxy carboxylic acid forms a six-membered Pd(II) chelate, Selectfluor oxidizes it to a Pd(IV) chelate, and concerted 1,2-migration of the more substituted ring carbon to the α-carbon with loss of CO₂ and Pd(II) gives the cycloheptanone; then acid hydrolysis of the 2-methyl-1,3-dioxolane (ring-opened oxocarbenium ion, hemiketal, loss of ethylene glycol) to the trione",
-          "source": {
-            "citation": "J. Gong, Q. Wang, J. Zhu. Ketone homologation via palladium-catalysed decarboxylative rearrangement. Nature 2026, 658, 666–672.",
-            "doi": "10.1038/s41586-026-11091-5",
-            "context": "Synthesis of (+)-rupestine D (Fig. 5): the β-hydroxy acid obtained by aldol reaction of (+)-dihydrocarvone with 2-methyl-1,3-dioxolane-2-butanoic acid and oxidative cleavage of the isopropenyl group undergoes the Pd-catalysed decarboxylative 1,2-rearrangement (general conditions: 10 mol% Pd(MeCN)₄(BF₄)₂, 3 equiv Selectfluor, 1.5 equiv K₂CO₃, MeCN), followed by hydrolysis of the acetal under acidic conditions to trione 44. Two sequential reactions of the same scheme (ring expansion, then acidic hydrolysis); whether they were run in one pot is not stated in the text."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, PMC13668645) without figures or SI; online publication 2026-09-03 (Crossref); extended window (6 months). Two sequential operations (Pd-catalysed ring expansion with the general conditions of the Methods section; acidic acetal hydrolysis, acid not named in the text). Structures reconstructed from the text: dihydrocarvone-derived β-hydroxy acid with an acetyl group (from the cleaved isopropenyl group); migration of the more substituted ring carbon (the CH bearing the methyl group), as stated for related substrates, gives the cycloheptanone with the side chain on C2 and the methyl on C3. The Pd(II) and Pd(IV) chelates follow the authors' proposed mechanism (Fig. 1a, stoichiometric experiment); the fluoride on Pd(IV) and the omission of MeCN ligands are drawing choices. The hydrolysis part repeats the chemistry of the 2026-11-06 problem from the same paper. A chemist should check the regiochemistry of migration and the acid used for the hydrolysis (SI). PubChem (InChIKey connectivity layer): Selectfluor CID 2724933 and water CID 962 match; the β-hydroxy acid substrate and trione 44 have no PubChem entry.",
-          "substrate": {
-            "label": "β-Hydroxy carboxylic acid: 2-(5-acetyl-1-hydroxy-2-methylcyclohexyl)-4-(2-methyl-1,3-dioxolan-2-yl)butanoic acid",
-            "smiles": "OC(=O)C(CCC1(C)OCCO1)C1(O)CC(C(C)=O)CCC1C"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "specialized",
-              "reagents": [
-                {
-                  "text": "Pd(MeCN)₄(BF₄)₂ (10 mol%)",
-                  "uncommon": true
-                },
-                {
-                  "text": "Selectfluor (3 equiv)",
-                  "smiles": "F[N+]12CC[N+](CCl)(CC1)CC2.F[B-](F)(F)F.F[B-](F)(F)F",
-                  "uncommon": true
-                },
-                {
-                  "text": "K₂CO₃ (1.5 equiv)"
-                }
-              ],
-              "conditions": "MeCN, rt",
-              "intermediates": [
-                {
-                  "label": "Six-membered Pd(II) chelate of the carboxylate and the tertiary alkoxide (two O–Pd bonds formed)",
-                  "forms": [
-                    "O=C1O[Pd]OC2(CC(C(C)=O)CCC2C)C1CCC1(C)OCCO1"
-                  ],
-                  "hint": [
-                    3
-                  ]
-                },
-                {
-                  "label": "Pd(IV) fluoride chelate after oxidation by Selectfluor (Pd–F formed; MeCN ligands omitted)",
-                  "forms": [
-                    "O=C1O[Pd+](F)OC2(CC(C(C)=O)CCC2C)C1CCC1(C)OCCO1"
-                  ],
-                  "hint": [
-                    1,
-                    14,
-                    16
-                  ]
-                },
-                {
-                  "label": "Ring-expanded cycloheptanone: concerted anti-periplanar migration of the methyl-bearing ring carbon to the α-carbon with loss of CO₂ and Pd(II) (C–C broken and formed, C–CO₂ broken)",
-                  "forms": [
-                    "CC(=O)C1CCC(C)C(CCC2(C)OCCO2)C(=O)C1"
-                  ],
-                  "hint": [
-                    11,
-                    16
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "aq. acid",
-                  "smiles": "O"
-                }
-              ],
-              "conditions": "aqueous acidic work-up (acid given in the SI)",
-              "intermediates": [
-                {
-                  "label": "Oxocarbenium ion after protonation and ring opening of the dioxolane (C–O broken)",
-                  "forms": [
-                    "CC(=O)C1CCC(C)C(CCC(C)=[O+]CCO)C(=O)C1",
-                    "CC(=O)C1CCC(C)C(CC[C+](C)OCCO)C(=O)C1"
-                  ],
-                  "hint": [
-                    11
-                  ]
-                },
-                {
-                  "label": "Hemiketal (water adds to the oxocarbenium ion; C–O formed)",
-                  "forms": [
-                    "CC(=O)C1CCC(C)C(CCC(C)(O)OCCO)C(=O)C1"
-                  ],
-                  "hint": [
-                    11,
-                    14
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Trione 44 (ethylene glycol expelled; C–O broken)",
-            "smiles": "CC(=O)C1CCC(C)C(CCC(C)=O)C(=O)C1"
-          },
-          "byproducts": "CO₂, Pd(II) (catalyst), the reduced Selectfluor amine salt (step 1); ethylene glycol (step 2)",
-          "mechanismRefs": [
-            "J. Gong, Q. Wang, J. Zhu, Nature 2026, 658, 666 (source): Fig. 1a (proposed Pd(II)/Pd(IV) chelate mechanism), stoichiometric Pd chelate experiment and stereochemical studies supporting a concerted 1,2-shift.",
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 11 (acetal hydrolysis) and ch. 36 (semipinacol rearrangements)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 12
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 21
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 3
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 11
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 6
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 8
-            },
-            {
-              "transition": "step 2 int 2",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "aq. acid",
-              "atom": 0
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 5,
-            "sigmaBondEvents": 10,
-            "textbookLevel": "specialized",
-            "stepScores": [
-              9.5,
-              1
-            ],
-            "uncommonReagents": 2,
-            "score": 12.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-10",
       "problems": [
         {
@@ -792,7 +404,7 @@
               1
             ],
             "uncommonReagents": 1,
-            "score": 9.0
+            "score": 9
           },
           "layouts": {
             "CCC1OC(=O)C(C)C(=O)C(C)C(OC2OC(C)CC(N(C)C)C2OC(=O)c2ccccc2)C(C)CC(=C)C(=O)C=CC1C": [
@@ -1404,7 +1016,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               2.5,
-              3.0
+              3
             ],
             "uncommonReagents": 0,
             "score": 5.5
@@ -1828,10 +1440,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -2027,12 +1639,12 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "graduate",
             "stepScores": [
-              5.0,
+              5,
               1,
               1
             ],
             "uncommonReagents": 1,
-            "score": 8.0
+            "score": 8
           }
         }
       ]
@@ -2246,10 +1858,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -2428,7 +2040,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              3.0,
+              3,
               1,
               5.5
             ],
@@ -2796,7 +2408,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 12.0
+            "score": 12
           }
         }
       ]
@@ -2982,10 +2594,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -3131,7 +2743,7 @@
               7.5
             ],
             "uncommonReagents": 1,
-            "score": 13.0
+            "score": 13
           }
         }
       ]
@@ -3882,10 +3494,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              3.0
+              3
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           },
           "layouts": {
             "CC12CCCC(C1CC(OC(=O)C(C)=CC)C34C2CCC(C3)C(=C)C4)(C)C(=O)OC": [
@@ -4191,7 +3803,7 @@
             "sigmaBondEvents": 11,
             "textbookLevel": "specialized",
             "stepScores": [
-              7.0,
+              7,
               5.5
             ],
             "uncommonReagents": 1,
@@ -4421,10 +4033,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -4564,10 +4176,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              7.0
+              7
             ],
             "uncommonReagents": 1,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -4967,13 +4579,13 @@
             "sigmaBondEvents": 12,
             "textbookLevel": "specialized",
             "stepScores": [
-              2.0,
+              2,
               1,
               1,
-              11.0
+              11
             ],
             "uncommonReagents": 1,
-            "score": 16.0
+            "score": 16
           },
           "layouts": {
             "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)S(=O)(=O)ON=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3O": [
@@ -5510,11 +5122,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0,
+              4,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -5663,11 +5275,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              6.0,
-              6.0
+              6,
+              6
             ],
             "uncommonReagents": 1,
-            "score": 13.0
+            "score": 13
           }
         }
       ]
@@ -5877,11 +5489,11 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0,
+              4,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5.0
+            "score": 5
           },
           "layouts": {
             "Cc1ccc(cc1)S(=O)(=O)NN=C1CC2CCC1(C)C2(C)C": [
@@ -6246,7 +5858,7 @@
               1
             ],
             "uncommonReagents": 0,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -6575,7 +6187,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               5.5,
-              3.0
+              3
             ],
             "uncommonReagents": 3,
             "score": 10.5
@@ -6870,10 +6482,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              5.0
+              5
             ],
             "uncommonReagents": 0,
-            "score": 6.0
+            "score": 6
           }
         },
         {
@@ -7014,11 +6626,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              8.0,
+              8,
               1
             ],
             "uncommonReagents": 0,
-            "score": 9.0
+            "score": 9
           }
         }
       ]
@@ -7233,10 +6845,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -7360,7 +6972,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 11.0
+            "score": 11
           }
         }
       ]
@@ -7563,10 +7175,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -7732,12 +7344,12 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              7.0,
-              2.0,
-              5.0
+              7,
+              2,
+              5
             ],
             "uncommonReagents": 3,
-            "score": 16.0
+            "score": 16
           }
         }
       ]
@@ -8897,7 +8509,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 8.0
+            "score": 8
           }
         },
         {
@@ -10185,11 +9797,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3.0,
+              3,
               1
             ],
             "uncommonReagents": 1,
-            "score": 5.0
+            "score": 5
           }
         },
         {
@@ -10331,7 +9943,7 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              3.0,
+              3,
               2.5,
               1,
               1
@@ -10684,10 +10296,10 @@
             "sigmaBondEvents": 2,
             "textbookLevel": "graduate",
             "stepScores": [
-              3.0
+              3
             ],
             "uncommonReagents": 0,
-            "score": 3.0
+            "score": 3
           }
         },
         {
@@ -10843,7 +10455,7 @@
               5.5
             ],
             "uncommonReagents": 0,
-            "score": 10.0
+            "score": 10
           }
         }
       ]
@@ -11082,10 +10694,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -11246,7 +10858,7 @@
               10.5
             ],
             "uncommonReagents": 1,
-            "score": 15.0
+            "score": 15
           }
         }
       ]
@@ -11984,7 +11596,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               3.5,
-              3.0
+              3
             ],
             "uncommonReagents": 0,
             "score": 6.5
@@ -12159,11 +11771,11 @@
             "sigmaBondEvents": 8,
             "textbookLevel": "specialized",
             "stepScores": [
-              11.0,
+              11,
               1
             ],
             "uncommonReagents": 0,
-            "score": 12.0
+            "score": 12
           }
         }
       ]
@@ -12641,11 +12253,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              8.0,
+              8,
               1
             ],
             "uncommonReagents": 1,
-            "score": 10.0
+            "score": 10
           }
         }
       ]
@@ -12860,10 +12472,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4.0
+              4
             ],
             "uncommonReagents": 1,
-            "score": 5.0
+            "score": 5
           },
           "layouts": {
             "OC1CCC(C)(C)C2C=Cc3ccc(OC)cc3C12C": [
@@ -13120,7 +12732,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               9.5,
-              5.0
+              5
             ],
             "uncommonReagents": 3,
             "score": 16.5
@@ -14076,11 +13688,11 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "graduate",
             "stepScores": [
-              6.0,
+              6,
               1
             ],
             "uncommonReagents": 0,
-            "score": 7.0
+            "score": 7
           }
         },
         {
@@ -14772,11 +14384,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3.0,
+              3,
               1
             ],
             "uncommonReagents": 0,
-            "score": 4.0
+            "score": 4
           }
         },
         {
@@ -15486,11 +15098,11 @@
             "sigmaBondEvents": 8,
             "textbookLevel": "specialized",
             "stepScores": [
-              7.0,
-              7.0
+              7,
+              7
             ],
             "uncommonReagents": 1,
-            "score": 15.0
+            "score": 15
           }
         }
       ]
@@ -15863,6 +15475,517 @@
             ],
             "uncommonReagents": 2,
             "score": 8.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "problems": [
+        {
+          "id": "os1973-oxymercuration-demercuration-methylcyclohexene-methylcyclohexanol",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Oxymercuration–demercuration (Markovnikov hydration without rearrangement). Step 1: mercury(II) acetate adds to the alkene to give a bridged mercurinium ion (C–Hg formed); water attacks the more substituted carbon, which carries more of the positive charge (C–O formed), anti to mercury, and loss of a proton gives the β-hydroxyalkylmercury(II) acetate. Step 2: in aqueous base, borohydride replaces the acetate on mercury by hydride; the alkylmercury hydride loses mercury (C–Hg broken) to give a carbon radical, which takes a hydrogen atom (C–H formed) to give 1-methylcyclohexanol; metallic mercury separates.",
+          "source": {
+            "citation": "H. C. Brown, P. J. Geoghegan, Jr. Oxymercuration–Reduction: Alcohols from Olefins: 1-Methylcyclohexanol. Org. Synth. 1973, 53, 94 (Coll. Vol. 6, 766).",
+            "doi": "10.15227/orgsyn.053.0094",
+            "context": "Organic Syntheses procedure: 1-methylcyclohexene is stirred with mercury(II) acetate in water/tetrahydrofuran at room temperature; aqueous sodium hydroxide and then a solution of sodium borohydride in aqueous sodium hydroxide are added, mercury separates, and 1-methylcyclohexanol is isolated from the organic layer."
+          },
+          "verified": false,
+          "verificationNote": "orgsyn.org refused automated access (HTTP 403), so the procedure page was not read. Title, volume, page and year were checked on Crossref (DOI 10.15227/orgsyn.053.0094, 'Oxymercuration-reduction: alcohols from olefins: 1-methylcyclohexanol', Org. Synth. 1973, 53, 94). Conditions (equimolar Hg(OAc)2 in water/THF 1:1 at room temperature; then 3 M aqueous NaOH and NaBH4 in 3 M NaOH) are written from memory and from the general method of Brown; a chemist should check amounts, times and work-up against the procedure. Intermediates follow the textbook mechanism (Klein ch. 8; Clayden ch. 20); the radical demercuration follows the established mechanism (Whitesides and San Filippo, 1970); the mercurinium ion is drawn bridged. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-13): 1-methylcyclohexene CID 11574, 1-methylcyclohexanol CID 11550, mercury(II) acetate CID 15337 and water CID 962 match.",
+          "substrate": {
+            "label": "1-Methylcyclohexene",
+            "smiles": "CC1=CCCCC1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Mercury(II) acetate (1.0 equiv)",
+                  "smiles": "CC(=O)O[Hg]OC(C)=O"
+                },
+                {
+                  "text": "Water",
+                  "smiles": "O"
+                }
+              ],
+              "conditions": "H₂O/THF 1:1, room temperature, stirred until the yellow colour disappears",
+              "intermediates": [
+                {
+                  "label": "Bridged mercurinium ion (C–Hg formed); water attacks the more substituted carbon next (C–O formed)",
+                  "forms": [
+                    "CC(=O)O[Hg+]1C2CCCCC12C"
+                  ],
+                  "hint": [
+                    4,
+                    10
+                  ]
+                },
+                {
+                  "label": "β-Hydroxyalkylmercury(II) acetate after loss of H⁺; borohydride next replaces acetate on mercury by hydride",
+                  "forms": [
+                    "CC1(O)CCCCC1[Hg]OC(C)=O"
+                  ],
+                  "hint": [
+                    8,
+                    9
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Sodium hydroxide (3 M aqueous)"
+                },
+                {
+                  "text": "Sodium borohydride (0.5 M in 3 M aqueous NaOH)"
+                }
+              ],
+              "conditions": "Added at room temperature; mercury separated, organic layer collected",
+              "intermediates": [
+                {
+                  "label": "Alkylmercury hydride (Hg–H); it loses mercury next (C–Hg broken)",
+                  "forms": [
+                    "CC1(O)CCCCC1[HgH]"
+                  ],
+                  "hint": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "label": "Secondary carbon radical; it takes a hydrogen atom next (C–H formed)",
+                  "forms": [
+                    "CC1(O)CCCC[CH]1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "1-Methylcyclohexanol (C₇H₁₄O)",
+            "smiles": "CC1(O)CCCCC1"
+          },
+          "byproducts": "Hg(0), acetic acid (as sodium acetate), borate salts",
+          "mechanismRefs": [
+            "D. Klein, Organic Chemistry, 3rd ed., Wiley, 2017, ch. 8 (oxymercuration–demercuration).",
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 20 (electrophilic addition to alkenes).",
+            "G. M. Whitesides, J. San Filippo, Jr., J. Am. Chem. Soc. 1970, 92, 6611–6624 (radical mechanism of the reduction of alkylmercurial halides by borohydride)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Water",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 4,
+            "sigmaBondEvents": 7,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 2
+          }
+        },
+        {
+          "id": "jacs2026-sodium-bis-methoxyethoxy-aluminum-hydride-propargylic-reduction-massadine",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry, Part B, 5th ed., Springer, 2007, ch. 5 (reduction of propargylic alcohols to (E)-allylic alcohols by LiAlH4 and NaAlH2(OCH2CH2OMe)2); A. G. Myers, Chem 115 course notes, 'Reduction' handout (Red-Al reduction of propargylic alcohols).",
+          "reaction": "Hydroxyl-directed trans-hydroalumination of a propargylic alcohol (Red-Al reduction). Step 1: the alcohol reacts with sodium bis(2-methoxyethoxy)aluminum hydride with loss of H₂ (O–Al formed, O–H broken) to give an alkoxyaluminate; the remaining Al–H is delivered intramolecularly to the proximal alkyne carbon (C–H formed) while aluminum bonds to the distal carbon (C–Al formed), giving a five-membered oxaaluminacycle with the new alkene trans-configured. The conjugated alkene and the vicinal TBS ether are untouched at −50 °C (LiAlH4 also removes that TBS group). Step 2: methanol protonates the vinyl–aluminum bond (C–Al broken, C–H formed) and the aqueous tartrate work-up releases the alcohol (O–Al broken), giving the (3E,5E)-dienol.",
+          "source": {
+            "citation": "L. Prener, L. Poštová Slavetínská, I. Císařová, U. Jahn. Desymmetrization-Enabled Total Synthesis of Massadine. J. Am. Chem. Soc. 2026, 148, 50536-50544 (published online 13 Nov 2026).",
+            "doi": "10.1021/jacs.6c16182",
+            "context": "Scheme 2 and SI (procedure for 17, Scheme S2): enyne 16 (30.8 g, 83.1 mmol) in THF at −50 °C is treated dropwise with Red-Al (3.0 M in toluene, 1.2 equiv) keeping the internal temperature below −45 °C, stirred 1.75 h, quenched with MeOH and phosphate buffer, diluted with Et2O, buffer and saturated Rochelle's salt solution and warmed to 23 °C over 90 min; dienol 17 (86%)."
+          },
+          "verified": false,
+          "verificationNote": "Full text and SI read from Europe PMC (PMC13822346; SI procedures and compound names of 16 and 17, and the discussion of Scheme S2 on why Red-Al at low temperature replaces LiAlH4). The alkoxyaluminate, the oxaaluminacycle and the aluminum alkoxide after protonation are drawn from the established mechanism of hydroxyl-directed hydroalumination (not drawn in the paper); aluminum is drawn as a neutral tricoordinate species (one 2-methoxyethoxy group and sodium omitted, as the page cannot read tetracoordinate aluminates). Structures without stereochemistry (16 is 5E; 17 is 3E,5E). Structures from the SI names: (E)-1,7-bis(tert-butyldimethylsilyloxy)hept-5-en-3-yn-2-ol (16) and (3E,5E)-1,7-bis(tert-butyldimethylsilyloxy)hept-3,5-dien-2-ol (17). A chemist should check the regiochemistry of aluminum (distal alkyne carbon) in the oxaaluminacycle. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-13): sodium bis(2-methoxyethoxy)aluminum hydride CID 89806 and methanol CID 887 match; enynol 16 and dienol 17 have no PubChem entry (molecular formulas C19H38O3Si2 and C19H40O3Si2 agree with the HRMS ions of the SI).",
+          "substrate": {
+            "label": "Enynol 16, (E)-1,7-bis(tert-butyldimethylsilyloxy)hept-5-en-3-yn-2-ol",
+            "smiles": "CC(C)(C)[Si](C)(C)OCC(O)C#CC=CCO[Si](C)(C)C(C)(C)C"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Sodium bis(2-methoxyethoxy)aluminum hydride (3.0 M in toluene, 1.2 equiv), added dropwise over 25 min",
+                  "smiles": "[Na+].COCCO[AlH2-]OCCOC"
+                }
+              ],
+              "conditions": "THF, −50 °C (internal temperature below −45 °C), 1.75 h",
+              "intermediates": [
+                {
+                  "label": "Alkoxyaluminum hydride after loss of H₂ (O–Al formed; drawn neutral, the second 2-methoxyethoxy group and sodium omitted); its Al–H adds to the alkyne next (C–H and C–Al formed)",
+                  "forms": [
+                    "CC(C)(C)[Si](C)(C)OCC(O[AlH]OCCOC)C#CC=CCO[Si](C)(C)C(C)(C)C"
+                  ],
+                  "hint": [
+                    11,
+                    18
+                  ]
+                },
+                {
+                  "label": "Five-membered oxaaluminacycle (trans-hydroalumination: H on the proximal, Al on the distal alkyne carbon; drawn neutral); methanol cleaves the C–Al bond next",
+                  "forms": [
+                    "CC(C)(C)[Si](C)(C)OCC1C=C(C=CCO[Si](C)(C)C(C)(C)C)[Al](OCCOC)O1"
+                  ],
+                  "hint": [
+                    11,
+                    23
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Methanol",
+                  "smiles": "CO"
+                },
+                {
+                  "text": "pH 7 phosphate buffer, Et₂O, saturated aqueous potassium sodium tartrate"
+                }
+              ],
+              "conditions": "Added dropwise at −50 °C, then warmed to 23 °C over 90 min with vigorous stirring",
+              "intermediates": [
+                {
+                  "label": "Aluminum alkoxide after protonation of the vinyl–aluminum bond (C–Al broken, C–H formed; drawn neutral); hydrolysis releases the alcohol (O–Al broken)",
+                  "forms": [
+                    "CC(C)(C)[Si](C)(C)OCC(O[Al](OCCOC)OC)C=CC=CCO[Si](C)(C)C(C)(C)C"
+                  ],
+                  "hint": [
+                    10,
+                    11
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Dienol 17, (3E,5E)-1,7-bis(tert-butyldimethylsilyloxy)hept-3,5-dien-2-ol",
+            "smiles": "CC(C)(C)[Si](C)(C)OCC(O)C=CC=CCO[Si](C)(C)C(C)(C)C"
+          },
+          "byproducts": "H₂, aluminum salts (as the tartrate complex), 2-methoxyethanol",
+          "mechanismRefs": [
+            "SI of the paper, Scheme S2 and procedure for 17 (Red-Al at −50 °C; LiAlH4 also removes the vicinal TBS group).",
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry, Part B, 5th ed., Springer, 2007, ch. 5 (reduction of propargylic alcohols by aluminum hydrides).",
+            "S. E. Denmark, T. K. Jones, J. Org. Chem. 1982, 47, 4595–4597 (Red-Al reduction of propargylic alcohols and trapping of the vinylalane)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 10
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Sodium bis(2-methoxyethoxy)aluminum hydride (3.0 M in toluene, 1.2 equiv), added dropwise over 25 min",
+              "atom": 6
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 3,
+            "sigmaBondEvents": 6,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              3.5,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 4.5
+          },
+          "layouts": {
+            "CC(C)(C)[Si](C)(C)OCC(O[Al](OCCOC)OC)C=CC=CCO[Si](C)(C)C(C)(C)C": [
+              [
+                0.718,
+                1.508
+              ],
+              [
+                0.218,
+                2.375
+              ],
+              [
+                1.218,
+                2.374
+              ],
+              [
+                0.219,
+                3.375
+              ],
+              [
+                -0.648,
+                1.875
+              ],
+              [
+                -1.147,
+                2.742
+              ],
+              [
+                -1.648,
+                1.876
+              ],
+              [
+                -0.649,
+                0.875
+              ],
+              [
+                -1.515,
+                0.376
+              ],
+              [
+                -1.516,
+                -0.624
+              ],
+              [
+                -2.382,
+                -1.123
+              ],
+              [
+                -3.248,
+                -0.623
+              ],
+              [
+                -4.114,
+                -1.122
+              ],
+              [
+                -4.98,
+                -0.621
+              ],
+              [
+                -5.846,
+                -1.12
+              ],
+              [
+                -6.712,
+                -0.62
+              ],
+              [
+                -7.578,
+                -1.119
+              ],
+              [
+                -3.247,
+                0.377
+              ],
+              [
+                -2.381,
+                0.877
+              ],
+              [
+                -0.65,
+                -1.125
+              ],
+              [
+                0.216,
+                -0.625
+              ],
+              [
+                1.082,
+                -1.126
+              ],
+              [
+                1.948,
+                -0.627
+              ],
+              [
+                2.814,
+                -1.127
+              ],
+              [
+                3.68,
+                -0.628
+              ],
+              [
+                4.546,
+                -1.129
+              ],
+              [
+                4.045,
+                -1.994
+              ],
+              [
+                5.045,
+                -1.995
+              ],
+              [
+                5.412,
+                -0.629
+              ],
+              [
+                4.913,
+                0.237
+              ],
+              [
+                5.913,
+                0.236
+              ],
+              [
+                6.278,
+                -1.13
+              ]
+            ]
+          }
+        },
+        {
+          "id": "jacs2026-pt-diboration-allylboration-oxidation-diene-diol-diterpenoid",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "One-pot enantioselective platinum-catalysed 1,2-diboration of a 1,3-diene, allylboration of an aldehyde and oxidation. Step 1: Pt(0) inserts into the B–B bond of B2pin2 and transfers both boryl groups to the terminal alkene of the diene (two C–B formed), giving a 3,4-bis(boronate) in which the secondary boronate is allylic. Step 2: the aldehyde coordinates to the allylic boron and reacts through a chair-like six-membered transition state: the far end of the allyl unit (the aryl- and methyl-bearing carbon) bonds to the carbonyl carbon (C–C formed, a quaternary centre), the C–B bond breaks and the alkene moves (E), leaving the new alkoxide on boron (O–B formed); the primary C–B bond stays. Step 3: hydroperoxide adds to the remaining boron (B–O formed) and the alkyl group migrates from boron to oxygen (C–B broken, C–O formed, O–O broken); hydrolysis of the B–O bonds gives the 1,4-diol (allylic primary alcohol and secondary carbinol).",
+          "source": {
+            "citation": "W. Wang, J. Zhang, J. Yin, Y. Wei, H. Wang, Y. Li. A Unified Asymmetric Approach to Tetracyclic Diterpenoids via Ring Reconstruction Strategy. J. Am. Chem. Soc. 2026, 148, 51622-51632 (published online 19 Nov 2026).",
+            "doi": "10.1021/jacs.6c17661",
+            "context": "Scheme 3 and footnote a: diene 19 (from 3-methoxyacetophenone by olefination with allyldiphenylphosphine oxide) is treated with B2pin2 (1.02 equiv), Pt(dba)3 (1 mol %) and (R,R)-L1 (1.2 mol %) in toluene (0.75 M) at 60 °C for 12 h; 4-methylpent-4-enal (4.0 equiv) is then added and the mixture kept at 60 °C for 48 h; oxidative work-up with 2 M NaOH and 30 wt % H2O2 gives allylic diol 17 (67%, 95% ee, decagram scale). One pot."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-08 (main text, Results and Discussion, first paragraph; Scheme 3 image and its footnote a; SI not read, so the identity of the chiral ligand L1 beyond its code and the work-up details are not given). The paper draws diene 19, the bis(boronate) inside the transition state TS1, and diol 17; the boron alkoxide after allylation and the borate ester of the oxidation (the peroxyborate ate complex is described in its label, not drawn) are drawn from the established mechanisms (Morken's diboration/allylation; oxidation of organoboranes). The platinum-bound species of the diboration are not drawn. Structures without stereochemistry (19 is E; 17 is formed in 95% ee with an E alkene). A chemist should check that the diboration takes place at the terminal alkene and that the allylation bonds the aryl-bearing carbon to the aldehyde, as Scheme 3 shows. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-13): diene 19 CID 73116409, B2pin2 CID 2733548, 4-methylpent-4-enal CID 10197635 and hydrogen peroxide CID 784 match; diol 17 has no PubChem entry.",
+          "substrate": {
+            "label": "Diene 19, (E)-1-methoxy-3-(penta-2,4-dien-2-yl)benzene",
+            "smiles": "COc1cccc(C(C)=CC=C)c1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "B₂pin₂ (bis(pinacolato)diboron, 1.02 equiv)",
+                  "smiles": "CC1(C)OB(B2OC(C)(C)C(C)(C)O2)OC1(C)C"
+                },
+                {
+                  "text": "Pt(dba)₃ (1 mol %) with the chiral TADDOL-derived phosphonite (R,R)-L1 (1.2 mol %)",
+                  "uncommon": true
+                }
+              ],
+              "conditions": "Toluene (0.75 M), 60 °C, 12 h",
+              "intermediates": [
+                {
+                  "label": "3,4-Bis(boronate) from 1,2-diboration of the terminal alkene (two C–B formed); its secondary allylic boronate reacts with the aldehyde next",
+                  "forms": [
+                    "COc1cccc(C(C)=CC(B3OC(C)(C)C(C)(C)O3)CB4OC(C)(C)C(C)(C)O4)c1"
+                  ],
+                  "hint": [
+                    7,
+                    10,
+                    21
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "4-Methylpent-4-enal (4.0 equiv)",
+                  "smiles": "O=CCCC(C)=C"
+                }
+              ],
+              "conditions": "60 °C, 48 h",
+              "intermediates": [
+                {
+                  "label": "Boron alkoxide of the homoallylic alcohol after the chair-like allylboration (C–C formed at the aryl-bearing carbon, C–B broken, O–B formed; alkene moved); the primary C–B bond remains for the oxidation",
+                  "forms": [
+                    "CC(=C)CCC(OB1OC(C)(C)C(C)(C)O1)C(C)(c1cccc(OC)c1)C=CCB2OC(C)(C)C(C)(C)O2"
+                  ],
+                  "hint": [
+                    6,
+                    28,
+                    29
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Aqueous NaOH (2 M) and H₂O₂ (30 wt %)",
+                  "smiles": "OO"
+                }
+              ],
+              "conditions": "Work-up at room temperature",
+              "intermediates": [
+                {
+                  "label": "Borate ester formed after hydrolysis of the boron alkoxide, addition of hydroperoxide to the primary boron (B–O formed) and migration of the alkyl group from boron to oxygen (C–B broken, C–O formed, O–O broken); hydrolysis (O–B broken) releases the primary alcohol",
+                  "forms": [
+                    "CC(=C)CCC(O)C(C)(c1cccc(OC)c1)C=CCOB1OC(C)(C)C(C)(C)O1"
+                  ],
+                  "hint": [
+                    20,
+                    21
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Allylic diol 17",
+            "smiles": "OCC=CC(C)(c1cccc(OC)c1)C(O)CCC(C)=C"
+          },
+          "byproducts": "Pinacol and borate salts",
+          "mechanismRefs": [
+            "Scheme 3 of the paper (transition state TS1 of the allylboration) and main text (Morken's diboration/allylation cascade).",
+            "H. E. Burks, L. T. Kliman, J. P. Morken, J. Am. Chem. Soc. 2009, 131, 9134–9135 (Pt-catalysed enantioselective diboration of 1,3-dienes and allylation of aldehydes).",
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 27 (oxidation of organoboranes with alkaline H2O2)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 11
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "substrate",
+              "atom": 7
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "4-Methylpent-4-enal (4.0 equiv)",
+              "atom": 1
+            }
+          ],
+          "difficulty": {
+            "steps": 3,
+            "intermediates": 3,
+            "sigmaBondEvents": 11,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              5.5,
+              3.5,
+              1
+            ],
+            "uncommonReagents": 1,
+            "score": 11
           }
         }
       ]

@@ -5519,6 +5519,136 @@
    "heavyAtomChange": 0,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "jacs2026-pt-diboration-allylboration-oxidation-diene-diol-diterpenoid",
+   "date": "2026-12-17",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "One-pot enantioselective platinum-catalysed 1,2-diboration of a 1,3-diene, allylboration of an aldehyde and oxidation. Step 1: Pt(0) inserts into the B–B bond of B2pin2 and transfers both boryl groups to the terminal alkene of the diene (two C–B formed), giving a 3,4-bis(boronate) in which the secondary boronate is allylic. Step 2: the aldehyde coordinates to the allylic boron and reacts through a chair-like six-membered transition state: the far end of the allyl unit (the aryl- and methyl-bearing carbon) bonds to the carbonyl carbon (C–C formed, a quaternary centre), the C–B bond breaks and the alkene moves (E), leaving the new alkoxide on boron (O–B formed); the primary C–B bond stays. Step 3: hydroperoxide adds to the remaining boron (B–O formed) and the alkyl group migrates from boron to oxygen (C–B broken, C–O formed, O–O broken); hydrolysis of the B–O bonds gives the 1,4-diol (allylic primary alcohol and secondary carbinol).",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 3,
+   "intermediates": 3,
+   "forms": 3,
+   "stepLevels": [
+    "specialized",
+    "graduate",
+    "undergraduate"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 1,
+   "hints": 3,
+   "difficultyScore": 11,
+   "sigmaBondEvents": 11,
+   "substrate": {
+    "heavyAtoms": 13,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.17,
+    "mw": 174.1
+   },
+   "product": {
+    "heavyAtoms": 21,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 3,
+    "stereocentres": 2,
+    "fsp3": 0.44,
+    "mw": 290.2
+   },
+   "heavyAtomChange": 8,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-sodium-bis-methoxyethoxy-aluminum-hydride-propargylic-reduction-massadine",
+   "date": "2026-12-17",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Hydroxyl-directed trans-hydroalumination of a propargylic alcohol (Red-Al reduction). Step 1: the alcohol reacts with sodium bis(2-methoxyethoxy)aluminum hydride with loss of H₂ (O–Al formed, O–H broken) to give an alkoxyaluminate; the remaining Al–H is delivered intramolecularly to the proximal alkyne carbon (C–H formed) while aluminum bonds to the distal carbon (C–Al formed), giving a five-membered oxaaluminacycle with the new alkene trans-configured. The conjugated alkene and the vicinal TBS ether are untouched at −50 °C (LiAlH4 also removes that TBS group). Step 2: methanol protonates the vinyl–aluminum bond (C–Al broken, C–H formed) and the aqueous tartrate work-up releases the alcohol (O–Al broken), giving the (3E,5E)-dienol.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 3,
+   "forms": 3,
+   "stepLevels": [
+    "graduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 4.5,
+   "sigmaBondEvents": 6,
+   "substrate": {
+    "heavyAtoms": 24,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 1,
+    "fsp3": 0.79,
+    "mw": 370.2
+   },
+   "product": {
+    "heavyAtoms": 24,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 1,
+    "fsp3": 0.79,
+    "mw": 372.3
+   },
+   "heavyAtomChange": 0,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "os1973-oxymercuration-demercuration-methylcyclohexene-methylcyclohexanol",
+   "date": "2026-12-17",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Oxymercuration–demercuration (Markovnikov hydration without rearrangement). Step 1: mercury(II) acetate adds to the alkene to give a bridged mercurinium ion (C–Hg formed); water attacks the more substituted carbon, which carries more of the positive charge (C–O formed), anti to mercury, and loss of a proton gives the β-hydroxyalkylmercury(II) acetate. Step 2: in aqueous base, borohydride replaces the acetate on mercury by hydride; the alkylmercury hydride loses mercury (C–Hg broken) to give a carbon radical, which takes a hydrogen atom (C–H formed) to give 1-methylcyclohexanol; metallic mercury separates.",
+   "source": "os",
+   "sourceYear": 1973,
+   "steps": 2,
+   "intermediates": 4,
+   "forms": 4,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 7,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 0,
+    "stereocentres": 0,
+    "fsp3": 0.71,
+    "mw": 96.1
+   },
+   "product": {
+    "heavyAtoms": 8,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 1,
+    "mw": 114.1
+   },
+   "heavyAtomChange": 1,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }

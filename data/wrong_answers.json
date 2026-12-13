@@ -366,6 +366,16 @@
    },
    "examples": []
   },
+  "os1943-grignard-methyl-benzoate-triphenylcarbinol": {
+   "rejected": 3,
+   "visitors": 3,
+   "categories": {
+    "fragment_difference": 1,
+    "same_skeleton": 1,
+    "other": 1
+   },
+   "examples": []
+  },
   "os1945-eschweiler-clarke-phenethylamine-dimethylamine": {
    "rejected": 2,
    "visitors": 2,
