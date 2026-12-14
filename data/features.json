@@ -5776,6 +5776,133 @@
    "heavyAtomChange": -1,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "jacs2026-photoredox-neophyl-rearrangement-dipyridyl-carbinol",
+   "date": "2026-12-21",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Photoredox radical addition and neophyl (radical 1,2-aryl) rearrangement. The excited organic photocatalyst reduces the C–Br bond of the bromoacetamide (C–Br broken) to an α-amido radical, which adds to the terminal carbon of the 1,1-disubstituted alkene (C–C formed) to give a tertiary radical next to the carbinol carbon. That radical attacks the ipso carbon of one 2-pyridyl group on the neighbouring carbinol carbon (C–C formed), giving a spiro aza-cyclohexadienyl radical with a cyclopropane; cleavage of the other cyclopropane bond (C–C broken) completes the 1,2-shift of the pyridyl group and leaves an α-hydroxy (ketyl) radical on the carbinol carbon. Oxidation of the ketyl radical by the oxidised photocatalyst and loss of the O–H proton give the ketone, a 1,5-dicarbonyl compound with a new quaternary carbon. The chiral phosphoric acid binds the pyridine nitrogen and the amide N–H and sets the configuration of the quaternary carbon (92% ee).",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 5,
+   "stepLevels": [
+    "specialized"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 2,
+   "hints": 5,
+   "difficultyScore": 10,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 23,
+    "rings": 3,
+    "aromaticRings": 3,
+    "heteroatoms": 3,
+    "stereocentres": 0,
+    "fsp3": 0.1,
+    "mw": 302.1
+   },
+   "product": {
+    "heavyAtoms": 39,
+    "rings": 4,
+    "aromaticRings": 4,
+    "heteroatoms": 10,
+    "stereocentres": 1,
+    "fsp3": 0.17,
+    "mw": 659
+   },
+   "heavyAtomChange": 16,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "os1961-morpholine-enamine-cyclohexanone",
+   "date": "2026-12-21",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Acid-catalysed enamine formation from a ketone and a secondary amine. Morpholine adds to the protonated carbonyl of cyclohexanone (C–N formed) to give the hemiaminal (carbinolamine); protonation of its hydroxyl and loss of water (C–O broken) give the morpholinium iminium ion; loss of a proton from the α-carbon gives the enamine 1-morpholino-1-cyclohexene. Water is removed azeotropically, which drives the equilibrium to the enamine.",
+   "source": "os",
+   "sourceYear": 1961,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 3,
+   "stepLevels": [
+    "undergraduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 1,
+   "sigmaBondEvents": 2,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.83,
+    "mw": 98.1
+   },
+   "product": {
+    "heavyAtoms": 12,
+    "rings": 2,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.8,
+    "mw": 167.1
+   },
+   "heavyAtomChange": 5,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "os1962-ritter-benzyl-alcohol-acrylonitrile-benzylacrylamide",
+   "date": "2026-12-21",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Ritter reaction. In concentrated sulfuric acid the benzylic hydroxyl is protonated and leaves as water (C–O broken), giving the benzyl cation; the nitrogen of acrylonitrile attacks the cation (C–N formed) to give a nitrilium ion. On pouring into ice-water, water adds to the nitrilium carbon (C–O formed); the resulting imidic acid tautomerises to the amide, N-benzylacrylamide.",
+   "source": "os",
+   "sourceYear": 1962,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 5,
+   "stepLevels": [
+    "graduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 4,
+   "difficultyScore": 4,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 8,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.14,
+    "mw": 108.1
+   },
+   "product": {
+    "heavyAtoms": 12,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.1,
+    "mw": 161.1
+   },
+   "heavyAtomChange": 4,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }

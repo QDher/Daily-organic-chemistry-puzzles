@@ -1123,6 +1123,48 @@
           "other": 0
         }
       }
+    },
+    {
+      "date": "2026-12-14",
+      "targetDate": "2026-12-21",
+      "store": "ok",
+      "results": 136,
+      "ratings": 36,
+      "remarks": 28,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "note": "No result, rating or remark since the previous run (newest remark 2026-12-08, already judged); the evidence of every observation was recounted from the current data and is unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Advanced problem from the details recorded for the neophyl rearrangement paper (methodology, single step); graduate and undergraduate problems from Organic Syntheses procedures whose pages were not read (orgsyn.org refused access). Methodology candidates screened from titles only.",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 0
+      },
+      "published": true,
+      "search": {
+        "candidates": 1101,
+        "readable": 336,
+        "readableUnused": 314,
+        "readableMethod": 201,
+        "screened": 10,
+        "read": 0,
+        "open": {
+          "advanced": 89,
+          "graduate": 21,
+          "undergraduate": 0
+        },
+        "rejected": {
+          "used": 1,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 0,
+          "other": 0
+        }
+      }
     }
   ]
 }
