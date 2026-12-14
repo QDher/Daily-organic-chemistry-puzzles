@@ -1081,6 +1081,48 @@
           "other": 0
         }
       }
+    },
+    {
+      "date": "2026-12-13",
+      "targetDate": "2026-12-18",
+      "store": "ok",
+      "results": 136,
+      "ratings": 36,
+      "remarks": 28,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "note": "No result, rating or remark since the previous run (newest remark 2026-12-08, already judged). The evidence of every observation was recounted from the current data and is unchanged. difficulty_summary: at most 3 answers and 3 votes per problem, so no calibration check. Advanced problem from the details recorded for the neostenine paper (two consecutive operations of Scheme 3); graduate problem from the details recorded for the asperterpenoid paper; undergraduate problem from a 1947 paper whose text was not read. Springer Nature sources refused by the proxy.",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 0
+      },
+      "published": true,
+      "search": {
+        "candidates": 1109,
+        "readable": 346,
+        "readableUnused": 324,
+        "readableMethod": 209,
+        "screened": 10,
+        "read": 0,
+        "open": {
+          "advanced": 90,
+          "graduate": 21,
+          "undergraduate": 0
+        },
+        "rejected": {
+          "used": 3,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 0,
+          "other": 0
+        }
+      }
     }
   ]
 }

@@ -5649,6 +5649,133 @@
    "heavyAtomChange": 1,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "jacs1947-lialh4-ester-reduction-methyl-crotonate-crotyl-alcohol",
+   "date": "2026-12-18",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Reduction of an α,β-unsaturated ester to the allylic alcohol by lithium aluminium hydride (1,2-reduction). Hydride adds to the ester carbonyl carbon (C–H formed) to give a tetrahedral alkoxide; the alkoxide expels methoxide (C–O broken) to give crotonaldehyde, which is more reactive than the ester and takes a second hydride at once (C–H formed) to give the aluminium alkoxide of crotyl alcohol; aqueous acid work-up protonates it. The C=C bond is not reduced.",
+   "source": "jacs",
+   "sourceYear": 1947,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "undergraduate"
+   ],
+   "reagents": 1,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 1,
+   "sigmaBondEvents": 1,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.4,
+    "mw": 100.1
+   },
+   "product": {
+    "heavyAtoms": 5,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.5,
+    "mw": 72.1
+   },
+   "heavyAtomChange": -2,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-amine-catalysed-intramolecular-aldol-cyclopentenal-asperterpenoid",
+   "date": "2026-12-18",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Secondary-amine-catalysed intramolecular aldol condensation (cyclopentene-carbaldehyde annulation). Dibenzylamine condenses with the aldehyde (C–N formed, C–O broken) to give an iminium ion that loses a proton to the enamine. The enamine carbon (α to the former aldehyde) attacks the ring ketone (C–C formed), closing a five-membered ring and giving the β-hydroxy iminium ion; loss of water (C–O broken) gives the conjugated α,β-unsaturated iminium ion, which water hydrolyses (C–N broken, C–O formed) to the cyclopentene-1-carbaldehyde and releases the amine.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 3,
+   "stepLevels": [
+    "graduate"
+   ],
+   "reagents": 1,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 5.5,
+   "sigmaBondEvents": 7,
+   "substrate": {
+    "heavyAtoms": 27,
+    "rings": 4,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 8,
+    "fsp3": 0.92,
+    "mw": 372.3
+   },
+   "product": {
+    "heavyAtoms": 26,
+    "rings": 5,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 8,
+    "fsp3": 0.88,
+    "mw": 354.3
+   },
+   "heavyAtomChange": -1,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-epoxide-closure-stannyl-radical-ring-expansion-neostenine",
+   "date": "2026-12-18",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two consecutive operations of the route (separate operations, vinyloxirane isolated). 1) Tosylation and intramolecular SN2′ epoxide formation: KHMDS deprotonates both hydroxyls; 1-tosylimidazole sulfonylates the less hindered primary alkoxide (O–S formed, S–N broken), and the tertiary alkoxide attacks the near alkene carbon of the allylic tosylate (C–O formed) with the double bond shifting to the terminal position and loss of tosylate (C–O broken), giving the spiro vinyloxirane. 2) Tin-radical-catalysed ring expansion: the tributylstannyl radical (from Bu3SnH and AIBN) adds to the terminal CH2 of the vinyl group (Sn–C formed); the oxiranylcarbinyl radical opens the epoxide (C–O broken) to an allylstannane bearing a tertiary alkoxyl radical; β-scission of the five-membered ring (C–C broken) gives a ketone and a secondary carbon radical on the azepane-fused ring; this radical adds to the near carbon of the allylstannane (C–C formed, six-membered ring), and the β-stannyl radical expels Bu3Sn• (C–Sn broken), which carries the chain. Net: one-carbon ring expansion of the cyclopentanol to a 2-vinylcyclohexanone, an isomer of the vinyloxirane.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 6,
+   "forms": 6,
+   "stepLevels": [
+    "graduate",
+    "specialized"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 13.5,
+   "sigmaBondEvents": 9,
+   "substrate": {
+    "heavyAtoms": 17,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 4,
+    "fsp3": 0.86,
+    "mw": 237.2
+   },
+   "product": {
+    "heavyAtoms": 16,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 4,
+    "fsp3": 0.79,
+    "mw": 219.2
+   },
+   "heavyAtomChange": -1,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }
