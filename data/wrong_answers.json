@@ -37,15 +37,6 @@
    },
    "examples": []
   },
-  "anie2026-photoredox-ring-expansion-aldol-melicodenone": {
-   "rejected": 2,
-   "visitors": 2,
-   "categories": {
-    "other": 1,
-    "same_skeleton": 1
-   },
-   "examples": []
-  },
   "anie2026-pyrrolidine-formaldehyde-alpha-methylenation-diplodiatoxin": {
    "rejected": 2,
    "visitors": 2,
@@ -113,12 +104,12 @@
    },
    "examples": []
   },
-  "jacs2026-chloroformate-dmap-ethyl-ester-rhabdobranin": {
-   "rejected": 13,
-   "visitors": 13,
+  "jacs2026-9bbn-hydroboration-oxidation-peduncularine": {
+   "rejected": 2,
+   "visitors": 2,
    "categories": {
-    "fragment_difference": 6,
-    "other": 7
+    "fragment_difference": 1,
+    "isomer": 1
    },
    "examples": []
   },
@@ -181,6 +172,23 @@
    },
    "examples": []
   },
+  "jacs2026-l-selectride-reduction-acyl-migration-ezomycin": {
+   "rejected": 3,
+   "visitors": 4,
+   "categories": {
+    "fragment_difference": 3,
+    "same_skeleton": 1
+   },
+   "examples": [
+    {
+     "smiles": "C/C=C/C(=O)C1OC(COCc2ccccc2)C(OC(C)=O)C(N)C1OC(C)=O",
+     "visitors": 2,
+     "category": "fragment_difference (-N2)",
+     "nearest": "step 1 intermediate 3",
+     "similarity": 0.7
+    }
+   ]
+  },
   "jacs2026-libr-oxaspirohexane-ring-expansion-ibx-arnicenone": {
    "rejected": 4,
    "visitors": 5,
@@ -206,6 +214,15 @@
    },
    "examples": []
   },
+  "jacs2026-mno2-fe-hat-giese-friedel-crafts-dehydration-diterpenoid": {
+   "rejected": 2,
+   "visitors": 2,
+   "categories": {
+    "other": 1,
+    "fragment_difference": 1
+   },
+   "examples": []
+  },
   "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol": {
    "rejected": 7,
    "visitors": 7,
@@ -214,22 +231,6 @@
     "other": 1
    },
    "examples": []
-  },
-  "jacs2026-peterson-olefination-sestermobaraene": {
-   "rejected": 2,
-   "visitors": 3,
-   "categories": {
-    "other": 3
-   },
-   "examples": [
-    {
-     "smiles": "COC1(C[Si](C)(C)C)CCC23C(C)CCC2C3(C)C2CC3C(C(C)C)CCC3(C)CC21",
-     "visitors": 2,
-     "category": "other",
-     "nearest": "step 1 intermediate 1",
-     "similarity": 0.84
-    }
-   ]
   },
   "jacs2026-ses-sulfonylation-tms-ebx-ynamide-cc1065": {
    "rejected": 3,
@@ -241,6 +242,25 @@
    },
    "examples": []
   },
+  "jacs2026-thianthrenation-azole-cascade-cyclopropanation-acrylate": {
+   "rejected": 18,
+   "visitors": 19,
+   "categories": {
+    "other": 13,
+    "fragment_difference": 2,
+    "isomer": 3,
+    "same_skeleton": 1
+   },
+   "examples": [
+    {
+     "smiles": "COC(=O)/C=C/n1cnc2cc(C)c(C)cc21",
+     "visitors": 2,
+     "category": "other",
+     "nearest": "step 2 intermediate 1",
+     "similarity": 0.38
+    }
+   ]
+  },
   "jacs2026-ticl4-allenylsilane-annulation-arnicenone": {
    "rejected": 14,
    "visitors": 14,
@@ -248,6 +268,16 @@
     "fragment_difference": 8,
     "same_skeleton": 4,
     "other": 2
+   },
+   "examples": []
+  },
+  "jacs2026-ticl4-fries-rearrangement-methoxynaphthol-gb22": {
+   "rejected": 7,
+   "visitors": 7,
+   "categories": {
+    "fragment_difference": 2,
+    "other": 3,
+    "isomer": 2
    },
    "examples": []
   },

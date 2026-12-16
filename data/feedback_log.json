@@ -12,13 +12,14 @@
         "jacs2026-chloroformate-dmap-ethyl-ester-rhabdobranin",
         "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane",
         "jacs2026-grignard-vinylogous-ester-acid-transposition-arnicenone",
-        "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol"
+        "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol",
+        "jacs2026-dcc-dmap-esterification-trimethylsilylethyl-mutanolin"
       ],
       "evidence": {
-        "ratings": 9,
-        "distinctProblems": 7,
-        "meanStars": 2.89,
-        "results": 19,
+        "ratings": 10,
+        "distinctProblems": 8,
+        "meanStars": 3.0,
+        "results": 21,
         "medianScore": {
           "jlac1850-strecker-alanine": 2,
           "jacs1969-corey-saponification-iodolactonization": 2,
@@ -26,11 +27,12 @@
           "jacs2026-chloroformate-dmap-ethyl-ester-rhabdobranin": 1.5,
           "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane": 1,
           "jacs2026-grignard-vinylogous-ester-acid-transposition-arnicenone": 1,
-          "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol": 4.5
+          "jacs2026-nbs-bromoetherification-ketal-hydrolysis-nigrosporinol": 4.5,
+          "jacs2026-dcc-dmap-esterification-trimethylsilylethyl-mutanolin": 1.5
         }
       },
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-15",
       "status": "proposed",
       "proposal": "Add a rule for the undergraduate level: the problem covers one textbook transformation; a preliminary or follow-up operation (e.g. a saponification before the key step, or hydrolysis of the product of the key step) is left out unless it is part of the same named textbook reaction.",
       "proposedOn": "2026-11-06"
@@ -156,23 +158,24 @@
         "jacs1951-loftfield-favorskii-chlorocyclohexanone",
         "jacs1969-hwe-enone-corey-prostaglandin",
         "jacs2026-aspartic-acid-diazotization-bromosuccinic-benthol",
+        "jacs2026-caglioti-lialh4-tosylhydrazone-damasterpene",
         "jacs2026-danheiser-benzannulation-pde-i",
         "jacs2026-dibal-hemiacetal-hwe-olefination-rhabdobranin",
+        "jacs2026-l-selectride-reduction-acyl-migration-ezomycin",
         "jacs2026-seyferth-gilbert-ribose-alkyne-benthol",
         "jacs2026-ticl4-allenylsilane-annulation-arnicenone",
         "os1959-vilsmeier-haack-indole-3-aldehyde",
         "os1971-shapiro-camphor-tosylhydrazone-bornene",
-        "os1986-schreiber-ozonolysis-cyclohexene-methyl-oxohexanoate",
-        "jacs2026-caglioti-lialh4-tosylhydrazone-damasterpene"
+        "os1986-schreiber-ozonolysis-cyclohexene-methyl-oxohexanoate"
       ],
       "evidence": {
-        "ratings": 13,
-        "distinctProblems": 11,
-        "meanStars": 3.69,
-        "results": 21
+        "ratings": 14,
+        "distinctProblems": 12,
+        "meanStars": 3.71,
+        "results": 23
       },
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-15",
       "status": "proposed",
       "proposal": "Set an upper limit for the graduate difficulty score (for example 7) and no uncommon reagent at the graduate level, so that graduate problems stay below the advanced level in complexity.",
       "proposedOn": "2026-11-10"
@@ -1159,6 +1162,51 @@
         },
         "rejected": {
           "used": 1,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 0,
+          "other": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "targetDate": "2026-12-22",
+      "store": "ok",
+      "results": 147,
+      "ratings": 40,
+      "remarks": 31,
+      "newObservations": [],
+      "updated": [
+        "undergraduate-problems-include-extra-steps",
+        "graduate-level-low-ratings"
+      ],
+      "newProposals": [],
+      "note": "Two new ratings since the previous run (one undergraduate problem with a remark about the number of steps and reagent complexity, merged into undergraduate-problems-include-extra-steps; one graduate problem rated 4 without remark); the remark was judged 'fine' in step 3d. Other observations recounted, unchanged. difficulty_summary: no problem with 8 answers or votes, so no calibration check. Advanced problem from institutional details of the damasterpene paper (two separate operations, 46 days old: no synthesis sequence of the 31-day window had readable conditions and drawable intermediates); graduate problem from institutional details of the diisocyanoadociane paper; undergraduate problem from an Organic Syntheses procedure whose page was not read. Methodology candidates screened from titles only.",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 1
+      },
+      "published": true,
+      "search": {
+        "candidates": 1111,
+        "readable": 336,
+        "readableUnused": 314,
+        "readableMethod": 201,
+        "screened": 15,
+        "read": 0,
+        "open": {
+          "advanced": 88,
+          "graduate": 20,
+          "undergraduate": 0
+        },
+        "rejected": {
+          "used": 2,
           "notReadable": 0,
           "shape": 0,
           "score": 0,

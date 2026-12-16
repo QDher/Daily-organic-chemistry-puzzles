@@ -5903,6 +5903,135 @@
    "heavyAtomChange": 4,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "jacs2026-borane-catalysed-silyl-enol-ether-michael-diketone-diisocyanoadociane",
+   "date": "2026-12-22",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Lewis-acid-catalysed Mukaiyama–Michael addition with an α-silyl vinyl ketone, then acidic removal of both silyl groups. B(C6F5)3 activates the enone of 3-(trimethylsilyl)but-3-en-2-one; the nucleophilic carbon of the cyclic TMS enol ether attacks its β-carbon (C–C formed), giving a silyloxocarbenium ion on the ring and an enolate on the side chain. The TMS group moves from the ring oxygen to the enolate oxygen (Si–O broken, Si–O formed), giving the ring ketone and an acyclic silyl enol ether that still carries the α-TMS group (which prevents polymerisation of the vinyl ketone). Formic acid at −78 °C protonates the carbon bearing silicon (C–H formed); the silyloxocarbenium ion then loses both silyl groups (O–Si and C–Si broken) to give the 1,5-diketone, the substrate of the later intramolecular aldol condensation (Robinson-type annulation, a separate operation not included here).",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 3,
+   "forms": 4,
+   "stepLevels": [
+    "graduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 4.5,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 29,
+    "rings": 3,
+    "aromaticRings": 1,
+    "heteroatoms": 4,
+    "stereocentres": 5,
+    "fsp3": 0.56,
+    "mw": 412.2
+   },
+   "product": {
+    "heavyAtoms": 30,
+    "rings": 3,
+    "aromaticRings": 1,
+    "heteroatoms": 4,
+    "stereocentres": 6,
+    "fsp3": 0.58,
+    "mw": 410.2
+   },
+   "heavyAtomChange": 1,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-et3b-o2-acyl-telluride-three-component-coupling-silyl-enol-ether-elimination-damasterpene",
+   "date": "2026-12-22",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two sequential reactions of the route (separate operations). 1) Et3B/O2-mediated radical–polar crossover three-component coupling: an ethyl radical (from Et3B and O2) attacks tellurium and cleaves the C–Te bond of the α-alkoxyacyl telluride (C–Te broken), giving the acyl radical; loss of CO (C–C broken) gives the nucleophilic α-alkoxy radical, which adds to the β-carbon of the 4-silyloxycyclopentenone from the face opposite the silyloxy group (C–C formed). Et3B traps the α-keto (enoxyl) radical on oxygen (O–B formed, ethyl radical released), giving the boron enolate, which adds to acetone, the solvent, through a chair-like six-membered transition state (C–C formed) to give the boron aldolate and, on work-up, the β-hydroxy ketone 7 (48%, with 16% of its C11 epimer). 2) TMSOTf and Et3N silylate the tertiary alcohol and form the silyl enol ether towards the CH2 group (bis-TMS compound 16); aqueous HCl added to the same flask then removes the β-silyloxy group (C–O broken): the silyl enol ether pushes out the protonated TBSO group to give a silyloxy allyl / oxocarbenium cation, which loses its TMS group to give enone 17, the tertiary TMS ether being kept.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 3,
+   "intermediates": 8,
+   "forms": 10,
+   "stepLevels": [
+    "specialized",
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 8,
+   "reagentsWithSmiles": 5,
+   "uncommonReagents": 0,
+   "hints": 8,
+   "difficultyScore": 15.5,
+   "sigmaBondEvents": 15,
+   "substrate": {
+    "heavyAtoms": 19,
+    "rings": 2,
+    "aromaticRings": 1,
+    "heteroatoms": 4,
+    "stereocentres": 2,
+    "fsp3": 0.4,
+    "mw": 376
+   },
+   "product": {
+    "heavyAtoms": 24,
+    "rings": 2,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 4,
+    "fsp3": 0.74,
+    "mw": 352.2
+   },
+   "heavyAtomChange": 5,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "os1948-tsoh-acetone-glycerol-isopropylidene-solketal",
+   "date": "2026-12-22",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Acid-catalysed ketal (acetonide) formation from a 1,2-diol. TsOH protonates acetone; the primary hydroxyl of glycerol adds to the carbonyl carbon (O–C formed) to give the hemiketal. Protonation of the hemiketal OH and loss of water (C–O broken) give the oxocarbenium ion, which the neighbouring secondary hydroxyl traps (O–C formed) to close the five-membered 1,3-dioxolane ring; loss of a proton gives 2,2-dimethyl-1,3-dioxolane-4-methanol (solketal). Water is removed azeotropically, which drives the equilibrium to the ketal; the five-membered ring on the 1,2-diol is favoured over the six-membered ring on the 1,3-diol, whose chair would place an axial methyl group.",
+   "source": "os",
+   "sourceYear": 1948,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 3,
+   "stepLevels": [
+    "undergraduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 1,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 6,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 0,
+    "fsp3": 1,
+    "mw": 92
+   },
+   "product": {
+    "heavyAtoms": 9,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 1,
+    "fsp3": 1,
+    "mw": 132.1
+   },
+   "heavyAtomChange": 3,
+   "ringChange": 1,
+   "verified": false
   }
  ]
 }

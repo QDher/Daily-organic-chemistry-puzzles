@@ -6,404 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-12",
-      "problems": [
-        {
-          "id": "hca1950-lialh4-sclareolide-ambradiol",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Reduction of a lactone with lithium aluminium hydride: hydride adds to the lactone carbonyl (tetrahedral alkoxide), the tetrahedral intermediate collapses with C–O cleavage of the ring (hydroxy aldehyde as its alkoxide), and a second hydride reduces the aldehyde; aqueous work-up gives the 1,4-diol (ambradiol), the precursor of the ambergris odorant Ambrox",
-          "source": {
-            "citation": "M. Hinder, M. Stoll. Odeur et constitution IV. Sur les époxydes hydroaromatiques à odeur ambrée. Helv. Chim. Acta 1950, 33, 1308–1312.",
-            "doi": "10.1002/hlca.19500330527",
-            "context": "First synthesis of Ambrox (ambrox oxide) from sclareol-derived sclareolide: the lactone sclareolide is reduced with LiAlH4 to the diol (ambradiol), which is then cyclised with acid to the tetrahydrofuran Ambrox. This problem is the reduction step."
-          },
-          "verified": true,
-          "verifiedBy": {
-            "rule": "visitors",
-            "visitors": 3,
-            "date": "2026-12-06"
-          },
-          "verificationNote": "Original paper not read in this run (Wiley page not accessed); the step is identified from secondary sources (patent literature citing Helv. Chim. Acta 1950, 33, 1310 for the LiAlH4 reduction of sclareolide to the diol; Crossref record of the paper checked for authors, title, pages and DOI). Solvent and work-up are not taken from the paper: diethyl ether and aqueous work-up are assumed (standard for LiAlH4 in 1950) and a chemist should check them. Intermediates follow the textbook mechanism of ester/lactone reduction by LiAlH4 (Clayden ch. 10; Klein ch. 20). PubChem (InChIKey connectivity layer, RDKit vs PubChem): sclareolide matches CID 929262; ambradiol (8α,12-dihydroxy-13,14,15,16-tetranorlabdane) matches CID 91915 (structure search); LiAlH4 matches CID 28112. Stereochemistry not drawn.",
-          "substrate": {
-            "label": "Sclareolide",
-            "smiles": "CC1(C)CCCC2(C)C1CCC1(C)OC(=O)CC21"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "LiAlH₄",
-                  "smiles": "[Li+].[AlH4-]"
-                }
-              ],
-              "conditions": "Et₂O; aqueous work-up",
-              "intermediates": [
-                {
-                  "label": "Tetrahedral alkoxide: hydride added to the lactone carbonyl carbon (C–H formed)",
-                  "forms": [
-                    "CC1(C)CCCC2(C)C1CCC1(C)OC([O-])CC21",
-                    "CC1(C)CCCC2(C)C1CCC1(C)OC(O)CC21"
-                  ],
-                  "hint": [
-                    13,
-                    14
-                  ]
-                },
-                {
-                  "label": "Hydroxy aldehyde (as the tertiary alkoxide) after collapse of the tetrahedral intermediate: ring C–O bond broken, C=O re-formed",
-                  "forms": [
-                    "CC1(C)CCCC2(C)C1CCC(C)([O-])C2CC=O",
-                    "CC1(C)CCCC2(C)C1CCC(C)(O)C2CC=O"
-                  ],
-                  "hint": [
-                    16
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Ambradiol (second hydride adds to the aldehyde; diol after aqueous work-up)",
-            "smiles": "CC1(C)CCCC2(C)C1CCC(C)(O)C2CCO"
-          },
-          "byproducts": "Lithium and aluminium salts (after work-up)",
-          "mechanismRefs": [
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 10 (reduction of esters by LiAlH4: tetrahedral intermediate, aldehyde, alkoxide).",
-            "D. R. Klein, Organic Chemistry, 4th ed., Wiley, 2021, ch. 20 (reduction of esters with LiAlH4)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 14
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 13
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 2,
-            "sigmaBondEvents": 1,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 1
-          }
-        },
-        {
-          "id": "jacs1969-hwe-enone-corey-prostaglandin",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "courseRef": "Kürti–Czakó, Strategic Applications of Named Reactions in Organic Synthesis (2005), entry \"Horner–Wadsworth–Emmons olefination\"; Carey–Sundberg, Advanced Organic Chemistry Part B, 5th ed., ch. 2.4 (reactions of phosphonate carbanions with carbonyl compounds)",
-          "reaction": "Horner–Wadsworth–Emmons olefination: the sodium salt of dimethyl (2-oxoheptyl)phosphonate adds to the aldehyde of the Corey lactone (C–C formed, β-alkoxy phosphonate), the alkoxide attacks phosphorus (P–O formed, oxaphosphetane), and cycloreversion breaks the C–P and C–O bonds to give the (E)-enone and sodium dimethyl phosphate",
-          "source": {
-            "citation": "E. J. Corey, N. M. Weinshenker, T. K. Schaaf, W. Huber. Stereo-controlled synthesis of prostaglandins F2α and E2 (dl). J. Am. Chem. Soc. 1969, 91, 5675–5677.",
-            "doi": "10.1021/ja01048a062",
-            "context": "Corey's prostaglandin route: after iodolactonization, acetylation, deiodination, demethylation and Collins oxidation, the acetoxy lactone aldehyde (Corey aldehyde) is condensed with the sodium derivative of dimethyl 2-oxoheptylphosphonate in 1,2-dimethoxyethane to give the trans-enone that carries the lower (ω) side chain."
-          },
-          "verified": true,
-          "verifiedBy": {
-            "rule": "visitors",
-            "visitors": 3,
-            "date": "2026-12-06"
-          },
-          "verificationNote": "Original communication not read in this run (no access); the step, reagent and solvent follow the well-known account of Corey's 1969 synthesis (sodio dimethyl 2-oxoheptylphosphonate, DME). Temperature and reaction time were not read and are omitted; a chemist should check them and that the 1969 route used the acetate (later routes used the p-phenylbenzoate). Intermediates follow the textbook HWE mechanism (adduct alkoxide, oxaphosphetane). PubChem (InChIKey connectivity layer): Corey aldehyde acetate matches CID 22093409; the enone product matches CID 73686967; dimethyl (2-oxoheptyl)phosphonate (neutral form) matches CID 580181. Stereochemistry (E-alkene, ring stereocentres) not required.",
-          "substrate": {
-            "label": "Corey aldehyde (acetate)",
-            "smiles": "CC(=O)OC1CC2OC(=O)CC2C1C=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "dimethyl (2-oxoheptyl)phosphonate, sodium salt",
-                  "smiles": "[Na+].CCCCCC(=O)[CH-]P(=O)(OC)OC"
-                }
-              ],
-              "conditions": "1,2-dimethoxyethane (DME)",
-              "intermediates": [
-                {
-                  "label": "β-Alkoxy phosphonate: the phosphonate carbanion adds to the aldehyde carbon (C–C formed)",
-                  "forms": [
-                    "CCCCCC(=O)C(C([O-])C1C(OC(C)=O)CC2OC(=O)CC12)P(=O)(OC)OC",
-                    "CCCCCC(=O)C(C(O)C1C(OC(C)=O)CC2OC(=O)CC12)P(=O)(OC)OC"
-                  ],
-                  "hint": [
-                    9,
-                    23
-                  ]
-                },
-                {
-                  "label": "Oxaphosphetane: the alkoxide oxygen bonds to phosphorus (P–O formed)",
-                  "forms": [
-                    "CCCCCC(=O)C1C(C2C(OC(C)=O)CC3OC(=O)CC23)OP1([O-])(OC)OC"
-                  ],
-                  "hint": [
-                    7,
-                    8,
-                    22
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "(E)-Enone (C–P and C–O bonds broken in the cycloreversion)",
-            "smiles": "CCCCCC(=O)C=CC1C(OC(C)=O)CC2OC(=O)CC12"
-          },
-          "byproducts": "Sodium dimethyl phosphate",
-          "mechanismRefs": [
-            "W. S. Wadsworth Jr., W. D. Emmons, J. Am. Chem. Soc. 1961, 83, 1733 (olefination with phosphonate carbanions).",
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Horner–Wadsworth–Emmons olefination).",
-            "E. J. Corey, X.-M. Cheng, The Logic of Chemical Synthesis, Wiley, 1989 (prostaglandin syntheses)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 13
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "dimethyl (2-oxoheptyl)phosphonate, sodium salt",
-              "atom": 8
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "dimethyl (2-oxoheptyl)phosphonate, sodium salt",
-              "atom": 9
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 2,
-            "sigmaBondEvents": 4,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              4
-            ],
-            "uncommonReagents": 0,
-            "score": 4
-          }
-        },
-        {
-          "id": "jacs2026-aryne-methoxyfuran-annulation-halenaquinone",
-          "level": "advanced",
-          "textbookLevel": "graduate",
-          "reaction": "Aryne annulation: n-BuLi deprotonates the carboxylic acid and exchanges iodine for lithium; the ortho-lithio aryl triflate loses LiOTf to give the aryne, which is trapped in a Diels–Alder reaction by 2-methoxyfuran (two C–C bonds, oxa-bridged 1-methoxy-1,4-dihydro-1,4-epoxynaphthalene). Aqueous HCl opens the oxa bridge at the methoxy-substituted bridgehead (methyl oxocarbenium ion) and loss of the bridgehead proton aromatizes the new ring to a 4-methoxy-1-naphthol. Aqueous NaOH and dimethyl sulfate then methylate the naphthol and the carboxylic acid (global methylation) to the 1,4-dimethoxynaphthalene methyl ester",
-          "source": {
-            "citation": "J. D. Hart, J. K. Lawrence, P. N. Franqui, D. R. Perrott, B. Yi, Y. Xi, C. J. Sumby, C. G. Newton, J. H. George. Biomimetic Synthesis of Seven Halenaquinone Meroterpenoids. J. Am. Chem. Soc. 2026, 148, 23316–23324.",
-            "doi": "10.1021/jacs.6c06760",
-            "context": "Scheme 3, second step of the route from (+)-podocarpic acid: iodo triflate 14 is treated with n-BuLi in THF at −78 °C in the presence of 2-methoxyfuran, then aqueous HCl, aqueous NaOH and Me₂SO₄ in the same flask, giving the tetracyclic dimethoxy ester 15 (89%), which carries the complete ABCD framework of the halenaquinone family. One pot."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, PMC13266709), Scheme 3 image and the SI experimental procedure for 15 (Europe PMC supplementary files; the SI text uses an encoded font and was decoded by letter substitution: 14 in THF at −78 °C, 2-methoxyfuran 1.5 equiv, n-BuLi 2.7 equiv in hexane over 30 min, cooling bath removed for 5 min, 2 M HCl 5.0 equiv, then 20% aq. NaOH to pH 12 and Me₂SO₄ 20 equiv, 16 h; 89%). Structures of 14 and 15 drawn from Scheme 3 (15: X-ray). The intermediates are not shown in the paper: the regiochemistry of the cycloaddition (which bridgehead carries OMe) is not determined, so both orientations are accepted; the acid step is drawn as cleavage of the C–O bond at the methoxy-substituted bridgehead to the 4-methoxy-1-naphthol (a pathway through the 1,4-naphthalenediol after loss of methanol would lead to the same product after methylation; a chemist should check which is more plausible); the order of O-methylations (naphthol before or after the ester) is assumed. PubChem (InChIKey connectivity layer, RDKit vs PubChem): podocarpic acid (precursor of 14) CID 220357; 2-methoxyfuran CID 117476; n-butyllithium CID 61028 (drawn as [Li+].CCC[CH2-] as in PubChem); dimethyl sulfate CID 6497; 14 and 15 have no PubChem entry (searched by structure). Stereochemistry not drawn.",
-          "substrate": {
-            "label": "Iodo aryl triflate 14 (from (+)-podocarpic acid)",
-            "smiles": "CC12CCCC(C)(C1CCc1cc(I)c(OS(=O)(=O)C(F)(F)F)cc12)C(=O)O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "2-methoxyfuran (1.5 equiv)",
-                  "smiles": "COc1ccco1",
-                  "uncommon": true
-                },
-                {
-                  "text": "n-BuLi (2.7 equiv, in hexane, added over 30 min)",
-                  "smiles": "[Li+].CCC[CH2-]"
-                }
-              ],
-              "conditions": "THF, −78 °C; cooling bath then removed, 5 min",
-              "intermediates": [
-                {
-                  "label": "Aryllithium after iodine–lithium exchange (C–I broken, C–Li formed; the carboxylic acid is deprotonated first)",
-                  "forms": [
-                    "CC12CCCC(C)(C1CCc1cc([Li])c(OS(=O)(=O)C(F)(F)F)cc12)C(=O)O",
-                    "CC12CCCC(C)(C1CCC1=C[C-]=C(OS(=O)(=O)C(F)(F)F)C=C12)C(=O)O"
-                  ],
-                  "hint": [
-                    12,
-                    13,
-                    14
-                  ]
-                },
-                {
-                  "label": "Aryne after loss of LiOTf (C–O bond to the triflate broken)",
-                  "forms": [
-                    "CC12CCCC(C)(C1CCC1=CC#CC=C12)C(=O)O"
-                  ],
-                  "hint": [
-                    12
-                  ]
-                },
-                {
-                  "label": "Diels–Alder adduct with 2-methoxyfuran: oxa-bridged 1-methoxy-1,4-dihydronaphthalene (two C–C bonds formed; either orientation)",
-                  "forms": [
-                    "CC12CCCC(C)(C1CCc1cc3c(cc12)C4(OC)C=CC3O4)C(=O)O",
-                    "CC12CCCC(C)(C1CCc1cc3c(cc12)C4C=CC3(OC)O4)C(=O)O"
-                  ],
-                  "hint": [
-                    16,
-                    22
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "2 M aq. HCl (5.0 equiv)"
-                }
-              ],
-              "conditions": "added to the reaction mixture after the cooling bath was removed",
-              "intermediates": [
-                {
-                  "label": "Methyl oxocarbenium ion after cleavage of the bridging C–O bond at the methoxy-substituted bridgehead",
-                  "forms": [
-                    "CC12CCCC(C)(C1CCc1cc3c(cc12)C(=[O+]C)C=CC3O)C(=O)O",
-                    "CC12CCCC(C)(C1CCc1cc3c(cc12)C(O)C=CC3=[O+]C)C(=O)O",
-                    "CC12CCCC(C)(C1CCc1cc3c(cc12)[C+](OC)C=CC3O)C(=O)O",
-                    "CC12CCCC(C)(C1CCc1cc3c(cc12)C(O)C=C[C+]3OC)C(=O)O"
-                  ],
-                  "hint": [
-                    16,
-                    19,
-                    21
-                  ]
-                },
-                {
-                  "label": "4-Methoxy-1-naphthol after loss of the bridgehead proton (aromatization)",
-                  "forms": [
-                    "CC12CCCC(C)(C1CCc1cc3c(cc12)c(OC)ccc3O)C(=O)O",
-                    "CC12CCCC(C)(C1CCc1cc3c(cc12)c(O)ccc3OC)C(=O)O"
-                  ],
-                  "hint": [
-                    22
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 3,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "20% aq. NaOH (to pH 12)"
-                },
-                {
-                  "text": "Me₂SO₄ (20 equiv)",
-                  "smiles": "COS(=O)(=O)OC"
-                }
-              ],
-              "conditions": "THF/H₂O, rt, 16 h (stoppered flask)",
-              "intermediates": [
-                {
-                  "label": "1,4-Dimethoxynaphthalene carboxylic acid: the naphthoxide is O-methylated by dimethyl sulfate (O–C formed)",
-                  "forms": [
-                    "CC12CCCC(C)(C1CCc1cc3c(cc12)c(OC)ccc3OC)C(=O)O"
-                  ],
-                  "hint": [
-                    26
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Tetracyclic dimethoxy methyl ester 15 (carboxylate O-methylated: O–C formed)",
-            "smiles": "CC12CCCC(C)(C1CCc1cc3c(cc12)c(OC)ccc3OC)C(=O)OC"
-          },
-          "byproducts": "n-BuI, LiOTf, MeOSO₃Na / Na₂SO₄, NaCl",
-          "mechanismRefs": [
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 22 (benzyne: formation and trapping by furan in a Diels–Alder reaction).",
-            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, ch. 11 (aryne generation from ortho-dihaloarenes/aryl triflates with organolithium reagents; Diels–Alder trapping with furans).",
-            "J. D. Hart et al., J. Am. Chem. Soc. 2026, 148, 23316 (aryne generation with 2-methoxyfuran present, acid-mediated cleavage of the oxa bridge, global methylation)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 12
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 13
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 14
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 15
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "2-methoxyfuran (1.5 equiv)",
-              "atom": 2
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "2-methoxyfuran (1.5 equiv)",
-              "atom": 5
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "2-methoxyfuran (1.5 equiv)",
-              "atom": 6
-            },
-            {
-              "transition": "product",
-              "mol": "substrate",
-              "atom": 27
-            }
-          ],
-          "difficulty": {
-            "steps": 3,
-            "intermediates": 6,
-            "sigmaBondEvents": 9,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              5,
-              1,
-              1
-            ],
-            "uncommonReagents": 1,
-            "score": 8
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-13",
       "problems": [
         {
@@ -15585,6 +15187,472 @@
             ],
             "uncommonReagents": 2,
             "score": 10
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "problems": [
+        {
+          "id": "os1948-tsoh-acetone-glycerol-isopropylidene-solketal",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Acid-catalysed ketal (acetonide) formation from a 1,2-diol. TsOH protonates acetone; the primary hydroxyl of glycerol adds to the carbonyl carbon (O–C formed) to give the hemiketal. Protonation of the hemiketal OH and loss of water (C–O broken) give the oxocarbenium ion, which the neighbouring secondary hydroxyl traps (O–C formed) to close the five-membered 1,3-dioxolane ring; loss of a proton gives 2,2-dimethyl-1,3-dioxolane-4-methanol (solketal). Water is removed azeotropically, which drives the equilibrium to the ketal; the five-membered ring on the 1,2-diol is favoured over the six-membered ring on the 1,3-diol, whose chair would place an axial methyl group.",
+          "source": {
+            "citation": "M. S. Newman, M. Renoll. dl-Isopropylideneglycerol. Org. Synth. 1948, 28, 73 (Coll. Vol. 3, 502).",
+            "doi": "10.15227/orgsyn.028.0073",
+            "context": "Organic Syntheses procedure: glycerol and an excess of acetone are heated under reflux with catalytic p-toluenesulfonic acid in petroleum ether under a water separator until no more water separates; after neutralisation the ketal is isolated by distillation under reduced pressure."
+          },
+          "verified": false,
+          "verificationNote": "The procedure page on orgsyn.org was not read (earlier runs found it refuses automated access); title, volume, page and year were checked on Crossref (DOI 10.15227/orgsyn.028.0073, 'dl-Isopropylideneglycerol', Org. Synth. 1948, 28, 73); authors from memory of the Coll. Vol. 3 listing. The solvent (petroleum ether), the catalyst and the reaction time are written from memory: a chemist should check them, and the amounts, against the procedure. Intermediates follow the textbook mechanism of acetal formation (Clayden ch. 11; Klein ch. 20): the hemiketal and the oxocarbenium ion; which hydroxyl adds first is not established (the primary one is drawn). PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-15): glycerol matches CID 753, acetone CID 180 and solketal (2,2-dimethyl-1,3-dioxolane-4-methanol) CID 7528.",
+          "substrate": {
+            "label": "Glycerol",
+            "smiles": "OCC(O)CO"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Acetone (excess)",
+                  "smiles": "CC(C)=O"
+                },
+                {
+                  "text": "p-Toluenesulfonic acid monohydrate (catalytic)"
+                }
+              ],
+              "conditions": "Petroleum ether, reflux under a water separator, about 1 day; neutralised, distilled under reduced pressure",
+              "intermediates": [
+                {
+                  "label": "Hemiketal: the primary OH of glycerol has added to the acetone carbonyl carbon (O–C formed); its OH is protonated and leaves as water next (C–O broken)",
+                  "forms": [
+                    "CC(C)(O)OCC(O)CO"
+                  ],
+                  "hint": [
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "label": "Oxocarbenium ion (C–O broken, water lost); the secondary OH on the neighbouring carbon adds to the cationic carbon next (O–C formed, five-membered ring)",
+                  "forms": [
+                    "CC(C)=[O+]CC(O)CO",
+                    "C[C+](C)OCC(O)CO"
+                  ],
+                  "hint": [
+                    1,
+                    6
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "2,2-Dimethyl-1,3-dioxolane-4-methanol (solketal)",
+            "smiles": "CC1(C)OCC(CO)O1"
+          },
+          "byproducts": "Water (removed azeotropically)",
+          "mechanismRefs": [
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, chapter 11 (acetals from aldehydes and ketones; cyclic acetals from diols).",
+            "D. R. Klein, Organic Chemistry, Wiley, chapter 20 (acetal formation; acetals as protecting groups)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Acetone (excess)",
+              "atom": 1
+            },
+            {
+              "transition": "product",
+              "mol": "substrate",
+              "atom": 3
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 3,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 1
+          }
+        },
+        {
+          "id": "jacs2026-borane-catalysed-silyl-enol-ether-michael-diketone-diisocyanoadociane",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 2 (conjugate addition of silyl enol ethers to enones under Lewis acid catalysis, Mukaiyama–Michael reaction); also Kürti–Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Michael addition and Mukaiyama aldol entries.",
+          "reaction": "Lewis-acid-catalysed Mukaiyama–Michael addition with an α-silyl vinyl ketone, then acidic removal of both silyl groups. B(C6F5)3 activates the enone of 3-(trimethylsilyl)but-3-en-2-one; the nucleophilic carbon of the cyclic TMS enol ether attacks its β-carbon (C–C formed), giving a silyloxocarbenium ion on the ring and an enolate on the side chain. The TMS group moves from the ring oxygen to the enolate oxygen (Si–O broken, Si–O formed), giving the ring ketone and an acyclic silyl enol ether that still carries the α-TMS group (which prevents polymerisation of the vinyl ketone). Formic acid at −78 °C protonates the carbon bearing silicon (C–H formed); the silyloxocarbenium ion then loses both silyl groups (O–Si and C–Si broken) to give the 1,5-diketone, the substrate of the later intramolecular aldol condensation (Robinson-type annulation, a separate operation not included here).",
+          "source": {
+            "citation": "R.-Y. Wang, R.-D. Liu, S.-Y. Li, Z.-C. Zhang, Z. Yang. Asymmetric Total Synthesis of 7-Isocyanoisocycloamphilect-14-ene and 7,15-Diisocyanoadociane. J. Am. Chem. Soc. 2026, 148, 48782-48787 (published online 4 Nov 2026).",
+            "doi": "10.1021/jacs.6c17806",
+            "context": "Scheme 1, step 8: TMS enol ether 11 reacts with α-TMS methyl vinyl ketone under B(C6F5)3 catalysis in CH2Cl2; formic acid added at −78 °C removes the TMS group and gives the 1,5-diketone (78%). The following t-BuOK aldol condensation to tricyclic enone 12 (step 9, 71%) is a separate operation and is not part of this problem."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-04 (main text and Scheme 1, steps 8-9; SI not read). Amounts and the temperature of the addition are not given there; only the −78 °C formic acid quench is. The paper says B(C6F5)3 and α-TMS-MVK effect the Mukaiyama–Michael reaction and formic acid removes the TMS group; the zwitterionic silyloxocarbenium/enolate, the silyl-transferred enol ether and the C-protonated silyloxocarbenium are drawn from the established mechanism, not from the paper, and the order in which the two silyl groups leave in the quench is not established. Structures without stereochemistry. A chemist should check the decalin of 11 and of the diketone (positions of the methyl groups, the alkene and the benzoyloxyethyl chain) against Scheme 1. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-15): 3-(trimethylsilyl)but-3-en-2-one matches CID 10997141; TMS enol ether 11 and the 1,5-diketone have no PubChem entry.",
+          "substrate": {
+            "label": "TMS enol ether 11",
+            "smiles": "C[Si](C)(C)OC1=CC(C)CC2C=C(C)C(C)C(CCOC(=O)c3ccccc3)C21"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "3-(Trimethylsilyl)but-3-en-2-one",
+                  "smiles": "CC(=O)C(=C)[Si](C)(C)C"
+                },
+                {
+                  "text": "B(C6F5)3 (catalytic)"
+                }
+              ],
+              "conditions": "CH2Cl2",
+              "intermediates": [
+                {
+                  "label": "Silyloxocarbenium ion / enolate zwitterion: the enol ether carbon has added to the β-carbon of the vinyl ketone (C–C formed); the TMS group moves from the ring oxygen to the enolate oxygen next",
+                  "forms": [
+                    "C[Si](C)(C)[O+]=C1C(CC([Si](C)(C)C)=C(C)[O-])C(C)CC2C=C(C)C(C)C(CCOC(=O)c3ccccc3)C21",
+                    "C[Si](C)(C)[O+]=C1C(C[C-]([Si](C)(C)C)C(C)=O)C(C)CC2C=C(C)C(C)C(CCOC(=O)c3ccccc3)C21"
+                  ],
+                  "hint": [
+                    1,
+                    4,
+                    15
+                  ]
+                },
+                {
+                  "label": "Michael adduct as the acyclic silyl enol ether (O–Si broken on the ring, O–Si formed on the side chain), still carrying the C-TMS group; formic acid protonates the silicon-bearing carbon next",
+                  "forms": [
+                    "C[Si](C)(C)OC(C)=C([Si](C)(C)C)CC1C(C)CC2C=C(C)C(C)C(CCOC(=O)c3ccccc3)C2C1=O"
+                  ],
+                  "hint": [
+                    4,
+                    5
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Formic acid"
+                }
+              ],
+              "conditions": "−78 °C",
+              "intermediates": [
+                {
+                  "label": "Silyloxocarbenium ion after protonation of the silicon-bearing carbon (C–H formed); both silyl groups are removed next (C–Si and O–Si broken)",
+                  "forms": [
+                    "C[Si](C)(C)[O+]=C(C)C([Si](C)(C)C)CC1C(C)CC2C=C(C)C(C)C(CCOC(=O)c3ccccc3)C2C1=O"
+                  ],
+                  "hint": [
+                    1,
+                    4,
+                    7
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "1,5-Diketone",
+            "smiles": "CC(=O)CCC1C(C)CC2C=C(C)C(C)C(CCOC(=O)c3ccccc3)C2C1=O"
+          },
+          "byproducts": "Silyl formates / silanols (from both TMS groups); B(C6F5)3 (catalyst)",
+          "mechanismRefs": [
+            "Wang, Liu, Li, Zhang, Yang, J. Am. Chem. Soc. 2026, 148, 48782, Scheme 1 (steps 8-9) and main text (α-TMS prevents polymerisation of the vinyl ketone; formic acid removes the TMS group).",
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, chapter 2 (Mukaiyama–Michael reaction).",
+            "G. Stork, B. Ganem, J. Am. Chem. Soc. 1973, 95, 6152 (α-silylated vinyl ketones as Michael acceptors)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 4
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "3-(Trimethylsilyl)but-3-en-2-one",
+              "atom": 3
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "3-(Trimethylsilyl)but-3-en-2-one",
+              "atom": 5
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 3,
+            "sigmaBondEvents": 5,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              3.5,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 4.5
+          }
+        },
+        {
+          "id": "jacs2026-et3b-o2-acyl-telluride-three-component-coupling-silyl-enol-ether-elimination-damasterpene",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Two sequential reactions of the route (separate operations). 1) Et3B/O2-mediated radical–polar crossover three-component coupling: an ethyl radical (from Et3B and O2) attacks tellurium and cleaves the C–Te bond of the α-alkoxyacyl telluride (C–Te broken), giving the acyl radical; loss of CO (C–C broken) gives the nucleophilic α-alkoxy radical, which adds to the β-carbon of the 4-silyloxycyclopentenone from the face opposite the silyloxy group (C–C formed). Et3B traps the α-keto (enoxyl) radical on oxygen (O–B formed, ethyl radical released), giving the boron enolate, which adds to acetone, the solvent, through a chair-like six-membered transition state (C–C formed) to give the boron aldolate and, on work-up, the β-hydroxy ketone 7 (48%, with 16% of its C11 epimer). 2) TMSOTf and Et3N silylate the tertiary alcohol and form the silyl enol ether towards the CH2 group (bis-TMS compound 16); aqueous HCl added to the same flask then removes the β-silyloxy group (C–O broken): the silyl enol ether pushes out the protonated TBSO group to give a silyloxy allyl / oxocarbenium cation, which loses its TMS group to give enone 17, the tertiary TMS ether being kept.",
+          "source": {
+            "citation": "Y. Yamada, H. Fujino, M. Inoue. Total Synthesis of Damasterpenes II, IV, V, and VII. J. Am. Chem. Soc. 2026, 148, 48422-48430 (published online 30 Oct 2026).",
+            "doi": "10.1021/jacs.6c17218",
+            "context": "Scheme 2, steps d and e, two separate operations: (d) acyl telluride 4 (1 equiv), cyclopentenone 5 (3 equiv) and Et3B (3.5 equiv) in acetone (0.1 M) under air at 50 °C give the three-component adduct 7 (48%) and its C11 epimer 15 (16%); (e) 7 is treated with TMSOTf and Et3N in CH2Cl2 at 0 °C (bis-TMS compound 16), then 1 M aqueous HCl is added to the same flask at 0 °C, giving enone 17 (56%)."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-04 (main text, mechanism paragraph of the three-component coupling; Scheme 2 image showing intermediates A, B, C and 16, and its footnote d, e; SI not read). The α-alkoxy radical A, the boron enolate B, the aldol transition state and compound 16 are drawn in the paper; the acyl radical and the α-keto radical are described in its text. The amounts of TMSOTf and Et3N are not given in the footnote. The paper states only that aqueous HCl eliminates the C1-TBSO group; the silyloxy allyl / oxocarbenium cation of step 3 is drawn from the usual mechanism, and a direct hydrolysis to the ketone followed by elimination is an equally possible pathway. Structures without stereochemistry. A chemist should check the substitution pattern of the cyclopentanone of 7 and of 17 (dioxolane-bearing C11, C12 with the 2-hydroxy-2-propyl group, C1 OTBS) against Scheme 2. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-15): 4-(tert-butyldimethylsilyloxy)cyclopent-2-en-1-one matches CID 4131699, Et3B CID 7357, acetone CID 180 and TMSOTf CID 65367; acyl telluride 4 and enone 17 have no PubChem entry.",
+          "substrate": {
+            "label": "α-Alkoxyacyl telluride 4",
+            "smiles": "CC(=C)C1OC(C)(C)OC1C(=O)[Te]c1ccccc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "(S)-4-(tert-Butyldimethylsilyloxy)cyclopent-2-en-1-one (3 equiv)",
+                  "smiles": "O=C1C=CC(O[Si](C)(C)C(C)(C)C)C1"
+                },
+                {
+                  "text": "Et3B (3.5 equiv)",
+                  "smiles": "CCB(CC)CC"
+                },
+                {
+                  "text": "Acetone (0.1 M)",
+                  "smiles": "CC(C)=O"
+                },
+                {
+                  "text": "Air"
+                }
+              ],
+              "conditions": "Acetone, air, 50 °C",
+              "intermediates": [
+                {
+                  "label": "Acyl radical: an ethyl radical has cleaved the C–Te bond (C–Te broken); it loses CO next (C–C broken)",
+                  "forms": [
+                    "CC(=C)C1OC(C)(C)OC1[C]=O"
+                  ],
+                  "hint": [
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "label": "α-Alkoxy radical (radical A of the paper) after decarbonylation; it adds to the β-carbon of the cyclopentenone next (C–C formed)",
+                  "forms": [
+                    "CC(=C)C1OC(C)(C)O[CH]1"
+                  ],
+                  "hint": [
+                    9
+                  ]
+                },
+                {
+                  "label": "α-Keto (enoxyl) radical after the conjugate radical addition (C–C formed, trans to the silyloxy group); Et3B traps it on oxygen next (O–B formed, ethyl radical lost)",
+                  "forms": [
+                    "CC(=C)C2OC(C)(C)OC2C1C(O[Si](C)(C)C(C)(C)C)CC(=O)[CH]1",
+                    "CC(=C)C2OC(C)(C)OC2C1C(O[Si](C)(C)C(C)(C)C)CC([O])=C1"
+                  ],
+                  "hint": [
+                    22
+                  ]
+                },
+                {
+                  "label": "Boron enolate B (O–B formed); it adds to acetone next through a chair-like six-membered transition state (C–C formed)",
+                  "forms": [
+                    "CCB(CC)OC1=CC(C2OC(C)(C)OC2C(C)=C)C(O[Si](C)(C)C(C)(C)C)C1"
+                  ],
+                  "hint": [
+                    2,
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "label": "Boron aldolate (C–C formed with acetone); work-up frees the tertiary alcohol",
+                  "forms": [
+                    "CC(=C)C2OC(C)(C)OC2C1C(O[Si](C)(C)C(C)(C)C)CC(=O)C1C(C)(C)OB(CC)CC"
+                  ],
+                  "hint": [
+                    27,
+                    28
+                  ]
+                },
+                {
+                  "label": "β-Hydroxy ketone 7 (isolated, 48%); its alcohol and ketone are silylated next",
+                  "forms": [
+                    "CC(=C)C2OC(C)(C)OC2C1C(O[Si](C)(C)C(C)(C)C)CC(=O)C1C(C)(C)O"
+                  ],
+                  "hint": [
+                    22,
+                    27
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "TMSOTf",
+                  "smiles": "C[Si](C)(C)OS(=O)(=O)C(F)(F)F"
+                },
+                {
+                  "text": "TMSOTf (second equivalent)",
+                  "smiles": "C[Si](C)(C)OS(=O)(=O)C(F)(F)F"
+                },
+                {
+                  "text": "Et3N"
+                }
+              ],
+              "conditions": "CH2Cl2, 0 °C (from isolated 7)",
+              "intermediates": [
+                {
+                  "label": "Bis-TMS compound 16: TMS ether of the tertiary alcohol and TMS enol ether towards the CH2 group (O–Si formed twice, C–H broken); the protonated TBSO group leaves next with help from the enol ether (C–O broken)",
+                  "forms": [
+                    "CC(=C)C2OC(C)(C)OC2C1C(O[Si](C)(C)C(C)(C)C)C=C(O[Si](C)(C)C)C1C(C)(C)O[Si](C)(C)C"
+                  ],
+                  "hint": [
+                    11,
+                    12
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "1 M aqueous HCl"
+                }
+              ],
+              "conditions": "0 °C, added to the same flask",
+              "intermediates": [
+                {
+                  "label": "Silyloxy allyl cation / O-silyl oxocarbenium ion (C–O broken, TBSOH lost); the TMS group on the enone oxygen is removed next (O–Si broken)",
+                  "forms": [
+                    "CC(=C)C2OC(C)(C)OC2C1C=CC(=[O+][Si](C)(C)C)C1C(C)(C)O[Si](C)(C)C",
+                    "CC(=C)C2OC(C)(C)OC2C1[CH+]C=C(O[Si](C)(C)C)C1C(C)(C)O[Si](C)(C)C"
+                  ],
+                  "hint": [
+                    14,
+                    15
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Enone 17",
+            "smiles": "CC(=C)C2OC(C)(C)OC2C1C=CC(=O)C1C(C)(C)O[Si](C)(C)C"
+          },
+          "byproducts": "CO; EtTePh; ethyl radical / ethane; Et2BOH (after work-up); Et3NH+ TfO−; TBSOH; TMSOH",
+          "mechanismRefs": [
+            "Yamada, Fujino, Inoue, J. Am. Chem. Soc. 2026, 148, 48422, Scheme 2 (intermediates A, B, transition states B and C, compound 16) and main text (mechanism of the three-component coupling; TMSOTf/Et3N then aqueous HCl elimination of the C1-TBSO group).",
+            "M. Inoue and co-workers on Et3B/O2-mediated decarbonylative radical couplings of α-alkoxyacyl tellurides (cited in the paper)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 10
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 9
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "(S)-4-(tert-Butyldimethylsilyloxy)cyclopent-2-en-1-one (3 equiv)",
+              "atom": 2
+            },
+            {
+              "transition": "step 1 int 5",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Acetone (0.1 M)",
+              "atom": 1
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "TMSOTf (second equivalent)",
+              "atom": 1
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "TMSOTf (second equivalent)",
+              "atom": 4
+            },
+            {
+              "transition": "step 3 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "(S)-4-(tert-Butyldimethylsilyloxy)cyclopent-2-en-1-one (3 equiv)",
+              "atom": 4
+            },
+            {
+              "transition": "step 3 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "(S)-4-(tert-Butyldimethylsilyloxy)cyclopent-2-en-1-one (3 equiv)",
+              "atom": 5
+            }
+          ],
+          "difficulty": {
+            "steps": 3,
+            "intermediates": 8,
+            "sigmaBondEvents": 15,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              13.5,
+              1,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 15.5
           }
         }
       ]
