@@ -87,14 +87,6 @@
    },
    "examples": []
   },
-  "jacs1969-hwe-enone-corey-prostaglandin": {
-   "rejected": 1,
-   "visitors": 1,
-   "categories": {
-    "same_skeleton": 1
-   },
-   "examples": []
-  },
   "jacs1970-johnson-claisen-methylbutenol": {
    "rejected": 2,
    "visitors": 2,
@@ -110,6 +102,15 @@
    "categories": {
     "fragment_difference": 1,
     "isomer": 1
+   },
+   "examples": []
+  },
+  "jacs2026-barton-iododecarboxylation-bridgehead-iodide-aconicarmichinium": {
+   "rejected": 3,
+   "visitors": 3,
+   "categories": {
+    "other": 1,
+    "same_skeleton": 2
    },
    "examples": []
   },
@@ -214,6 +215,14 @@
    },
    "examples": []
   },
+  "jacs2026-lioh-saponification-cobaloxime-photoredox-decarboxyolefination-burpitide": {
+   "rejected": 1,
+   "visitors": 1,
+   "categories": {
+    "same_skeleton": 1
+   },
+   "examples": []
+  },
   "jacs2026-mno2-fe-hat-giese-friedel-crafts-dehydration-diterpenoid": {
    "rejected": 2,
    "visitors": 2,
@@ -289,14 +298,6 @@
    },
    "examples": []
   },
-  "jacs2026-weinreb-ketone-broc-cyclization-gummiferolate": {
-   "rejected": 1,
-   "visitors": 1,
-   "categories": {
-    "fragment_difference": 1
-   },
-   "examples": []
-  },
   "jacs2026-wittig-methylenation-lioh-saponification-damasterpene": {
    "rejected": 6,
    "visitors": 6,
@@ -369,6 +370,14 @@
    },
    "examples": []
   },
+  "os1928-diazotization-hydrolysis-m-nitroaniline-nitrophenol": {
+   "rejected": 1,
+   "visitors": 1,
+   "categories": {
+    "same_skeleton": 1
+   },
+   "examples": []
+  },
   "os1931-hell-volhard-zelinsky-isovaleric-acid": {
    "rejected": 5,
    "visitors": 5,
@@ -383,16 +392,6 @@
    "visitors": 1,
    "categories": {
     "fragment_difference": 1
-   },
-   "examples": []
-  },
-  "os1933-friedel-crafts-succinic-anhydride-benzoylpropionic": {
-   "rejected": 4,
-   "visitors": 4,
-   "categories": {
-    "fragment_difference": 2,
-    "other": 1,
-    "same_skeleton": 1
    },
    "examples": []
   },
@@ -480,23 +479,6 @@
     "other": 1
    },
    "examples": []
-  },
-  "os1959-favorskii-chlorocyclohexanone-cyclopentanecarboxylate": {
-   "rejected": 3,
-   "visitors": 4,
-   "categories": {
-    "fragment_difference": 3,
-    "other": 1
-   },
-   "examples": [
-    {
-     "smiles": "O=C(O)C1CCCC1",
-     "visitors": 2,
-     "category": "fragment_difference (+H2O)",
-     "nearest": "step 1 intermediate 1",
-     "similarity": 0.45
-    }
-   ]
   },
   "os1986-schreiber-ozonolysis-cyclohexene-methyl-oxohexanoate": {
    "rejected": 16,

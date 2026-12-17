@@ -363,7 +363,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 12
+            "score": 12.0
           }
         }
       ]
@@ -549,10 +549,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -698,7 +698,7 @@
               7.5
             ],
             "uncommonReagents": 1,
-            "score": 13
+            "score": 13.0
           }
         }
       ]
@@ -1449,10 +1449,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           },
           "layouts": {
             "CC12CCCC(C1CC(OC(=O)C(C)=CC)C34C2CCC(C3)C(=C)C4)(C)C(=O)OC": [
@@ -1758,7 +1758,7 @@
             "sigmaBondEvents": 11,
             "textbookLevel": "specialized",
             "stepScores": [
-              7,
+              7.0,
               5.5
             ],
             "uncommonReagents": 1,
@@ -1988,10 +1988,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -2131,10 +2131,10 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              7
+              7.0
             ],
             "uncommonReagents": 1,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -2534,13 +2534,13 @@
             "sigmaBondEvents": 12,
             "textbookLevel": "specialized",
             "stepScores": [
-              2,
+              2.0,
               1,
               1,
-              11
+              11.0
             ],
             "uncommonReagents": 1,
-            "score": 16
+            "score": 16.0
           },
           "layouts": {
             "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)S(=O)(=O)ON=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3O": [
@@ -3077,11 +3077,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "graduate",
             "stepScores": [
-              4,
+              4.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -3230,11 +3230,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              6,
-              6
+              6.0,
+              6.0
             ],
             "uncommonReagents": 1,
-            "score": 13
+            "score": 13.0
           }
         }
       ]
@@ -3444,11 +3444,11 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              4,
+              4.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           },
           "layouts": {
             "Cc1ccc(cc1)S(=O)(=O)NN=C1CC2CCC1(C)C2(C)C": [
@@ -3813,7 +3813,7 @@
               1
             ],
             "uncommonReagents": 0,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -4142,7 +4142,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               5.5,
-              3
+              3.0
             ],
             "uncommonReagents": 3,
             "score": 10.5
@@ -4437,10 +4437,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              5
+              5.0
             ],
             "uncommonReagents": 0,
-            "score": 6
+            "score": 6.0
           }
         },
         {
@@ -4581,11 +4581,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              8,
+              8.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 9
+            "score": 9.0
           }
         }
       ]
@@ -4800,10 +4800,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -4927,7 +4927,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 11
+            "score": 11.0
           }
         }
       ]
@@ -5130,10 +5130,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -5299,12 +5299,12 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              7,
-              2,
-              5
+              7.0,
+              2.0,
+              5.0
             ],
             "uncommonReagents": 3,
-            "score": 16
+            "score": 16.0
           }
         }
       ]
@@ -6464,7 +6464,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 8
+            "score": 8.0
           }
         },
         {
@@ -7752,11 +7752,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               1
             ],
             "uncommonReagents": 1,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -7898,7 +7898,7 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               2.5,
               1,
               1
@@ -8251,10 +8251,10 @@
             "sigmaBondEvents": 2,
             "textbookLevel": "graduate",
             "stepScores": [
-              3
+              3.0
             ],
             "uncommonReagents": 0,
-            "score": 3
+            "score": 3.0
           }
         },
         {
@@ -8410,7 +8410,7 @@
               5.5
             ],
             "uncommonReagents": 0,
-            "score": 10
+            "score": 10.0
           }
         }
       ]
@@ -8649,10 +8649,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -8813,7 +8813,7 @@
               10.5
             ],
             "uncommonReagents": 1,
-            "score": 15
+            "score": 15.0
           }
         }
       ]
@@ -9551,7 +9551,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               3.5,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
             "score": 6.5
@@ -9726,11 +9726,11 @@
             "sigmaBondEvents": 8,
             "textbookLevel": "specialized",
             "stepScores": [
-              11,
+              11.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 12
+            "score": 12.0
           }
         }
       ]
@@ -10208,11 +10208,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              8,
+              8.0,
               1
             ],
             "uncommonReagents": 1,
-            "score": 10
+            "score": 10.0
           }
         }
       ]
@@ -10427,10 +10427,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 1,
-            "score": 5
+            "score": 5.0
           },
           "layouts": {
             "OC1CCC(C)(C)C2C=Cc3ccc(OC)cc3C12C": [
@@ -10687,7 +10687,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               9.5,
-              5
+              5.0
             ],
             "uncommonReagents": 3,
             "score": 16.5
@@ -11643,11 +11643,11 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "graduate",
             "stepScores": [
-              6,
+              6.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 7
+            "score": 7.0
           }
         },
         {
@@ -12339,11 +12339,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -13053,11 +13053,11 @@
             "sigmaBondEvents": 8,
             "textbookLevel": "specialized",
             "stepScores": [
-              7,
-              7
+              7.0,
+              7.0
             ],
             "uncommonReagents": 1,
-            "score": 15
+            "score": 15.0
           }
         }
       ]
@@ -13940,7 +13940,7 @@
               1
             ],
             "uncommonReagents": 1,
-            "score": 11
+            "score": 11.0
           }
         }
       ]
@@ -14283,7 +14283,7 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "specialized",
             "stepScores": [
-              4,
+              4.0,
               9.5
             ],
             "uncommonReagents": 0,
@@ -14494,11 +14494,11 @@
             "sigmaBondEvents": 3,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -14782,10 +14782,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              8
+              8.0
             ],
             "uncommonReagents": 2,
-            "score": 10
+            "score": 10.0
           }
         }
       ]
@@ -15252,6 +15252,422 @@
             ],
             "uncommonReagents": 0,
             "score": 15.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "problems": [
+        {
+          "id": "anie2026-osmium-periodate-alkene-cleavage-penostatin",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Lemieux-Johnson oxidative cleavage. The osmium(VI) reagent adds across the trisubstituted alkene (two C-O formed) to give the cyclic osmium ester; hydrolysis releases the 1,2-diol, which periodate binds as a cyclic diester and cleaves (C-C broken), cutting the norbornene double bond into a methyl ketone and an aldehyde. Periodate also reoxidises the osmium, so only 0.1 equiv is needed.",
+          "source": {
+            "citation": "X. Li, Y. Xiong, Y. Jia, J. Wu et al. Total Synthesis of (-)-Penostatins G, B and C Featuring an Intramolecular oxa-Diels-Alder Reaction of a Cyclic Tricarbonyl Precursor. Angew. Chem. Int. Ed. 2026 (published online 28 Sep 2026).",
+            "doi": "10.1002/anie.5853261",
+            "context": "Scheme 3 of the synthesis: the norbornene alkene of spirolactone 12 is cleaved to keto aldehyde 15, which is unstable and was carried on crude (62% over the cleavage and the following olefination)."
+          },
+          "verified": false,
+          "verificationNote": "Written from the details recorded on 2026-12-04 and 2026-12-08 from a reading with the user's institutional access (main text, Scheme 3 image, SI pages S7-S9 with the procedure). A chemist should check the structures of spirolactone 12 and of keto aldehyde 15 (regiochemistry of the cleavage and the acetonide/lactone framework) against Scheme 3 and the SI. Substrate and product have no PubChem entry; potassium osmate (CID 6100394) and sodium periodate (CID 23667635) match PubChem by connectivity.",
+          "substrate": {
+            "label": "spirolactone 12 (C15H20O4)",
+            "smiles": "O=C1OC2(CC3C(C)=CC2C3)CC2OC(C)(C)OC12"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "potassium osmate dihydrate (0.1 equiv)",
+                  "smiles": "[K+].[K+].O=[Os](=O)([O-])[O-]"
+                },
+                {
+                  "text": "sodium periodate (4.0 equiv)",
+                  "smiles": "[O-]I(=O)(=O)=O.[Na+]"
+                }
+              ],
+              "conditions": "1,4-dioxane/H2O 3:1, 40 °C, 2.5 h",
+              "intermediates": [
+                {
+                  "label": "cyclic osmium(VI) ester across the trisubstituted double bond",
+                  "forms": [
+                    "O=C1OC2(CC3C(C)4O[Os](=O)(=O)OC4C2C3)CC2OC(C)(C)OC12"
+                  ],
+                  "hint": [
+                    8,
+                    9,
+                    12
+                  ]
+                },
+                {
+                  "label": "1,2-diol released by hydrolysis of the osmium ester",
+                  "forms": [
+                    "O=C1OC2(CC3C(C)(O)C(O)C2C3)CC2OC(C)(C)OC12"
+                  ],
+                  "hint": [
+                    6,
+                    9
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "keto aldehyde 15",
+            "smiles": "O=C1OC2(CC(C(C)=O)CC2C=O)CC2OC(C)(C)OC12"
+          },
+          "byproducts": "iodate; water",
+          "mechanismRefs": "Clayden, Organic Chemistry, 2nd ed., chapter on oxidation (osmate ester, periodate cleavage); Angew. Chem. Int. Ed. 2026, DOI 10.1002/anie.5853261, Scheme 3 and SI S7.",
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "potassium osmate dihydrate (0.1 equiv)",
+              "atom": 2
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "potassium osmate dihydrate (0.1 equiv)",
+              "atom": 6
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 5,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 1
+          }
+        },
+        {
+          "id": "jacs2026-nagata-hydrocyanation-dbu-elimination-damasterpene",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "Kurti & Czako, Strategic Applications of Named Reactions in Organic Synthesis, entry 'Nagata hydrocyanation'; Carey & Sundberg, Part B, conjugate addition chapter.",
+          "reaction": "Nagata hydrocyanation followed by base-mediated elimination. Step 1: diethylaluminium cyanide delivers cyanide to the beta-carbon of the cyclopentenone from the face opposite the C11 side chain (C-C formed), giving the aluminium enolate, which gives nitrile 18 on work-up. Step 2: DBU removes the proton alpha to the ketone on the carbon bearing the silyloxy-isopropyl group; the enolate expels the trimethylsilyloxide (C-O broken, E1cb) to give the tetrasubstituted alkene of cyano ketone 19.",
+          "source": {
+            "citation": "Y. Yamada, H. Fujino, M. Inoue. Total Synthesis of Damasterpenes II, IV, V, and VII. J. Am. Chem. Soc. 2026, 148, 48422-48430 (published online 30 Oct 2026).",
+            "doi": "10.1021/jacs.6c17218",
+            "context": "Scheme 2, steps f and g, two separate operations: (f) Et2AlCN in toluene at 0 °C, 93%; (g) DBU in benzene at 60 °C, 94%. The configuration of 19 was confirmed by X-ray (CCDC 2572373)."
+          },
+          "verified": false,
+          "verificationNote": "Written from the details recorded on 2026-12-04 from a reading with the user's institutional access (main text and the Scheme 2 image with footnotes f and g; SI not read). A chemist should check the structures of enone 17, nitrile 18 and cyano ketone 19 and the position of the new alkene against Scheme 2. Et2AlCN matches PubChem by connectivity (CID 16683962); DBU is CID 81184; substrate, intermediates and product have no PubChem entry.",
+          "substrate": {
+            "label": "enone 17 (C19H32O4Si)",
+            "smiles": "CC(=C)C1OC(C)(C)OC1C1C=CC(=O)C1C(C)(C)O[Si](C)(C)C"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "diethylaluminium cyanide (Et2AlCN)",
+                  "smiles": "CC[Al](CC)C#N"
+                }
+              ],
+              "conditions": "toluene, 0 °C",
+              "intermediates": [
+                {
+                  "label": "aluminium enolate after delivery of cyanide to the beta-carbon",
+                  "forms": [
+                    "CC(=C)C1OC(C)(C)OC1C1C(C#N)C=C(O[Al](CC)CC)C1C(C)(C)O[Si](C)(C)C"
+                  ],
+                  "hint": [
+                    16,
+                    17
+                  ]
+                },
+                {
+                  "label": "nitrile 18, isolated after work-up (93%)",
+                  "forms": [
+                    "CC(=C)C1OC(C)(C)OC1C1C(C#N)CC(=O)C1C(C)(C)O[Si](C)(C)C"
+                  ],
+                  "hint": [
+                    18,
+                    21
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "DBU"
+                }
+              ],
+              "conditions": "benzene, 60 °C",
+              "intermediates": []
+            }
+          ],
+          "product": {
+            "label": "cyano ketone 19",
+            "smiles": "CC(=C)C1OC(C)(C)OC1C1C(C#N)CC(=O)C1=C(C)C"
+          },
+          "byproducts": "trimethylsilyloxide (as its DBU salt); diethylaluminium species on work-up",
+          "mechanismRefs": "Nagata, W. et al., J. Am. Chem. Soc. 1972, 94, 4635 (Et2AlCN conjugate hydrocyanation); J. Am. Chem. Soc. 2026, DOI 10.1021/jacs.6c17218, Scheme 2 footnotes f and g.",
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 11
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "diethylaluminium cyanide (Et2AlCN)",
+              "atom": 2
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "diethylaluminium cyanide (Et2AlCN)",
+              "atom": 5
+            },
+            {
+              "transition": "product",
+              "mol": "substrate",
+              "atom": 16
+            },
+            {
+              "transition": "product",
+              "mol": "substrate",
+              "atom": 19
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 5,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              4.0,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 5.0
+          }
+        },
+        {
+          "id": "jacs2026-copper-nitromethane-carbon-insertion-tropone",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Two sequential operations of a methodology paper: single-carbon insertion of a nitroalkane into a phenol. (1) The copper catalyst with air takes one electron from the phenol; the nitronate adds to the ring carbon next to the oxygen and a second one-electron oxidation gives the dearomatized cyclohexa-2,4-dienone Int-B, alkylated at that carbon. (2) DBU deprotonates the nitromethyl group; the nitronate carbon adds to the far end of the dienone (3-exo-trig, C-C formed), giving a cyclopropane-fused dienolate; the cyclopropane then fragments with departure of nitrite (C-C broken, C-N broken), which places the new carbon between the two former ring carbons and gives the tropone.",
+          "source": {
+            "citation": "Y. Chi, J. Liang, X. Wu, Y. Zhang et al. Single-Carbon Atom Insertion into Phenols with Nitroalkanes. J. Am. Chem. Soc. 2026 (published online 3 Nov 2026).",
+            "doi": "10.1021/jacs.6c18259",
+            "type": "methodology",
+            "context": "Table 1 entry 1 and Figure 2 of the methodology paper: 2,6-dimethyl-4-phenylphenol (0.2 mmol) with nitromethane as reagent and cosolvent, Cu(OTf)2 with the diamine ligand L1, Na2CO3 and air, then DBU added to the same flask. These are two separate operations under different conditions; tropone 3 was obtained in 84% isolated yield with more than 50:1 regioselectivity. With AlCl3 added the other ring-reconstruction path dominates and gives the isomeric tropone 4."
+          },
+          "verified": false,
+          "verificationNote": "Written from the details recorded on 2026-12-08 from a reading with the user's institutional access (main text with Table 1 and its footnote, Figure 1d with the proposed stepwise oxidation and Figure 2 with the scope; SI not read). The paper draws Int-B; the cyclopropane-fused dienolate of step 2 is drawn here from the authors' description of the ring reconstruction (path a of Figure 1d) and should be checked by a chemist, together with the regiochemistry of the product tropone (2,7-dimethyl-5-phenyl). The identity of the diamine ligand L1 was not recorded. Substrate matches PubChem by connectivity (CID 9794200); nitromethane CID 6375, Cu(OTf)2 CID 2734996, Na2CO3 CID 10340, DBU CID 81184; the tropone and the intermediates have no PubChem entry.",
+          "substrate": {
+            "label": "2,6-dimethyl-4-phenylphenol (0.2 mmol)",
+            "smiles": "Cc1cc(-c2ccccc2)cc(C)c1O"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "nitromethane (0.25 mL)",
+                  "smiles": "C[N+](=O)[O-]"
+                },
+                {
+                  "text": "Cu(OTf)2 (10 mol %)"
+                },
+                {
+                  "text": "diamine ligand L1 (12 mol %)",
+                  "uncommon": true
+                },
+                {
+                  "text": "Na2CO3 (1.5 equiv)"
+                },
+                {
+                  "text": "air (1 atm)"
+                }
+              ],
+              "conditions": "CH2Cl2/THF, 30 °C, 14-24 h",
+              "intermediates": [
+                {
+                  "label": "dearomatized cyclohexa-2,4-dienone Int-B, carrying the nitromethyl group on the carbon next to the carbonyl",
+                  "forms": [
+                    "O=C1C(C)(C[N+](=O)[O-])C=C(c2ccccc2)C=C1C"
+                  ],
+                  "hint": [
+                    4,
+                    8
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "DBU (1.5 equiv)"
+                }
+              ],
+              "conditions": "THF, 40 °C, 6-12 h",
+              "intermediates": [
+                {
+                  "label": "cyclopropane-fused dienolate from addition of the nitronate carbon to the far end of the dienone",
+                  "forms": [
+                    "[O-]C1=C(C)C=C(c2ccccc2)C3C1(C)C3[N+](=O)[O-]"
+                  ],
+                  "hint": [
+                    12,
+                    13,
+                    15
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "tropone 3",
+            "smiles": "O=C1C(C)=CC=C(c2ccccc2)C=C1C"
+          },
+          "byproducts": "nitrite (as its DBU salt); water from the aerobic oxidation",
+          "mechanismRefs": "J. Am. Chem. Soc. 2026, DOI 10.1021/jacs.6c18259, Figure 1d (proposed stepwise oxidation, Int-A, TS-A, Int-B and paths a and b) and Table 1.",
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 2
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "nitromethane (0.25 mL)",
+              "atom": 0
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "nitromethane (0.25 mL)",
+              "atom": 1
+            }
+          ],
+          "layouts": {
+            "[O-]C1=C(C)C=C(c2ccccc2)C3C1(C)C3[N+](=O)[O-]": [
+              [
+                0.554,
+                -2.718
+              ],
+              [
+                0.555,
+                -1.718
+              ],
+              [
+                1.421,
+                -1.219
+              ],
+              [
+                2.287,
+                -1.719
+              ],
+              [
+                1.422,
+                -0.219
+              ],
+              [
+                0.556,
+                0.282
+              ],
+              [
+                0.557,
+                1.282
+              ],
+              [
+                -0.309,
+                1.783
+              ],
+              [
+                -0.308,
+                2.783
+              ],
+              [
+                0.558,
+                3.282
+              ],
+              [
+                1.424,
+                2.781
+              ],
+              [
+                1.423,
+                1.781
+              ],
+              [
+                -0.31,
+                -0.217
+              ],
+              [
+                -0.311,
+                -1.217
+              ],
+              [
+                -0.812,
+                -2.083
+              ],
+              [
+                -1.177,
+                -0.717
+              ],
+              [
+                -2.177,
+                -0.716
+              ],
+              [
+                -2.676,
+                0.151
+              ],
+              [
+                -2.677,
+                -1.581
+              ]
+            ]
+          },
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 4,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              4.5,
+              5.5
+            ],
+            "uncommonReagents": 1,
+            "score": 11.0
           }
         }
       ]
