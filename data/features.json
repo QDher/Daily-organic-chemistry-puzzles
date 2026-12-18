@@ -6160,6 +6160,137 @@
    "heavyAtomChange": -3,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "anie2026-barton-mccombie-deoxygenation-kaurenoic",
+   "date": "2026-12-24",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Reduction, thioacylation and Barton-McCombie deoxygenation. Step 1: borohydride adds hydride to the ring ketone (C-O pi broken, C-H formed), leaving the methyl ester and the acetate untouched. Step 2: the secondary alcohol adds to the thiocarbonyl of thiocarbonyldiimidazole and imidazole leaves (O-C formed, C-N broken), giving the O-thiocarbonyl imidazolide. Step 3: the tributyltin radical from AIBN adds to the sulfur; beta-scission of the resulting adduct breaks the C-O bond and releases the secondary carbon radical, which takes a hydrogen atom from tributyltin hydride (C-H formed), so the carbon that carried the oxygen now carries only hydrogens.",
+   "source": "anie",
+   "sourceYear": 2026,
+   "steps": 3,
+   "intermediates": 3,
+   "forms": 3,
+   "stepLevels": [
+    "undergraduate",
+    "graduate",
+    "graduate"
+   ],
+   "reagents": 5,
+   "reagentsWithSmiles": 4,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 6.5,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 28,
+    "rings": 4,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 7,
+    "fsp3": 0.78,
+    "mw": 388.2
+   },
+   "product": {
+    "heavyAtoms": 27,
+    "rings": 4,
+    "aromaticRings": 0,
+    "heteroatoms": 4,
+    "stereocentres": 7,
+    "fsp3": 0.83,
+    "mw": 374.2
+   },
+   "heavyAtomChange": -1,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-caglioti-kabalka-reductive-transposition-diisocyanoadociane",
+   "date": "2026-12-24",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Caglioti reduction in the Kabalka modification (reductive transposition of an enone), then saponification. Step 1: the tosylhydrazide condenses with the ketone (C-O broken, C-N formed) to give the tosylhydrazone of the enone. Step 2: catecholborane delivers hydride to the carbon of the C=N bond from the convex face (C-H formed), giving the N-tosylhydrazine. Step 3: acetate removes the N-H proton and the sulfinate leaves (N-S broken), giving the allylic diazene; a retro-ene reaction then delivers the diazene hydrogen to the far end of the alkene with loss of dinitrogen (C-H formed, C-N broken), so the double bond moves one position along the ring. Step 4: hydroxide adds to the benzoate carbonyl and the alkoxide leaves (C-O broken), freeing the primary alcohol.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 4,
+   "intermediates": 5,
+   "forms": 5,
+   "stepLevels": [
+    "undergraduate",
+    "graduate",
+    "specialized",
+    "undergraduate"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 1,
+   "hints": 3,
+   "difficultyScore": 11,
+   "sigmaBondEvents": 6,
+   "substrate": {
+    "heavyAtoms": 29,
+    "rings": 4,
+    "aromaticRings": 1,
+    "heteroatoms": 3,
+    "stereocentres": 6,
+    "fsp3": 0.54,
+    "mw": 392.2
+   },
+   "product": {
+    "heavyAtoms": 20,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 7,
+    "fsp3": 0.79,
+    "mw": 274.2
+   },
+   "heavyAtomChange": -9,
+   "ringChange": -1,
+   "verified": false
+  },
+  {
+   "id": "os1923-hofmann-rearrangement-acetamide-methylamine",
+   "date": "2026-12-24",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Hofmann rearrangement. Hydroxide removes an N-H proton and the amide nitrogen attacks bromine (N-Br formed), giving the N-bromoamide; a second deprotonation gives the anion, from which bromide leaves as the carbon substituent migrates from the carbonyl carbon to nitrogen (C-C broken, C-N formed, N-Br broken), so the isocyanate is formed without a free nitrene. Water adds to the isocyanate (O-C formed) to give the carbamic acid, which loses carbon dioxide (C-C broken) to leave the amine with one carbon less.",
+   "source": "os",
+   "sourceYear": 1923,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 5,
+   "stepLevels": [
+    "undergraduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 1,
+   "sigmaBondEvents": 6,
+   "substrate": {
+    "heavyAtoms": 4,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.5,
+    "mw": 59
+   },
+   "product": {
+    "heavyAtoms": 2,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 1,
+    "mw": 31
+   },
+   "heavyAtomChange": -2,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }
