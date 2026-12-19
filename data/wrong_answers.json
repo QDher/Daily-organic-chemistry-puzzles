@@ -105,6 +105,23 @@
    },
    "examples": []
   },
+  "jacs2026-amine-catalysed-intramolecular-aldol-cyclopentenal-asperterpenoid": {
+   "rejected": 3,
+   "visitors": 4,
+   "categories": {
+    "fragment_difference": 2,
+    "same_skeleton": 2
+   },
+   "examples": [
+    {
+     "smiles": "CC(C)C1CCC2(C)CCC3(C)CC4(O)C(C=O)CCC4C4(C)CC4C3C12",
+     "visitors": 2,
+     "category": "fragment_difference (+H2O)",
+     "nearest": "product",
+     "similarity": 0.63
+    }
+   ]
+  },
   "jacs2026-barton-iododecarboxylation-bridgehead-iodide-aconicarmichinium": {
    "rejected": 3,
    "visitors": 3,
@@ -434,15 +451,6 @@
    "visitors": 2,
    "categories": {
     "fragment_difference": 2
-   },
-   "examples": []
-  },
-  "os1950-hofmann-rearrangement-nicotinamide-aminopyridine": {
-   "rejected": 2,
-   "visitors": 2,
-   "categories": {
-    "same_skeleton": 1,
-    "fragment_difference": 1
    },
    "examples": []
   },

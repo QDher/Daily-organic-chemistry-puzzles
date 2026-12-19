@@ -6,341 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-15",
-      "problems": [
-        {
-          "id": "os1972-borch-reductive-amination-dimethylcyclohexylamine",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Reductive amination with sodium cyanoborohydride: dimethylamine adds to the carbonyl carbon of cyclohexanone (C–N formed) to give the carbinolamine (hemiaminal); loss of water (C–O broken) gives the N,N-dimethyliminium ion, which is reduced by hydride from NaBH₃CN much faster than the ketone (C–H formed), giving N,N-dimethylcyclohexylamine",
-          "source": {
-            "citation": "R. F. Borch. Reductive Amination with Sodium Cyanoborohydride: N,N-Dimethylcyclohexylamine. Org. Synth. 1972, 52, 124 (Coll. Vol. 6, 499).",
-            "doi": "10.15227/orgsyn.052.0124",
-            "context": "Organic Syntheses procedure for the one-pot reductive amination of cyclohexanone with dimethylamine hydrochloride and sodium cyanoborohydride in methanol, the standard example of the Borch reductive amination."
-          },
-          "verified": false,
-          "verificationNote": "Procedure not read in this run (orgsyn.org is not reachable from the run's network); the title, volume and page were checked on Crossref (DOI 10.15227/orgsyn.052.0124: 'Reductive amination with sodium cyanoborohydride: N,N-dimethylcyclohexylamine', Org. Synth. 1972, 52, 124). Substrate, amine and product follow from the title; the conditions shown (methanol, room temperature) are as remembered and amounts, time, the base used to buffer the amine salt and the work-up were not read: a chemist should check them against the procedure. Intermediates follow the textbook mechanism of reductive amination (Clayden ch. 11; Borch, Bernstein, Durst, J. Am. Chem. Soc. 1971). PubChem (InChIKey connectivity layer): cyclohexanone matches CID 7967, dimethylamine CID 674, N,N-dimethylcyclohexylamine CID 7415.",
-          "substrate": {
-            "label": "Cyclohexanone",
-            "smiles": "O=C1CCCCC1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "Dimethylamine hydrochloride (Me₂NH·HCl)",
-                  "smiles": "CNC"
-                },
-                {
-                  "text": "NaBH₃CN"
-                }
-              ],
-              "conditions": "MeOH, rt",
-              "intermediates": [
-                {
-                  "label": "Carbinolamine (hemiaminal): dimethylamine adds to the carbonyl carbon (C–N formed)",
-                  "forms": [
-                    "CN(C)C1(O)CCCCC1"
-                  ],
-                  "hint": [
-                    3,
-                    4
-                  ]
-                },
-                {
-                  "label": "N,N-Dimethyliminium ion after protonation of the OH and loss of water (C–O broken)",
-                  "forms": [
-                    "C[N+](C)=C1CCCCC1",
-                    "CN(C)[C+]1CCCCC1"
-                  ],
-                  "hint": [
-                    1
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "N,N-Dimethylcyclohexylamine (hydride from NaBH₃CN added to the iminium carbon)",
-            "smiles": "CN(C)C1CCCCC1"
-          },
-          "byproducts": "H₂O; boron and cyanide-containing salts",
-          "mechanismRefs": [
-            "R. F. Borch, M. D. Bernstein, H. D. Durst, J. Am. Chem. Soc. 1971, 93, 2897 (cyanohydridoborate anion as a selective reducing agent; iminium ions reduced faster than ketones at pH 6–8).",
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 11 (imines and iminium ions; reductive amination with NaBH₃CN)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Dimethylamine hydrochloride (Me₂NH·HCl)",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 2,
-            "sigmaBondEvents": 2,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 1
-          }
-        },
-        {
-          "id": "os1970-wolff-rearrangement-silver-benzoate-naphthylacetate",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "courseRef": "Kürti–Czakó, Strategic Applications of Named Reactions in Organic Synthesis (2005), entries \"Wolff rearrangement\" and \"Arndt–Eistert homologation\"; Carey–Sundberg, Advanced Organic Chemistry Part B, 5th ed., ch. 10 (reactions of carbenes: Wolff rearrangement of α-diazo ketones)",
-          "reaction": "Wolff rearrangement (second stage of the Arndt–Eistert homologation, silver benzoate/triethylamine conditions): silver(I) promotes loss of N₂ from the α-diazo ketone (C–N broken) to give an α-oxo carbene (silver carbenoid); the naphthyl group migrates from the carbonyl carbon to the carbene carbon (C–C broken and formed), giving 1-naphthylketene; ethanol adds to the ketene carbonyl carbon (C–O formed), and the ester enol tautomerizes to ethyl 1-naphthylacetate",
-          "source": {
-            "citation": "V. Lee, M. S. Newman. Ethyl 1-Naphthylacetate. Org. Synth. 1970, 50, 77 (Coll. Vol. 6, 613).",
-            "doi": "10.15227/orgsyn.050.0077",
-            "context": "Organic Syntheses procedure for the one-carbon homologation of 1-naphthoic acid: 1-naphthoyl chloride is converted with diazomethane into 1-(diazoacetyl)naphthalene, which is then rearranged in boiling absolute ethanol with a solution of silver benzoate in triethylamine to ethyl 1-naphthylacetate. Only the second operation (from the isolated diazo ketone) is the problem."
-          },
-          "verified": false,
-          "verificationNote": "Procedure not read in this run (orgsyn.org is not reachable from the run's network); the title, volume and page were checked on Crossref (DOI 10.15227/orgsyn.050.0077: 'Ethyl 1-naphthylacetate', Org. Synth. 1970, 50, 77). The attribution to V. Lee and M. S. Newman, the route through 1-(diazoacetyl)naphthalene and the silver benzoate/triethylamine conditions in ethanol (Newman and Beal, J. Am. Chem. Soc. 1950, 72, 5163) are as remembered: a chemist should check authors, amounts, temperature and work-up against the procedure. The α-oxo carbene is drawn as a free carbene; with silver(I) it may be a silver carbenoid, and a concerted loss of N₂ with migration is also discussed in the literature (Kürti–Czakó). PubChem (InChIKey connectivity layer): 2-diazo-1-(naphthalen-1-yl)ethan-1-one matches CID 73176926 (found by name \"2-diazo-1-naphthalen-1-ylethanone\"), ethanol CID 702, ethyl 1-naphthylacetate CID 62428.",
-          "substrate": {
-            "label": "1-(Diazoacetyl)naphthalene (2-diazo-1-(naphthalen-1-yl)ethan-1-one)",
-            "smiles": "[N-]=[N+]=CC(=O)c1cccc2ccccc12"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "Absolute EtOH",
-                  "smiles": "CCO"
-                },
-                {
-                  "text": "Silver benzoate (cat.) in Et₃N"
-                }
-              ],
-              "conditions": "EtOH, reflux; the silver benzoate/Et₃N solution added in portions",
-              "intermediates": [
-                {
-                  "label": "α-Oxo carbene (or silver carbenoid) after loss of N₂ (C–N broken)",
-                  "forms": [
-                    "O=C([CH])c1cccc2ccccc12"
-                  ],
-                  "hint": [
-                    0,
-                    2
-                  ]
-                },
-                {
-                  "label": "1-Naphthylketene: the naphthyl group migrates from the carbonyl carbon to the carbene carbon (C–C broken and formed)",
-                  "forms": [
-                    "O=C=Cc1cccc2ccccc12"
-                  ],
-                  "hint": [
-                    1
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Ethyl 1-naphthylacetate (ethanol added to the ketene carbonyl carbon, C–O formed; the enol of the ester tautomerizes)",
-            "smiles": "CCOC(=O)Cc1cccc2ccccc12"
-          },
-          "byproducts": "N₂",
-          "mechanismRefs": [
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Wolff rearrangement; Arndt–Eistert homologation).",
-            "M. S. Newman, P. F. Beal, J. Am. Chem. Soc. 1950, 72, 5163 (silver benzoate–triethylamine as catalyst for the Wolff rearrangement of diazo ketones in alcohols).",
-            "W. Kirmse, Eur. J. Org. Chem. 2002, 2193 (100 years of the Wolff rearrangement: mechanism, carbene and concerted pathways)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 3
-            },
-            {
-              "transition": "product",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Absolute EtOH",
-              "atom": 2
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 2,
-            "sigmaBondEvents": 4,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              4
-            ],
-            "uncommonReagents": 0,
-            "score": 4
-          }
-        },
-        {
-          "id": "jacs2026-et2zn-o2-epoxidation-bisiodozinciomethane-cyclopropanol-stemocurtisine",
-          "level": "advanced",
-          "textbookLevel": "specialized",
-          "reaction": "Two consecutive operations of Scheme 1. (1) Nucleophilic epoxidation of the γ-silyloxy enone with Et₂Zn/O₂: O₂ inserts into a Zn–Et bond to give an ethylperoxyzinc species, whose peroxide oxygen adds to the β-carbon of the enone (C–O formed), giving a zinc enolate bearing a β-ethylperoxy group; the enolate α-carbon then displaces ethoxide from the peroxide (C–O formed, O–O broken), giving the α,β-epoxy ketone. (2) Cyclopropanol formation with bis(iodozincio)methane: the gem-dizinc reagent adds to the ketone (C–C formed), giving a zinc alkoxide that carries a CH₂–ZnI group; this carbanion opens the epoxide at the α-carbon with inversion (3-exo-tet ring closure: C–C formed, C–O broken), giving the cyclopropanol with a free secondary alcohol on the former β-carbon (C10a) after work-up",
-          "source": {
-            "citation": "M. Zhang, H. Yu, X. Huang, M. Dai. Total Synthesis of (±)-Stemocurtisine via Catalytic Carbonylation. J. Am. Chem. Soc. 2026, 148, 37600–37605.",
-            "doi": "10.1021/jacs.6c12593",
-            "context": "Scheme 1, preparation of the cyclopropanol substrate for the Pd-catalysed carbonylative lactonization: the TBDPS-protected γ-hydroxy enone 23a (from cross metathesis of enone 20 with allylic alcohol 21) is epoxidised with diethylzinc and oxygen (Yamamoto's method; dr 3.3:1) to the α,β-epoxy ketone 24a, which is treated with freshly generated bis(iodozincio)methane (Matsubara's method) to give a 3.1:1 mixture of cyclopropanols (73%), 25a being the major isomer. These are two separate, consecutive operations (24a is isolated); conditions are given for each."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, PMC13564418); schemes and SI not seen, so amounts, solvents and temperatures are not given here. Structures were reconstructed from the text and from the structure of stemocurtisine used for the two earlier problems from this paper (furofuranone core with two 3-(benzyloxy)propyl chains): the substrate is taken as 1,10-bis(benzyloxy)-7-(TBDPS-oxy)dec-5-en-4-one (enone 20 = 6-(benzyloxy)hex-1-en-3-one, allylic alcohol 21 = 6-(benzyloxy)hex-1-en-3-ol), which leads to the cyclopropanol and, after desilylation and carbonylative lactonization, to the furofuranone with the C10a alcohol. A chemist should check the chain lengths, the positions of the benzyloxy groups and the protecting group of 23a against Scheme 1 and the SI. Intermediates of step 1 follow the mechanism of Et₂Zn/O₂ nucleophilic epoxidation (alkylperoxyzinc conjugate addition, then ring closure; Enders 1996), not described in the paper; step 2 follows the 1,2-addition/epoxide-opening cascade stated in the paper. Paper published online 2026-08-25 (Crossref). PubChem (InChIKey connectivity layer): diethylzinc matches CID 101667988, O₂ CID 977; the substrate enone and the cyclopropanol have no PubChem entry (CID 0); bis(iodozincio)methane could not be standardized by PubChem (no comparison).",
-          "substrate": {
-            "label": "TBDPS-protected γ-hydroxy enone 23a (two 3-(benzyloxy)propyl chains)",
-            "smiles": "O=C(CCCOCc1ccccc1)C=CC(O[Si](c1ccccc1)(c1ccccc1)C(C)(C)C)CCCOCc1ccccc1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "Et₂Zn",
-                  "smiles": "CC[Zn]CC"
-                },
-                {
-                  "text": "O₂",
-                  "smiles": "O=O"
-                }
-              ],
-              "conditions": "see SI (Et₂Zn/O₂ conditions of Yamamoto)",
-              "intermediates": [
-                {
-                  "label": "Zinc enolate with a β-ethylperoxy group: the ethylperoxyzinc species (from O₂ insertion into Zn–Et) adds its peroxide oxygen to the enone β-carbon (C–O formed)",
-                  "forms": [
-                    "[O-]C(CCCOCc1ccccc1)=CC(OOCC)C(O[Si](c1ccccc1)(c1ccccc1)C(C)(C)C)CCCOCc1ccccc1",
-                    "O=C(CCCOCc1ccccc1)CC(OOCC)C(O[Si](c1ccccc1)(c1ccccc1)C(C)(C)C)CCCOCc1ccccc1"
-                  ],
-                  "hint": [
-                    13,
-                    15,
-                    16
-                  ]
-                },
-                {
-                  "label": "α,β-Epoxy ketone 24a (isolated): the enolate α-carbon displaces ethoxide from the peroxide (C–O formed, O–O broken)",
-                  "forms": [
-                    "O=C(CCCOCc1ccccc1)C1OC1C(O[Si](c1ccccc1)(c1ccccc1)C(C)(C)C)CCCOCc1ccccc1"
-                  ],
-                  "hint": [
-                    0
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "specialized",
-              "reagents": [
-                {
-                  "text": "Bis(iodozincio)methane, CH₂(ZnI)₂ (freshly prepared)",
-                  "smiles": "I[Zn]C[Zn]I",
-                  "uncommon": true
-                }
-              ],
-              "conditions": "isolated 24a; THF (see SI)",
-              "intermediates": [
-                {
-                  "label": "1,2-Adduct: the gem-dizinc reagent adds to the ketone carbonyl (C–C formed), giving a zinc alkoxide carrying a CH₂–ZnI group",
-                  "forms": [
-                    "I[Zn]CC(O[Zn]I)(CCCOCc1ccccc1)C1OC1C(O[Si](c1ccccc1)(c1ccccc1)C(C)(C)C)CCCOCc1ccccc1",
-                    "[CH2-]C([O-])(CCCOCc1ccccc1)C1OC1C(O[Si](c1ccccc1)(c1ccccc1)C(C)(C)C)CCCOCc1ccccc1"
-                  ],
-                  "hint": [
-                    2,
-                    5,
-                    18
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Cyclopropanol 25a with the free secondary alcohol at C10a (CH₂–Zn carbanion opens the epoxide at the α-carbon: C–C formed, C–O broken; alkoxides protonated on work-up)",
-            "smiles": "OC2(CCCOCc1ccccc1)CC2C(O)C(O[Si](c1ccccc1)(c1ccccc1)C(C)(C)C)CCCOCc1ccccc1"
-          },
-          "byproducts": "EtOZn species (step 1); zinc iodide/zinc alkoxide salts (step 2)",
-          "mechanismRefs": [
-            "M. Zhang, H. Yu, X. Huang, M. Dai, J. Am. Chem. Soc. 2026, 148, 37600 (cascade of 1,2-addition and stereospecific epoxide ring opening with bis(iodozincio)methane, described in the text).",
-            "S. Matsubara et al., bis(iodozincio)methane: preparation and reactions with carbonyl compounds and α,β-epoxy ketones giving cyclopropanols (cited in the paper as Matsubara's method).",
-            "D. Enders, J. Zhu, G. Raabe, Angew. Chem. Int. Ed. Engl. 1996, 35, 1725 (Et₂Zn/O₂ epoxidation of enones: alkylperoxyzinc species, conjugate addition, ring closure of the zinc enolate).",
-            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., ch. 12 (nucleophilic epoxidation of α,β-unsaturated carbonyl compounds)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 13
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "O₂",
-              "atom": 0
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "Bis(iodozincio)methane, CH₂(ZnI)₂ (freshly prepared)",
-              "atom": 1
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "Bis(iodozincio)methane, CH₂(ZnI)₂ (freshly prepared)",
-              "atom": 2
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "Bis(iodozincio)methane, CH₂(ZnI)₂ (freshly prepared)",
-              "atom": 3
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 3,
-            "sigmaBondEvents": 12,
-            "textbookLevel": "specialized",
-            "stepScores": [
-              4.5,
-              7.5
-            ],
-            "uncommonReagents": 1,
-            "score": 13
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-16",
       "problems": [
         {
@@ -15684,6 +15349,372 @@
               1
             ],
             "uncommonReagents": 1,
+            "score": 11
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "problems": [
+        {
+          "id": "os1925-pinacol-rearrangement-pinacolone",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Pinacol rearrangement. Sulfuric acid protonates one hydroxyl of the diol; water leaves (C–O broken) to give the tertiary carbocation, which is stabilised by the neighbouring oxygen only after a group has moved. One methyl group migrates with its bonding pair from the carbon carrying the hydroxyl to the cationic carbon (C–C broken, C–C formed); the positive charge ends up on the carbon that bears the oxygen, so the cation is an oxocarbenium ion. Loss of the proton from oxygen gives 3,3-dimethylbutan-2-one (pinacolone), in which the carbonyl sits next to the new quaternary carbon.",
+          "source": {
+            "citation": "G. A. Hill, E. W. Flosdorf. Pinacolone. Org. Synth. 1925, 5, 91 (Coll. Vol. 1, 462).",
+            "doi": "10.15227/orgsyn.005.0091",
+            "context": "Organic Syntheses procedure: pinacol hydrate is heated with dilute sulfuric acid and the ketone is distilled from the reaction mixture as it is formed, then dried and redistilled."
+          },
+          "verified": false,
+          "verificationNote": "The procedure page on orgsyn.org was not read (earlier runs found it refuses automated access); title, volume, page and year were checked on Crossref (DOI 10.15227/orgsyn.005.0091, 'PINACOLONE', Org. Synth. 1925, 5, 91) and the authors on the Crossref record of the collected-volume reprint (10.1002/0471264180.os005.29). The acid concentration, the amounts and the distillation details are written from the standard form of this preparation and from memory: a chemist should check them against the procedure. The intermediates are the textbook mechanism (Clayden ch. 36; Klein; Carey–Sundberg B ch. 10): the tertiary carbocation and, after the 1,2-methyl shift, the oxocarbenium ion; the protonated diol is not drawn, since it differs from the substrate only by a proton. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-18): pinacol matches CID 6425 and pinacolone CID 6416.",
+          "substrate": {
+            "label": "2,3-Dimethylbutane-2,3-diol",
+            "smiles": "OC(C)(C)C(C)(C)O"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Sulfuric acid (dilute aqueous)",
+                  "smiles": "OS(=O)(=O)O"
+                }
+              ],
+              "conditions": "Heated, the volatile product distilled from the mixture as it forms; the distillate dried and redistilled",
+              "intermediates": [
+                {
+                  "label": "Tertiary carbocation after loss of water (C–O broken); a methyl group on the carbon bearing the hydroxyl moves to the cationic carbon next (C–C broken, C–C formed)",
+                  "forms": [
+                    "C[C+](C)C(C)(C)O"
+                  ],
+                  "hint": [
+                    1,
+                    3,
+                    5
+                  ]
+                },
+                {
+                  "label": "Oxocarbenium ion after the 1,2-methyl shift: the charge now sits on the carbon bearing the oxygen, next to the new quaternary carbon; loss of the O–H proton gives the ketone",
+                  "forms": [
+                    "CC(C)(C)[C+](C)O"
+                  ],
+                  "hint": [
+                    4,
+                    6
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "3,3-Dimethylbutan-2-one",
+            "smiles": "CC(=O)C(C)(C)C"
+          },
+          "byproducts": "Water (the acid is regenerated)",
+          "mechanismRefs": [
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, chapter 36 (the pinacol rearrangement; 1,2-shifts to carbocations).",
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 10 (carbocation rearrangements)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 4
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 6
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 3,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 1
+          }
+        },
+        {
+          "id": "anie2026-alpha-methylenation-diels-alder-spiro-penostatin",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, Mannich reaction and Diels–Alder reaction entries; F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 2 (Mannich reaction, α-methylenation of ketones) and chapter 6 (Lewis-acid-catalysed Diels–Alder reactions).",
+          "reaction": "Two consecutive operations (separate operations; the exocyclic enone is used as a solution and never concentrated). 1) α-Methylenation by a Mannich reaction and elimination: the secondary ammonium salt condenses with formaldehyde to the iminium ion, the enol of the ketone attacks it at the α-carbon that carries two hydrogens (C–C formed), and the β-amino ketone then loses the amine (C–N broken) to give the exocyclic enone. 2) Diels–Alder reaction: zinc chloride binds the enone carbonyl and 2-methylcyclopentadiene adds across the exocyclic C=C (two C–C formed), giving the spiro norbornene adduct with the new quaternary centre next to the ketone.",
+          "source": {
+            "citation": "Total Synthesis of (−)-Penostatins G, B and C Featuring an Intramolecular oxa-Diels–Alder Reaction of a Cyclic Tricarbonyl Precursor. Angew. Chem. Int. Ed. 2026 (published online 28 Sep 2026).",
+            "doi": "10.1002/anie.5853261",
+            "context": "Scheme 2: the acetonide-protected cyclopentanone 6 is heated in THF with paraformaldehyde (4 equiv), diisopropylammonium trifluoroacetate (1 equiv) and diisopropylamine (0.5 equiv); the solution of enone 7 is then treated at −78 °C in CH2Cl2 with 2-methylcyclopenta-1,3-diene (4 equiv, a 6:1 mixture with the 1-methyl isomer) and ZnCl2 (1 equiv), giving cycloadduct 8 in 51% over the two operations (X-ray, CCDC 2514417). These are two separate operations, each with its own conditions."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-04 (main text with Table 1, Scheme 2 and Scheme 3 images, SI pages S3–S5: procedures for 7 and 8). The paper itself was not opened in this run. Structures are drawn without stereochemistry: the paper obtains the anti-exo adduct, and 10% of the endo adduct and traces of the isomer from the 1-methyl diene are also formed, so the drawn product is the major one only. A chemist should check the acetonide-fused cyclopentanone of the substrate and the ring fusion and methyl position of the cycloadduct. The β-amino ketone is the established mechanism of the Mannich methylenation and is not drawn in the paper. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-18): the substrate matches CID 57620276, formaldehyde CID 712, diisopropylamine CID 7912 and 2-methylcyclopenta-1,3-diene CID 138026; the enone and the cycloadduct have no PubChem entry with this connectivity.",
+          "substrate": {
+            "label": "Acetonide-protected cyclopentanone (C8H12O3)",
+            "smiles": "O=C1CCC2OC(C)(C)OC12"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Paraformaldehyde (4 equiv)",
+                  "smiles": "C=O"
+                },
+                {
+                  "text": "Diisopropylammonium trifluoroacetate (1 equiv)"
+                },
+                {
+                  "text": "Diisopropylamine (0.5 equiv)",
+                  "smiles": "CC(C)NC(C)C"
+                }
+              ],
+              "conditions": "THF, reflux 2.5 h, then room temperature 3 h; the solution is carried on without concentration",
+              "intermediates": [
+                {
+                  "label": "β-Amino ketone from the Mannich reaction: the α-carbon has attacked the iminium carbon (C–C formed); the amine leaves from the β-position next (C–N broken) and the α-hydrogen is removed",
+                  "forms": [
+                    "O=C1C(CN(C(C)C)C(C)C)CC2OC(C)(C)OC12",
+                    "O=C1C(C[N+](C)(C(C)C)C(C)C)CC2OC(C)(C)OC12"
+                  ],
+                  "hint": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "label": "Exocyclic enone (the species carried on in solution): its C=C is the dienophile of the next step, where two new C–C bonds close the bicyclic ring on the carbon bearing the carbonyl",
+                  "forms": [
+                    "O=C1C(=C)CC2OC(C)(C)OC12"
+                  ],
+                  "hint": [
+                    2
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "2-Methylcyclopenta-1,3-diene (4 equiv, a 6:1 mixture with 1-methylcyclopenta-1,3-diene)",
+                  "smiles": "CC1=CCC=C1"
+                },
+                {
+                  "text": "Zinc chloride (1 equiv)"
+                }
+              ],
+              "conditions": "CH2Cl2, −78 °C, 4 h, then saturated aqueous NaHCO3",
+              "intermediates": []
+            }
+          ],
+          "product": {
+            "label": "Spiro cycloadduct (C15H20O3)",
+            "smiles": "O=C1C2(CC3C(C)=CC2C3)CC2OC(C)(C)OC12"
+          },
+          "byproducts": "Diisopropylamine and water in the first operation",
+          "mechanismRefs": [
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 2.3 (Mannich reaction; α-methylenation of ketones with formaldehyde and a secondary amine) and chapter 6.1 (Diels–Alder reaction, Lewis acid catalysis).",
+            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Mannich reaction; Diels–Alder reaction).",
+            "Total Synthesis of (−)-Penostatins G, B and C, Angew. Chem. Int. Ed. 2026, DOI 10.1002/anie.5853261, Scheme 2 and SI S4–S5 (structures and conditions of the two operations)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 2
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "2-Methylcyclopenta-1,3-diene (4 equiv, a 6:1 mixture with 1-methylcyclopenta-1,3-diene)",
+              "atom": 2
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "2-Methylcyclopenta-1,3-diene (4 equiv, a 6:1 mixture with 1-methylcyclopenta-1,3-diene)",
+              "atom": 4
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 5,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              3.5,
+              3
+            ],
+            "uncommonReagents": 0,
+            "score": 6.5
+          }
+        },
+        {
+          "id": "jacs2026-thiourea-thiirane-benzoyl-iodide-opening-mutanolin",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Two consecutive operations of the route (separate operations; the thiirane is isolated). 1) Thiourea converts the epoxide into the thiirane: the sulfur attacks the less hindered epoxide carbon (S–C formed, C–O broken) to give an alkoxide isothiouronium zwitterion; the alkoxide closes on the isothiouronium carbon (O–C formed) to a cyclic oxathiolane adduct, which collapses when the sulfur attacks the carbon bearing the oxygen (S–C formed, C–O broken), expelling urea and inverting that carbon. 2) Benzoyl chloride acylates the thiirane sulfur (S–C formed) to a benzoyl thiiranium ion, and iodide opens that ring at the terminal carbon (C–I formed, C–S broken), leaving the primary iodide with the secondary thiobenzoate; the hindered pyridine takes up the HCl.",
+          "source": {
+            "citation": "Total Synthesis and Structure Determination of Mutanolins Detected in a Human Oral Microbiome Symbiont. J. Am. Chem. Soc. 2026 (published online 24 Sep 2026).",
+            "doi": "10.1021/jacs.6c12634",
+            "context": "Scheme 1: epoxide (±)-syn-3 is heated with thiourea in MeOH at 60 °C for 6 h to the thiirane (±)-anti-4 (83%); the isolated thiirane is then treated with benzoyl chloride, sodium iodide and 2,6-di-tert-butyl-4-methylpyridine in MeCN/CH2Cl2 from −20 °C to room temperature for 2 h, giving the iodo thiobenzoate (±)-anti-5 (95%). These are two separate operations, each with its own conditions, not a one-pot sequence."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading with institutional access on 2026-12-08 (main text, Results and Discussion; Scheme 1 image and its footnote a); the paper itself was not opened in this run. Amounts of the reagents are not recorded there, so only solvents, temperatures and times are given. Substrate, thiirane and product are the structures drawn in Scheme 1, without stereochemistry (the material is racemic at this stage and the thiourea step inverts one centre); a chemist should check the ketal, the nonyl chain and the benzyl ester of the substrate and that the iodide and the thiobenzoate sit as drawn. The zwitterion, the oxathiolane adduct and the benzoyl thiiranium ion are the established mechanisms of these two transformations and are not drawn in the paper. PubChem (RDKit vs PubChem, 2026-12-18): thiourea matches CID 2723790, benzoyl chloride CID 7412, sodium iodide CID 5238 and 2,6-di-tert-butyl-4-methylpyridine CID 98898; substrate, thiirane and product have no PubChem entry with this connectivity.",
+          "substrate": {
+            "label": "Benzyl ester epoxide (C23H34O5)",
+            "smiles": "O=C(OCc1ccccc1)C(C1CO1)C1(CCCCCCCCC)OCCO1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Thiourea",
+                  "smiles": "NC(N)=S"
+                }
+              ],
+              "conditions": "MeOH, 60 °C, 6 h",
+              "intermediates": [
+                {
+                  "label": "Zwitterion: sulfur has attacked the terminal epoxide carbon (S–C formed, C–O broken); the alkoxide adds to the isothiouronium carbon next (O–C formed)",
+                  "forms": [
+                    "NC(N)=[S+]CC([O-])C(C(=O)OCc1ccccc1)C1(CCCCCCCCC)OCCO1",
+                    "NC(=N)[S+]CC([O-])C(C(=O)OCc1ccccc1)C1(CCCCCCCCC)OCCO1"
+                  ],
+                  "hint": [
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "label": "Cyclic oxathiolane adduct: the alkoxide oxygen and the sulfur are bound to the same carbon; the sulfur now attacks the carbon that carries the oxygen (S–C formed, C–O broken) and urea leaves",
+                  "forms": [
+                    "NC1(N)OC(C(C(=O)OCc2ccccc2)C2(CCCCCCCCC)OCCO2)CS1"
+                  ],
+                  "hint": [
+                    1,
+                    4,
+                    31
+                  ]
+                },
+                {
+                  "label": "Thiirane (the isolated product of the first operation); its sulfur is acylated in the next step",
+                  "forms": [
+                    "O=C(OCc1ccccc1)C(C1CS1)C1(CCCCCCCCC)OCCO1"
+                  ],
+                  "hint": [
+                    13
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "Benzoyl chloride",
+                  "smiles": "O=C(Cl)c1ccccc1"
+                },
+                {
+                  "text": "Sodium iodide",
+                  "smiles": "[Na+].[I-]"
+                },
+                {
+                  "text": "2,6-Di-tert-butyl-4-methylpyridine"
+                }
+              ],
+              "conditions": "MeCN/CH2Cl2, −20 °C to room temperature, 2 h",
+              "intermediates": [
+                {
+                  "label": "Benzoyl thiiranium ion: the sulfur carries the benzoyl group (S–C formed); iodide opens the three-membered ring at the terminal carbon next (C–I formed, C–S broken)",
+                  "forms": [
+                    "O=C(c1ccccc1)[S+]1CC1C(C(=O)OCc1ccccc1)C1(CCCCCCCCC)OCCO1"
+                  ],
+                  "hint": [
+                    8,
+                    9
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Iodo thiobenzoate (C30H39IO5S)",
+            "smiles": "O=C(OCc1ccccc1)C(C(CI)SC(=O)c1ccccc1)C1(CCCCCCCCC)OCCO1"
+          },
+          "byproducts": "Urea in the first operation; sodium chloride and the hydrochloride of the pyridine in the second",
+          "mechanismRefs": [
+            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (epoxide to thiirane with thiourea; episulfonium and thiiranium ions).",
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 3 (nucleophilic opening of epoxides and of three-membered sulfur rings).",
+            "Total Synthesis and Structure Determination of Mutanolins, J. Am. Chem. Soc. 2026, DOI 10.1021/jacs.6c12634, Scheme 1 (structures and conditions of the two operations)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 12
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 13
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Thiourea",
+              "atom": 3
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 11
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Benzoyl chloride",
+              "atom": 1
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Benzoyl chloride",
+              "atom": 2
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 4,
+            "sigmaBondEvents": 10,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              5,
+              6
+            ],
+            "uncommonReagents": 0,
             "score": 11
           }
         }

@@ -1297,6 +1297,49 @@
      "other": 4
     }
    }
+  },
+  {
+   "date": "2026-12-18",
+   "targetDate": "2026-12-25",
+   "store": "ok",
+   "results": 154,
+   "ratings": 38,
+   "remarks": 31,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "note": "Ratings and remarks are unchanged since the run of 2026-12-15 (38 ratings on problems still in the data, 31 remarks); results grew from 152 to 154. The evidence of all 9 observations was recounted from the unchanged ratings: undergraduate 19 ratings mean 3.63, graduate 14 ratings mean 3.71, advanced 5 ratings mean 2.60; no observation was added or promoted. difficulty_summary: no problem reaches 8 answers or 8 votes, so no calibration check was possible. Set of 2026-12-25: the undergraduate problem from a classical Organic Syntheses preparation that could not be opened (conditions from the standard form of the preparation), the graduate and advanced problems from sequences recorded with the user's institutional access (penostatin paper, mutanolins paper).",
+   "tierA": {
+    "applied": [],
+    "skipped": 1
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   },
+   "published": true,
+   "search": {
+    "candidates": 1211,
+    "readable": 404,
+    "readableUnused": 382,
+    "readableMethod": 95,
+    "screened": 15,
+    "read": 0,
+    "open": {
+     "advanced": 79,
+     "graduate": 13,
+     "undergraduate": 0
+    },
+    "rejected": {
+     "used": 2,
+     "notReadable": 0,
+     "shape": 2,
+     "score": 1,
+     "other": 6
+    },
+    "note": "src/discover.py --write printed four WARNING lines (Europe PMC full-text listing and the three Springer journals ran out of their 480 s time budget) and no counts line; the counts above were computed from data/candidates.json. No paper was opened in this run: all three problems come from records already in the queue or from an Organic Syntheses citation checked on Crossref."
+   }
   }
  ]
 }

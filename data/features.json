@@ -6291,6 +6291,134 @@
    "heavyAtomChange": -2,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "anie2026-alpha-methylenation-diels-alder-spiro-penostatin",
+   "date": "2026-12-25",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Two consecutive operations (separate operations; the exocyclic enone is used as a solution and never concentrated). 1) α-Methylenation by a Mannich reaction and elimination: the secondary ammonium salt condenses with formaldehyde to the iminium ion, the enol of the ketone attacks it at the α-carbon that carries two hydrogens (C–C formed), and the β-amino ketone then loses the amine (C–N broken) to give the exocyclic enone. 2) Diels–Alder reaction: zinc chloride binds the enone carbonyl and 2-methylcyclopentadiene adds across the exocyclic C=C (two C–C formed), giving the spiro norbornene adduct with the new quaternary centre next to the ketone.",
+   "source": "anie",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 3,
+   "stepLevels": [
+    "graduate",
+    "graduate"
+   ],
+   "reagents": 5,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 6.5,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 11,
+    "rings": 2,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 2,
+    "fsp3": 0.88,
+    "mw": 156.1
+   },
+   "product": {
+    "heavyAtoms": 18,
+    "rings": 4,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 5,
+    "fsp3": 0.8,
+    "mw": 248.1
+   },
+   "heavyAtomChange": 7,
+   "ringChange": 2,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-thiourea-thiirane-benzoyl-iodide-opening-mutanolin",
+   "date": "2026-12-25",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two consecutive operations of the route (separate operations; the thiirane is isolated). 1) Thiourea converts the epoxide into the thiirane: the sulfur attacks the less hindered epoxide carbon (S–C formed, C–O broken) to give an alkoxide isothiouronium zwitterion; the alkoxide closes on the isothiouronium carbon (O–C formed) to a cyclic oxathiolane adduct, which collapses when the sulfur attacks the carbon bearing the oxygen (S–C formed, C–O broken), expelling urea and inverting that carbon. 2) Benzoyl chloride acylates the thiirane sulfur (S–C formed) to a benzoyl thiiranium ion, and iodide opens that ring at the terminal carbon (C–I formed, C–S broken), leaving the primary iodide with the secondary thiobenzoate; the hindered pyridine takes up the HCl.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 4,
+   "forms": 5,
+   "stepLevels": [
+    "graduate",
+    "specialized"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 0,
+   "hints": 6,
+   "difficultyScore": 11,
+   "sigmaBondEvents": 10,
+   "substrate": {
+    "heavyAtoms": 28,
+    "rings": 3,
+    "aromaticRings": 1,
+    "heteroatoms": 5,
+    "stereocentres": 2,
+    "fsp3": 0.7,
+    "mw": 390.2
+   },
+   "product": {
+    "heavyAtoms": 37,
+    "rings": 3,
+    "aromaticRings": 2,
+    "heteroatoms": 7,
+    "stereocentres": 2,
+    "fsp3": 0.53,
+    "mw": 638.2
+   },
+   "heavyAtomChange": 9,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "os1925-pinacol-rearrangement-pinacolone",
+   "date": "2026-12-25",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Pinacol rearrangement. Sulfuric acid protonates one hydroxyl of the diol; water leaves (C–O broken) to give the tertiary carbocation, which is stabilised by the neighbouring oxygen only after a group has moved. One methyl group migrates with its bonding pair from the carbon carrying the hydroxyl to the cationic carbon (C–C broken, C–C formed); the positive charge ends up on the carbon that bears the oxygen, so the cation is an oxocarbenium ion. Loss of the proton from oxygen gives 3,3-dimethylbutan-2-one (pinacolone), in which the carbonyl sits next to the new quaternary carbon.",
+   "source": "os",
+   "sourceYear": 1925,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "undergraduate"
+   ],
+   "reagents": 1,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 1,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 8,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 1,
+    "mw": 118.1
+   },
+   "product": {
+    "heavyAtoms": 7,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.83,
+    "mw": 100.1
+   },
+   "heavyAtomChange": -1,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }
