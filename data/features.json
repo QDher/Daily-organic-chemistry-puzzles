@@ -5690,7 +5690,7 @@
    },
    "heavyAtomChange": -2,
    "ringChange": 0,
-   "verified": false
+   "verified": true
   },
   {
    "id": "jacs2026-amine-catalysed-intramolecular-aldol-cyclopentenal-asperterpenoid",
@@ -6418,6 +6418,135 @@
    },
    "heavyAtomChange": -1,
    "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "anie2026-mukaiyama-hydroperoxidation-alkoxy-radical-hat-dracocephalone",
+   "date": "2026-12-28",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two sequential reactions of the route (separate operations; the hydroperoxide is isolated). 1) Metal-catalysed radical hydroperoxidation (Mukaiyama-type): the manganese hydride formed from the silane delivers a hydrogen atom to the less substituted carbon of the trisubstituted alkene (C–H formed), the tertiary carbon radical is trapped by O2 to the peroxy radical (C–O formed) and hydrogen atom transfer gives the tertiary hydroperoxide. 2) Iron(II) homolyses the O–O bond (O–O broken) to the alkoxy radical, which abstracts a hydrogen atom from one methyl group of the gem-dimethyl carbon through a six-membered transition state (1,5-HAT); the primary carbon radical takes an iodine atom from the perfluorobutyl iodide (C–I formed), and the tertiary alkoxide then closes the oxygen bridge by substitution at that carbon (C–O formed, C–I broken), giving the 6-oxabicyclo[3.2.1]octane.",
+   "source": "anie",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 6,
+   "forms": 6,
+   "stepLevels": [
+    "specialized",
+    "specialized"
+   ],
+   "reagents": 5,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 3,
+   "hints": 3,
+   "difficultyScore": 16.5,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 20,
+    "rings": 3,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 1,
+    "fsp3": 0.58,
+    "mw": 270.2
+   },
+   "product": {
+    "heavyAtoms": 21,
+    "rings": 4,
+    "aromaticRings": 1,
+    "heteroatoms": 2,
+    "stereocentres": 3,
+    "fsp3": 0.68,
+    "mw": 286.2
+   },
+   "heavyAtomChange": 1,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-carbocupration-iodination-z-vinyl-iodide-nonthmicin",
+   "date": "2026-12-28",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Carbocupration (Normant carbometalation) of a terminal alkyne followed by iodination. Step 1: the Grignard reagent and copper(I) chloride give a methylcopper species that adds syn across the triple bond, the methyl group going to the internal carbon and the metal to the terminal one (C–C and C–Cu formed); transmetalation gives the alkenylmagnesium species. Step 2: iodine replaces the metal with retention of the alkene geometry (C–I formed, C–Mg broken), giving the trisubstituted Z-vinyl iodide. The free hydroxyl is deprotonated by the excess Grignard reagent throughout.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "graduate",
+    "graduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 7.5,
+   "sigmaBondEvents": 7,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 1,
+    "fsp3": 0.67,
+    "mw": 98.1
+   },
+   "product": {
+    "heavyAtoms": 9,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 1,
+    "fsp3": 0.71,
+    "mw": 240
+   },
+   "heavyAtomChange": 2,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-luche-reduction-periodate-cleavage-peduncularine",
+   "date": "2026-12-28",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Two consecutive operations of the route (separate operations; the lactol is isolated). 1) Hydride reduction of a lactone to the lactol: borohydride delivers hydride to the lactone carbonyl (C–H formed), and the tetrahedral alkoxide keeps the ring oxygen, so the cyclic hemiacetal is obtained instead of the diol. 2) Periodate cleavage of the 1,2-diol made of that hemiacetal hydroxyl and the neighbouring tertiary alcohol: both oxygens bind iodine in a five-membered cyclic periodate ester (two O–I formed), which breaks the C–C bond between them (C–C broken), giving a ketone at the tertiary carbon and, from the hemiacetal carbon, a formate ester.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 6,
+   "substrate": {
+    "heavyAtoms": 43,
+    "rings": 6,
+    "aromaticRings": 3,
+    "heteroatoms": 12,
+    "stereocentres": 5,
+    "fsp3": 0.32,
+    "mw": 620.2
+   },
+   "product": {
+    "heavyAtoms": 43,
+    "rings": 5,
+    "aromaticRings": 3,
+    "heteroatoms": 12,
+    "stereocentres": 4,
+    "fsp3": 0.29,
+    "mw": 620.2
+   },
+   "heavyAtomChange": 0,
+   "ringChange": -1,
    "verified": false
   }
  ]

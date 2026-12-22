@@ -18,7 +18,7 @@
    "evidence": {
     "ratings": 10,
     "distinctProblems": 8,
-    "meanStars": 3.0,
+    "meanStars": 3,
     "results": 21,
     "medianScore": {
      "jlac1850-strecker-alanine": 2,
@@ -32,7 +32,7 @@
     }
    },
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-21",
    "status": "proposed",
    "proposal": "Add a rule for the undergraduate level: the problem covers one textbook transformation; a preliminary or follow-up operation (e.g. a saponification before the key step, or hydrolysis of the product of the key step) is left out unless it is part of the same named textbook reaction.",
    "proposedOn": "2026-11-06"
@@ -56,7 +56,7 @@
     }
    },
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-21",
    "status": "proposed",
    "proposal": "Add a rule for the advanced level: at least half of the difficulty score must come from specialized steps and uncommon reagents, and a problem whose specialized character rests on a deprotection or hydrolysis step is not used at that level.",
    "proposedOn": "2026-11-06"
@@ -78,7 +78,7 @@
     }
    },
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-21",
    "status": "observing"
   },
   {
@@ -98,7 +98,7 @@
     }
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-21",
    "status": "proposed",
    "proposal": "Add a rule for the advanced level: the product must differ from the substrate by at least two skeletal bonds (C–C or ring C–heteroatom bonds made or broken, protecting-group atoms not counted), so that a one-site reduction or deprotection cannot carry an advanced problem.",
    "proposedOn": "2026-11-10"
@@ -122,7 +122,7 @@
     }
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-21",
    "status": "proposed",
    "proposal": "Change the advanced-level shape rule: an undergraduate-level step (deprotection, hydrolysis, work-up) may be part of the sequence but does not count toward the minimum of 2 steps, and its intermediates are optional (shown after solving rather than required).",
    "proposedOn": "2026-11-10"
@@ -142,10 +142,17 @@
     "ratings": 5,
     "distinctProblems": 5,
     "meanStars": 2.6,
-    "results": 6
+    "results": 6,
+    "medianScore": {
+     "nature2026-acetal-hydrolysis-pyridine-rupestine-d": 10,
+     "nature2026-pd-decarboxylative-ring-expansion-rupestine-d": 17,
+     "jacs2026-rh-hydrosilylation-protonation-narbomycin": 2,
+     "jacs2026-ketone-autoxidation-diosphenol-saponification-halenaquinone": 11,
+     "jacs2026-nitrile-anion-cyclization-k-crown-decyanation-triquinane": 4
+    }
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-21",
    "status": "proposed",
    "proposal": "For the advanced level, require that specialized steps and uncommon reagents provide at least two thirds of the difficulty score (undergraduate steps contributing at most one third), so that advanced problems rest on the specialized chemistry that was rated well (4 stars for the Pd-catalysed ring expansion).",
    "proposedOn": "2026-11-10"
@@ -172,10 +179,24 @@
     "ratings": 14,
     "distinctProblems": 12,
     "meanStars": 3.71,
-    "results": 23
+    "results": 23,
+    "medianScore": {
+     "jacs1951-loftfield-favorskii-chlorocyclohexanone": 2,
+     "jacs1969-hwe-enone-corey-prostaglandin": 1,
+     "jacs2026-aspartic-acid-diazotization-bromosuccinic-benthol": 3.5,
+     "jacs2026-caglioti-lialh4-tosylhydrazone-damasterpene": 1.5,
+     "jacs2026-danheiser-benzannulation-pde-i": 16,
+     "jacs2026-dibal-hemiacetal-hwe-olefination-rhabdobranin": 1,
+     "jacs2026-l-selectride-reduction-acyl-migration-ezomycin": 5,
+     "jacs2026-seyferth-gilbert-ribose-alkyne-benthol": 8,
+     "jacs2026-ticl4-allenylsilane-annulation-arnicenone": 12.5,
+     "os1959-vilsmeier-haack-indole-3-aldehyde": 1,
+     "os1971-shapiro-camphor-tosylhydrazone-bornene": 1,
+     "os1986-schreiber-ozonolysis-cyclohexene-methyl-oxohexanoate": 20
+    }
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-21",
    "status": "proposed",
    "proposal": "Set an upper limit for the graduate difficulty score (for example 7) and no uncommon reagent at the graduate level, so that graduate problems stay below the advanced level in complexity.",
    "proposedOn": "2026-11-10"
@@ -205,7 +226,7 @@
     }
    },
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-21",
    "status": "proposed",
    "proposal": "Add to the selection rules of the procedure a preference for undergraduate problems consisting of one core textbook transformation whose intermediates all belong to that transformation (no preliminary deprotection, separate work-up step or further reaction of a reagent-derived fragment); this is the positive counterpart of the earlier proposal undergraduate-problems-include-extra-steps and could be decided together with it.",
    "proposedOn": "2026-11-12"
@@ -229,7 +250,7 @@
     }
    },
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-21",
    "status": "proposed",
    "proposal": "Treat a step whose key event is a silicon-specific process (beta-silicon effect, 1,2-silyl shift, halodesilylation) as at least \"graduate\" in the stepLevel guidance of this procedure, and avoid such a step in undergraduate problems; the remarks come from two different problems (one undergraduate, one graduate).",
    "proposedOn": "2026-11-26"
@@ -1339,6 +1360,51 @@
      "other": 6
     },
     "note": "src/discover.py --write printed four WARNING lines (Europe PMC full-text listing and the three Springer journals ran out of their 480 s time budget) and no counts line; the counts above were computed from data/candidates.json. No paper was opened in this run: all three problems come from records already in the queue or from an Organic Syntheses citation checked on Crossref."
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "targetDate": "2026-12-28",
+   "store": "ok",
+   "results": 156,
+   "ratings": 38,
+   "remarks": 29,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "note": "Ratings and remarks are unchanged since the run of 2026-12-15 (38 ratings on problems still in the data, 29 of them with a remark); results grew from 154 to 156. The evidence of all 9 observations was recounted from these unchanged ratings; no observation was added or promoted. difficulty_summary: the highest counts are 3 answers and 3 votes on one problem, so no calibration check was possible. Set of 2026-12-28: all three problems were written from sequences recorded in data/candidates.json from readings with the user's institutional access (peduncularine paper, nonthmicin paper, dracocephalone paper). PubChem returned PUGREST.ServerBusy throughout the run, so no structure was re-checked against it.",
+   "tierA": {
+    "applied": [],
+    "skipped": 1
+   },
+   "verified": {
+    "added": [
+     "jacs1947-lialh4-ester-reduction-methyl-crotonate-crotyl-alcohol"
+    ],
+    "removed": [],
+    "judged": 0
+   },
+   "published": true,
+   "search": {
+    "candidates": 1117,
+    "readable": 346,
+    "readableUnused": 321,
+    "readableMethod": 206,
+    "screened": 4,
+    "read": 0,
+    "open": {
+     "advanced": 77,
+     "graduate": 12,
+     "undergraduate": 0
+    },
+    "rejected": {
+     "used": 3,
+     "notReadable": 0,
+     "shape": 2,
+     "score": 1,
+     "other": 3
+    },
+    "note": "src/discover.py --write ran without warnings (1117 candidates, 5 new). Four unscreened readable candidates were screened (three 'other': an enzymatic glycan sulfation paper, a covalent-organic-framework photocatalysis paper and a perovskite solar-module paper; one 'methodology': a peptide backbone-editing paper). No paper was opened in this run; the three problems come from sequences read earlier with institutional access. Set aside: the GB22 hydrogenation and Sonogashira sequences (shape: the last step of each has no intermediate that can be drawn unambiguously), the Hosomi-Sakurai part of the peduncularine sequence (score below the advanced threshold on its own) and the December photoredox and palladium methodology sequences (product not deducible from substrate and reagents)."
    }
   }
  ]

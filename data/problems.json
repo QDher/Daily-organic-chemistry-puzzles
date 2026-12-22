@@ -6,1442 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-16",
-      "problems": [
-        {
-          "id": "os1922-nitrile-hydrolysis-benzyl-cyanide-phenylacetic-acid",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Acid-catalysed hydrolysis of a nitrile: the nitrile nitrogen is protonated, water adds to the nitrile carbon (C–O formed) and the imidic acid tautomerizes to phenylacetamide; water then adds to the protonated amide carbonyl (C–O formed) to give the tetrahedral intermediate, which expels ammonia (C–N broken; trapped as ammonium hydrogen sulfate) to give phenylacetic acid",
-          "source": {
-            "citation": "R. Adams, A. F. Thal. Phenylacetic Acid. Org. Synth. 1922, 2, 63 (Coll. Vol. 1, 436).",
-            "doi": "10.15227/orgsyn.002.0063",
-            "context": "Organic Syntheses procedure: benzyl cyanide is hydrolysed by heating with dilute aqueous sulfuric acid to phenylacetic acid, which separates on pouring the mixture into cold water."
-          },
-          "verified": true,
-          "verifiedBy": {
-            "rule": "visitors",
-            "visitors": 3,
-            "date": "2026-12-06"
-          },
-          "verificationNote": "Procedure not read in this run (orgsyn.org is not reachable from the run's network); the title, volume and pages were checked on Crossref (DOI 10.15227/orgsyn.002.0063: 'Phenylacetic acid [α-Toluic acid]', Org. Synth. 1922, 2, 63–64). Authors (R. Adams, A. F. Thal) and conditions (benzyl cyanide heated under reflux with stirring in water/concentrated H₂SO₄ for about 3 h, then poured into cold water) are as remembered: a chemist should check authors, amounts, time and work-up against the procedure. The intermediates follow the textbook mechanism of acid-catalysed nitrile hydrolysis (the amide is an intermediate; the imidic acid is accepted as the same species). PubChem (InChIKey connectivity layer): benzyl cyanide matches CID 8794, water CID 962, phenylacetic acid CID 999.",
-          "substrate": {
-            "label": "Benzyl cyanide (phenylacetonitrile)",
-            "smiles": "N#CCc1ccccc1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "H₂O",
-                  "smiles": "O"
-                },
-                {
-                  "text": "Concentrated H₂SO₄"
-                }
-              ],
-              "conditions": "Water/conc. H₂SO₄, heated at reflux with stirring, 3 h; poured into cold water",
-              "intermediates": [
-                {
-                  "label": "Phenylacetamide: water adds to the protonated nitrile carbon (C–O formed); the imidic acid tautomerizes to the amide",
-                  "forms": [
-                    "NC(=O)Cc1ccccc1",
-                    "N=C(O)Cc1ccccc1"
-                  ],
-                  "hint": [
-                    1
-                  ]
-                },
-                {
-                  "label": "Tetrahedral intermediate: water adds to the protonated amide carbonyl carbon (C–O formed)",
-                  "forms": [
-                    "NC(O)(O)Cc1ccccc1"
-                  ],
-                  "hint": [
-                    0,
-                    1
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Phenylacetic acid (ammonia expelled from the tetrahedral intermediate, C–N broken)",
-            "smiles": "OC(=O)Cc1ccccc1"
-          },
-          "byproducts": "NH₄HSO₄",
-          "mechanismRefs": [
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 10 (hydrolysis of nitriles via amides).",
-            "D. R. Klein, Organic Chemistry, Wiley, chapter on carboxylic acid derivatives (acid-catalysed hydrolysis of nitriles)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "H₂O",
-              "atom": 0
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 2,
-            "sigmaBondEvents": 2,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 1
-          }
-        },
-        {
-          "id": "jacs1970-johnson-claisen-methylbutenol",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "courseRef": "Kürti–Czakó, Strategic Applications of Named Reactions in Organic Synthesis (2005), entry \"Claisen rearrangement\" (Johnson–Claisen orthoester variant); Carey–Sundberg, Advanced Organic Chemistry Part B, 5th ed., ch. 6 ([3,3]-sigmatropic rearrangements: orthoester Claisen rearrangement)",
-          "reaction": "Johnson–Claisen (orthoester Claisen) rearrangement: under propionic acid catalysis the allylic alcohol exchanges with one ethoxy group of triethyl orthoacetate (C–O formed, C–O broken; ethanol distilled off) to give the mixed orthoester; loss of a second ethoxide gives the dialkoxycarbenium ion, whose deprotonation gives the ketene acetal (allyl vinyl ether); the [3,3]-sigmatropic rearrangement (C–O broken, C–C formed) through a chair transition state gives ethyl (E)-4-methylhex-4-enoate with a trans-trisubstituted double bond",
-          "source": {
-            "citation": "W. S. Johnson, L. Werthemann, W. R. Bartlett, T. J. Brocksom, T.-T. Li, D. J. Faulkner, M. R. Petersen. Simple stereoselective version of the Claisen rearrangement leading to trans-trisubstituted olefinic bonds. Synthesis of squalene. J. Am. Chem. Soc. 1970, 92, 741–743.",
-            "doi": "10.1021/ja00706a074",
-            "context": "Model reaction of the orthoester Claisen rearrangement used in the squalene synthesis: 3-methyl-3-buten-2-ol is heated with excess triethyl orthoacetate and a trace of propionic acid, ethanol being distilled off, to give ethyl (E)-4-methylhex-4-enoate with high trans selectivity."
-          },
-          "verified": true,
-          "verifiedBy": {
-            "rule": "visitors",
-            "visitors": 3,
-            "date": "2026-12-06"
-          },
-          "verificationNote": "Paper not read in this run (publisher page blocked); title, authors, volume and pages checked on Crossref. The substrate (3-methyl-3-buten-2-ol), the conditions (excess triethyl orthoacetate, catalytic propionic acid, about 138 °C with removal of ethanol) and the product are given as remembered from this paper and from textbook presentations of the Johnson–Claisen rearrangement: a chemist should check that this model substrate, the amounts and the temperature appear in the paper. Intermediates follow the established mechanism (mixed orthoester, dialkoxycarbenium ion, ketene acetal). PubChem (InChIKey connectivity layer): 3-methyl-3-buten-2-ol matches CID 66329, triethyl orthoacetate CID 66221, ethyl 4-methylhex-4-enoate CID 54524556.",
-          "substrate": {
-            "label": "3-Methyl-3-buten-2-ol",
-            "smiles": "CC(O)C(C)=C"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "Triethyl orthoacetate, CH₃C(OEt)₃ (excess)",
-                  "smiles": "CCOC(C)(OCC)OCC"
-                },
-                {
-                  "text": "Propionic acid (trace)"
-                }
-              ],
-              "conditions": "Neat, about 138 °C; ethanol distilled off",
-              "intermediates": [
-                {
-                  "label": "Mixed orthoester: the allylic alcohol replaces one ethoxy group of the orthoester (C–O formed, C–O broken)",
-                  "forms": [
-                    "CC(OC(C)C(C)=C)(OCC)OCC"
-                  ],
-                  "hint": [
-                    1,
-                    11
-                  ]
-                },
-                {
-                  "label": "Dialkoxycarbenium ion after loss of ethanol (C–O broken)",
-                  "forms": [
-                    "CC(OCC)=[O+]C(C)C(C)=C",
-                    "CC(=[O+]CC)OC(C)C(C)=C",
-                    "C[C+](OCC)OC(C)C(C)=C"
-                  ],
-                  "hint": [
-                    0,
-                    1
-                  ]
-                },
-                {
-                  "label": "Ketene acetal (allyl vinyl ether) after loss of a proton from the methyl group",
-                  "forms": [
-                    "C=C(OCC)OC(C)C(C)=C"
-                  ],
-                  "hint": [
-                    0,
-                    5,
-                    6
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Ethyl (E)-4-methylhex-4-enoate ([3,3]-sigmatropic rearrangement: C–O broken, C–C formed)",
-            "smiles": "CCOC(=O)CCC(C)=CC"
-          },
-          "byproducts": "EtOH (2 equiv)",
-          "mechanismRefs": [
-            "W. S. Johnson et al., J. Am. Chem. Soc. 1970, 92, 741 (orthoester Claisen rearrangement).",
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, Claisen rearrangement (Johnson–Claisen variant)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Triethyl orthoacetate, CH₃C(OEt)₃ (excess)",
-              "atom": 8
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Triethyl orthoacetate, CH₃C(OEt)₃ (excess)",
-              "atom": 5
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Triethyl orthoacetate, CH₃C(OEt)₃ (excess)",
-              "atom": 4
-            },
-            {
-              "transition": "product",
-              "mol": "substrate",
-              "atom": 5
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 3,
-            "sigmaBondEvents": 5,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              4.5
-            ],
-            "uncommonReagents": 0,
-            "score": 4.5
-          }
-        },
-        {
-          "id": "jacs2026-pd-carbonylative-lactonization-transesterification-stemocurtisine",
-          "level": "advanced",
-          "textbookLevel": "specialized",
-          "reaction": "Pd(II)-catalysed ring-opening carbonylative lactonization of a hydroxycyclopropanol, then base-mediated lactone transposition (one pot): Pd(OAc)₂ forms a palladium cyclopropoxide that undergoes β-carbon elimination (C–C broken, C–Pd formed) to the Pd homoenolate (β-keto alkylpalladium); CO inserts into the C–Pd bond (C–C formed) to give the acylpalladium; in the pathway that dominates initially, the C10a alcohol traps the acylpalladium (C–O formed, Pd(0) released and reoxidized by DDQ) to give the γ-lactone with a free ketone. Triethylamine added at the end converts this lactone into the furo[2,3-b]furanone: the C1 alcohol adds to the ketone (hemiketal, C–O formed), the hemiketal OH adds to the lactone carbonyl (tetrahedral intermediate, C–O formed) and the C10a alkoxide is expelled (C–O broken), giving the bicyclic ketal-lactone with a free C10a alcohol. Part of the product also forms directly in the Pd step (hemiketal formation before lactonization).",
-          "source": {
-            "citation": "M. Zhang, H. Yu, X. Huang, M. Dai. Total Synthesis of (±)-Stemocurtisine via Catalytic Carbonylation. J. Am. Chem. Soc. 2026, 148, 37600–37605.",
-            "doi": "10.1021/jacs.6c12593",
-            "context": "Key carbonylation of the route (Scheme 1): after removal of the TBDPS group from cyclopropanol 25a, the triol was subjected to the authors' carbonylative lactonization conditions (Pd(OAc)₂, DDQ, CO balloon, benzene), which gave the desired furofuranone and the isomeric γ-lactone (from lactonization of the C10a alcohol) in a 1.2:1 ratio favouring the undesired lactone; adding triethylamine at the end of the carbonylation partly isomerized the undesired lactone into the desired one (50% desired and 30% undesired, gram scale). One pot: the Et₃N addition is the second step."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, PMC13564418; compound numbers, schemes and SI not rendered), so amounts, temperatures and times are not given. Online publication 2026-08-25 (Crossref): extended window (83 days); the papers of the 31-day window were either without accessible full text or had no two-step sequence whose intermediates the structure key can read (the clovane-to-triquinane skeletal-remodeling cascade, J. Am. Chem. Soc. 2026, 10.1021/jacs.6c11562, ends with an aldehyde reduction whose only intermediate is a borate). Structures were reconstructed from the text and the structures used for the three earlier problems from this paper: triol = 1-(3-(benzyloxy)propyl)-2-[1,2-dihydroxy-5-(benzyloxy)pentyl]cyclopropan-1-ol; the Pd homoenolate forms by cleavage of the less substituted cyclopropane bond, consistent with the lactone α-carbon (later methylated) of the furofuranone used in the 2026-11-04 and earlier problems. The mechanism of the Pd step follows the authors' earlier work (Cai, Liang, Liu, Li, Dai, J. Am. Chem. Soc. 2020, 142, 13677); the paper states the competing lactonization of the C10a alcohol and the Et₃N-induced isomerization (described as transesterification), but does not draw the intermediates of the isomerization; the hemiketal route of the isomerization is our reading. Palladium species are drawn as Pd–C bonds without ligands (a drawing with one acetate ligand is also accepted). A chemist should check the structures of the triol, of the undesired lactone and of the product against Scheme 1 and the SI. PubChem (InChIKey connectivity layer): CO matches CID 281; the triol and the furofuranone have no PubChem entry (CID 0, searched by structure); the undesired lactone was not checked (intermediate).",
-          "substrate": {
-            "label": "Triol from desilylation of cyclopropanol 25a (cyclopropanol with a 1,2-diol side chain and two 3-(benzyloxy)propyl chains)",
-            "smiles": "OC1(CCCOCc2ccccc2)CC1C(O)C(O)CCCOCc1ccccc1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "specialized",
-              "reagents": [
-                {
-                  "text": "Pd(OAc)₂"
-                },
-                {
-                  "text": "DDQ (2,3-dichloro-5,6-dicyano-1,4-benzoquinone)"
-                },
-                {
-                  "text": "CO (balloon)",
-                  "smiles": "[C-]#[O+]"
-                }
-              ],
-              "conditions": "Benzene, CO (1 atm, balloon)",
-              "intermediates": [
-                {
-                  "label": "Pd homoenolate: the palladium cyclopropoxide undergoes β-carbon elimination (cyclopropane C–C broken, C–Pd formed), unveiling the ketone",
-                  "forms": [
-                    "[Pd]CC(C(=O)CCCOCc1ccccc1)C(O)C(O)CCCOCc1ccccc1",
-                    "CC(=O)O[Pd]CC(C(=O)CCCOCc1ccccc1)C(O)C(O)CCCOCc1ccccc1"
-                  ],
-                  "hint": [
-                    0,
-                    1
-                  ]
-                },
-                {
-                  "label": "Acylpalladium: CO inserts into the C–Pd bond (C–C formed)",
-                  "forms": [
-                    "O=C([Pd])CC(C(=O)CCCOCc1ccccc1)C(O)C(O)CCCOCc1ccccc1",
-                    "CC(=O)O[Pd]C(=O)CC(C(=O)CCCOCc1ccccc1)C(O)C(O)CCCOCc1ccccc1"
-                  ],
-                  "hint": [
-                    1,
-                    2,
-                    19
-                  ]
-                },
-                {
-                  "label": "γ-Lactone (undesired isomer, major at this stage): the C10a alcohol attacks the acylpalladium (C–O formed, Pd(0) released and reoxidized by DDQ)",
-                  "forms": [
-                    "O=C1CC(C(=O)CCCOCc2ccccc2)C(C(O)CCCOCc2ccccc2)O1"
-                  ],
-                  "hint": [
-                    4,
-                    19
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "Et₃N"
-                }
-              ],
-              "conditions": "Added to the same flask at the end of the carbonylation",
-              "intermediates": [
-                {
-                  "label": "Hemiketal: the C1 alcohol adds to the ketone (C–O formed), closing the tetrahydrofuran ring",
-                  "forms": [
-                    "O=C1CC2C(O1)C(CCCOCc1ccccc1)OC2(O)CCCOCc1ccccc1"
-                  ],
-                  "hint": [
-                    1,
-                    20
-                  ]
-                },
-                {
-                  "label": "Tetrahedral intermediate: the hemiketal oxygen adds to the lactone carbonyl (C–O formed)",
-                  "forms": [
-                    "OC14CC2C(O1)C(CCCOCc5ccccc5)OC2(CCCOCc6ccccc6)O4",
-                    "[O-]C14CC2C(O1)C(CCCOCc5ccccc5)OC2(CCCOCc6ccccc6)O4"
-                  ],
-                  "hint": [
-                    1,
-                    5
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Furo[2,3-b]furanone with a free C10a alcohol (the C10a alkoxide is expelled from the tetrahedral intermediate, C–O broken)",
-            "smiles": "O=C1CC2C(O)C(CCCOCc3ccccc3)OC2(CCCOCc2ccccc2)O1"
-          },
-          "byproducts": "AcOH; Pd(0) reoxidized by DDQ (DDQH₂)",
-          "mechanismRefs": [
-            "M. Zhang, H. Yu, X. Huang, M. Dai, J. Am. Chem. Soc. 2026, 148, 37600 (competing hemiacetal/lactonization pathways and Et₃N isomerization, described in the text).",
-            "X. Cai, W. Liang, M. Liu, X. Li, M. Dai, J. Am. Chem. Soc. 2020, 142, 13677 (catalytic hydroxycyclopropanol ring-opening carbonylative lactonization to fused bicyclic lactones).",
-            "D. C. Davis, K. L. Walker, C. Hu, R. N. Zare, R. M. Waymouth, M. Dai, J. Am. Chem. Soc. 2016, 138, 10693 (mechanism of the Pd-catalysed cyclopropanol ring-opening carbonylative lactonization; reference given from memory, not checked)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 13
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "CO (balloon)",
-              "atom": 0
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 18
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 5,
-            "sigmaBondEvents": 10,
-            "textbookLevel": "specialized",
-            "stepScores": [
-              9.5,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 10.5
-          },
-          "layouts": {
-            "OC14CC2C(O1)C(CCCOCc5ccccc5)OC2(CCCOCc6ccccc6)O4": [
-              [
-                -0.204,
-                2.351
-              ],
-              [
-                -0.035,
-                1.304
-              ],
-              [
-                0.193,
-                0.751
-              ],
-              [
-                0.076,
-                0.195
-              ],
-              [
-                -0.717,
-                -0.103
-              ],
-              [
-                -1.058,
-                0.899
-              ],
-              [
-                -0.535,
-                -1.086
-              ],
-              [
-                -1.416,
-                -1.707
-              ],
-              [
-                -2.371,
-                -1.06
-              ],
-              [
-                -3.384,
-                -1.381
-              ],
-              [
-                -4.195,
-                -0.669
-              ],
-              [
-                -5.18,
-                -1.001
-              ],
-              [
-                -6.01,
-                -0.368
-              ],
-              [
-                -6.926,
-                -0.771
-              ],
-              [
-                -7.735,
-                -0.184
-              ],
-              [
-                -7.626,
-                0.81
-              ],
-              [
-                -6.713,
-                1.218
-              ],
-              [
-                -5.907,
-                0.627
-              ],
-              [
-                0.524,
-                -1.114
-              ],
-              [
-                0.773,
-                -0.104
-              ],
-              [
-                1.721,
-                -0.549
-              ],
-              [
-                2.566,
-                -0.146
-              ],
-              [
-                3.391,
-                -0.738
-              ],
-              [
-                4.255,
-                -0.279
-              ],
-              [
-                5.122,
-                -0.745
-              ],
-              [
-                5.928,
-                -0.164
-              ],
-              [
-                5.807,
-                0.828
-              ],
-              [
-                6.609,
-                1.425
-              ],
-              [
-                7.529,
-                1.034
-              ],
-              [
-                7.645,
-                0.04
-              ],
-              [
-                6.846,
-                -0.561
-              ],
-              [
-                1.026,
-                1.247
-              ]
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "problems": [
-        {
-          "id": "jacs2026-lioh-h2o2-evans-auxiliary-cleavage-rhabdobranin",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Hydroperoxide cleavage of an N-acyloxazolidinone (Evans auxiliary removal): hydroperoxide anion (from H₂O₂ and LiOH) adds to the exocyclic imide carbonyl (C–O formed) to give a tetrahedral intermediate, which expels the oxazolidinone nitrogen anion (C–N broken) to give the peroxycarboxylic acid (as its carboxylate); aqueous sodium sulfite added at the end reduces the peracid to the carboxylic acid (O–O broken), and acidification gives the free α-azido acid.",
-          "source": {
-            "citation": "W. S. Jo, Z. Attieh, J. J. Crames, C. L. Knopp, J. Connelly, Y.-M. Shi, C. S. Wilson, M. Dehghan, P. Grün, S. Chang, F. S. Refai, F. Piano, K. C. Gunsalus, T. Schneider, H. B. Bode, A. R. Healy. Total Synthesis and Structural Revision of Rhabdobranin Reveals a Cryptic Gram-Negative Antibiotic. J. Am. Chem. Soc. 2026, 148, 38069–38079.",
-            "doi": "10.1021/jacs.6c09931",
-            "context": "Synthesis of the α-azido acid fragment (Scheme 2, step f): azide 13, obtained from the titanium-mediated bromo-aldol adduct of the (R)-4-benzyl-3-(2-bromoacetyl)oxazolidin-2-one auxiliary and azide displacement, is treated with LiOH·H₂O and 30% H₂O₂ in THF/H₂O at 0 °C; the reaction is quenched with aqueous Na₂SO₃, and acidification gives carboxylic acid 14 (85%) with recovery of the auxiliary."
-          },
-          "verified": true,
-          "verifiedBy": {
-            "rule": "visitors",
-            "visitors": 3,
-            "date": "2026-12-06"
-          },
-          "verificationNote": "Full text read (PubMed Central, PMC13564427) and the SI PDF (Europe PMC supplementary files): procedure for carboxylic acid 14 (azide 13 in THF/H₂O 3:1, 30% H₂O₂ 6.06 equiv, LiOH·H₂O 2.00 equiv, 0 °C, 2 h; 0.55 M aq. Na₂SO₃ at 0 °C; NaHCO₃ to pH 9–10, ether wash, then 1 M HCl to pH 4–5, EtOAc extraction). Structures written from the SI procedures and HRMS (13: C39H44N6O8, [M+H]+ 725.3293; 14: C29H35N5O7, [M+Na]+ 588.2429), both of which agree with the SMILES used; the auxiliary is (R)-4-benzyloxazolidin-2-one (reagent B of the SI). The mechanism is not discussed in the paper; it follows Evans, Britton and Ellman (1987): attack of HOO⁻ at the exocyclic carbonyl, peracid formation and reduction of the peracid by sulfite during the quench. Stereochemistry is not required. A chemist should check the connectivity of 13 and 14 against Scheme 2. PubChem (InChIKey connectivity layer): hydrogen peroxide CID 784 matches; azide 13 and acid 14 have no PubChem entry (searched by structure).",
-          "substrate": {
-            "label": "N-Acyloxazolidinone 13 (α-azido-β-hydroxy imide of (R)-4-benzyloxazolidin-2-one)",
-            "smiles": "O=C(N1C(Cc2ccccc2)COC1=O)C(N=[N+]=[N-])C(O)C=CC(NC(=O)OCC1c2ccccc2-c2ccccc21)CCCNC(=O)OC(C)(C)C"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "30% aq. H₂O₂ (6.06 equiv)",
-                  "smiles": "OO"
-                },
-                {
-                  "text": "LiOH·H₂O (2.00 equiv)"
-                }
-              ],
-              "conditions": "THF/H₂O (3:1), 0 °C, 2 h",
-              "intermediates": [
-                {
-                  "label": "Tetrahedral intermediate: the hydroperoxide anion adds to the exocyclic imide carbonyl carbon (C–O formed)",
-                  "forms": [
-                    "OOC([O-])(N1C(Cc2ccccc2)COC1=O)C(N=[N+]=[N-])C(O)C=CC(NC(=O)OCC1c2ccccc2-c2ccccc21)CCCNC(=O)OC(C)(C)C",
-                    "OOC(O)(N1C(Cc2ccccc2)COC1=O)C(N=[N+]=[N-])C(O)C=CC(NC(=O)OCC1c2ccccc2-c2ccccc21)CCCNC(=O)OC(C)(C)C"
-                  ],
-                  "hint": [
-                    2,
-                    4
-                  ]
-                },
-                {
-                  "label": "Peroxycarboxylic acid (as its carboxylate): the oxazolidinone nitrogen anion is expelled (C–N broken)",
-                  "forms": [
-                    "OOC(=O)C(N=[N+]=[N-])C(O)C=CC(NC(=O)OCC1c2ccccc2-c2ccccc21)CCCNC(=O)OC(C)(C)C",
-                    "[O-]OC(=O)C(N=[N+]=[N-])C(O)C=CC(NC(=O)OCC1c2ccccc2-c2ccccc21)CCCNC(=O)OC(C)(C)C"
-                  ],
-                  "hint": [
-                    0,
-                    1
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "0.55 M aq. Na₂SO₃"
-                },
-                {
-                  "text": "sat. aq. NaHCO₃ (to pH 9–10), then 1 M aq. HCl (to pH 4–5)"
-                }
-              ],
-              "conditions": "0 °C; ether wash of the basic aqueous phase, then acidification and extraction with EtOAc",
-              "intermediates": []
-            }
-          ],
-          "product": {
-            "label": "α-Azido-β-hydroxy carboxylic acid 14",
-            "smiles": "OC(=O)C(N=[N+]=[N-])C(O)C=CC(NC(=O)OCC1c2ccccc2-c2ccccc21)CCCNC(=O)OC(C)(C)C"
-          },
-          "byproducts": "(R)-4-benzyloxazolidin-2-one (recovered auxiliary, as its lithium salt before work-up); Na₂SO₄ from the reduction of the peracid; water",
-          "mechanismRefs": [
-            "D. A. Evans, T. C. Britton, J. A. Ellman, Tetrahedron Lett. 1987, 28, 6141–6144 (LiOOH cleavage of N-acyloxazolidinones; the peracid is reduced by sulfite during work-up).",
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 10 (nucleophilic substitution at the carbonyl group via tetrahedral intermediates) and ch. 41 (removal of oxazolidinone chiral auxiliaries)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "product",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "30% aq. H₂O₂ (6.06 equiv)",
-              "atom": 0
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 2,
-            "sigmaBondEvents": 3,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 2
-          }
-        },
-        {
-          "id": "jacs2026-yamaguchi-esterification-angelic-acid-gummiferolate",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "courseRef": "Kürti–Czakó, Strategic Applications of Named Reactions in Organic Synthesis (2005), entry \"Yamaguchi macrolactonization\" (Yamaguchi mixed-anhydride esterification); Carey–Sundberg, Advanced Organic Chemistry Part B, 5th ed., ch. 3.4 (acylation of alcohols via activated carboxylic acid derivatives)",
-          "reaction": "Yamaguchi esterification: triethylamine deprotonates angelic acid and the carboxylate adds to 2,4,6-trichlorobenzoyl chloride (tetrahedral intermediate, C–O formed), chloride is expelled (C–Cl broken) to give the mixed angelic–2,4,6-trichlorobenzoic anhydride; at 80 °C the C7 hydroxyl of methyl 7-hydroxykaurenoate adds to the less hindered angeloyl carbonyl (C–O formed) and the tetrahedral intermediate expels 2,4,6-trichlorobenzoate (C–O broken), giving the angelate ester (methyl gummiferolate). No DMAP is used in this procedure.",
-          "source": {
-            "citation": "W. Zhao, J. Zhen, M. Dai. Convergent Total Synthesis of (−)-Methyl Gummiferolate Enabled by Pattern Recognition and Radical Cyclization. J. Am. Chem. Soc. 2026, 148, 42898–42903.",
-            "doi": "10.1021/jacs.6c15246",
-            "context": "Last step of the route (Scheme 2, step 18): angelic acid, Et₃N and 2,4,6-trichlorobenzoyl chloride (40 equiv each) are stirred in toluene at room temperature for 2 h; the solution is then transferred to the flask containing alcohol 29 (methyl 7-hydroxy-ent-kaur-16-en-19-oate) and heated at 80 °C for 24 min, giving (−)-methyl gummiferolate (63%)."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, PMC13674072), Scheme 2 image and SI PDF (Europe PMC supplementary files; procedure for (−)-methyl gummiferolate, p. S21; HRMS of 29 C21H32O3, of 1 C26H38O4, both agreeing with the SMILES used). The mechanism is not discussed in the paper; it follows the Yamaguchi esterification (Inanaga et al. 1979) without DMAP, with attack of the alcohol at the less hindered angeloyl carbonyl of the mixed anhydride. Angelic acid is taken as the substrate because its derived species (mixed anhydride, tetrahedral intermediate) carry the mechanism; alcohol 29 is the second reagent. Stereochemistry and the Z configuration of the angelate are not required by the key. A chemist should check the ring connectivity of the kaurane skeleton (written from methyl kaurenoate, PubChem CID 5742847, with the hydroxyl at C7). PubChem (InChIKey connectivity layer): angelic acid CID 643915, 2,4,6-trichlorobenzoyl chloride CID 2733703 and alcohol 29 (methyl 7-hydroxykaurenoate) CID 14487044 match; methyl gummiferolate has no PubChem entry (searched by structure and name).",
-          "substrate": {
-            "label": "Angelic acid ((Z)-2-methylbut-2-enoic acid)",
-            "smiles": "CC=C(C)C(=O)O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "Et₃N (40 equiv)"
-                },
-                {
-                  "text": "2,4,6-trichlorobenzoyl chloride (40 equiv)",
-                  "smiles": "O=C(Cl)c1c(Cl)cc(Cl)cc1Cl"
-                }
-              ],
-              "conditions": "Toluene, rt, 2 h",
-              "intermediates": [
-                {
-                  "label": "Tetrahedral intermediate: the angelate carboxylate adds to the acid chloride carbonyl carbon (C–O formed)",
-                  "forms": [
-                    "CC=C(C)C(=O)OC([O-])(Cl)c1c(Cl)cc(Cl)cc1Cl",
-                    "CC=C(C)C(=O)OC(O)(Cl)c1c(Cl)cc(Cl)cc1Cl"
-                  ],
-                  "hint": [
-                    7,
-                    9
-                  ]
-                },
-                {
-                  "label": "Mixed angelic–2,4,6-trichlorobenzoic anhydride (C–Cl broken)",
-                  "forms": [
-                    "CC=C(C)C(=O)OC(=O)c1c(Cl)cc(Cl)cc1Cl"
-                  ],
-                  "hint": [
-                    4
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "Methyl 7-hydroxy-ent-kaur-16-en-19-oate (29, 1.0 equiv; the solution above is transferred onto it)",
-                  "smiles": "CC12CCCC(C1CC(O)C34C2CCC(C3)C(=C)C4)(C)C(=O)OC"
-                }
-              ],
-              "conditions": "Toluene, 80 °C, 24 min",
-              "intermediates": [
-                {
-                  "label": "Tetrahedral intermediate: the C7 hydroxyl adds to the angeloyl carbonyl carbon of the mixed anhydride (C–O formed)",
-                  "forms": [
-                    "CC=C(C)C([O-])(OC(=O)c1c(Cl)cc(Cl)cc1Cl)OC1CC2C(C)(CCCC2(C)C(=O)OC)C2CCC3CC12CC3=C",
-                    "CC=C(C)C(O)(OC(=O)c1c(Cl)cc(Cl)cc1Cl)OC1CC2C(C)(CCCC2(C)C(=O)OC)C2CCC3CC12CC3=C"
-                  ],
-                  "hint": [
-                    4,
-                    6
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "(−)-Methyl gummiferolate (7-angeloyloxy ester; 2,4,6-trichlorobenzoate expelled, C–O broken)",
-            "smiles": "CC12CCCC(C1CC(OC(=O)C(C)=CC)C34C2CCC(C3)C(=C)C4)(C)C(=O)OC"
-          },
-          "byproducts": "Et₃N·HCl (step 1); 2,4,6-trichlorobenzoic acid as its triethylammonium salt (step 2)",
-          "mechanismRefs": [
-            "J. Inanaga, K. Hirata, H. Saeki, T. Katsuki, M. Yamaguchi, Bull. Chem. Soc. Jpn. 1979, 52, 1989–1993 (esterification and macrolactonization via 2,4,6-trichlorobenzoic mixed anhydrides).",
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Yamaguchi macrolactonization)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 6
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 4
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "Methyl 7-hydroxy-ent-kaur-16-en-19-oate (29, 1.0 equiv; the solution above is transferred onto it)",
-              "atom": 9
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 3,
-            "sigmaBondEvents": 4,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              1,
-              3
-            ],
-            "uncommonReagents": 0,
-            "score": 4
-          },
-          "layouts": {
-            "CC12CCCC(C1CC(OC(=O)C(C)=CC)C34C2CCC(C3)C(=C)C4)(C)C(=O)OC": [
-              [
-                -1.384,
-                1.863
-              ],
-              [
-                -1.388,
-                0.863
-              ],
-              [
-                -2.248,
-                1.377
-              ],
-              [
-                -3.113,
-                0.89
-              ],
-              [
-                -3.124,
-                -0.106
-              ],
-              [
-                -2.262,
-                -0.613
-              ],
-              [
-                -1.392,
-                -0.126
-              ],
-              [
-                -0.521,
-                -0.611
-              ],
-              [
-                0.327,
-                -0.074
-              ],
-              [
-                1.165,
-                -0.721
-              ],
-              [
-                2.098,
-                -0.512
-              ],
-              [
-                2.36,
-                0.32
-              ],
-              [
-                2.796,
-                -1.227
-              ],
-              [
-                3.759,
-                -0.963
-              ],
-              [
-                2.551,
-                -2.194
-              ],
-              [
-                3.279,
-                -2.887
-              ],
-              [
-                0.276,
-                0.944
-              ],
-              [
-                -0.535,
-                1.364
-              ],
-              [
-                -0.25,
-                2.552
-              ],
-              [
-                0.957,
-                2.712
-              ],
-              [
-                1.28,
-                1.875
-              ],
-              [
-                0.609,
-                1.599
-              ],
-              [
-                1.818,
-                1.038
-              ],
-              [
-                2.818,
-                1.003
-              ],
-              [
-                1.075,
-                0.342
-              ],
-              [
-                -2.957,
-                -1.333
-              ],
-              [
-                -1.738,
-                -1.422
-              ],
-              [
-                -0.748,
-                -1.405
-              ],
-              [
-                -2.246,
-                -2.288
-              ],
-              [
-                -3.264,
-                -2.26
-              ]
-            ]
-          }
-        },
-        {
-          "id": "jacs2026-aryne-dehydro-diels-alder-pd-dechlorination-laetevirenol",
-          "level": "advanced",
-          "textbookLevel": "specialized",
-          "reaction": "Aryne dehydro-Diels–Alder reaction, then Pd-catalysed hydrodechlorination (two consecutive operations). (1) Fluoride (CsF) removes the TMS group of the aryl triflate (C–Si broken) and triflate leaves (C–O broken) to give 3-chloro-4-methoxybenzyne; the benzofulvene's exocyclic CH₂ adds to the aryne carbon remote from chlorine (C–C formed) to give a zwitterion (aryl anion ortho to Cl, indenyl cation), which closes onto C7 of the dimethoxyarene ring (second C–C formed; stepwise for this chlorinated aryne according to the authors' DFT) to give the dearomatized cycloadduct; hydrogen shift and MnO₂ dehydrogenation give the aromatic chloro-acephenanthrylene 11g. (2) Pd(0)/SPhos inserts into the C–Cl bond (oxidative addition), formate replaces chloride on Pd, the arylpalladium formate loses CO₂ to the arylpalladium hydride, and reductive elimination forms the C–H bond (11a).",
-          "source": {
-            "citation": "L. H. Nguyen, S. Kim, J. Kim, E. Kim, S. Ha, M. Jeong, K. W. Chung, Y. Kim, S. Lee, H. Yun. Traversing the Regioselectivity of Intermolecular Pericyclic Aryne Reactions: Total Syntheses of Laetevirenol A and Isoampelopsin D. J. Am. Chem. Soc. 2026, 148, 42876–42882.",
-            "doi": "10.1021/jacs.6c07493",
-            "context": "Construction of the phenanthrene core of laetevirenol A (Scheme 2): benzofulvene 4 and the aryne precursor 2-chloro-3-methoxy-6-(trimethylsilyl)phenyl triflate (10g) with CsF and MnO₂ in THF at 70 °C give acephenanthrylene 11g (36%, with 6% of regioisomer 12g; Table 1, entry 7); 11g is then dechlorinated with HCO₂Na, Pd(OAc)₂ and SPhos in MeOH/THF at 70 °C to 11a (64%), which is carried on to laetevirenol A. These are two separate, consecutive operations of the same scheme (not one pot)."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, PMC13674233), with the schemes, Table 1, Figure 2 (DFT) and the SI PDF (Europe PMC supplementary files): procedure for 11g/12g (general procedure B: 4, 10g 3.0 equiv plus 2 × 3.0 equiv added every 3 h, CsF 15 equiv, MnO₂ 10 equiv, THF, 70 °C, Ar, 20 h; filtration through silica) and 'Reductive dechlorination of compound 11g' (MeOH/THF 2:1, Pd(OAc)₂ 1.0 equiv, SPhos 2.0 equiv, HCOONa 10 equiv, Ar, 70 °C, 4 h). Online publication 2026-08-04 (Crossref): extended window (105 days); papers of the 31-day window were either without accessible schemes/SI (clovane-to-triquinane cascade, J. Am. Chem. Soc. 2026, 10.1021/jacs.6c11562, whose second operation has no stated reagent) or already used. The zwitterion (Int1) and the dearomatized cycloadduct (11g′) are drawn in the paper's Figure 2 (DFT, computed for the des-TMS aryne 10g′); the hydrogen shift and MnO₂ oxidation after 11g′ are only shown as a double arrow, so these are not drawn as separate intermediates. The Pd intermediates follow the textbook mechanism of formate hydrodehalogenation (not discussed in the paper) and are drawn as Pd–C bonds without ligands. Stereochemistry is not required. Structures agree with the SI names: 4 = 2-(3,5-dimethoxyphenyl)-4,6-dimethoxy-3-(4-methoxyphenyl)-1-methylene-1H-indene; 11g = 10-chloro-5-(3,5-dimethoxyphenyl)-1,3,9-trimethoxy-4-(4-methoxyphenyl)acephenanthrylene. A chemist should check the regiochemistry of 11g (Cl in the bay position next to C1-OMe) against Table 1. PubChem (InChIKey connectivity layer): 11a CID 71504726 and sodium formate CID 2723810 match; 4, 10g and 11g have no PubChem entry (searched by structure).",
-          "substrate": {
-            "label": "Benzofulvene 4: 2-(3,5-dimethoxyphenyl)-4,6-dimethoxy-3-(4-methoxyphenyl)-1-methylene-1H-indene",
-            "smiles": "C=C1C(c2cc(OC)cc(OC)c2)=C(c2ccc(OC)cc2)c2c(OC)cc(OC)cc21"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "specialized",
-              "reagents": [
-                {
-                  "text": "2-Chloro-3-methoxy-6-(trimethylsilyl)phenyl trifluoromethanesulfonate (10g; 3.0 equiv, then 2 × 3.0 equiv after 3 h intervals)",
-                  "smiles": "COc1ccc([Si](C)(C)C)c(OS(=O)(=O)C(F)(F)F)c1Cl",
-                  "uncommon": true
-                },
-                {
-                  "text": "CsF (15 equiv)"
-                },
-                {
-                  "text": "MnO₂ (10 equiv)"
-                }
-              ],
-              "conditions": "THF, 70 °C, Ar, 20 h; filtration through silica gel",
-              "intermediates": [
-                {
-                  "label": "Zwitterion (Int1): the exocyclic CH₂ adds to the aryne carbon remote from Cl (C–C formed); aryl anion ortho to Cl, indenyl cation (charge delocalized over C1, C3 and the arene)",
-                  "forms": [
-                    "COc1ccc(C[C+]2C(c3cc(OC)cc(OC)c3)=C(c3ccc(OC)cc3)c3c(OC)cc(OC)cc32)[c-]c1Cl",
-                    "COc1ccc(CC2=C(c3cc(OC)cc(OC)c3)[C+](c3ccc(OC)cc3)c3c(OC)cc(OC)cc32)[c-]c1Cl",
-                    "COc1ccc(CC2=C3[CH+]C(OC)=CC(OC)=C3C(c3ccc(OC)cc3)=C2c4cc(OC)cc(OC)c4)[c-]c1Cl"
-                  ],
-                  "hint": [
-                    36,
-                    38
-                  ]
-                },
-                {
-                  "label": "Dearomatized cycloadduct (11g′): the aryl anion bonds to C7 of the dimethoxyarene ring (C–C formed), closing the new six-membered ring",
-                  "forms": [
-                    "COc1ccc2c(c1Cl)C1C(OC)=CC(OC)=C3C(c4ccc(OC)cc4)=C(c4cc(OC)cc(OC)c4)C(=C31)C2"
-                  ],
-                  "hint": [
-                    7,
-                    8
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "HCOONa (10 equiv)",
-                  "smiles": "O=C[O-].[Na+]"
-                },
-                {
-                  "text": "Pd(OAc)₂ (1.0 equiv)"
-                },
-                {
-                  "text": "SPhos (2.0 equiv)"
-                }
-              ],
-              "conditions": "Isolated 11g; MeOH/THF (2:1), Ar, 70 °C, 4 h",
-              "intermediates": [
-                {
-                  "label": "Arylpalladium(II) chloride: oxidative addition of Pd(0) into the C–Cl bond (C–Cl broken, C–Pd formed)",
-                  "forms": [
-                    "COc1cc(OC)c2c3c1C(c1ccc(OC)cc1)=C(c1cc(OC)cc(OC)c1)c3cc1ccc(OC)c([Pd]Cl)c12"
-                  ],
-                  "hint": [
-                    39,
-                    40
-                  ]
-                },
-                {
-                  "label": "Arylpalladium formate: formate replaces chloride on palladium (Pd–Cl broken, Pd–O formed)",
-                  "forms": [
-                    "COc1cc(OC)c2c3c1C(c1ccc(OC)cc1)=C(c1cc(OC)cc(OC)c1)c3cc1ccc(OC)c([Pd]OC=O)c12"
-                  ],
-                  "hint": [
-                    39,
-                    40
-                  ]
-                },
-                {
-                  "label": "Arylpalladium hydride: the formate ligand loses CO₂ (Pd–O broken, Pd–H formed); reductive elimination then forms the aryl C–H bond (C–Pd broken)",
-                  "forms": [
-                    "COc1cc(OC)c2c3c1C(c1ccc(OC)cc1)=C(c1cc(OC)cc(OC)c1)c3cc1ccc(OC)c([PdH])c12"
-                  ],
-                  "hint": [
-                    38,
-                    39
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Acephenanthrylene 11a: 5-(3,5-dimethoxyphenyl)-1,3,9-trimethoxy-4-(4-methoxyphenyl)acephenanthrylene",
-            "smiles": "COc1cc(OC)c2c3c1C(c1ccc(OC)cc1)=C(c1cc(OC)cc(OC)c1)c3cc1ccc(OC)cc12"
-          },
-          "byproducts": "Step 1: TMSF, CsOTf, MnO and water from the MnO₂ dehydrogenation; regioisomer 12g (6%). Step 2: CO₂, NaCl; Pd(0) regenerated",
-          "mechanismRefs": [
-            "L. H. Nguyen et al., J. Am. Chem. Soc. 2026, 148, 42876 (Figure 2: DFT of the reaction of 4 with 3-chloro-4-methoxybenzyne; stepwise pathway via zwitterion Int1 to cycloadduct 11g′).",
-            "Y. Himeshima, T. Sonoda, H. Kobayashi, Chem. Lett. 1983, 12, 1211 (fluoride-induced aryne generation from 2-(trimethylsilyl)aryl triflates).",
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 40 (oxidative addition, ligand exchange and reductive elimination in Pd catalysis; Pd–H species from formate)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "2-Chloro-3-methoxy-6-(trimethylsilyl)phenyl trifluoromethanesulfonate (10g; 3.0 equiv, then 2 × 3.0 equiv after 3 h intervals)",
-              "atom": 10
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "2-Chloro-3-methoxy-6-(trimethylsilyl)phenyl trifluoromethanesulfonate (10g; 3.0 equiv, then 2 × 3.0 equiv after 3 h intervals)",
-              "atom": 11
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "2-Chloro-3-methoxy-6-(trimethylsilyl)phenyl trifluoromethanesulfonate (10g; 3.0 equiv, then 2 × 3.0 equiv after 3 h intervals)",
-              "atom": 5
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "2-Chloro-3-methoxy-6-(trimethylsilyl)phenyl trifluoromethanesulfonate (10g; 3.0 equiv, then 2 × 3.0 equiv after 3 h intervals)",
-              "atom": 6
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 30
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "2-Chloro-3-methoxy-6-(trimethylsilyl)phenyl trifluoromethanesulfonate (10g; 3.0 equiv, then 2 × 3.0 equiv after 3 h intervals)",
-              "atom": 19
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "2-Chloro-3-methoxy-6-(trimethylsilyl)phenyl trifluoromethanesulfonate (10g; 3.0 equiv, then 2 × 3.0 equiv after 3 h intervals)",
-              "atom": 20
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 5,
-            "sigmaBondEvents": 11,
-            "textbookLevel": "specialized",
-            "stepScores": [
-              7,
-              5.5
-            ],
-            "uncommonReagents": 1,
-            "score": 13.5
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "problems": [
-        {
-          "id": "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Halogenation of a vinylsilane with inversion of alkene geometry: the (E)-vinylsilane adds bromine (from tribromide) to give a bromonium ion (two C–Br bonds formed), bromide opens it anti (one C–Br broken, one C–Br formed) to the 1,2-dibromo-1-silyl compound, and anti-periplanar elimination of Me₃SiBr (C–Si and C–Br broken) gives the (Z)-vinyl bromide.",
-          "source": {
-            "citation": "Z.-S. Wang, J. D. Mitchell, J. L. Tyler, L. J. McCormick McPherson, S. J. Coles, V. K. Aggarwal. Simultaneous Installation of 1,6-Stereocenters by Asymmetric Allylation of Resorcinol Boronates: Application to the Synthesis of Merocyclophane A. J. Am. Chem. Soc. 2026, 148, 46485–46493.",
-            "doi": "10.1021/jacs.6c14045",
-            "context": "Route to merocyclophane A (Figure 3a): (E)-vinylsilane boronic ester 15 is converted into (Z)-vinyl bromide 12c (84%, >20:1 Z/E), the boronic ester used in the iridium-catalysed allylation step. SI: 15 (2.64 mmol) in CH₂Cl₂ at −78 °C, tetrabutylammonium tribromide (1.10 equiv) in CH₂Cl₂ added dropwise, warmed to rt and stirred 2 h, quenched with aqueous Na₂S₂O₃."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, PMC13741844; Europe PMC full-text XML), Figure 1 image and the SI PDF (Europe PMC supplementary files): procedure for (R,Z)-vinyl bromide 12c (p. S43: vinylsilane 15 2.64 mmol in CH₂Cl₂, −78 °C, TBABr₃ 1.10 equiv in CH₂Cl₂ dropwise, warmed to rt, 2 h, aqueous Na₂S₂O₃; 84%, >20:1 Z/E; the note states that Br₂ gave a lower Z/E ratio). Structures from the SI compound names: 15 = (R,E)-trimethyl(4-Bpin-pent-1-en-1-yl)silane (C14H29BO2Si, 268 mg = 1.00 mmol as stated), 12c = (R,Z)-2-(5-bromopent-4-en-2-yl)-Bpin (HRMS [M−Me]+ C10H17BBrO2 agrees). The paper does not discuss the mechanism; the bromonium/anti-addition and anti-elimination of Me₃SiBr (inversion of geometry) is the textbook mechanism for halogenation of vinylsilanes; the open β-silyl cation is accepted as an alternative drawing. A chemist should check that the bromonium ion and the 1,2-dibromide are acceptable as drawn. Tetrabutylammonium tribromide is written as Bu₄N⁺ Br⁻ + Br₂ because RDKit cannot read the Br₃⁻ anion; its InChIKey therefore differs from PubChem CID 2723680 (Br[Br-]Br): same composition, different representation. 15 and 12c have no PubChem entry (searched by structure).",
-          "substrate": {
-            "label": "(R,E)-Trimethyl[4-(4,4,5,5-tetramethyl-1,3,2-dioxaborolan-2-yl)pent-1-en-1-yl]silane (15)",
-            "smiles": "CC(C/C=C/[Si](C)(C)C)B1OC(C)(C)C(C)(C)O1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "Tetrabutylammonium tribromide (Bu₄N⁺ Br₃⁻, 1.10 equiv) in CH₂Cl₂, added dropwise",
-                  "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[Br-].BrBr"
-                }
-              ],
-              "conditions": "CH₂Cl₂, −78 °C, then warmed to rt, 2 h; aqueous Na₂S₂O₃",
-              "intermediates": [
-                {
-                  "label": "Bromonium ion: bromine adds to the C=C bond of the vinylsilane (two C–Br bonds formed); the open β-silyl carbocation is an acceptable drawing",
-                  "forms": [
-                    "CC(CC1[Br+]C1[Si](C)(C)C)B1OC(C)(C)C(C)(C)O1",
-                    "CC(C[CH+]C(Br)[Si](C)(C)C)B1OC(C)(C)C(C)(C)O1"
-                  ],
-                  "hint": [
-                    4,
-                    5
-                  ]
-                },
-                {
-                  "label": "1,2-Dibromide: bromide opens the bromonium ion anti (anti addition; C–Br formed at C2, bridging C–Br broken)",
-                  "forms": [
-                    "CC(CC(Br)C(Br)[Si](C)(C)C)B1OC(C)(C)C(C)(C)O1"
-                  ],
-                  "hint": [
-                    3,
-                    4,
-                    5
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "(R,Z)-2-(5-Bromopent-4-en-2-yl)-4,4,5,5-tetramethyl-1,3,2-dioxaborolane (12c; anti elimination of Me₃SiBr: C–Si and C–Br broken)",
-            "smiles": "CC(C/C=C\\Br)B1OC(C)(C)C(C)(C)O1"
-          },
-          "byproducts": "Me₃SiBr; Bu₄N⁺ Br⁻",
-          "mechanismRefs": [
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 27 (electrophilic substitution of vinylsilanes; halogenation by addition and anti elimination with inversion of geometry).",
-            "R. B. Miller, G. McGarvey, J. Org. Chem. 1978, 43, 4424–4431 (stereospecific synthesis of (Z)-vinyl bromides from (E)-vinylsilanes by bromine addition and anti elimination)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 4
-            },
-            {
-              "transition": "product",
-              "mol": "substrate",
-              "atom": 5
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 2,
-            "sigmaBondEvents": 6,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 1
-          }
-        },
-        {
-          "id": "jacs2026-formyl-activated-robinson-annulation-grandifolia",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "courseRef": "Kürti–Czakó, Strategic Applications of Named Reactions in Organic Synthesis (2005), entry \"Robinson annulation\"; Carey–Sundberg, Advanced Organic Chemistry Part B, 5th ed., ch. 2.1.4 (Robinson annulation, including activation of the ketone by a formyl group that is removed during annulation)",
-          "reaction": "Robinson annulation of a 2-formyl (hydroxymethylene) ketone: Et₃N deprotonates the 1,3-dicarbonyl and its enolate adds to methyl vinyl ketone (Michael addition, C–C formed) to give the 2-formyl-2-(3-oxobutyl) ketone. In ethanol, ethoxide adds to the formyl carbonyl (C–O formed) and the tetrahedral intermediate expels the ketone enolate (C–C broken; retro-Claisen deformylation, ethyl formate released). The methyl-ketone enolate then adds to the ring ketone (intramolecular aldol, C–C formed) and the β-hydroxy ketone dehydrates through its enolate (E1cB, C–O broken) to the tricyclic enone 28.",
-          "source": {
-            "citation": "E. L. Pettipiece, S. Begum, J. Cacho Bravo, Y. Fei, R. D. Gilbert, M. Martin, D. Sarlah. A General Approach to geminal-Dimethyl trans-Decalin Terpenoids. J. Am. Chem. Soc. 2026, 148, 30617–30626.",
-            "doi": "10.1021/jacs.6c11334",
-            "context": "Total synthesis of grandifolia C (Scheme 1b, steps 5–6): ketone 29 is formylated (NaH, ethyl formate, THF/PhMe, 0 °C to rt; aqueous NH₄Cl work-up) and the crude 2-(hydroxymethylene) ketone is treated with Et₃N (0.6 equiv) and MVK (3.0 equiv) in CH₂Cl₂ (rt, 72 h); after removal of the volatiles, NaOEt (3.0 equiv) in EtOH is added (rt, 3 h), giving enone 28 (44% over 3 steps, >20:1 d.r.)."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, PMC13397545; Europe PMC full-text XML), Scheme 1 image and the SI PDF (Europe PMC supplementary files): procedure 'Robinson Annulation Product 28' (p. S20: 29 1.19 mmol, NaH 2.3 equiv, ethyl formate 30 equiv, THF/PhMe, 0 °C to rt, 4 h, aqueous NH₄Cl work-up; crude product in CH₂Cl₂ with Et₃N 0.6 equiv and MVK 3.0 equiv, rt, 72 h; volatiles removed; NaOEt 3.0 equiv in EtOH, rt, 3 h; 44% over 3 steps, >20:1 d.r.) and Table S2 (Et₃N alone gives the Michael adduct; Et₃N then NaOEt gives 28). Structures from Scheme 1b; formulas agree with the SI HRMS of 29 (C15H24O3) and 28 (C19H28O3). The substrate is the crude formylation product of 29, drawn as the hydroxymethylene (enol) tautomer. The paper does not discuss the mechanism; the order shown (Michael addition with Et₃N; then ethoxide attack at the formyl group and retro-Claisen loss of ethyl formate before the intramolecular aldol and E1cB dehydration) is the usual course of formyl-activated Robinson annulations; a chemist should check whether deformylation is better placed after the aldol addition. Stereochemistry is not required. PubChem (InChIKey connectivity layer): methyl vinyl ketone CID 6570 and sodium ethoxide CID 2723922 match; the hydroxymethylene ketone and 28 have no PubChem entry (searched by structure).",
-          "substrate": {
-            "label": "Ethyl 2-(hydroxymethylene)-1-oxo-5,5-dimethyl-trans-decalin-8a-carboxylate (crude formylation product of ketone 29)",
-            "smiles": "CCOC(=O)C12CCCC(C)(C)C1CCC(=CO)C2=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "Et₃N (0.6 equiv)"
-                },
-                {
-                  "text": "Methyl vinyl ketone (MVK, 3.0 equiv)",
-                  "smiles": "C=CC(C)=O"
-                }
-              ],
-              "conditions": "CH₂Cl₂, rt, 72 h; volatiles removed",
-              "intermediates": [
-                {
-                  "label": "Michael adduct: the 1,3-dicarbonyl enolate adds to the β-carbon of MVK (C–C formed), giving the 2-formyl-2-(3-oxobutyl) ketone",
-                  "forms": [
-                    "CCOC(=O)C12CCCC(C)(C)C1CCC(C=O)(CCC(C)=O)C2=O"
-                  ],
-                  "hint": [
-                    16
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "NaOEt (3.0 equiv) in EtOH",
-                  "smiles": "CC[O-].[Na+]"
-                }
-              ],
-              "conditions": "EtOH, rt, 3 h; aqueous NH₄Cl",
-              "intermediates": [
-                {
-                  "label": "Tetrahedral intermediate: ethoxide adds to the formyl carbonyl (C–O formed)",
-                  "forms": [
-                    "CCOC([O-])C1(CCC(C)=O)CCC2C(C)(C)CCCC2(C(=O)OCC)C1=O",
-                    "CCOC(=O)C12CCCC(C)(C)C1CCC(C(O)OCC)(CCC(C)=O)C2=O"
-                  ],
-                  "hint": [
-                    3,
-                    5
-                  ]
-                },
-                {
-                  "label": "Deformylated 1,5-diketone: the tetrahedral intermediate expels the ring-ketone enolate (C–C broken, ethyl formate released); drawn after protonation",
-                  "forms": [
-                    "CCOC(=O)C12CCCC(C)(C)C1CCC(CCC(C)=O)C2=O"
-                  ],
-                  "hint": [
-                    19,
-                    21
-                  ]
-                },
-                {
-                  "label": "Aldol adduct: the enolate of the methyl ketone adds to the ring ketone (intramolecular aldol, C–C formed), giving the β-hydroxy ketone",
-                  "forms": [
-                    "CCOC(=O)C12CCCC(C)(C)C1CCC1CCC(=O)CC12O",
-                    "CCOC(=O)C12CCCC(C)(C)C1CCC1CCC(=O)CC12[O-]"
-                  ],
-                  "hint": [
-                    21,
-                    22
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Tricyclic enone 28 (dehydration of the aldol through its enolate, C–O broken)",
-            "smiles": "CCOC(=O)C12CCCC(C)(C)C1CCC1CCC(=O)C=C12"
-          },
-          "byproducts": "Ethyl formate (step 2); water / hydroxide (step 2)",
-          "mechanismRefs": [
-            "W. S. Rapson, R. Robinson, J. Chem. Soc. 1935, 1285–1288 (Robinson annulation).",
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005 (Robinson annulation).",
-            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, ch. 2 (Robinson annulation; formyl activation and retro-Claisen removal of the activating group)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 15
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Methyl vinyl ketone (MVK, 3.0 equiv)",
-              "atom": 0
-            },
-            {
-              "transition": "step 2 int 3",
-              "mol": "substrate",
-              "atom": 18
-            },
-            {
-              "transition": "step 2 int 3",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Methyl vinyl ketone (MVK, 3.0 equiv)",
-              "atom": 3
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 4,
-            "sigmaBondEvents": 5,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              1,
-              4
-            ],
-            "uncommonReagents": 0,
-            "score": 5
-          }
-        },
-        {
-          "id": "jacs2026-hcl-diene-heck-tsuji-trost-spirocyclization-stachybotrylactone",
-          "level": "advanced",
-          "textbookLevel": "specialized",
-          "reaction": "Two consecutive reactions of the route. 1) Acid-mediated dehydration (E1): the tertiary allylic alcohol of diol 43 is protonated and leaves as water (C–O broken), giving an allylic tertiary carbocation (charge shared between C9 and C7); loss of a proton from the C9 methyl group gives the exocyclic 1,3-diene 37. 2) Heck/Tsuji–Trost cascade: Pd(0) inserts into the C–I bond of aryl iodide 38 (oxidative addition, C–Pd formed, C–I broken); the aryl–Pd adds across the exocyclic methylene (migratory insertion: aryl–CH₂ bond formed, Pd on C9), which is an allylpalladium species (σ-allyl at C9, π-allyl over C9–C8–C7); the phenol oxygen (deprotonated, with Ag₂CO₃ as base and halide scavenger) attacks the π-allyl at C9 (C–O formed, C–Pd broken), closing the spirodihydrobenzofuran 44 and releasing Pd(0).",
-          "source": {
-            "citation": "E. L. Pettipiece, S. Begum, J. Cacho Bravo, Y. Fei, R. D. Gilbert, M. Martin, D. Sarlah. A General Approach to geminal-Dimethyl trans-Decalin Terpenoids. J. Am. Chem. Soc. 2026, 148, 30617–30626.",
-            "doi": "10.1021/jacs.6c11334",
-            "context": "Synthesis of stachybotrylactone (Scheme 2b, steps 6 and 7), two separate operations: diol 43 in CH₂Cl₂/1 M aqueous HCl (1:1, vigorous stirring, rt, overnight) gives exocyclic diene 37 (95%, isolated by chromatography); 37 and aryl iodide 38 (1.3 equiv) with Pd[P(tBu)₃]₂ (20 mol%) and Ag₂CO₃ (2.5 equiv) in degassed PhMe/HFIP (2:1) at 150 °C in a sealed tube for 5 h give spirodihydrobenzofuran 44 (85%, 7:1 d.r.). Online publication 2026-07-10 (Crossref)."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central, PMC13397545; Europe PMC full-text XML), Scheme 2 image and the SI PDF (Europe PMC supplementary files): procedures 'Diene 37' (p. S36: 43 2.43 mmol in CH₂Cl₂/1 M aq. HCl 1:1, rt, overnight; 95%) and 'Spirodihydrobenzofuran 44' (p. S37: 37 0.91 mmol, 38 1.3 equiv, Pd[P(tBu)₃]₂ 20 mol%, Ag₂CO₃ 2.5 equiv, degassed PhMe/HFIP 2:1, 150 °C, sealed tube, 5 h; 85%, 7:1 d.r.), and Table S4 (optimization of the Heck/Tsuji–Trost cascade). Online publication 2026-07-10 (Crossref): extended window (131 days). Two separate operations (consecutive steps 6 and 7 of Scheme 2b; diene 37 is isolated), not one pot. Within the 31-day window, the one-pot boronate allylation/oxidation of the merocyclophane A paper (J. Am. Chem. Soc. 2026, 10.1021/jacs.6c14045) was set aside because its tetracoordinate boronate intermediates ([B-]) are not readable by the structure key; the other papers of the window had no accessible schemes or SI. Structures drawn from Scheme 2; formulas agree with the SI HRMS of 43 ([M−OH]+ C15H25O), 37 (C15H24O) and 44 (C24H30O5). The paper names the cascade (Heck/Tsuji–Trost, after Heck and Larock) without a drawn mechanism; the allylpalladium intermediate is drawn as an iodopalladium σ-allyl at C9 or C7 (the structure key cannot distinguish η¹ positions because InChI disconnects the metal), and the aryl–Pd oxidative-addition species is not listed because it does not contain the substrate. The E1 course of step 1 (allylic cation) is the textbook mechanism. A chemist should check the regiochemistry of the aryl ring of 38 (OMe, I and OH contiguous; OH next to the lactone CH₂) and of the spiro ring closure. Stereochemistry is not required. PubChem (InChIKey connectivity layer): aryl iodide 38 matches CID 151022885; 43 and 44 have no PubChem entry (searched by structure).",
-          "substrate": {
-            "label": "Diol 43 (trans-decalin tertiary allylic alcohol with a secondary C3 alcohol)",
-            "smiles": "CC1=CCC2C(C)(C)C(O)CCC2(C)C1(C)O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "1 M aqueous HCl (equal volume to CH₂Cl₂)"
-                }
-              ],
-              "conditions": "CH₂Cl₂/1 M aqueous HCl (1:1), vigorous stirring, rt, overnight; extraction and chromatography",
-              "intermediates": [
-                {
-                  "label": "Allylic tertiary carbocation: the protonated C9 hydroxyl leaves as water (C–O broken); the positive charge is shared by C9 and C7",
-                  "forms": [
-                    "CC1=CCC2C(C)(C)C(O)CCC2(C)[C+]1C",
-                    "CC1=C(C)C2(C)CCC(O)C(C)(C)C2C[CH+]1"
-                  ],
-                  "hint": [
-                    14,
-                    15
-                  ]
-                },
-                {
-                  "label": "Exocyclic 1,3-diene 37 (isolated, 95%): loss of a proton from the C9 methyl group",
-                  "forms": [
-                    "CC1=CCC2C(C)(C)C(O)CCC2(C)C1=C"
-                  ],
-                  "hint": [
-                    14
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "specialized",
-              "reagents": [
-                {
-                  "text": "Aryl iodide 38 (7-hydroxy-6-iodo-5-methoxyisobenzofuran-1(3H)-one, 1.3 equiv)",
-                  "smiles": "COc1cc2C(=O)OCc2c(O)c1I"
-                },
-                {
-                  "text": "Pd[P(tBu)₃]₂ (20 mol%)",
-                  "uncommon": true
-                },
-                {
-                  "text": "Ag₂CO₃ (2.5 equiv)"
-                }
-              ],
-              "conditions": "PhMe/HFIP (2:1, degassed), 150 °C, sealed tube, 5 h; filtration through Celite, chromatography",
-              "intermediates": [
-                {
-                  "label": "Allylpalladium intermediate: Pd(0) inserts into the C–I bond of 38 (C–I broken) and the aryl–Pd adds across the exocyclic C=CH₂ (aryl–CH₂ bond formed, Pd on C9); σ-allyl at C9 or C7, or π-allyl over C9–C8–C7",
-                  "forms": [
-                    "COc1cc2C(=O)OCc2c(O)c1CC1([Pd]I)C(C)=CCC2C(C)(C)C(O)CCC21C",
-                    "COc1cc2C(=O)OCc2c(O)c1CC1=C(C)C([Pd]I)CC2C(C)(C)C(O)CCC12C"
-                  ],
-                  "hint": [
-                    11,
-                    14,
-                    15
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Spirodihydrobenzofuran 44 (phenoxide attacks the allyl at C9: C–O formed, C–Pd broken)",
-            "smiles": "COc1cc2C(=O)OCc2c3OC4(Cc13)C(C)=CCC1C(C)(C)C(O)CCC14C"
-          },
-          "byproducts": "H₂O (step 1); AgI and Ag/carbonate salts, Pd(0) regenerated (step 2)",
-          "mechanismRefs": [
-            "E. L. Pettipiece et al., J. Am. Chem. Soc. 2026, 148, 30617 (Heck/Tsuji–Trost cascade for the spirodihydrobenzofuran; elimination of 43 to the exocyclic diene).",
-            "R. C. Larock, N. Berrios-Peña, K. Narayanan, J. Org. Chem. 1990, 55, 3447–3450 (palladium-catalysed heteroannulation of 1,3-dienes with o-iodophenols via π-allylpalladium intermediates).",
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 17 (E1 elimination) and ch. 40 (Heck reaction, π-allyl palladium chemistry)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 14
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 16
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 15
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "Aryl iodide 38 (7-hydroxy-6-iodo-5-methoxyisobenzofuran-1(3H)-one, 1.3 equiv)",
-              "atom": 12
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "Aryl iodide 38 (7-hydroxy-6-iodo-5-methoxyisobenzofuran-1(3H)-one, 1.3 equiv)",
-              "atom": 13
-            },
-            {
-              "transition": "product",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "Aryl iodide 38 (7-hydroxy-6-iodo-5-methoxyisobenzofuran-1(3H)-one, 1.3 equiv)",
-              "atom": 11
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 3,
-            "sigmaBondEvents": 7,
-            "textbookLevel": "specialized",
-            "stepScores": [
-              1,
-              7
-            ],
-            "uncommonReagents": 1,
-            "score": 9
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-19",
       "problems": [
         {
@@ -13260,7 +11824,12 @@
             "doi": "10.1021/ja01197a060",
             "context": "First general report of lithium aluminium hydride as a reducing agent for carbonyl compounds: the ester is added to a solution of LiAlH4 in diethyl ether, the excess hydride and the aluminium alkoxide are decomposed with water and dilute sulfuric acid, and the alcohol is isolated from the ether layer; the carbon–carbon double bond of the unsaturated ester is retained."
           },
-          "verified": false,
+          "verified": true,
+          "verifiedBy": {
+            "rule": "visitors",
+            "visitors": 3,
+            "date": "2026-12-21"
+          },
           "verificationNote": "The paper was not read (subscription; only its Crossref record, DOI 10.1021/ja01197a060, title, authors, volume and pages, was checked). That methyl crotonate is among the esters reduced to crotyl alcohol in this paper, and the conditions (LiAlH4 in diethyl ether, water and dilute sulfuric acid work-up), are written from memory of the paper and of the general procedure; a chemist should check the example and the conditions against the paper. The intermediates follow the textbook mechanism of ester reduction by LiAlH4 (Clayden ch. 10; Klein ch. 20); the aluminium-bound alkoxides are drawn as free alkoxides. Structures without stereochemistry (the crotyl unit is E). PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-14): methyl crotonate CID 638132, crotyl alcohol CID 637922 and lithium aluminium hydride CID 28112 match.",
           "substrate": {
             "label": "Methyl crotonate (methyl (E)-but-2-enoate)",
@@ -15716,6 +14285,1083 @@
             ],
             "uncommonReagents": 0,
             "score": 11
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "problems": [
+        {
+          "id": "jacs2026-luche-reduction-periodate-cleavage-peduncularine",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Two consecutive operations of the route (separate operations; the lactol is isolated). 1) Hydride reduction of a lactone to the lactol: borohydride delivers hydride to the lactone carbonyl (C–H formed), and the tetrahedral alkoxide keeps the ring oxygen, so the cyclic hemiacetal is obtained instead of the diol. 2) Periodate cleavage of the 1,2-diol made of that hemiacetal hydroxyl and the neighbouring tertiary alcohol: both oxygens bind iodine in a five-membered cyclic periodate ester (two O–I formed), which breaks the C–C bond between them (C–C broken), giving a ketone at the tertiary carbon and, from the hemiacetal carbon, a formate ester.",
+          "source": {
+            "citation": "H. Jung, S. Baek, H. Jang, S. Kwon, J. Park. Enantioselective Organocatalytic Construction of N-Bridged Tricyclic Normorphan Skeleton: Application to the Total Synthesis of (+)-Peduncularine. J. Am. Chem. Soc. 2026 (published online 28 Aug 2026).",
+            "doi": "10.1021/jacs.6c09975",
+            "context": "Scheme 2 of the synthesis: the tricyclic lactone 4z is treated with NaBH4 and CeCl3·7H2O in MeOH at 0 °C to give lactol 11 (96%, 97% ee), which is then cleaved with NaIO4 in THF/water to the formate ester 12 (91%, 97% ee), the compound that carries the normorphan framework. These are two separate operations, each with its own conditions."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading of this paper with institutional access on 2026-12-04 (main text of the total-synthesis section and the Scheme 2 image; the SI was not read, so amounts are not given). The paper was not opened in this run. Structures are drawn without stereochemistry. A chemist should check the tricyclic lactone of the substrate (the nosyl group, the silyl ether and the position of the tertiary alcohol next to the lactol carbon) and the formate ester of the product. The cyclic periodate ester is the established mechanism of diol cleavage and is not drawn in the paper. PubChem: the substrate, the lactol and the product are synthetic intermediates with no PubChem entry (checked on 2026-12-04 through the recorded reading); sodium borohydride and sodium periodate matched PubChem by connectivity in that reading (CID 4311764 and CID 23667635); PubChem could not be reached in this run (PUGREST.ServerBusy), so no new query was made.",
+          "substrate": {
+            "label": "Tricyclic lactone with a tert-butyldiphenylsilyl ether and a 2-nitrobenzenesulfonyl group (C31H32N2O8SSi)",
+            "smiles": "C1(CO[Si](C(C)(C)C)(c4ccccc4)c4ccccc4)C2C3(O)C=CC1N(S(=O)(=O)c4ccccc4[N+](=O)[O-])C2OC3=O"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Sodium borohydride",
+                  "smiles": "[BH4-].[Na+]"
+                },
+                {
+                  "text": "Cerium(III) chloride heptahydrate"
+                }
+              ],
+              "conditions": "MeOH, 0 °C; the lactol is isolated before the next operation",
+              "intermediates": [
+                {
+                  "label": "Lactol (cyclic hemiacetal) from hydride addition to the lactone carbonyl; its hydroxyl and the neighbouring tertiary alcohol are the 1,2-diol cleaved in the next step",
+                  "forms": [
+                    "C1(CO[Si](C(C)(C)C)(c4ccccc4)c4ccccc4)C2C3(O)C=CC1N(S(=O)(=O)c4ccccc4[N+](=O)[O-])C2OC3O"
+                  ],
+                  "hint": [
+                    22,
+                    42
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Sodium periodate",
+                  "smiles": "O=[I](=O)(=O)[O-].[Na+]"
+                }
+              ],
+              "conditions": "THF/H2O, room temperature",
+              "intermediates": [
+                {
+                  "label": "Cyclic periodate ester of the two neighbouring hydroxyls; the C–C bond between them breaks, giving the ketone and the formate ester",
+                  "forms": [
+                    "C1(CO[Si](C(C)(C)C)(c4ccccc4)c4ccccc4)C2C3(O[I]5(=O)(=O)O)C=CC1N(S(=O)(=O)c4ccccc4[N+](=O)[O-])C2OC3O5"
+                  ],
+                  "hint": [
+                    21,
+                    22,
+                    23
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Keto formate ester (C31H32N2O8SSi)",
+            "smiles": "C1(CO[Si](C(C)(C)C)(c3ccccc3)c3ccccc3)C2C(=O)C=CC1N(S(=O)(=O)c3ccccc3[N+](=O)[O-])C2OC=O"
+          },
+          "byproducts": "Boron salts and cerium salts in the first operation; iodate in the second",
+          "mechanismRefs": [
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford, 2012, chapters 6 and 23 (hydride addition to carbonyl groups; hemiacetals) and chapter 23 (periodate cleavage of 1,2-diols).",
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 12 (oxidative cleavage of glycols by periodate through the cyclic ester).",
+            "Enantioselective Organocatalytic Construction of N-Bridged Tricyclic Normorphan Skeleton, J. Am. Chem. Soc. 2026, DOI 10.1021/jacs.6c09975, Scheme 2 (structures and conditions of the two operations)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 41
+            },
+            {
+              "transition": "product",
+              "mol": "substrate",
+              "atom": 21
+            }
+          ],
+          "layouts": {
+            "C1(CO[Si](C(C)(C)C)(c4ccccc4)c4ccccc4)C2C3(O)C=CC1N(S(=O)(=O)c4ccccc4[N+](=O)[O-])C2OC3=O": [
+              [
+                -0.159,
+                0.24
+              ],
+              [
+                1.295,
+                -0.558
+              ],
+              [
+                1.955,
+                0.252
+              ],
+              [
+                2.639,
+                0.431
+              ],
+              [
+                3.6,
+                0.138
+              ],
+              [
+                3.404,
+                -0.675
+              ],
+              [
+                4.299,
+                -0.563
+              ],
+              [
+                4.312,
+                0.834
+              ],
+              [
+                2.517,
+                -0.766
+              ],
+              [
+                3.319,
+                -1.355
+              ],
+              [
+                3.213,
+                -2.349
+              ],
+              [
+                2.299,
+                -2.755
+              ],
+              [
+                1.491,
+                -2.169
+              ],
+              [
+                1.601,
+                -1.175
+              ],
+              [
+                3.081,
+                1.719
+              ],
+              [
+                2.585,
+                2.591
+              ],
+              [
+                3.096,
+                3.457
+              ],
+              [
+                4.094,
+                3.444
+              ],
+              [
+                4.586,
+                2.571
+              ],
+              [
+                4.077,
+                1.709
+              ],
+              [
+                -0.215,
+                0.882
+              ],
+              [
+                0.45,
+                1.23
+              ],
+              [
+                1.372,
+                1.624
+              ],
+              [
+                1.076,
+                0.231
+              ],
+              [
+                0.219,
+                -0.763
+              ],
+              [
+                -0.572,
+                -0.292
+              ],
+              [
+                -1.489,
+                0.297
+              ],
+              [
+                -3.048,
+                -0.714
+              ],
+              [
+                -3.638,
+                0.083
+              ],
+              [
+                -2.464,
+                -1.538
+              ],
+              [
+                -4.493,
+                -1.873
+              ],
+              [
+                -4.446,
+                -2.875
+              ],
+              [
+                -5.293,
+                -3.414
+              ],
+              [
+                -6.181,
+                -2.954
+              ],
+              [
+                -6.223,
+                -1.954
+              ],
+              [
+                -5.379,
+                -1.414
+              ],
+              [
+                -5.386,
+                -0.413
+              ],
+              [
+                -4.51,
+                0.087
+              ],
+              [
+                -6.242,
+                0.089
+              ],
+              [
+                -1.028,
+                1.232
+              ],
+              [
+                -0.832,
+                2.199
+              ],
+              [
+                0.193,
+                2.216
+              ],
+              [
+                0.825,
+                3.011
+              ]
+            ],
+            "C1(CO[Si](C(C)(C)C)(c3ccccc3)c3ccccc3)C2C(=O)C=CC1N(S(=O)(=O)c3ccccc3[N+](=O)[O-])C2OC=O": [
+              [
+                0.056,
+                0.438
+              ],
+              [
+                -0.25,
+                -1.184
+              ],
+              [
+                -1.227,
+                -1.367
+              ],
+              [
+                -1.624,
+                -2.049
+              ],
+              [
+                -1.674,
+                -3.185
+              ],
+              [
+                -2.652,
+                -3.147
+              ],
+              [
+                -2.249,
+                -4.001
+              ],
+              [
+                -0.898,
+                -3.792
+              ],
+              [
+                -0.617,
+                -2.415
+              ],
+              [
+                -0.454,
+                -3.394
+              ],
+              [
+                0.48,
+                -3.743
+              ],
+              [
+                1.25,
+                -3.114
+              ],
+              [
+                1.086,
+                -2.133
+              ],
+              [
+                0.153,
+                -1.781
+              ],
+              [
+                -2.76,
+                -1.984
+              ],
+              [
+                -3.323,
+                -1.158
+              ],
+              [
+                -4.32,
+                -1.236
+              ],
+              [
+                -4.752,
+                -2.136
+              ],
+              [
+                -4.186,
+                -2.958
+              ],
+              [
+                -3.19,
+                -2.883
+              ],
+              [
+                -0.352,
+                1.058
+              ],
+              [
+                -1.12,
+                0.579
+              ],
+              [
+                -2.059,
+                0.913
+              ],
+              [
+                -0.73,
+                -0.568
+              ],
+              [
+                0.511,
+                -0.618
+              ],
+              [
+                0.747,
+                0.247
+              ],
+              [
+                1.184,
+                1.157
+              ],
+              [
+                2.067,
+                1.626
+              ],
+              [
+                1.541,
+                2.478
+              ],
+              [
+                2.594,
+                0.777
+              ],
+              [
+                2.9,
+                2.223
+              ],
+              [
+                3.766,
+                1.725
+              ],
+              [
+                4.632,
+                2.22
+              ],
+              [
+                4.633,
+                3.222
+              ],
+              [
+                3.768,
+                3.722
+              ],
+              [
+                2.901,
+                3.227
+              ],
+              [
+                2.036,
+                3.729
+              ],
+              [
+                2.04,
+                4.729
+              ],
+              [
+                1.169,
+                3.232
+              ],
+              [
+                0.363,
+                1.749
+              ],
+              [
+                0.236,
+                2.725
+              ],
+              [
+                -0.725,
+                3.05
+              ],
+              [
+                -0.947,
+                4.019
+              ]
+            ],
+            "C1(CO[Si](C(C)(C)C)(c4ccccc4)c4ccccc4)C2C3(O)C=CC1N(S(=O)(=O)c4ccccc4[N+](=O)[O-])C2OC3O": [
+              [
+                -0.159,
+                0.24
+              ],
+              [
+                1.295,
+                -0.558
+              ],
+              [
+                1.955,
+                0.252
+              ],
+              [
+                2.639,
+                0.431
+              ],
+              [
+                3.6,
+                0.138
+              ],
+              [
+                3.404,
+                -0.675
+              ],
+              [
+                4.299,
+                -0.563
+              ],
+              [
+                4.312,
+                0.834
+              ],
+              [
+                2.517,
+                -0.766
+              ],
+              [
+                3.319,
+                -1.355
+              ],
+              [
+                3.213,
+                -2.349
+              ],
+              [
+                2.299,
+                -2.755
+              ],
+              [
+                1.491,
+                -2.169
+              ],
+              [
+                1.601,
+                -1.175
+              ],
+              [
+                3.081,
+                1.719
+              ],
+              [
+                2.585,
+                2.591
+              ],
+              [
+                3.096,
+                3.457
+              ],
+              [
+                4.094,
+                3.444
+              ],
+              [
+                4.586,
+                2.571
+              ],
+              [
+                4.077,
+                1.709
+              ],
+              [
+                -0.215,
+                0.882
+              ],
+              [
+                0.45,
+                1.23
+              ],
+              [
+                1.372,
+                1.624
+              ],
+              [
+                1.076,
+                0.231
+              ],
+              [
+                0.219,
+                -0.763
+              ],
+              [
+                -0.572,
+                -0.292
+              ],
+              [
+                -1.489,
+                0.297
+              ],
+              [
+                -3.048,
+                -0.714
+              ],
+              [
+                -3.638,
+                0.083
+              ],
+              [
+                -2.464,
+                -1.538
+              ],
+              [
+                -4.493,
+                -1.873
+              ],
+              [
+                -4.446,
+                -2.875
+              ],
+              [
+                -5.293,
+                -3.414
+              ],
+              [
+                -6.181,
+                -2.954
+              ],
+              [
+                -6.223,
+                -1.954
+              ],
+              [
+                -5.379,
+                -1.414
+              ],
+              [
+                -5.386,
+                -0.413
+              ],
+              [
+                -4.51,
+                0.087
+              ],
+              [
+                -6.242,
+                0.089
+              ],
+              [
+                -1.028,
+                1.232
+              ],
+              [
+                -0.832,
+                2.199
+              ],
+              [
+                0.193,
+                2.216
+              ],
+              [
+                0.825,
+                3.011
+              ]
+            ],
+            "C1(CO[Si](C(C)(C)C)(c4ccccc4)c4ccccc4)C2C3(O[I]5(=O)(=O)O)C=CC1N(S(=O)(=O)c4ccccc4[N+](=O)[O-])C2OC3O5": [
+              [
+                0.808,
+                1.012
+              ],
+              [
+                -0.273,
+                1.938
+              ],
+              [
+                -1.331,
+                1.532
+              ],
+              [
+                -1.778,
+                0.63
+              ],
+              [
+                -1.179,
+                0.553
+              ],
+              [
+                -0.906,
+                0.001
+              ],
+              [
+                -0.577,
+                -0.085
+              ],
+              [
+                -0.825,
+                0.979
+              ],
+              [
+                -1.509,
+                -0.442
+              ],
+              [
+                -0.542,
+                -0.71
+              ],
+              [
+                -0.289,
+                -1.675
+              ],
+              [
+                -1,
+                -2.373
+              ],
+              [
+                -1.963,
+                -2.109
+              ],
+              [
+                -2.215,
+                -1.143
+              ],
+              [
+                -2.414,
+                0.56
+              ],
+              [
+                -2.693,
+                -0.4
+              ],
+              [
+                -3.664,
+                -0.637
+              ],
+              [
+                -4.356,
+                0.083
+              ],
+              [
+                -4.074,
+                1.045
+              ],
+              [
+                -3.103,
+                1.285
+              ],
+              [
+                1.419,
+                1.542
+              ],
+              [
+                0.802,
+                1.977
+              ],
+              [
+                -0.056,
+                2.624
+              ],
+              [
+                0.268,
+                3.569
+              ],
+              [
+                0.662,
+                4.491
+              ],
+              [
+                -0.39,
+                4.31
+              ],
+              [
+                -0.697,
+                3.346
+              ],
+              [
+                -0.277,
+                1.241
+              ],
+              [
+                -0.067,
+                0.223
+              ],
+              [
+                0.709,
+                0.224
+              ],
+              [
+                1.456,
+                -0.01
+              ],
+              [
+                1.484,
+                -1.255
+              ],
+              [
+                0.471,
+                -1.224
+              ],
+              [
+                2.395,
+                -1.278
+              ],
+              [
+                1.348,
+                -2.559
+              ],
+              [
+                0.479,
+                -3.056
+              ],
+              [
+                0.479,
+                -4.058
+              ],
+              [
+                1.344,
+                -4.56
+              ],
+              [
+                2.209,
+                -4.059
+              ],
+              [
+                2.212,
+                -3.059
+              ],
+              [
+                3.105,
+                -2.565
+              ],
+              [
+                3.126,
+                -1.599
+              ],
+              [
+                3.958,
+                -3.067
+              ],
+              [
+                1.945,
+                0.879
+              ],
+              [
+                2.592,
+                1.666
+              ],
+              [
+                1.622,
+                2.632
+              ],
+              [
+                1.282,
+                3.579
+              ]
+            ]
+          },
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 6,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 2
+          }
+        },
+        {
+          "id": "jacs2026-carbocupration-iodination-z-vinyl-iodide-nonthmicin",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 8 (organocopper reagents; syn addition of copper reagents across alkynes and trapping of the alkenylmetal by electrophiles); J. F. Normant, A. Alexakis, Synthesis 1981, 841 (carbometalation of alkynes), the review used in graduate courses on organometallic reagents.",
+          "reaction": "Carbocupration (Normant carbometalation) of a terminal alkyne followed by iodination. Step 1: the Grignard reagent and copper(I) chloride give a methylcopper species that adds syn across the triple bond, the methyl group going to the internal carbon and the metal to the terminal one (C–C and C–Cu formed); transmetalation gives the alkenylmagnesium species. Step 2: iodine replaces the metal with retention of the alkene geometry (C–I formed, C–Mg broken), giving the trisubstituted Z-vinyl iodide. The free hydroxyl is deprotonated by the excess Grignard reagent throughout.",
+          "source": {
+            "citation": "Y. Wang, Z. Luo, J. Wang, Y. Long, X. Li, J. Xu. Scalable Total Syntheses of Nonthmicin and Ecteinamycin Reveal a Dual Antibacterial and Antitoxin Profile against Clostridioides difficile. J. Am. Chem. Soc. 2026 (published online 15 Sep 2026).",
+            "doi": "10.1021/jacs.6c15393",
+            "context": "Scheme 1: (R)-hex-1-yn-3-ol (15) is treated with MeMgBr (3.5 equiv) and CuCl (1.0 equiv) in toluene from −78 °C to room temperature, and the mixture is then cooled and treated with I2 (3.5 equiv) in THF at −40 to 0 °C, giving the Z-iodoalkene 8 in 65% on multigram scale; the paper makes three Z-iodoalkenes of the route this way."
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading of this paper with institutional access on 2026-12-08 (main text on the preparation of the Z-iodoalkenes and the Scheme 1 image with its footnote; the SI was not read). The paper was not opened in this run. Structures are drawn without stereochemistry, so the Z geometry of the alkene and the (R) carbinol of the substrate are not shown. A chemist should check the regiochemistry drawn (methyl at the internal carbon, iodine at the terminal one). The alkenylcopper and the alkenylmagnesium species are the established mechanism of carbocupration and are not drawn in the paper. PubChem (connectivity layer, from the recorded reading of 2026-12-08): hex-1-yn-3-ol CID 7746, methylmagnesium bromide CID 6349, iodine CID 807 and the Z-iodoalkene product CID 134979173 all matched; PubChem could not be reached in this run (PUGREST.ServerBusy), so no new query was made.",
+          "substrate": {
+            "label": "Hex-1-yn-3-ol (C6H10O)",
+            "smiles": "C#CC(O)CCC"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Methylmagnesium bromide (3.5 equiv)",
+                  "smiles": "C[Mg]Br"
+                },
+                {
+                  "text": "Copper(I) chloride (1.0 equiv)"
+                }
+              ],
+              "conditions": "Toluene, −78 °C to room temperature",
+              "intermediates": [
+                {
+                  "label": "Alkenylcopper from syn addition of the methylcopper species across the triple bond: the methyl group sits on the internal carbon and copper on the terminal one",
+                  "forms": [
+                    "CC(=C[Cu])C(O)CCC"
+                  ],
+                  "hint": [
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "label": "Alkenylmagnesium species after transmetalation; the carbon–metal bond is where iodine ends up in the next step",
+                  "forms": [
+                    "CC(=C[Mg]Br)C(O)CCC"
+                  ],
+                  "hint": [
+                    2,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Iodine (3.5 equiv)",
+                  "smiles": "II"
+                }
+              ],
+              "conditions": "THF, −40 to 0 °C",
+              "intermediates": []
+            }
+          ],
+          "product": {
+            "label": "Trisubstituted vinyl iodide (C7H13IO)",
+            "smiles": "CC(=CI)C(O)CCC"
+          },
+          "byproducts": "Methane from deprotonation of the alcohol; magnesium and copper halide salts",
+          "mechanismRefs": [
+            "J. F. Normant, A. Alexakis, Synthesis 1981, 841 (carbometalation of alkynes with organocopper reagents: syn addition and trapping of the alkenylmetal with electrophiles).",
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 8 (organocopper reagents).",
+            "Scalable Total Syntheses of Nonthmicin and Ecteinamycin, J. Am. Chem. Soc. 2026, DOI 10.1021/jacs.6c15393, Scheme 1 (structures and conditions)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Methylmagnesium bromide (3.5 equiv)",
+              "atom": 1
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 7,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              4.5,
+              3
+            ],
+            "uncommonReagents": 0,
+            "score": 7.5
+          }
+        },
+        {
+          "id": "anie2026-mukaiyama-hydroperoxidation-alkoxy-radical-hat-dracocephalone",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Two sequential reactions of the route (separate operations; the hydroperoxide is isolated). 1) Metal-catalysed radical hydroperoxidation (Mukaiyama-type): the manganese hydride formed from the silane delivers a hydrogen atom to the less substituted carbon of the trisubstituted alkene (C–H formed), the tertiary carbon radical is trapped by O2 to the peroxy radical (C–O formed) and hydrogen atom transfer gives the tertiary hydroperoxide. 2) Iron(II) homolyses the O–O bond (O–O broken) to the alkoxy radical, which abstracts a hydrogen atom from one methyl group of the gem-dimethyl carbon through a six-membered transition state (1,5-HAT); the primary carbon radical takes an iodine atom from the perfluorobutyl iodide (C–I formed), and the tertiary alkoxide then closes the oxygen bridge by substitution at that carbon (C–O formed, C–I broken), giving the 6-oxabicyclo[3.2.1]octane.",
+          "source": {
+            "citation": "X. Li, Y. Wang, J. Zhu, Y. Huang. Enantioselective Total Synthesis of (+)-Dracocephalone A, (+)-Dracocequinone A, and (−)-Dracocequinone B by Oxabridge Construction With Oxygen. Angew. Chem. Int. Ed. 2026 (published online 29 Aug 2026).",
+            "doi": "10.1002/anie.3945602",
+            "context": "Scheme 2, steps 6 and 7: the tricyclic phenol 17 is treated with Mn(dmp)3 (0.05 equiv), PhSiH3 (1.15 equiv) and O2 in i-PrOH/CH2Cl2 at −40 °C for 10 h, giving hydroperoxide 16 (60%, with 8% of its C10 epimer); 16 is then heated with iron(II) oxalate (1.0 equiv) and perfluorobutyl iodide (1.0 equiv) in DMSO at 100 °C for 2 h, giving the oxatetracycle 15 in 78% (59% with CCl4, 62% with CBrCl3). These are two separate operations, each with its own conditions.",
+            "type": "total-synthesis"
+          },
+          "verified": false,
+          "verificationNote": "Written from the facts recorded in data/candidates.json from a reading of this paper with institutional access on 2026-12-04, with the supporting information read on 2026-12-08 (main text on the hydroperoxidation and the cyclization with the DFT barriers, the Scheme 2 image with intermediates 25 and 26 and the reagent table). The paper was not opened in this run. Structures are drawn without stereochemistry, although the hydroperoxidation gives mainly one C10 epimer and the oxygen bridge is formed on one face. A chemist should check the tricyclic skeleton of the substrate and of the product (the position of the isopropyl group, of the phenol and of the gem-dimethyl carbon) and the name of the manganese catalyst, which is recorded as Mn(dmp)3 and may be the dipivaloylmethanate Mn(dpm)3. The radical intermediates of step 1 are the established mechanism of Mukaiyama-type hydration and are not drawn in the paper; the alkoxy radical and the trapped halide of step 2 are drawn in Scheme 2 (the halide with a generic halogen, drawn here as the iodide formed with the perfluorobutyl iodide used). PubChem (connectivity layer, from the recorded readings): the substrate matched CID 11277248, phenylsilane CID 12752, O2 CID 977 and perfluorobutyl iodide CID 67917; the product and the intermediates have no PubChem entry. PubChem could not be reached in this run (PUGREST.ServerBusy), so no new query was made.",
+          "substrate": {
+            "label": "Tricyclic phenol with an isopropyl group and a gem-dimethyl carbon (C19H26O)",
+            "smiles": "CC(C)c1cc2c(C3=CCCC(C)(C)C3CC2)cc1O"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "Mn(dmp)3 (0.05 equiv)",
+                  "uncommon": true
+                },
+                {
+                  "text": "Phenylsilane (1.15 equiv)",
+                  "smiles": "[SiH3]c1ccccc1"
+                },
+                {
+                  "text": "O2 (1 atm)",
+                  "smiles": "O=O"
+                }
+              ],
+              "conditions": "i-PrOH/CH2Cl2, −40 °C, 10 h; the product of this operation is isolated",
+              "intermediates": [
+                {
+                  "label": "Tertiary carbon radical after a hydrogen atom has been delivered to the less substituted alkene carbon",
+                  "forms": [
+                    "CC(C)c1cc2c([C]3CCCC(C)(C)C3CC2)cc1O"
+                  ],
+                  "hint": [
+                    7
+                  ]
+                },
+                {
+                  "label": "Peroxy radical from trapping of that carbon radical by O2",
+                  "forms": [
+                    "CC(C)c1cc2c(C3(O[O])CCCC(C)(C)C3CC2)cc1O"
+                  ]
+                },
+                {
+                  "label": "Tertiary hydroperoxide (the isolated compound); its O–O bond is broken in the next step",
+                  "forms": [
+                    "CC(C)c1cc2c(C3(OO)CCCC(C)(C)C3CC2)cc1O"
+                  ],
+                  "hint": [
+                    8,
+                    9
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "Iron(II) oxalate (1.0 equiv)",
+                  "uncommon": true
+                },
+                {
+                  "text": "Perfluorobutyl iodide (1.0 equiv)",
+                  "smiles": "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)I",
+                  "uncommon": true
+                }
+              ],
+              "conditions": "DMSO, 100 °C, 2 h",
+              "intermediates": [
+                {
+                  "label": "Tertiary alkoxy radical from homolysis of the O–O bond",
+                  "forms": [
+                    "CC(C)c1cc2c(C3([O])CCCC(C)(C)C3CC2)cc1O"
+                  ]
+                },
+                {
+                  "label": "Primary carbon radical on one methyl of the gem-dimethyl carbon after 1,5-hydrogen atom transfer to the alkoxy radical",
+                  "forms": [
+                    "CC(C)c1cc2c(C3(O)CCCC(C)([CH2])C3CC2)cc1O"
+                  ],
+                  "hint": [
+                    14
+                  ]
+                },
+                {
+                  "label": "Primary iodide after iodine atom transfer; the tertiary alkoxide displaces the iodide to close the oxygen bridge",
+                  "forms": [
+                    "CC(C)c1cc2c(C3(O)CCCC(C)(CI)C3CC2)cc1O"
+                  ],
+                  "hint": [
+                    8,
+                    14,
+                    15
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Oxabridged tetracycle (C19H26O2)",
+            "smiles": "CC(C)c1cc2c(C34CCCC(C)(CO3)C4CC2)cc1O"
+          },
+          "byproducts": "Silanol and manganese salts in the first operation; iron salts and perfluorobutane (as the perfluorobutyl radical is consumed) with hydrogen iodide in the second",
+          "mechanismRefs": [
+            "Enantioselective Total Synthesis of (+)-Dracocephalone A, Angew. Chem. Int. Ed. 2026, DOI 10.1002/anie.3945602, Scheme 2 (intermediates 25 and 26, reagent table) and the mechanistic discussion with the DFT barriers for the C9-H, C3-H and C7-H abstractions.",
+            "S. Isayama, T. Mukaiyama, Chem. Lett. 1989, 1071 (cobalt- and manganese-catalysed hydration and hydroperoxidation of alkenes with a silane and O2).",
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 11 (radical chain reactions; intramolecular hydrogen atom transfer by alkoxy radicals and atom-transfer trapping)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 7
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "O2 (1 atm)",
+              "atom": 0
+            },
+            {
+              "transition": "step 2 int 3",
+              "mol": "substrate",
+              "atom": 13
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 6,
+            "sigmaBondEvents": 5,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              6.5,
+              8
+            ],
+            "uncommonReagents": 3,
+            "score": 16.5
           }
         }
       ]

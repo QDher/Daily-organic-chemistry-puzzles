@@ -165,6 +165,15 @@
    },
    "examples": []
   },
+  "jacs2026-epoxide-closure-stannyl-radical-ring-expansion-neostenine": {
+   "rejected": 5,
+   "visitors": 5,
+   "categories": {
+    "fragment_difference": 4,
+    "other": 1
+   },
+   "examples": []
+  },
   "jacs2026-formyl-activated-robinson-annulation-grandifolia": {
    "rejected": 4,
    "visitors": 4,
