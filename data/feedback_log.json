@@ -1406,6 +1406,49 @@
     },
     "note": "src/discover.py --write ran without warnings (1117 candidates, 5 new). Four unscreened readable candidates were screened (three 'other': an enzymatic glycan sulfation paper, a covalent-organic-framework photocatalysis paper and a perovskite solar-module paper; one 'methodology': a peptide backbone-editing paper). No paper was opened in this run; the three problems come from sequences read earlier with institutional access. Set aside: the GB22 hydrogenation and Sonogashira sequences (shape: the last step of each has no intermediate that can be drawn unambiguously), the Hosomi-Sakurai part of the peduncularine sequence (score below the advanced threshold on its own) and the December photoredox and palladium methodology sequences (product not deducible from substrate and reagents)."
    }
+  },
+  {
+   "date": "2026-12-22",
+   "targetDate": "2026-12-29",
+   "store": "ok",
+   "results": 156,
+   "ratings": 38,
+   "remarks": 29,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "note": "Ratings and remarks are unchanged since the run of 2026-12-15 (38 ratings on problems still in the data, 29 of them with a remark) and the result count is unchanged at 156. The evidence of all 9 observations was recounted from these unchanged data; no observation was added or promoted. difficulty_summary: the highest counts are still 3 answers and 3 votes on one problem, so no calibration check was possible.",
+   "tierA": {
+    "applied": [],
+    "skipped": 1
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   },
+   "published": true,
+   "search": {
+    "candidates": 1119,
+    "readable": 348,
+    "readableUnused": 323,
+    "readableMethod": 203,
+    "screened": 3,
+    "read": 0,
+    "open": {
+     "advanced": 76,
+     "graduate": 11,
+     "undergraduate": 0
+    },
+    "rejected": {
+     "used": 2,
+     "notReadable": 0,
+     "shape": 4,
+     "score": 1,
+     "other": 1
+    },
+    "note": "src/discover.py --write ran without warnings (1119 candidates, 6 new). The three unscreened readable candidates were screened (one 'other', two 'methodology'), which empties both screening lists. The advanced problem comes from an open advanced sequence of a methodology paper published online on 2026-11-28, inside the 31-day window. Four other in-window sequences were set aside first: three single-step methodology sequences with fewer than three distinct intermediates (10.1021/jacs.6c19425, 10.1002/anie.3685132, 10.1002/anie.4156517) and one whose last step has no drawable intermediate (10.1021/jacs.6c21160, Scheme 1A); a Diels-Alder/DDQ sequence of 10.1002/anie.6282262 was set aside because its score would stay below 8. The graduate problem uses an open graduate sequence of 10.1021/jacs.6c12963 (no publication window at that level); both used sequences are now recorded as used."
+   }
   }
  ]
 }
