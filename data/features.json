@@ -6548,6 +6548,134 @@
    "heavyAtomChange": 0,
    "ringChange": -1,
    "verified": false
+  },
+  {
+   "id": "anie2026-methylene-insertion-homologation-leucine-ester",
+   "date": "2026-12-29",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Methylene insertion that moves an alpha-amino ester to its beta-homologue. The amine is condensed with the electron-poor aryl aldehyde to the imine (C-N formed, C-O broken); LiHMDS removes the alpha proton and the resulting azaallyl anion is alkylated by dibromomethane (C-C formed, C-Br broken), leaving a bromomethyl group on the quaternary carbon. Under 390 nm light the silyl radical takes the bromine atom (C-Br broken), and the primary radical closes on to the imine carbon (C-C formed) as a three-membered ring; the aminyl radical that results opens by beta-scission of the original carbon-nitrogen bond (C-N broken), so the nitrogen ends up one carbon further along the chain, and the alpha-acyl radical takes a hydrogen atom from the silane (C-H formed). The silyl radical made in that step carries the chain.",
+   "source": "anie",
+   "sourceYear": 2026,
+   "steps": 3,
+   "intermediates": 5,
+   "forms": 5,
+   "stepLevels": [
+    "undergraduate",
+    "graduate",
+    "specialized"
+   ],
+   "reagents": 8,
+   "reagentsWithSmiles": 6,
+   "uncommonReagents": 1,
+   "hints": 6,
+   "difficultyScore": 13.5,
+   "sigmaBondEvents": 9,
+   "substrate": {
+    "heavyAtoms": 11,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 4,
+    "stereocentres": 1,
+    "fsp3": 0.86,
+    "mw": 181.1
+   },
+   "product": {
+    "heavyAtoms": 26,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 9,
+    "stereocentres": 1,
+    "fsp3": 0.53,
+    "mw": 383.1
+   },
+   "heavyAtomChange": 15,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-diketopiperazine-double-condensation-cribrostatin",
+   "date": "2026-12-29",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Double Perkin-type condensation of an N-acyl diketopiperazine. The carbonate removes a proton from the ring carbon next to the acylated nitrogen, the most acidic position, and that carbanion adds to the aldehyde carbon (C-C formed). The alkoxide is acylated by the acetyl group on the neighbouring nitrogen (C-O formed, C-N broken), and the acetate then leaves with the ring proton (C-O broken) to give the first exocyclic alkene and a free N-H. The second ring carbon, now the acidic one, repeats the addition to a second aldehyde (C-C formed), and loss of water (C-O broken) gives the symmetrical bis-arylidene diketopiperazine.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 1,
+   "intermediates": 4,
+   "forms": 6,
+   "stepLevels": [
+    "graduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 5,
+   "sigmaBondEvents": 6,
+   "substrate": {
+    "heavyAtoms": 15,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 4,
+    "stereocentres": 0,
+    "fsp3": 0.36,
+    "mw": 210.1
+   },
+   "product": {
+    "heavyAtoms": 36,
+    "rings": 3,
+    "aromaticRings": 3,
+    "heteroatoms": 10,
+    "stereocentres": 0,
+    "fsp3": 0.31,
+    "mw": 498.2
+   },
+   "heavyAtomChange": 21,
+   "ringChange": 2,
+   "verified": false
+  },
+  {
+   "id": "os1921-benzoin-condensation-benzaldehyde",
+   "date": "2026-12-29",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Benzoin condensation. Cyanide adds to the carbonyl carbon of one benzaldehyde (C-C formed) to give the cyanohydrin alkoxide; the proton on that carbon is removed (the cyanide group stabilises the resulting carbanion, which is also written as the deprotonated cyanohydrin). This acyl anion equivalent adds to the carbonyl carbon of a second benzaldehyde (C-C formed), and loss of cyanide from the first carbon (C-C broken) restores a carbonyl there, giving 2-hydroxy-1,2-diphenylethan-1-one (benzoin). Cyanide is returned unchanged.",
+   "source": "os",
+   "sourceYear": 1921,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 5,
+   "stepLevels": [
+    "undergraduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 1,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 8,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 106
+   },
+   "product": {
+    "heavyAtoms": 16,
+    "rings": 2,
+    "aromaticRings": 2,
+    "heteroatoms": 2,
+    "stereocentres": 1,
+    "fsp3": 0.07,
+    "mw": 212.1
+   },
+   "heavyAtomChange": 8,
+   "ringChange": 1,
+   "verified": false
   }
  ]
 }

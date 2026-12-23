@@ -6,714 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-19",
-      "problems": [
-        {
-          "id": "os1921-benzoin-condensation-cyanide",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Cyanide-catalysed benzoin condensation: cyanide adds to the carbonyl carbon of benzaldehyde (C–C formed) to give the cyanohydrin alkoxide; proton transfer from carbon to oxygen gives the nitrile-stabilised carbanion (acyl anion equivalent, umpolung), which adds to a second molecule of benzaldehyde (C–C formed). Proton transfer to the cyanohydrin oxygen and loss of cyanide (C–C broken) gives benzoin and regenerates the catalyst.",
-          "source": {
-            "citation": "R. Adams, C. S. Marvel. Benzoin. Org. Synth. 1921, 1, 33 (Coll. Vol. 1, 94).",
-            "doi": "10.15227/orgsyn.001.0033",
-            "context": "Benzaldehyde is heated at reflux with a catalytic amount of sodium cyanide in aqueous ethanol for about 30 min; benzoin crystallises on cooling (90–92%)."
-          },
-          "verified": true,
-          "verifiedBy": {
-            "rule": "visitors",
-            "visitors": 4,
-            "date": "2026-12-06"
-          },
-          "verificationNote": "Procedure not read in this run (orgsyn.org not opened; citation checked with Crossref: 'BENZOIN', Org. Synth. 1921, 1, 33); conditions (benzaldehyde, NaCN ca. 0.2 equiv, 95% EtOH/water, reflux, 30 min) given from the well-known procedure and should be checked against it. Mechanism: textbook cyanide-catalysed benzoin condensation (Lapworth). The cyanohydrin alkoxide and the α-cyano carbanion differ only by a proton moved to oxygen and are one species for the structure key; they are listed as forms of one intermediate. No stereochemistry required. PubChem (InChIKey connectivity layer): benzaldehyde CID 240, sodium cyanide CID 8929 and benzoin CID 8400 match.",
-          "substrate": {
-            "label": "Benzaldehyde",
-            "smiles": "O=Cc1ccccc1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "NaCN (ca. 0.2 equiv)",
-                  "smiles": "[C-]#N.[Na+]"
-                },
-                {
-                  "text": "Benzaldehyde (second equivalent)",
-                  "smiles": "O=Cc1ccccc1"
-                }
-              ],
-              "conditions": "95% EtOH/H₂O, reflux, 30 min; cooling, filtration",
-              "intermediates": [
-                {
-                  "label": "Cyanohydrin anion: cyanide added to the carbonyl carbon (alkoxide), and after proton transfer from C to O the α-cyano carbanion (acyl anion equivalent)",
-                  "forms": [
-                    "[O-]C(C#N)c1ccccc1",
-                    "O[C-](C#N)c1ccccc1",
-                    "OC(=C=[N-])c1ccccc1"
-                  ],
-                  "hint": [
-                    1
-                  ]
-                },
-                {
-                  "label": "Adduct of the carbanion with the second benzaldehyde (C–C formed): alkoxide of the cyanohydrin diol",
-                  "forms": [
-                    "[O-]C(c1ccccc1)C(O)(C#N)c1ccccc1",
-                    "OC(c1ccccc1)C([O-])(C#N)c1ccccc1"
-                  ],
-                  "hint": [
-                    8,
-                    10
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Benzoin (2-hydroxy-1,2-diphenylethan-1-one)",
-            "smiles": "O=C(c1ccccc1)C(O)c1ccccc1"
-          },
-          "byproducts": "none (cyanide is regenerated)",
-          "mechanismRefs": [
-            "A. Lapworth, J. Chem. Soc., Trans. 1903, 83, 995–1005 (mechanism of the benzoin condensation).",
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., OUP, 2012, ch. 26 (umpolung: the benzoin reaction)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Benzaldehyde (second equivalent)",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 2,
-            "sigmaBondEvents": 3,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 1
-          }
-        },
-        {
-          "id": "jcsp1982-dabco-acrylate-acetaldehyde-integerrinecic",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "courseRef": "Kürti–Czakó, Strategic Applications of Named Reactions in Organic Synthesis (2005), entry \"Baylis–Hillman reaction\"; Carey–Sundberg, Advanced Organic Chemistry Part B, 5th ed., ch. 2 (amine-catalysed coupling of acrylates with aldehydes)",
-          "reaction": "Morita–Baylis–Hillman reaction: DABCO adds to the β-carbon of ethyl acrylate (conjugate addition, C–N formed) to give a zwitterionic ammonium enolate; the enolate adds to acetaldehyde (aldol addition, C–C formed). Proton transfer from the α-carbon to the alkoxide gives a new enolate, which expels DABCO (E1cB, C–N broken) to give the α-methylene-β-hydroxy ester and regenerate the catalyst.",
-          "source": {
-            "citation": "S. E. Drewes, N. D. Emslie. Necic acid synthons. Part 1. Total synthesis of integerrinecic acid. J. Chem. Soc., Perkin Trans. 1 1982, 2079–2083.",
-            "doi": "10.1039/P19820002079",
-            "context": "First step of the total synthesis of integerrinecic acid: ethyl acrylate and acetaldehyde are coupled with a catalytic amount of DABCO (no solvent, room temperature, several days) to give ethyl 3-hydroxy-2-methylenebutanoate."
-          },
-          "verified": false,
-          "verificationNote": "Paper not read (publisher site not reachable from this run; title, authors, pages checked with Crossref). Substrates (ethyl acrylate, acetaldehyde), catalyst (DABCO) and the product ethyl 3-hydroxy-2-methylenebutanoate are given from secondary knowledge of this paper; a chemist should check the ester (ethyl vs methyl), the amounts and the reaction time against the paper. Mechanism: the established Baylis–Hillman mechanism (Basavaiah review). The alkoxide of the aldol adduct and the enolate formed by proton transfer from carbon to oxygen are one species for the structure key and are listed as forms of one intermediate. No stereochemistry required. PubChem (InChIKey connectivity layer): ethyl acrylate CID 8821, DABCO CID 9237, acetaldehyde CID 177 and ethyl 3-hydroxy-2-methylenebutanoate CID 10855587 match.",
-          "substrate": {
-            "label": "Ethyl acrylate",
-            "smiles": "C=CC(=O)OCC"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "DABCO (1,4-diazabicyclo[2.2.2]octane, catalytic)",
-                  "smiles": "C1CN2CCN1CC2"
-                },
-                {
-                  "text": "Acetaldehyde",
-                  "smiles": "CC=O"
-                }
-              ],
-              "conditions": "neat, rt, several days",
-              "intermediates": [
-                {
-                  "label": "Zwitterionic ammonium enolate: DABCO added to the β-carbon of the acrylate (C–N formed)",
-                  "forms": [
-                    "CCOC([O-])=CC[N+]12CCN(CC1)CC2",
-                    "CCOC(=O)[CH-]C[N+]12CCN(CC1)CC2"
-                  ],
-                  "hint": [
-                    5
-                  ]
-                },
-                {
-                  "label": "Aldol adduct: the enolate added to acetaldehyde (C–C formed); alkoxide, or the enolate after proton transfer from C to O",
-                  "forms": [
-                    "CCOC(=O)C(C[N+]12CCN(CC1)CC2)C(C)[O-]",
-                    "CCOC([O-])=C(C[N+]12CCN(CC1)CC2)C(C)O"
-                  ],
-                  "hint": [
-                    6,
-                    7
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Ethyl 3-hydroxy-2-methylenebutanoate",
-            "smiles": "C=C(C(C)O)C(=O)OCC"
-          },
-          "byproducts": "none (DABCO is regenerated)",
-          "mechanismRefs": [
-            "D. Basavaiah, A. J. Rao, T. Satyanarayana, Chem. Rev. 2003, 103, 811–892 (doi:10.1021/cr010043d).",
-            "Kürti–Czakó (2005), Baylis–Hillman reaction."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 1
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Acetaldehyde",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 2,
-            "sigmaBondEvents": 3,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              3.5
-            ],
-            "uncommonReagents": 0,
-            "score": 3.5
-          }
-        },
-        {
-          "id": "jacs2026-nff-beckmann-fragmentation-semipinacol-cantabrenonate",
-          "level": "advanced",
-          "textbookLevel": "specialized",
-          "reaction": "Two consecutive operations of the route. 1) One-pot three-step sequence: Crabtree's iridium catalyst and H₂ reduce the C3=C4 bond of the enone (1,4-reduction, directed by the C12 ketone; iridium enolate, then the saturated diketone); hydroxylamine condenses with the more reactive C2 ketone (addition to C=O, carbinolamine, loss of water: oxime); NaBH₄/CeCl₃ reduces the bridging C12 ketone to the secondary alcohol (β-hydroxy oxime). 2) Nonafluorobutanesulfonyl fluoride/Et₃N sulfonylates the oxime oxygen (O–S formed, S–F broken). The oxime nonaflate undergoes a Beckmann-type 1,2-dyotropic rearrangement: C1 migrates from C2 to nitrogen while the nonaflate migrates from nitrogen to C2 (sulfonyl imidate; C1–N and C2–O formed, C1–C2 and N–O broken). The imidate fragments (C1–N broken, C2–O broken): nonaflate leaves, C2 becomes a nitrile and C1 a tertiary carbocation. A barrierless semipinacol shift follows: C8 migrates from C12 to the cation at C1 (C1–C8 formed, C8–C12 broken), and C12 becomes the aldehyde. The bridging carbon is excised from the clovane skeleton, which becomes a diquinane (cis-bicyclo[3.3.0]octane) bearing an aldehyde and a cyanoalkyl chain.",
-          "source": {
-            "citation": "D. Ninomiya, Y. Kuriyama, S. Nagasawa, Y. Sasano, E. Kwon, Y. Iwabuchi. Skeletal Remodeling of a Clovane-Type Skeleton Enables Enantiocontrolled Unified Total Syntheses of Angular Triquinane Terpenoids. J. Am. Chem. Soc. 2026, 148, 47848–47855.",
-            "doi": "10.1021/jacs.6c11562",
-            "context": "Total synthesis of methyl cantabrenonate (Figure 2A/2B): the C9-epimer of the clovane 'versatile intermediate' is converted to the β-hydroxy oxime in a one-pot, three-step sequence (Crabtree's catalyst/H₂; oxime formation at C2; Luche reduction of C12); in a separate operation, Nf-F/Et₃N converts the β-hydroxy oxime (mixture of C12 epimers and oxime isomers) into diquinane aldehyde 10a. Two separate operations, consecutive in the route. Online publication 2026-10-19 (Crossref)."
-          },
-          "verified": false,
-          "verificationNote": "Full text read (PubMed Central PMC13761206; text only, scheme images and SI not accessible: the SI PDF and the publisher site were blocked, Europe PMC had no supplementary files yet). Structures reconstructed from the text and from the authors' earlier paper on the versatile intermediate (Chem. Sci. 2025, 10.1039/d5sc04197j, PMC12323868: C2 enone ketone with C3=C4 and a C4 methyl from the ring-closing metathesis, C9 acetate, C12 bridging ketone, C8 methyl; tricyclo[6.3.1.0^1,5]dodecane). The mechanism follows the paper's DFT study (1,2-dyotropic rearrangement to the sulfonyl imidate, imidate fragmentation to the C1 carbocation and nitrile, barrierless semipinacol rearrangement). Conditions of operation 1 (solvents, temperatures, amounts, hydroxylamine salt and base) are not given in the main text and were not read; the solvent of operation 2 (CH₂Cl₂) is inferred from the computational model (SMD dichloromethane) and rt from the text. A chemist should check against Figure 2 and the SI: the substrate (C4 methyl, C9 acetate), the oxime position (C2), the product aldehyde 10a (aldehyde on C1, CH(CH₃)CH₂CN on C5, C9 acetate) and the conditions. Stereochemistry is not required (C9 epimer and C12 epimers give the same structures here). PubChem (InChIKey connectivity layer): hydroxylamine CID 787 and nonafluorobutane-1-sulfonyl fluoride CID 67814 match; the substrate and the product aldehyde have no PubChem entry (searched by structure).",
-          "substrate": {
-            "label": "Clovane enone diketone 7′ (C9 epimer; C9 acetate)",
-            "smiles": "O=C1C=C(C)C2CCC3(C)C(OC(C)=O)CCC12C3=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "Crabtree's catalyst ([Ir(cod)(PCy₃)(py)]PF₆)"
-                },
-                {
-                  "text": "H₂"
-                }
-              ],
-              "conditions": "solvent and temperature as in the paper's SI (not shown in the main text)",
-              "intermediates": [
-                {
-                  "label": "Saturated diketone after 1,4-reduction of the enone (via the iridium enolate)",
-                  "forms": [
-                    "O=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3=O",
-                    "[O-]C1=CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3=O"
-                  ],
-                  "hint": [
-                    1
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "Hydroxylamine (NH₂OH)",
-                  "smiles": "NO"
-                }
-              ],
-              "conditions": "added to the same flask",
-              "intermediates": [
-                {
-                  "label": "Carbinolamine: hydroxylamine added to the C2 ketone (C–N formed)",
-                  "forms": [
-                    "ONC1(O)CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3=O",
-                    "ONC1([O-])CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3=O"
-                  ],
-                  "hint": [
-                    2,
-                    3
-                  ]
-                },
-                {
-                  "label": "C2 oxime (water lost, C–O broken)",
-                  "forms": [
-                    "ON=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3=O"
-                  ],
-                  "hint": [
-                    19
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 3,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "NaBH₄"
-                },
-                {
-                  "text": "CeCl₃·7H₂O"
-                }
-              ],
-              "conditions": "added to the same flask; work-up and chromatography",
-              "intermediates": [
-                {
-                  "label": "β-Hydroxy oxime: hydride added to the C12 ketone (alkoxide, then alcohol)",
-                  "forms": [
-                    "ON=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3O",
-                    "ON=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3[O-]"
-                  ],
-                  "hint": [
-                    0
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 4,
-              "stepLevel": "specialized",
-              "reagents": [
-                {
-                  "text": "Nf-F (nonafluorobutane-1-sulfonyl fluoride)",
-                  "smiles": "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)S(=O)(=O)F",
-                  "uncommon": true
-                },
-                {
-                  "text": "Et₃N"
-                }
-              ],
-              "conditions": "CH₂Cl₂, rt",
-              "intermediates": [
-                {
-                  "label": "Oxime nonaflate (O–S formed)",
-                  "forms": [
-                    "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)S(=O)(=O)ON=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3O"
-                  ],
-                  "hint": [
-                    16,
-                    17,
-                    34
-                  ]
-                },
-                {
-                  "label": "Sulfonyl imidate after the 1,2-dyotropic (Beckmann-type) rearrangement: C1 moved from C2 to N, the nonaflate from N to C2",
-                  "forms": [
-                    "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)S(=O)(=O)OC1=NC23CCC(OC(C)=O)C(C)(CCC2C(C)C1)C3O"
-                  ],
-                  "hint": [
-                    16,
-                    17,
-                    19
-                  ]
-                },
-                {
-                  "label": "Tertiary C1 carbocation and nitrile after imidate fragmentation (nonaflate lost, C1–N broken)",
-                  "forms": [
-                    "N#CCC(C)C1CCC2(C)C(OC(C)=O)CC[C+]1C2O"
-                  ],
-                  "hint": [
-                    8,
-                    17,
-                    18
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Diquinane aldehyde 10a (C9 acetate, cyanoalkyl side chain)",
-            "smiles": "O=CC12CCC(OC(C)=O)C1(C)CCC2C(C)CC#N"
-          },
-          "byproducts": "H₂O; Et₃NH⁺ nonaflate and fluoride",
-          "mechanismRefs": [
-            "Mechanism from the paper's DFT study (Figure 3B) and the control experiment with the lactam and Tf₂O (Figure 3C): 1,2-dyotropic rearrangement, imidate fragmentation, semipinacol rearrangement.",
-            "R. H. Crabtree, M. W. Davis, J. Org. Chem. 1986, 51, 2655 (directed hydrogenation with the iridium catalyst).",
-            "A. L. Gemal, J.-L. Luche, J. Am. Chem. Soc. 1981, 103, 5454 (NaBH₄/CeCl₃ reduction)."
-          ],
-          "hints": [
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "Hydroxylamine (NH₂OH)",
-              "atom": 0
-            },
-            {
-              "transition": "step 3 int 1",
-              "mol": "substrate",
-              "atom": 18
-            },
-            {
-              "transition": "step 4 int 1",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "Hydroxylamine (NH₂OH)",
-              "atom": 1
-            },
-            {
-              "transition": "step 4 int 2",
-              "mol": "substrate",
-              "atom": 17
-            },
-            {
-              "transition": "product",
-              "mol": "substrate",
-              "atom": 8
-            }
-          ],
-          "difficulty": {
-            "steps": 4,
-            "intermediates": 7,
-            "sigmaBondEvents": 12,
-            "textbookLevel": "specialized",
-            "stepScores": [
-              2,
-              1,
-              1,
-              11
-            ],
-            "uncommonReagents": 1,
-            "score": 16
-          },
-          "layouts": {
-            "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)S(=O)(=O)ON=C1CC(C)C2CCC3(C)C(OC(C)=O)CCC12C3O": [
-              [
-                -0.609,
-                4.778
-              ],
-              [
-                -0.906,
-                3.826
-              ],
-              [
-                -1.585,
-                4.556
-              ],
-              [
-                -1.64,
-                3.144
-              ],
-              [
-                0.043,
-                3.525
-              ],
-              [
-                1.023,
-                3.727
-              ],
-              [
-                0.35,
-                4.476
-              ],
-              [
-                0.228,
-                2.554
-              ],
-              [
-                -0.127,
-                1.646
-              ],
-              [
-                -0.751,
-                2.38
-              ],
-              [
-                1.179,
-                2.183
-              ],
-              [
-                2.176,
-                2.336
-              ],
-              [
-                1.545,
-                3.12
-              ],
-              [
-                1.322,
-                1.156
-              ],
-              [
-                0.374,
-                1.019
-              ],
-              [
-                2.328,
-                1.282
-              ],
-              [
-                1.422,
-                0.163
-              ],
-              [
-                0.597,
-                -0.523
-              ],
-              [
-                0.912,
-                -1.451
-              ],
-              [
-                1.896,
-                -1.594
-              ],
-              [
-                2.051,
-                -2.57
-              ],
-              [
-                2.938,
-                -3.03
-              ],
-              [
-                1.142,
-                -3.022
-              ],
-              [
-                0.57,
-                -4.074
-              ],
-              [
-                -0.628,
-                -3.948
-              ],
-              [
-                -0.794,
-                -3.031
-              ],
-              [
-                -1.71,
-                -3.433
-              ],
-              [
-                -1.395,
-                -2.236
-              ],
-              [
-                -2.405,
-                -2.283
-              ],
-              [
-                -2.946,
-                -1.419
-              ],
-              [
-                -3.949,
-                -1.449
-              ],
-              [
-                -2.475,
-                -0.533
-              ],
-              [
-                -0.889,
-                -1.332
-              ],
-              [
-                0.148,
-                -1.419
-              ],
-              [
-                0.471,
-                -2.359
-              ],
-              [
-                -0.087,
-                -2.837
-              ],
-              [
-                0.18,
-                -3.332
-              ]
-            ],
-            "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)S(=O)(=O)OC1=NC23CCC(OC(C)=O)C(C)(CCC2C(C)C1)C3O": [
-              [
-                -7.461,
-                -1.493
-              ],
-              [
-                -6.194,
-                -2.296
-              ],
-              [
-                -6.997,
-                -3.563
-              ],
-              [
-                -4.927,
-                -3.099
-              ],
-              [
-                -5.391,
-                -1.029
-              ],
-              [
-                -4.124,
-                -1.832
-              ],
-              [
-                -6.658,
-                -0.226
-              ],
-              [
-                -4.588,
-                0.238
-              ],
-              [
-                -5.855,
-                1.041
-              ],
-              [
-                -3.903,
-                -0.324
-              ],
-              [
-                -3.785,
-                1.505
-              ],
-              [
-                -5.052,
-                2.308
-              ],
-              [
-                -2.982,
-                2.772
-              ],
-              [
-                -2.518,
-                0.702
-              ],
-              [
-                -2.897,
-                -0.098
-              ],
-              [
-                -1.715,
-                1.969
-              ],
-              [
-                -1.251,
-                -0.101
-              ],
-              [
-                0.078,
-                0.595
-              ],
-              [
-                1.345,
-                -0.208
-              ],
-              [
-                2.674,
-                0.487
-              ],
-              [
-                2.612,
-                -1.011
-              ],
-              [
-                3.879,
-                -1.814
-              ],
-              [
-                5.208,
-                -1.119
-              ],
-              [
-                6.475,
-                -1.922
-              ],
-              [
-                6.413,
-                -3.42
-              ],
-              [
-                7.68,
-                -4.223
-              ],
-              [
-                5.084,
-                -4.116
-              ],
-              [
-                5.27,
-                0.38
-              ],
-              [
-                6.599,
-                1.076
-              ],
-              [
-                5.332,
-                1.879
-              ],
-              [
-                4.065,
-                2.682
-              ],
-              [
-                2.736,
-                1.986
-              ],
-              [
-                1.469,
-                2.789
-              ],
-              [
-                1.531,
-                4.288
-              ],
-              [
-                0.14,
-                2.093
-              ],
-              [
-                4.003,
-                1.183
-              ],
-              [
-                3.709,
-                1.924
-              ]
-            ]
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-20",
       "problems": [
         {
@@ -15362,6 +14654,427 @@
             ],
             "uncommonReagents": 3,
             "score": 16.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "problems": [
+        {
+          "id": "os1921-benzoin-condensation-benzaldehyde",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Benzoin condensation. Cyanide adds to the carbonyl carbon of one benzaldehyde (C-C formed) to give the cyanohydrin alkoxide; the proton on that carbon is removed (the cyanide group stabilises the resulting carbanion, which is also written as the deprotonated cyanohydrin). This acyl anion equivalent adds to the carbonyl carbon of a second benzaldehyde (C-C formed), and loss of cyanide from the first carbon (C-C broken) restores a carbonyl there, giving 2-hydroxy-1,2-diphenylethan-1-one (benzoin). Cyanide is returned unchanged.",
+          "source": {
+            "citation": "R. Adams, C. S. Marvel. Benzoin. Org. Synth. 1921, 1, 33 (Coll. Vol. 1, 94).",
+            "doi": "10.15227/orgsyn.001.0033",
+            "context": "Organic Syntheses procedure: benzaldehyde is heated under reflux with aqueous ethanol containing sodium cyanide; benzoin separates on cooling and is recrystallised."
+          },
+          "verified": false,
+          "verificationNote": "The procedure page on orgsyn.org was not read (it refuses automated access); title, volume, page and year were checked on Crossref (DOI 10.15227/orgsyn.001.0033, 'BENZOIN', Org. Synth. 1921, 1, 33) and the authors on the Crossref record of the collected-volume reprint (10.1002/0471264180.os001.05, R. Adams and C. S. Marvel). The amounts, the solvent composition and the reflux time are written from the standard form of this preparation, not from the procedure page: a chemist should check them. The intermediates are the textbook mechanism (Clayden ch. 27; Carey-Sundberg B ch. 2): the cyanohydrin alkoxide (its carbanion form is given as a second drawing) and the alkoxide formed when that carbanion adds to the second aldehyde. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-22): benzaldehyde CID 240, sodium cyanide CID 8929, benzoin CID 8400.",
+          "substrate": {
+            "label": "Benzaldehyde",
+            "smiles": "O=Cc1ccccc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Sodium cyanide (0.1 equiv)",
+                  "smiles": "[C-]#N.[Na+]"
+                },
+                {
+                  "text": "Benzaldehyde (a second equivalent)",
+                  "smiles": "O=Cc1ccccc1"
+                }
+              ],
+              "conditions": "Aqueous ethanol, heated under reflux about 30 min; the solid that separates on cooling is collected and recrystallised from ethanol",
+              "intermediates": [
+                {
+                  "label": "Cyanohydrin alkoxide from addition of cyanide to the carbonyl carbon (C-C formed); removing the proton from that carbon gives the carbanion drawn as the second form",
+                  "forms": [
+                    "N#CC([O-])c1ccccc1",
+                    "N#C[C-](O)c1ccccc1",
+                    "N#CC(O)c1ccccc1"
+                  ],
+                  "hint": [
+                    2
+                  ]
+                },
+                {
+                  "label": "Alkoxide formed when that carbanion adds to the carbonyl carbon of the second benzaldehyde (C-C formed); cyanide then leaves the first carbon (C-C broken) as the carbonyl is restored",
+                  "forms": [
+                    "N#CC(O)(c1ccccc1)C([O-])c1ccccc1",
+                    "N#CC(O)(c1ccccc1)C(O)c1ccccc1"
+                  ],
+                  "hint": [
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "2-Hydroxy-1,2-diphenylethan-1-one",
+            "smiles": "OC(c1ccccc1)C(=O)c1ccccc1"
+          },
+          "byproducts": "None; cyanide is released again and acts in catalytic amount",
+          "mechanismRefs": [
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, chapter 27 (acyl anion equivalents; the benzoin condensation).",
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 2 (carbonyl additions; the benzoin condensation)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Benzaldehyde (a second equivalent)",
+              "atom": 1
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 3,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 1
+          }
+        },
+        {
+          "id": "jacs2026-diketopiperazine-double-condensation-cribrostatin",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "L. Kurti, B. Czako, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, entry 'Perkin reaction'; F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 2 (aldol addition and condensation of stabilised carbanions).",
+          "reaction": "Double Perkin-type condensation of an N-acyl diketopiperazine. The carbonate removes a proton from the ring carbon next to the acylated nitrogen, the most acidic position, and that carbanion adds to the aldehyde carbon (C-C formed). The alkoxide is acylated by the acetyl group on the neighbouring nitrogen (C-O formed, C-N broken), and the acetate then leaves with the ring proton (C-O broken) to give the first exocyclic alkene and a free N-H. The second ring carbon, now the acidic one, repeats the addition to a second aldehyde (C-C formed), and loss of water (C-O broken) gives the symmetrical bis-arylidene diketopiperazine.",
+          "source": {
+            "citation": "X. Zhang et al. Concise asymmetric total synthesis of (-)-cribrostatin 4 via development of a Rh-catalyzed asymmetric hydrogenation. J. Am. Chem. Soc. 2026, published online 24 August 2026.",
+            "doi": "10.1021/jacs.6c12963",
+            "context": "Scheme 4 of the paper: the trisubstituted benzaldehyde is condensed with N-acetyl-2,5-diketopiperazine under caesium carbonate to the bis-arylidene diketopiperazine, on gram scale, 58% over the two operations of the scheme."
+          },
+          "verified": false,
+          "verificationNote": "Structures, reagents and conditions come from the details recorded on 2026-12-08 in data/candidates.json from a reading with the user's institutional access (main text and the Scheme 4 image; the SI was not read); the scheme does not state the amounts. The intermediates are the established mechanism of the Perkin-type condensation of N-acyl diketopiperazines (addition, acyl transfer to the alkoxide, elimination of acetate, then a second addition and loss of water); the paper names the cascade but does not draw these species, so a chemist should check them, in particular the acyl transfer and the order of the two condensations. PubChem (InChIKey connectivity layer, RDKit vs PubChem, 2026-12-22): 1-acetylpiperazine-2,5-dione matches CID 13243907 and caesium carbonate CID 10796; the aldehyde matches CID 10856740 (2,4,5-trimethoxy-3-methylbenzaldehyde) by structure. The bis-arylidene product and the intermediates were not checked against PubChem.",
+          "substrate": {
+            "label": "2,4,5-Trimethoxy-3-methylbenzaldehyde",
+            "smiles": "O=Cc1cc(OC)c(OC)c(C)c1OC"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "1-Acetylpiperazine-2,5-dione",
+                  "smiles": "CC(=O)N1CC(=O)NCC1=O"
+                },
+                {
+                  "text": "Caesium carbonate"
+                },
+                {
+                  "text": "2,4,5-Trimethoxy-3-methylbenzaldehyde (a second equivalent)",
+                  "smiles": "O=Cc1cc(OC)c(OC)c(C)c1OC"
+                }
+              ],
+              "conditions": "THF, 80 °C",
+              "intermediates": [
+                {
+                  "label": "Alkoxide from addition of the ring carbon next to the acylated nitrogen to the aldehyde carbon (C-C formed)",
+                  "forms": [
+                    "CC(=O)N1C(C([O-])c2cc(OC)c(OC)c(C)c2OC)C(=O)NCC1=O",
+                    "CC(=O)N1C(C(O)c2cc(OC)c(OC)c(C)c2OC)C(=O)NCC1=O"
+                  ],
+                  "hint": [
+                    1,
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "label": "Acetate ester formed when that alkoxide takes the acetyl group from the neighbouring nitrogen (C-O formed, C-N broken), which frees the N-H",
+                  "forms": [
+                    "CC(=O)OC(c1cc(OC)c(OC)c(C)c1OC)C1C(=O)NCC(=O)N1"
+                  ],
+                  "hint": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "label": "First exocyclic alkene after loss of acetate with the ring proton (C-O broken); the remaining ring CH2 is now the acidic position",
+                  "forms": [
+                    "O=C1NCC(=O)NC1=Cc1cc(OC)c(OC)c(C)c1OC"
+                  ],
+                  "hint": [
+                    3
+                  ]
+                },
+                {
+                  "label": "Alkoxide from addition of that carbon to the second aldehyde (C-C formed); loss of water (C-O broken) gives the second alkene",
+                  "forms": [
+                    "O=C1NC(C([O-])c2cc(OC)c(OC)c(C)c2OC)C(=O)NC1=Cc1cc(OC)c(OC)c(C)c1OC",
+                    "O=C1NC(C(O)c2cc(OC)c(OC)c(C)c2OC)C(=O)NC1=Cc1cc(OC)c(OC)c(C)c1OC"
+                  ],
+                  "hint": [
+                    4,
+                    5
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "(3Z,6Z)-3,6-Bis[(2,4,5-trimethoxy-3-methylphenyl)methylidene]piperazine-2,5-dione",
+            "smiles": "O=C1NC(=Cc2cc(OC)c(OC)c(C)c2OC)C(=O)NC1=Cc1cc(OC)c(OC)c(C)c1OC"
+          },
+          "byproducts": "Acetate (as acetic acid on work-up) and water; the carbonate takes up the protons",
+          "mechanismRefs": [
+            "L. Kurti, B. Czako, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, entry 'Perkin reaction'.",
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 2.",
+            "X. Zhang et al., J. Am. Chem. Soc. 2026, DOI 10.1021/jacs.6c12963, Scheme 4 (the condensation to the bis-arylidene diketopiperazine)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "1-Acetylpiperazine-2,5-dione",
+              "atom": 4
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "1-Acetylpiperazine-2,5-dione",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 4",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "1-Acetylpiperazine-2,5-dione",
+              "atom": 8
+            },
+            {
+              "transition": "step 1 int 4",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "2,4,5-Trimethoxy-3-methylbenzaldehyde (a second equivalent)",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 4,
+            "sigmaBondEvents": 6,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              5
+            ],
+            "uncommonReagents": 0,
+            "score": 5
+          }
+        },
+        {
+          "id": "anie2026-methylene-insertion-homologation-leucine-ester",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Methylene insertion that moves an alpha-amino ester to its beta-homologue. The amine is condensed with the electron-poor aryl aldehyde to the imine (C-N formed, C-O broken); LiHMDS removes the alpha proton and the resulting azaallyl anion is alkylated by dibromomethane (C-C formed, C-Br broken), leaving a bromomethyl group on the quaternary carbon. Under 390 nm light the silyl radical takes the bromine atom (C-Br broken), and the primary radical closes on to the imine carbon (C-C formed) as a three-membered ring; the aminyl radical that results opens by beta-scission of the original carbon-nitrogen bond (C-N broken), so the nitrogen ends up one carbon further along the chain, and the alpha-acyl radical takes a hydrogen atom from the silane (C-H formed). The silyl radical made in that step carries the chain.",
+          "source": {
+            "citation": "A. W. Fidama, V. Huang, Y. Lin, J. N. Mauro, E. T. A. Raffman, J. Li, C. Le, J. M. Lipshultz. Aminomutase-inspired methylene insertion for alpha-to-beta homologative transposition of amino acids. Angew. Chem. Int. Ed. 2026, published online 28 November 2026.",
+            "doi": "10.1002/anie.9593573",
+            "type": "methodology",
+            "context": "Methodology paper: the reaction is run on L-leucine methyl ester hydrochloride (Figures 2 and 3). These are three separate operations, not one pot: the condensation and the alkylation are carried out one after the other with a single purification, and the irradiated step is run separately in dilute solution."
+          },
+          "verified": false,
+          "verificationNote": "Structures and conditions come from the details recorded on 2026-12-04 in data/candidates.json from a reading with the user's institutional access (main text with the design, the optimisation entries of Figure 3 and the mechanistic discussion; the Figure 2 image; the SI was not read). The three operations are sequential, not one pot. A chemist should check the bromomethyl compound, the three radical species of the irradiated step and the amounts, the solvent and the temperature of the first two operations, which the scheme does not state. PubChem (InChIKey connectivity layer, RDKit vs PubChem): the substrate, the aryl aldehyde, dibromomethane and the silane matched in the recorded reading; the product has no PubChem entry. Re-checked on 2026-12-22: L-leucine methyl ester hydrochloride CID 2723695, 3,5-bis(trifluoromethyl)benzaldehyde CID 136247, triethylamine CID 8471, dibromomethane CID 3024, the urea additive CID 81646 and tris(trimethylsilyl)silane CID 123134 match by name; PubChem's entry for lithium bis(trimethylsilyl)amide has a different connectivity key, and the product has no entry.",
+          "substrate": {
+            "label": "L-Leucine methyl ester hydrochloride",
+            "smiles": "COC(=O)C(N)CC(C)C.Cl"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "3,5-Bis(trifluoromethyl)benzaldehyde (1.1 equiv)",
+                  "smiles": "O=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1"
+                },
+                {
+                  "text": "Triethylamine",
+                  "smiles": "CCN(CC)CC"
+                },
+                {
+                  "text": "Magnesium sulfate"
+                }
+              ],
+              "conditions": "CH2Cl2, room temperature",
+              "intermediates": [
+                {
+                  "label": "Imine from the free amine and the aldehyde (C-N formed, C-O broken); its alpha C-H is now flanked by the ester and the imine",
+                  "forms": [
+                    "COC(=O)C(CC(C)C)N=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1"
+                  ],
+                  "hint": [
+                    4
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Lithium bis(trimethylsilyl)amide (1.2 equiv)",
+                  "smiles": "C[Si](C)(C)[N-][Si](C)(C)C.[Li+]"
+                },
+                {
+                  "text": "Dibromomethane (2 equiv)",
+                  "smiles": "BrCBr"
+                },
+                {
+                  "text": "1,3-Dimethyl-3,4,5,6-tetrahydro-2(1H)-pyrimidinone (additive)",
+                  "smiles": "CN1CCCN(C)C1=O"
+                }
+              ],
+              "conditions": "MTBE, room temperature; carried on with one purification",
+              "intermediates": [
+                {
+                  "label": "Bromomethyl compound: the azaallyl anion has been alkylated at the carbon bearing the ester (C-C formed, C-Br broken), which is now quaternary",
+                  "forms": [
+                    "COC(=O)C(CBr)(CC(C)C)N=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1"
+                  ],
+                  "hint": [
+                    5,
+                    6
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 3,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "Tris(trimethylsilyl)silane (1.2 equiv)",
+                  "smiles": "C[Si](C)(C)[SiH]([Si](C)(C)C)[Si](C)(C)C",
+                  "uncommon": true
+                },
+                {
+                  "text": "Potassium carbonate (2 equiv)"
+                }
+              ],
+              "conditions": "MTBE, 0.02 M, 390 nm light, room temperature",
+              "intermediates": [
+                {
+                  "label": "Primary carbon radical after the silyl radical takes the bromine atom (C-Br broken)",
+                  "forms": [
+                    "COC(=O)C([CH2])(CC(C)C)N=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1"
+                  ],
+                  "hint": [
+                    5,
+                    11
+                  ]
+                },
+                {
+                  "label": "Aminyl radical of the three-membered ring, formed when that radical closes on to the imine carbon (C-C formed); the electron-poor aryl group on that carbon is what makes the closure possible",
+                  "forms": [
+                    "COC(=O)C1(CC(C)C)CC(c2cc(C(F)(F)F)cc(C(F)(F)F)c2)[N]1"
+                  ],
+                  "hint": [
+                    4,
+                    9,
+                    25
+                  ]
+                },
+                {
+                  "label": "Radical alpha to the ester after the ring opens at the original carbon-nitrogen bond (C-N broken), so the nitrogen now sits on the new carbon; it takes a hydrogen atom from the silane",
+                  "forms": [
+                    "COC(=O)[C](CC(C)C)CN=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Methyl 2-(2-methylpropyl)-3-{[3,5-bis(trifluoromethyl)phenyl]methylideneamino}propanoate",
+            "smiles": "COC(=O)C(CC(C)C)CN=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1"
+          },
+          "byproducts": "Water (first operation), tris(trimethylsilyl)silyl bromide and the hydrogen bromide taken up by the carbonate (third operation)",
+          "mechanismRefs": [
+            "A. W. Fidama et al., Angew. Chem. Int. Ed. 2026, DOI 10.1002/anie.9593573, Figure 2B (the proposed radical chain: halogen atom transfer, 3-exo-trig cyclization, beta-scission and hydrogen atom transfer).",
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., Springer, 2007, chapter 10 (radical chain reactions; neophyl-type rearrangements)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 5
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "3,5-Bis(trifluoromethyl)benzaldehyde (1.1 equiv)",
+              "atom": 0
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "substrate",
+              "atom": 4
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Dibromomethane (2 equiv)",
+              "atom": 1
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Dibromomethane (2 equiv)",
+              "atom": 2
+            },
+            {
+              "transition": "step 3 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Dibromomethane (2 equiv)",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 3,
+            "intermediates": 5,
+            "sigmaBondEvents": 9,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              1,
+              3,
+              8.5
+            ],
+            "uncommonReagents": 1,
+            "score": 13.5
           }
         }
       ]

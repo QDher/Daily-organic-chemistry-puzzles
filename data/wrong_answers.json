@@ -87,15 +87,6 @@
    },
    "examples": []
   },
-  "jacs1970-johnson-claisen-methylbutenol": {
-   "rejected": 2,
-   "visitors": 2,
-   "categories": {
-    "other": 1,
-    "fragment_difference": 1
-   },
-   "examples": []
-  },
   "jacs2026-9bbn-hydroboration-oxidation-peduncularine": {
    "rejected": 2,
    "visitors": 2,
@@ -174,14 +165,6 @@
    },
    "examples": []
   },
-  "jacs2026-formyl-activated-robinson-annulation-grandifolia": {
-   "rejected": 4,
-   "visitors": 4,
-   "categories": {
-    "fragment_difference": 4
-   },
-   "examples": []
-  },
   "jacs2026-grignard-vinylogous-ester-acid-transposition-arnicenone": {
    "rejected": 1,
    "visitors": 1,
@@ -232,14 +215,6 @@
      "similarity": 0.54
     }
    ]
-  },
-  "jacs2026-lioh-h2o2-evans-auxiliary-cleavage-rhabdobranin": {
-   "rejected": 1,
-   "visitors": 1,
-   "categories": {
-    "fragment_difference": 1
-   },
-   "examples": []
   },
   "jacs2026-lioh-saponification-cobaloxime-photoredox-decarboxyolefination-burpitide": {
    "rejected": 1,
@@ -324,14 +299,6 @@
    },
    "examples": []
   },
-  "jacs2026-vinylsilane-bromodesilylation-z-vinyl-bromide-merocyclophane": {
-   "rejected": 1,
-   "visitors": 1,
-   "categories": {
-    "other": 1
-   },
-   "examples": []
-  },
   "jacs2026-wittig-methylenation-lioh-saponification-damasterpene": {
    "rejected": 6,
    "visitors": 6,
@@ -375,15 +342,6 @@
     "same_skeleton": 2,
     "isomer": 3,
     "fragment_difference": 1
-   },
-   "examples": []
-  },
-  "os1922-nitrile-hydrolysis-benzyl-cyanide-phenylacetic-acid": {
-   "rejected": 2,
-   "visitors": 2,
-   "categories": {
-    "other": 1,
-    "same_skeleton": 1
    },
    "examples": []
   },
