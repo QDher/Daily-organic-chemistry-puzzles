@@ -308,15 +308,6 @@
    },
    "examples": []
   },
-  "jcsp1982-dabco-acrylate-acetaldehyde-integerrinecic": {
-   "rejected": 3,
-   "visitors": 3,
-   "categories": {
-    "fragment_difference": 2,
-    "isomer": 1
-   },
-   "examples": []
-  },
   "molecules2021-tmsn3-curtius-oxazolidinone-cytoxazone": {
    "rejected": 11,
    "visitors": 12,
@@ -334,16 +325,6 @@
      "similarity": 0.79
     }
    ]
-  },
-  "os1921-benzoin-condensation-cyanide": {
-   "rejected": 6,
-   "visitors": 6,
-   "categories": {
-    "same_skeleton": 2,
-    "isomer": 3,
-    "fragment_difference": 1
-   },
-   "examples": []
   },
   "os1923-diazotization-sandmeyer-o-chlorotoluene": {
    "rejected": 3,

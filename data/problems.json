@@ -6,398 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-20",
-      "problems": [
-        {
-          "id": "acsomega2026-dibal-ester-reduction-piperic-acid",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Reduction of an α,β-unsaturated methyl ester to the allylic alcohol with excess DIBAL-H: the Lewis-acidic aluminium coordinates the carbonyl oxygen and delivers hydride (C–H formed) to give a tetrahedral aluminium hemiacetal; this collapses, expelling methoxide on aluminium (C–OMe broken), to the α,β-unsaturated aldehyde, which takes up a second hydride (1,2-addition) to give the aluminium alkoxide; aqueous acid work-up cleaves the O–Al bond to release the (E)-allylic alcohol.",
-          "source": {
-            "citation": "J. R. Ngnouzouba Kuete, V.-A. Nchiozem-Ngnitedem, E. Sperlich, B. Sandargo, L. A. Tapondjou, R. B. Teponno, B. Schmidt. Total Synthesis of Piperine and Derivatives: Antimicrobial and Cytotoxic Activities. ACS Omega 2026, 11, 39218–39227.",
-            "doi": "10.1021/acsomega.6c03524",
-            "context": "Second step of the route to piperic acid and piperine (Scheme 1): methyl (E)-3-(1,3-benzodioxol-5-yl)acrylate is reduced with DIBAL-H (2.5 equiv, 1.0 M in toluene) in THF, added at −10 °C, then 6 h at room temperature; the mixture is acidified to pH 5 with 2 M aqueous HCl and diluted with water; the allylic alcohol is isolated in 92% yield and then oxidised with MnO₂ to the aldehyde."
-          },
-          "verified": false,
-          "verificationNote": "Full text with experimental section read (PubMed Central). Substrate, reagent amounts, solvent, temperatures, work-up and product are taken from the experimental procedure. Mechanism: the textbook mechanism of ester reduction by aluminium hydrides (two hydride transfers via the aldehyde); the aluminium species are drawn as monomeric diisobutylaluminium derivatives, which simplifies the real aggregated species. No stereochemistry required (E alkene retained). PubChem (InChIKey connectivity layer): methyl (E)-3-(1,3-benzodioxol-5-yl)prop-2-enoate CID 736823, DIBAL-H CID 14487 and (E)-3-(1,3-benzodioxol-5-yl)prop-2-en-1-ol CID 5869753 match.",
-          "substrate": {
-            "label": "Methyl (E)-3-(1,3-benzodioxol-5-yl)acrylate",
-            "smiles": "COC(=O)/C=C/c1ccc2OCOc2c1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "DIBAL-H (diisobutylaluminium hydride, 1.0 M in toluene, 2.5 equiv)",
-                  "smiles": "CC(C)C[AlH]CC(C)C"
-                }
-              ],
-              "conditions": "THF, added at −10 °C, then rt, 6 h",
-              "intermediates": [
-                {
-                  "label": "Tetrahedral aluminium hemiacetal: hydride delivered to the carbonyl carbon of the Al-coordinated ester (C–H formed, O–Al formed)",
-                  "forms": [
-                    "COC(O[Al](CC(C)C)CC(C)C)/C=C/c1ccc2OCOc2c1"
-                  ],
-                  "hint": [
-                    0,
-                    1,
-                    2
-                  ]
-                },
-                {
-                  "label": "α,β-Unsaturated aldehyde: the tetrahedral intermediate collapses and methoxide leaves on aluminium (C–OMe broken)",
-                  "forms": [
-                    "O=C/C=C/c1ccc2OCOc2c1"
-                  ],
-                  "hint": [
-                    0
-                  ]
-                },
-                {
-                  "label": "Aluminium alkoxide: a second hydride adds to the aldehyde carbon (C–H formed, O–Al formed)",
-                  "forms": [
-                    "CC(C)C[Al](CC(C)C)OC/C=C/c1ccc2OCOc2c1"
-                  ],
-                  "hint": [
-                    4,
-                    9
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "2 M aqueous HCl (to pH 5), then water"
-                }
-              ],
-              "conditions": "work-up, rt",
-              "intermediates": []
-            }
-          ],
-          "product": {
-            "label": "(E)-3-(1,3-Benzodioxol-5-yl)prop-2-en-1-ol",
-            "smiles": "OC/C=C/c1ccc2OCOc2c1"
-          },
-          "byproducts": "methanol (as aluminium methoxide, released on work-up), aluminium salts, isobutane from excess DIBAL-H on work-up",
-          "mechanismRefs": [
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., OUP 2012, ch. 23 (reduction of esters by aluminium hydrides; DIBAL-H)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 3,
-            "sigmaBondEvents": 13,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 2
-          }
-        },
-        {
-          "id": "os1959-vilsmeier-haack-indole-3-aldehyde",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "courseRef": "Kürti–Czakó, Strategic Applications of Named Reactions in Organic Synthesis (2005), entry \"Vilsmeier–Haack formylation\"; Carey–Sundberg, Advanced Organic Chemistry Part B, 5th ed., ch. 11 (electrophilic aromatic substitution: formylation with DMF/POCl₃)",
-          "reaction": "Vilsmeier–Haack formylation of indole: DMF and POCl₃ form the chloromethyleneiminium ion (Vilsmeier reagent); C3 of indole adds to its carbon (C–C formed) to give the α-chloroamine after rearomatisation (σ-complex, then loss of the C3 proton); chloride leaves (C–Cl broken) to give the 3-(dimethyliminiomethyl)indole (or the neutral 3-(dimethylaminomethylene)-3H-indole after N–H deprotonation). On basic aqueous work-up hydroxide adds to the iminium carbon (C–O formed) to give the hemiaminal, which expels dimethylamine (C–N broken) to give indole-3-carbaldehyde.",
-          "source": {
-            "citation": "P. N. James, H. R. Snyder. Indole-3-aldehyde. Org. Synth. 1959, 39, 30 (Coll. Vol. 4, 539 (1963)).",
-            "doi": "10.15227/orgsyn.039.0030",
-            "context": "Organic Syntheses preparation of indole-3-carbaldehyde, a common building block of indole alkaloid syntheses (not a total synthesis paper): POCl₃ is added to ice-cold DMF, a solution of indole in DMF is added below 10 °C, the mixture is stirred at about 35 °C, then crushed ice and excess aqueous NaOH are added and the mixture is brought to the boil; the aldehyde crystallises on cooling (about 97%)."
-          },
-          "verified": false,
-          "verificationNote": "Procedure not read in this run (orgsyn.org not reachable from the run environment; DOI, volume and page checked with Crossref). Amounts, temperatures and work-up are given from secondary knowledge of this Organic Syntheses procedure; a chemist should check them against the procedure. Mechanism: the established Vilsmeier–Haack mechanism (Kürti–Czakó). The σ-complex and the rearomatised α-chloroamine are one species for the structure key (proton moved between C3 and N1) and are given as forms of one intermediate; the iminium ion and the neutral 3-(dimethylaminomethylene)-3H-indole differ by N–H deprotonation and are forms of one intermediate. PubChem (InChIKey connectivity layer): indole CID 798, N,N-dimethylformamide CID 6228, phosphoryl chloride CID 24813 and indole-3-carbaldehyde CID 10256 match.",
-          "substrate": {
-            "label": "Indole",
-            "smiles": "c1ccc2[nH]ccc2c1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "N,N-Dimethylformamide (solvent and reagent)",
-                  "smiles": "CN(C)C=O"
-                },
-                {
-                  "text": "POCl₃ (1.1 equiv), added to the DMF at 0 °C before the indole",
-                  "smiles": "O=P(Cl)(Cl)Cl"
-                }
-              ],
-              "conditions": "DMF; indole (in DMF) added below 10 °C, then 35 °C, 1 h",
-              "intermediates": [
-                {
-                  "label": "α-Chloroamine: C3 of indole added to the chloromethyleneiminium carbon (C–C formed); σ-complex (3H-indolium) and the rearomatised indole",
-                  "forms": [
-                    "CN(C)C(Cl)c1c[nH]c2ccccc12",
-                    "CN(C)C(Cl)C1C=[NH+]c2ccccc21"
-                  ],
-                  "hint": [
-                    3,
-                    4
-                  ]
-                },
-                {
-                  "label": "3-(Dimethyliminiomethyl)indole: chloride leaves (C–Cl broken); or the neutral 3-(dimethylaminomethylene)-3H-indole after N–H deprotonation",
-                  "forms": [
-                    "C[N+](C)=Cc1c[nH]c2ccccc12",
-                    "CN(C)C=C1C=Nc2ccccc21"
-                  ],
-                  "hint": [
-                    3
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "Crushed ice, then aqueous NaOH (excess)",
-                  "smiles": "[OH-].[Na+]"
-                }
-              ],
-              "conditions": "water; heated to the boil, then cooled",
-              "intermediates": [
-                {
-                  "label": "Hemiaminal: hydroxide added to the iminium carbon (C–O formed)",
-                  "forms": [
-                    "CN(C)C(O)c1c[nH]c2ccccc12",
-                    "CN(C)C([O-])c1c[nH]c2ccccc12"
-                  ],
-                  "hint": [
-                    1,
-                    3
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Indole-3-carbaldehyde",
-            "smiles": "O=Cc1c[nH]c2ccccc12"
-          },
-          "byproducts": "dimethylamine, sodium phosphate and sodium chloride",
-          "mechanismRefs": [
-            "Kürti–Czakó (2005), Vilsmeier–Haack formylation.",
-            "G. Jones, S. P. Stanforth, Org. React. 1997, 49, 1–330 (The Vilsmeier reaction of fully conjugated carbocycles and heterocycles; doi:10.1002/0471264180.or049.01)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 6
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "N,N-Dimethylformamide (solvent and reagent)",
-              "atom": 3
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "N,N-Dimethylformamide (solvent and reagent)",
-              "atom": 1
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 3,
-            "sigmaBondEvents": 6,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              4,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 5
-          }
-        },
-        {
-          "id": "jacs2026-kita-spirocyclization-aerobic-thioaminal-discorhabdin-b",
-          "level": "advanced",
-          "textbookLevel": "specialized",
-          "reaction": "Two consecutive operations of the optimised discorhabdin B route. 1) Kita-type oxidative dearomatisation: PIFA in the presence of TfOH oxidises the electron-rich 4-methoxyarene of the makaluvamine-type precursor; C6 of the pyrroloiminoquinone adds to the ipso carbon (C–C formed) to give a spirocyclic O-methyl oxocarbenium ion, which loses the methyl group (O–CH₃ broken) to give the spiro-cyclohexadienone with the discorhabdin skeleton. 2) Azide cleaves the S-pivaloyl thioester (S–C(O) broken, pivaloyl azide released) to the dienone thiolate (a vinylogous thioacid); under O₂ the C–H bond α to N9 is oxidised (proposed by the authors to be mediated by the vinylogous thioacid) to the cyclic imine, and the sulfur adds to it (C–S formed) to close the N,S-acetal bridge of discorhabdin B.",
-          "source": {
-            "citation": "N. L. Magann, G. L. Barnes, R. Schioldager, F. M. Hörmann, R. Muñoz, H. Han, D. Von Hoff, C. D. Vanderwal. Optimized Biomimetic Syntheses of Discorhabdin B and Aleutianamine Drives a Deeper Exploration of Their Anticancer Potential. J. Am. Chem. Soc. 2026, 148, 23280–23292 (published online 2026-05-29).",
-            "doi": "10.1021/jacs.6c06599",
-            "context": "Optimised synthesis of discorhabdin B: the makaluvamine-type condensation product of the brominated, S-pivaloylated tyramine with the pyrroloiminoquinone core is free-based and treated with Kita's hypervalent-iodine conditions (PIFA) in the presence of three equivalents of triflic acid; the crude spirodienone is free-based again and exposed to exactly one equivalent of sodium azide under an oxygen atmosphere, giving discorhabdin B (50% after reverse-phase chromatography and trituration). These are two separate, consecutive operations (not one pot)."
-          },
-          "verified": false,
-          "verificationNote": "Full text of the main article read (PubMed Central); the schemes and the SI were not read (structures, solvents and temperatures are in the SI). Reagents and stoichiometry (PIFA with 3 equiv TfOH; NaN₃ 1.0 equiv under O₂) are from the text. Structures were derived from the text and from the known structure of discorhabdin B; a chemist should check: (1) the phenol protecting group of the tyramine unit, drawn as a methyl ether (the desbromo building block is made from anisaldehyde dimethyl acetal and no demethylation is described); (2) the positions of Br (ortho to OMe) and of the S-pivaloyl group (ortho to the ethylamine chain), deduced from the substitution pattern of discorhabdin B; (3) the solvents and temperatures of both operations. The Kita oxidation mechanism (radical cation vs. direct ipso attack) is simplified to the spiro oxocarbenium ion; the oxidation of the C–H bond α to N9 in step 2 is a proposal of the authors and is drawn as the cyclic imine. No stereochemistry required (racemic). PubChem: PIFA CID 102317 matches; discorhabdin B (CID 375889, stored as a different N/O tautomer) has the same skeleton after tautomer canonicalisation; the pyrroloiminoquinone core drawing was checked against makaluvamine D (CID 457711) in the same way. The precursor and the spirodienone have no PubChem entry.",
-          "substrate": {
-            "label": "Makaluvamine-type precursor: 7-[2-(5-bromo-4-methoxy-2-(pivaloylthio)phenyl)ethylamino]pyrroloiminoquinone (free base)",
-            "smiles": "O=C1C(NCCc4cc(Br)c(OC)cc4SC(=O)C(C)(C)C)=CC2=NCCc3c[nH]c1c32"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "specialized",
-              "reagents": [
-                {
-                  "text": "PhI(OCOCF₃)₂ (PIFA)",
-                  "smiles": "O=C(OI(OC(=O)C(F)(F)F)c1ccccc1)C(F)(F)F",
-                  "uncommon": true
-                },
-                {
-                  "text": "TfOH (3 equiv)"
-                }
-              ],
-              "conditions": "solvent and temperature given in the SI (not read); then free-based",
-              "intermediates": [
-                {
-                  "label": "Spirocyclic O-methyl oxocarbenium ion: C6 of the iminoquinone added to the ipso carbon of the oxidised methoxyarene (C–C formed, dearomatised)",
-                  "forms": [
-                    "C[O+]=C1C=C(SC(=O)C(C)(C)C)C2(C=C1Br)CCNC1=C2C2=NCCc3c[nH]c(C1=O)c32"
-                  ],
-                  "hint": [
-                    0,
-                    1
-                  ]
-                },
-                {
-                  "label": "Spiro-cyclohexadienone (crude product of the first operation): the methyl group is removed from the oxocarbenium oxygen (O–CH₃ broken)",
-                  "forms": [
-                    "O=C1C=C(SC(=O)C(C)(C)C)C2(C=C1Br)CCNC1=C2C2=NCCc3c[nH]c(C1=O)c32"
-                  ],
-                  "hint": [
-                    4,
-                    5
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "specialized",
-              "reagents": [
-                {
-                  "text": "NaN₃ (1.0 equiv)"
-                },
-                {
-                  "text": "O₂ (atmosphere)"
-                }
-              ],
-              "conditions": "crude free base from step 1; solvent and temperature given in the SI (not read)",
-              "intermediates": [
-                {
-                  "label": "Dienone thiolate (vinylogous thioacid): azide cleaves the S-pivaloyl thioester (S–C(O) broken, pivaloyl azide released)",
-                  "forms": [
-                    "O=C1C=C([S-])C2(C=C1Br)CCNC1=C2C2=NCCc3c[nH]c(C1=O)c32",
-                    "O=C1C=C(S)C2(C=C1Br)CCNC1=C2C2=NCCc3c[nH]c(C1=O)c32",
-                    "[O-]C1=CC(=S)C2(C=C1Br)CCNC1=C2C2=NCCc3c[nH]c(C1=O)c32"
-                  ],
-                  "hint": [
-                    10,
-                    11
-                  ]
-                },
-                {
-                  "label": "Cyclic imine (proposed): the C–H bond α to N9 oxidised by O₂ (C8=N9 formed)",
-                  "forms": [
-                    "O=C1C=C(S)C2(C=C1Br)CC=NC1=C2C2=NCCc3c[nH]c(C1=O)c32",
-                    "O=C1C=C([S-])C2(C=C1Br)CC=[NH+]C1=C2C2=NCCc3c[nH]c(C1=O)c32"
-                  ],
-                  "hint": [
-                    4,
-                    10
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Discorhabdin B (racemic)",
-            "smiles": "O=C1C=C4C2(C=C1Br)CC(S4)NC1=C2C2=NCCc3c[nH]c(C1=O)c32"
-          },
-          "byproducts": "step 1: iodobenzene, trifluoroacetic acid, methyl trifluoroacetate/methanol; step 2: pivaloyl azide, reduced oxygen (water/H₂O₂)",
-          "mechanismRefs": [
-            "N. L. Magann et al., J. Am. Chem. Soc. 2026, 148, 23280–23292 (doi:10.1021/jacs.6c06599): mechanistic proposal for the aerobic N,S-acetal formation.",
-            "Y. Kita, H. Tohma et al., J. Am. Chem. Soc. 1994, 116, 3684–3691 (hypervalent iodine-induced nucleophilic substitution of para-substituted phenol ethers via cation radicals; doi:10.1021/ja00088a003).",
-            "Y. Kita, H. Tohma et al., J. Am. Chem. Soc. 1992, 114, 2175–2180 (hypervalent iodine aza-spirodienone formation in the synthesis of discorhabdin C; doi:10.1021/ja00032a036)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 11
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 22
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 6
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "substrate",
-              "atom": 12
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 15
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 16
-            },
-            {
-              "transition": "step 2 int 2",
-              "mol": "substrate",
-              "atom": 4
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 4,
-            "sigmaBondEvents": 4,
-            "textbookLevel": "specialized",
-            "stepScores": [
-              6,
-              6
-            ],
-            "uncommonReagents": 1,
-            "score": 13
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-21",
       "problems": [
         {
@@ -15075,6 +14683,367 @@
             ],
             "uncommonReagents": 1,
             "score": 13.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "problems": [
+        {
+          "id": "jacs2026-dioxolane-hydrolysis-hydroxy-ketone-thelepogine",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Acid-catalysed hydrolysis of a 1,3-dioxolane back to the ketone. The aqueous acid protonates one dioxolane oxygen; that C-O bond breaks to a tertiary oxocarbenium carrying a 2-hydroxyethoxy group, water adds to it to give the hemiketal, and loss of ethylene glycol leaves the ketone. The primary alcohol and the trisubstituted alkene are untouched.",
+          "source": {
+            "citation": "S. Yoon, C. R. Jamison, et al. Total Synthesis of the Diterpene Alkaloid Thelepogine through Enyne Hydroamination. J. Am. Chem. Soc. 2026 (published online 22 Jul 2026). DOI 10.1021/jacs.6c09322.",
+            "doi": "10.1021/jacs.6c09322",
+            "context": "Scheme 3 of the synthesis of thelepogine: the ketal of 14 is removed with aqueous acid before the resulting hydroxy ketone is silylated."
+          },
+          "verified": false,
+          "verificationNote": "Structures and conditions come from the details recorded on 2026-12-08 from the main text (paragraph on the Beckmann rearrangement), the Scheme 3 image and the SI contents of the paper; the paper was not opened again in this run. A chemist should check the substrate (compound 14) and the hydroxy ketone product against Scheme 3 and the SI. PubChem could not be reached in this run (server busy); the recorded details state that the substrate and the product have no PubChem entry with this connectivity.",
+          "substrate": {
+            "label": "Tricyclic ketal 14 (C20H32O3)",
+            "smiles": "OCC12CCC3(C)C4(OCCO4)CCCC3C1(C)CCC=C2C"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Aqueous hydrochloric acid"
+                }
+              ],
+              "conditions": "THF, room temperature",
+              "intermediates": [
+                {
+                  "label": "Oxocarbenium ion with a pendant 2-hydroxyethoxy chain, formed when one acetal C-O bond breaks",
+                  "forms": [
+                    "OCC12CCC3(C)[C+](OCCO)CCCC3C1(C)CCC=C2C"
+                  ],
+                  "hint": [
+                    7
+                  ]
+                },
+                {
+                  "label": "Hemiketal after water adds to the oxocarbenium carbon",
+                  "forms": [
+                    "OCC12CCC3(C)C(O)(OCCO)CCCC3C1(C)CCC=C2C"
+                  ],
+                  "hint": [
+                    7,
+                    9
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Hydroxy ketone (C18H28O2)",
+            "smiles": "OCC12CCC3(C)C(=O)CCCC3C1(C)CCC=C2C"
+          },
+          "byproducts": [
+            "Ethylene glycol"
+          ],
+          "mechanismRefs": [
+            "Clayden, Organic Chemistry, 2nd ed., chapter on acetals and their hydrolysis",
+            "Paper, Scheme 3 and SI (hydroxy ketone S10)"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 11
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 7
+            },
+            {
+              "transition": "product",
+              "mol": "substrate",
+              "atom": 8
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 3,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 1
+          }
+        },
+        {
+          "id": "anie2026-wittig-baeyer-villiger-acetate-penostatin",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "L. Kurti, B. Czako, Strategic Applications of Named Reactions in Organic Synthesis, entry \"Baeyer-Villiger oxidation\" (and entry \"Wittig reaction\")",
+          "reaction": "Two consecutive operations of the route (separate operations; the alkene is isolated). 1) The stabilised ylide adds to the aldehyde only, through the betaine/oxaphosphetane, and loses triphenylphosphine oxide to give the (E)-acrylate. 2) The peroxy acid adds to the remaining methyl ketone to give the Criegee adduct, and the ring carbon migrates to oxygen with loss of trifluoroacetate, converting the methyl ketone into the acetate; the electron-poor alkene is untouched.",
+          "source": {
+            "citation": "Total Synthesis of (-)-Penostatins G, B and C Featuring an Intramolecular oxa-Diels-Alder Reaction of a Cyclic Tricarbonyl Precursor. Angew. Chem. Int. Ed. 2026 (published online 28 Sep 2026). DOI 10.1002/anie.5853261.",
+            "doi": "10.1002/anie.5853261",
+            "context": "Scheme 3 of the synthesis of the penostatins: the keto aldehyde 15 is olefinated to 16 and the methyl ketone is then oxidised to the acetate 17. These are two separate operations with their own work-up."
+          },
+          "verified": false,
+          "verificationNote": "Structures and conditions come from the details recorded on 2026-12-04 from the main text, the Scheme 3 image and SI pages S7-S9 of the paper; the paper was not opened again in this run. A chemist should check the keto aldehyde 15, the acrylate 16 and the acetate 17, and the regiochemistry of the Baeyer-Villiger oxidation. PubChem could not be reached in this run (server busy); the recorded details state that 16 and 17 have no PubChem entry with this connectivity and that the ylide matched PubChem by connectivity.",
+          "substrate": {
+            "label": "Keto aldehyde 15 (C15H20O6)",
+            "smiles": "O=C1OC2(CC(C(C)=O)CC2C=O)CC2OC(C)(C)OC12"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Ph3P=CHCO2tBu (1.2 equiv)",
+                  "smiles": "CC(C)(C)OC(=O)C=P(c1ccccc1)(c1ccccc1)c1ccccc1"
+                }
+              ],
+              "conditions": "THF/CH2Cl2, room temperature, 20 min",
+              "intermediates": [
+                {
+                  "label": "Betaine / oxaphosphetane from the ylide carbon and the aldehyde carbon",
+                  "forms": [
+                    "O=C1OC2(CC(C(C)=O)CC2C([O-])C([P+](c3ccccc3)(c3ccccc3)c3ccccc3)C(=O)OC(C)(C)C)CC2OC(C)(C)OC12",
+                    "O=C1OC2(CC(C(C)=O)CC2C3OP(c4ccccc4)(c4ccccc4)(c4ccccc4)C3C(=O)OC(C)(C)C)CC2OC(C)(C)OC12"
+                  ],
+                  "hint": [
+                    11,
+                    12,
+                    13
+                  ]
+                },
+                {
+                  "label": "(E)-Acrylate 16, the compound isolated after the first operation",
+                  "forms": [
+                    "O=C1OC2(CC(C(C)=O)CC2C=CC(=O)OC(C)(C)C)CC2OC(C)(C)OC12"
+                  ],
+                  "hint": [
+                    6
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Trifluoroperacetic acid (about 1 M in 1,2-dichloroethane, excess)",
+                  "smiles": "OOC(=O)C(F)(F)F"
+                },
+                {
+                  "text": "Disodium hydrogen phosphate"
+                }
+              ],
+              "conditions": "CH2Cl2, room temperature",
+              "intermediates": [
+                {
+                  "label": "Criegee adduct: the peroxy acid oxygen bound to the former ketone carbon, which still carries its hydroxyl",
+                  "forms": [
+                    "O=C1OC2(CC(C(C)(OOC(=O)C(F)(F)F)O)CC2C=CC(=O)OC(C)(C)C)CC2OC(C)(C)OC12"
+                  ],
+                  "hint": [
+                    5,
+                    6,
+                    8
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Acetate 17 (C21H30O8)",
+            "smiles": "O=C1OC2(CC(OC(C)=O)CC2C=CC(=O)OC(C)(C)C)CC2OC(C)(C)OC12"
+          },
+          "byproducts": [
+            "Triphenylphosphine oxide",
+            "Trifluoroacetic acid"
+          ],
+          "mechanismRefs": [
+            "Paper, Scheme 3 and SI S7-S9",
+            "Kurti & Czako, Strategic Applications of Named Reactions, \"Baeyer-Villiger oxidation\""
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 11
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Ph3P=CHCO2tBu (1.2 equiv)",
+              "atom": 7
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "product",
+              "mol": "substrate",
+              "atom": 5
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Trifluoroperacetic acid (about 1 M in 1,2-dichloroethane, excess)",
+              "atom": 1
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 3,
+            "sigmaBondEvents": 7,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              1,
+              4
+            ],
+            "uncommonReagents": 0,
+            "score": 5
+          }
+        },
+        {
+          "id": "jacs2026-polonovski-siloxyfuran-vinylogous-mannich-neotuberostemonine",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Two consecutive operations of the route (separate operations; the N-oxide is isolated). 1) The peroxy acid oxidises the tertiary amine to the N-oxide from the concave face. 2) The vanadium salt activates the N-oxide; syn elimination towards the five-membered ring (Polonovski-type) gives the cyclic iminium, which the 2-silyloxyfuran attacks with its far carbon; loss of the silicon group from the resulting oxocarbenium leaves the butenolide.",
+          "source": {
+            "citation": "T. Sakai, R. Tadano, K. Tamura, A. Yamamoto, H. Kumazaki, M. Murase, R. Goto, C. Ueda, M. Shiratori, R. Mochizuki, T. Makino, Y. Mori. Asymmetric Total Synthesis of Neostenine, Neotuberostemonine, and the Putative Structure of Tuberostemonine L. J. Am. Chem. Soc. 2026, 148, 48234-48242 (published online 29 Oct 2026). DOI 10.1021/jacs.6c15915.",
+            "doi": "10.1021/jacs.6c15915",
+            "context": "Scheme 5 of the synthesis of neotuberostemonine: neostenine is oxidised to the N-oxide 43, and the vanadium-mediated Polonovski reaction in the presence of the siloxyfuran 5 gives the butenolide 46, which is hydrogenated in a later operation. The two operations shown here are separate, each with its own conditions."
+          },
+          "verified": false,
+          "verificationNote": "Structures and conditions come from the details recorded on 2026-12-04 from the main text (Polonovski paragraphs and the Scheme 4 model), the Scheme 5 caption and SI pages S48-S50 and S54-S58; the paper was not opened again in this run. A chemist should check the N-oxide 43, the iminium 45, the silyl oxocarbenium drawn here for the vinylogous Mannich addition (drawn from the established mechanism, not from the paper) and the butenolide 46. PubChem could not be reached in this run (server busy); the recorded details state that neostenine matched PubChem by connectivity and that the later structures have no PubChem entry.",
+          "substrate": {
+            "label": "Neostenine (C17H27NO2)",
+            "smiles": "CCC1C2OC(=O)C(C)C2C2CCN3CCCCC1C23"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "meta-Chloroperoxybenzoic acid (about 70%, 1.3 equiv)",
+                  "smiles": "OOC(=O)c1cccc(Cl)c1"
+                }
+              ],
+              "conditions": "CH2Cl2, -80 degC, 12 h, then warmed to 0 degC",
+              "intermediates": [
+                {
+                  "label": "N-oxide 43, the compound isolated after the first operation",
+                  "forms": [
+                    "CCC1C2OC(=O)C(C)C2C2CC[N+]3([O-])CCCCC1C23"
+                  ],
+                  "hint": [
+                    13,
+                    14
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "2-(tert-Butyldimethylsilyloxy)-3-methylfuran (5.0 equiv)",
+                  "smiles": "Cc1ccoc1O[Si](C)(C)C(C)(C)C",
+                  "uncommon": true
+                },
+                {
+                  "text": "Bis(acetylacetonato)oxovanadium(IV) (1.0 equiv)",
+                  "uncommon": true
+                }
+              ],
+              "conditions": "CH2Cl2, -10 degC for 16.5 h, then -5 degC for 8 h",
+              "intermediates": [
+                {
+                  "label": "Cyclic iminium 45 on the five-membered ring side, after the N-O bond and the neighbouring C-H bond are broken",
+                  "forms": [
+                    "CCC1C2OC(=O)C(C)C2C2CC=[N+]3CCCCC1C23"
+                  ],
+                  "hint": [
+                    12
+                  ]
+                },
+                {
+                  "label": "Silyl oxocarbenium after the furan carbon has bonded to the iminium carbon, before the silicon leaves",
+                  "forms": [
+                    "CCC1C2OC(=O)C(C)C2C2CC(C3C=C(C)C(O[Si](C)(C)C(C)(C)C)=[O+]3)N3CCCCC1C23"
+                  ],
+                  "hint": [
+                    18,
+                    19
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Butenolide 46 (C22H31NO4)",
+            "smiles": "CCC1C2OC(=O)C(C)C2C2CC(C4C=C(C)C(=O)O4)N3CCCCC1C23"
+          },
+          "byproducts": [
+            "meta-Chlorobenzoic acid",
+            "tert-Butyldimethylsilyl trifluoroacetate / silanol from the silicon group"
+          ],
+          "mechanismRefs": [
+            "Paper, Scheme 5 and SI S48-S50, S54-S58 (Polonovski reaction and vinylogous Mannich addition of the 2-siloxyfuran)",
+            "Kurti & Czako, Strategic Applications of Named Reactions, entry \"Polonovski reaction\""
+          ],
+          "hints": [
+            {
+              "transition": "step 2 int 1",
+              "mol": "substrate",
+              "atom": 12
+            },
+            {
+              "transition": "step 2 int 2",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "2-(tert-Butyldimethylsilyloxy)-3-methylfuran (5.0 equiv)",
+              "atom": 3
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "2-(tert-Butyldimethylsilyloxy)-3-methylfuran (5.0 equiv)",
+              "atom": 6
+            },
+            {
+              "transition": "product",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "2-(tert-Butyldimethylsilyloxy)-3-methylfuran (5.0 equiv)",
+              "atom": 7
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 3,
+            "sigmaBondEvents": 4,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              1,
+              6.5
+            ],
+            "uncommonReagents": 2,
+            "score": 9.5
           }
         }
       ]

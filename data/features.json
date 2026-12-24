@@ -6676,6 +6676,134 @@
    "heavyAtomChange": 8,
    "ringChange": 1,
    "verified": false
+  },
+  {
+   "id": "anie2026-wittig-baeyer-villiger-acetate-penostatin",
+   "date": "2026-12-30",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Two consecutive operations of the route (separate operations; the alkene is isolated). 1) The stabilised ylide adds to the aldehyde only, through the betaine/oxaphosphetane, and loses triphenylphosphine oxide to give the (E)-acrylate. 2) The peroxy acid adds to the remaining methyl ketone to give the Criegee adduct, and the ring carbon migrates to oxygen with loss of trifluoroacetate, converting the methyl ketone into the acetate; the electron-poor alkene is untouched.",
+   "source": "anie",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 3,
+   "forms": 4,
+   "stepLevels": [
+    "undergraduate",
+    "graduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 5,
+   "sigmaBondEvents": 7,
+   "substrate": {
+    "heavyAtoms": 21,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 6,
+    "stereocentres": 5,
+    "fsp3": 0.8,
+    "mw": 296.1
+   },
+   "product": {
+    "heavyAtoms": 29,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 8,
+    "stereocentres": 5,
+    "fsp3": 0.76,
+    "mw": 410.2
+   },
+   "heavyAtomChange": 8,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-dioxolane-hydrolysis-hydroxy-ketone-thelepogine",
+   "date": "2026-12-30",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Acid-catalysed hydrolysis of a 1,3-dioxolane back to the ketone. The aqueous acid protonates one dioxolane oxygen; that C-O bond breaks to a tertiary oxocarbenium carrying a 2-hydroxyethoxy group, water adds to it to give the hemiketal, and loss of ethylene glycol leaves the ketone. The primary alcohol and the trisubstituted alkene are untouched.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "undergraduate"
+   ],
+   "reagents": 1,
+   "reagentsWithSmiles": 0,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 1,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 23,
+    "rings": 4,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 4,
+    "fsp3": 0.9,
+    "mw": 320.2
+   },
+   "product": {
+    "heavyAtoms": 20,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 4,
+    "fsp3": 0.83,
+    "mw": 276.2
+   },
+   "heavyAtomChange": -3,
+   "ringChange": -1,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-polonovski-siloxyfuran-vinylogous-mannich-neotuberostemonine",
+   "date": "2026-12-30",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two consecutive operations of the route (separate operations; the N-oxide is isolated). 1) The peroxy acid oxidises the tertiary amine to the N-oxide from the concave face. 2) The vanadium salt activates the N-oxide; syn elimination towards the five-membered ring (Polonovski-type) gives the cyclic iminium, which the 2-silyloxyfuran attacks with its far carbon; loss of the silicon group from the resulting oxocarbenium leaves the butenolide.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 3,
+   "forms": 3,
+   "stepLevels": [
+    "undergraduate",
+    "specialized"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 2,
+   "hints": 4,
+   "difficultyScore": 9.5,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 20,
+    "rings": 4,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 7,
+    "fsp3": 0.94,
+    "mw": 277.2
+   },
+   "product": {
+    "heavyAtoms": 27,
+    "rings": 5,
+    "aromaticRings": 0,
+    "heteroatoms": 5,
+    "stereocentres": 9,
+    "fsp3": 0.82,
+    "mw": 373.2
+   },
+   "heavyAtomChange": 7,
+   "ringChange": 1,
+   "verified": false
   }
  ]
 }
