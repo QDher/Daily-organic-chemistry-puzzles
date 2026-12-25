@@ -6,585 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-21",
-      "problems": [
-        {
-          "id": "os1932-claisen-schmidt-dibenzalacetone",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Double crossed aldol condensation (Claisen–Schmidt): hydroxide forms the enolate of acetone, which adds to benzaldehyde (C–C formed) to give the β-hydroxy ketone (alkoxide, then alcohol); deprotonation to the enolate and loss of hydroxide (E1cB, C–O broken) give benzalacetone. The same sequence on the other methyl group with a second benzaldehyde gives the second aldol adduct and, after E1cB dehydration, dibenzalacetone (1,5-diphenylpenta-1,4-dien-3-one), which precipitates.",
-          "source": {
-            "citation": "C. R. Conard, M. A. Dolliver. Dibenzalacetone. Org. Synth. 1932, 12, 22 (Coll. Vol. 2, 167 (1943)).",
-            "doi": "10.15227/orgsyn.012.0022",
-            "context": "Organic Syntheses preparation (not a total synthesis paper): a mixture of benzaldehyde (2 equiv) and acetone (1 equiv) is added in two portions to a stirred solution of sodium hydroxide in water and ethanol kept at 20–25 °C; after about 45 min in total the yellow dibenzalacetone is filtered off and washed with water (about 90–94%)."
-          },
-          "verified": false,
-          "verificationNote": "Procedure not read in this run (orgsyn.org not reachable from the run environment; DOI, title, volume and page checked with Crossref). Amounts, temperature and times are given from secondary knowledge of this Organic Syntheses procedure; a chemist should check them. Mechanism: the textbook base-catalysed aldol condensation (Clayden ch. 26; Klein ch. 21). The enolates are the deprotonated forms of acetone and of the aldol adducts and are not separate species for the structure key; the alkoxide and the neutral β-hydroxy ketone are forms of one intermediate. Structures to check: the two aldol adducts. PubChem (InChIKey connectivity layer): acetone CID 180, benzaldehyde CID 240 and dibenzalacetone CID 640180 match; intermediates not checked.",
-          "substrate": {
-            "label": "Acetone",
-            "smiles": "CC(C)=O"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "Benzaldehyde (2 equiv; first portion)",
-                  "smiles": "O=Cc1ccccc1"
-                },
-                {
-                  "text": "Benzaldehyde (second equivalent)",
-                  "smiles": "O=Cc1ccccc1"
-                },
-                {
-                  "text": "NaOH (aq.)"
-                }
-              ],
-              "conditions": "H₂O/EtOH, 20–25 °C, about 45 min; the solid is filtered and washed with water",
-              "intermediates": [
-                {
-                  "label": "First aldol adduct, 4-hydroxy-4-phenylbutan-2-one: the acetone enolate added to the benzaldehyde carbonyl (C–C formed); alkoxide or alcohol",
-                  "forms": [
-                    "CC(=O)CC(O)c1ccccc1",
-                    "CC(=O)CC([O-])c1ccccc1"
-                  ],
-                  "hint": [
-                    4,
-                    5
-                  ]
-                },
-                {
-                  "label": "Benzalacetone (4-phenylbut-3-en-2-one): enolate formation and loss of hydroxide (E1cB, C–O broken)",
-                  "forms": [
-                    "CC(=O)C=Cc1ccccc1"
-                  ],
-                  "hint": [
-                    0
-                  ]
-                },
-                {
-                  "label": "Second aldol adduct, 1-hydroxy-1,5-diphenylpent-4-en-3-one: the enolate of the methyl group of benzalacetone added to the second benzaldehyde (C–C formed); alkoxide or alcohol",
-                  "forms": [
-                    "O=C(CC(O)c1ccccc1)C=Cc1ccccc1",
-                    "O=C(CC([O-])c1ccccc1)C=Cc1ccccc1"
-                  ],
-                  "hint": [
-                    3,
-                    4
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Dibenzalacetone (1,5-diphenylpenta-1,4-dien-3-one)",
-            "smiles": "O=C(C=Cc1ccccc1)C=Cc1ccccc1"
-          },
-          "byproducts": "water (two equivalents)",
-          "mechanismRefs": [
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., ch. 26 (aldol reactions; crossed aldol with a non-enolisable aldehyde, E1cB dehydration).",
-            "D. R. Klein, Organic Chemistry, ch. 21 (aldol condensation, crossed aldol reactions)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 2
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 3",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Benzaldehyde (second equivalent)",
-              "atom": 0
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 3,
-            "sigmaBondEvents": 4,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 1
-          }
-        },
-        {
-          "id": "os1971-shapiro-camphor-tosylhydrazone-bornene",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "courseRef": "Kürti–Czakó, Strategic Applications of Named Reactions in Organic Synthesis (2005), entry \"Shapiro reaction\"; Carey–Sundberg, Advanced Organic Chemistry Part B, 5th ed., ch. 5 (eliminations: decomposition of arenesulfonylhydrazones with alkyllithium)",
-          "reaction": "Shapiro reaction: methyllithium deprotonates the N–H of camphor tosylhydrazone and then the α-C–H at C3 (syn to the N-sulfonyl group) to give the dianion; the sulfinate leaves (N–S broken) to give the lithium vinyldiazenide; loss of N₂ (C–N broken) gives 2-bornenyllithium (C–Li formed), which water protonates (C–H formed) to give 2-bornene.",
-          "source": {
-            "citation": "R. H. Shapiro, J. H. Duncan. 2-Bornene. Org. Synth. 1971, 51, 66 (Coll. Vol. 6, 172 (1988)).",
-            "doi": "10.15227/orgsyn.051.0066",
-            "context": "Organic Syntheses preparation of 2-bornene from camphor p-toluenesulfonylhydrazone with excess methyllithium in diethyl ether at room temperature, followed by addition of water; 2-bornene is isolated by sublimation/distillation (not a total synthesis paper)."
-          },
-          "verified": false,
-          "verificationNote": "Procedure not read in this run (orgsyn.org not reachable from the run environment; DOI, title, volume and page checked with Crossref). Reagent amounts, time and work-up are given from secondary knowledge of this Organic Syntheses procedure; a chemist should check them. Mechanism: the established Shapiro mechanism (Kürti–Czakó; Shapiro, Org. React. 1976). The N-anion and the N,C-dianion differ from the substrate only by deprotonation and are not separate species for the structure key, so they are not listed; the vinyldiazenide and the vinyllithium are drawn with N–Li and C–Li bonds (the free vinyl anion would be the product for the key). Structures to check: the lithium vinyldiazenide. PubChem (InChIKey connectivity layer): camphor p-toluenesulfonylhydrazone CID 260732, 2-bornene CID 10047, methyllithium CID 2724049 (drawn as [Li+].[CH3-], as in PubChem; the covalent C[Li] drawing gave a different InChIKey and was replaced) and water CID 962 match; intermediates not checked.",
-          "substrate": {
-            "label": "Camphor p-toluenesulfonylhydrazone",
-            "smiles": "Cc1ccc(cc1)S(=O)(=O)NN=C1CC2CCC1(C)C2(C)C"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "MeLi (excess, about 4 equiv, in Et₂O)",
-                  "smiles": "[Li+].[CH3-]"
-                }
-              ],
-              "conditions": "Et₂O, room temperature, several hours",
-              "intermediates": [
-                {
-                  "label": "Lithium vinyldiazenide: after N–H and C3–H deprotonation (dianion), p-toluenesulfinate leaves (N–S broken)",
-                  "forms": [
-                    "[Li]N=NC1=CC2CCC1(C)C2(C)C",
-                    "[N-]=NC1=CC2CCC1(C)C2(C)C"
-                  ],
-                  "hint": [
-                    2,
-                    3
-                  ]
-                },
-                {
-                  "label": "2-Bornenyllithium: loss of N₂ (C–N broken, C–Li formed)",
-                  "forms": [
-                    "[Li]C1=CC2CCC1(C)C2(C)C"
-                  ],
-                  "hint": [
-                    0,
-                    1
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "H₂O",
-                  "smiles": "O"
-                }
-              ],
-              "conditions": "added at 0 °C to room temperature; ether layer separated",
-              "intermediates": []
-            }
-          ],
-          "product": {
-            "label": "2-Bornene",
-            "smiles": "C1=CC2CCC1(C)C2(C)C"
-          },
-          "byproducts": "lithium p-toluenesulfinate, N₂, methane, LiOH",
-          "mechanismRefs": [
-            "Kürti–Czakó (2005), Shapiro reaction.",
-            "R. H. Shapiro, Org. React. 1976, 23, 405–507 (Alkenes from tosylhydrazones; doi:10.1002/0471264180.or023.03).",
-            "R. H. Shapiro, M. J. Heath, J. Am. Chem. Soc. 1967, 89, 5734–5735 (doi:10.1021/ja00998a601)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 10
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 11
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 2,
-            "sigmaBondEvents": 5,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              4,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 5
-          },
-          "layouts": {
-            "Cc1ccc(cc1)S(=O)(=O)NN=C1CC2CCC1(C)C2(C)C": [
-              [
-                -7.245,
-                -0.613
-              ],
-              [
-                -5.769,
-                -0.345
-              ],
-              [
-                -4.799,
-                -1.489
-              ],
-              [
-                -3.323,
-                -1.22
-              ],
-              [
-                -2.818,
-                0.192
-              ],
-              [
-                -3.788,
-                1.336
-              ],
-              [
-                -5.264,
-                1.067
-              ],
-              [
-                -1.342,
-                0.461
-              ],
-              [
-                -1.074,
-                -1.015
-              ],
-              [
-                -1.611,
-                1.937
-              ],
-              [
-                0.134,
-                0.73
-              ],
-              [
-                1.104,
-                -0.414
-              ],
-              [
-                2.58,
-                -0.146
-              ],
-              [
-                3.23,
-                1.206
-              ],
-              [
-                4.716,
-                1.006
-              ],
-              [
-                5.801,
-                -0.03
-              ],
-              [
-                5.151,
-                -1.382
-              ],
-              [
-                3.665,
-                -1.182
-              ],
-              [
-                2.629,
-                -2.266
-              ],
-              [
-                3.396,
-                0.294
-              ],
-              [
-                2.731,
-                1.639
-              ],
-              [
-                1.897,
-                0.234
-              ]
-            ],
-            "C1=CC2CCC1(C)C2(C)C": [
-              [
-                1.926,
-                -0.694
-              ],
-              [
-                2.128,
-                0.793
-              ],
-              [
-                0.777,
-                1.444
-              ],
-              [
-                -0.699,
-                1.178
-              ],
-              [
-                -0.901,
-                -0.309
-              ],
-              [
-                0.45,
-                -0.96
-              ],
-              [
-                -0.202,
-                -2.311
-              ],
-              [
-                -0.26,
-                0.361
-              ],
-              [
-                -1.663,
-                0.893
-              ],
-              [
-                -1.556,
-                -0.394
-              ]
-            ],
-            "[Li]N=NC1=CC2CCC1(C)C2(C)C": [
-              [
-                4.082,
-                -0.201
-              ],
-              [
-                2.616,
-                -0.516
-              ],
-              [
-                1.61,
-                0.597
-              ],
-              [
-                0.143,
-                0.282
-              ],
-              [
-                -0.974,
-                1.284
-              ],
-              [
-                -2.271,
-                0.531
-              ],
-              [
-                -2.878,
-                -0.841
-              ],
-              [
-                -1.762,
-                -1.842
-              ],
-              [
-                -0.464,
-                -1.089
-              ],
-              [
-                0.907,
-                -1.697
-              ],
-              [
-                -0.779,
-                0.377
-              ],
-              [
-                0.448,
-                1.24
-              ],
-              [
-                -0.677,
-                1.874
-              ]
-            ],
-            "[Li]C1=CC2CCC1(C)C2(C)C": [
-              [
-                -2.227,
-                -0.454
-              ],
-              [
-                -0.77,
-                -0.097
-              ],
-              [
-                -0.202,
-                1.291
-              ],
-              [
-                1.294,
-                1.18
-              ],
-              [
-                2.438,
-                0.211
-              ],
-              [
-                1.87,
-                -1.178
-              ],
-              [
-                0.375,
-                -1.066
-              ],
-              [
-                -0.595,
-                -2.211
-              ],
-              [
-                0.018,
-                0.391
-              ],
-              [
-                -0.726,
-                1.693
-              ],
-              [
-                -1.474,
-                0.241
-              ]
-            ]
-          }
-        },
-        {
-          "id": "jacs2026-ktmp-allylic-borylation-oxidation-z-santalol",
-          "level": "advanced",
-          "textbookLevel": "specialized",
-          "reaction": "One-pot Z-selective allylic oxidation of β-santalene (Schlosser–Clanton type superbase metalation, borylation, oxidation). KOtBu/n-BuLi/TMP form potassium 2,2,6,6-tetramethylpiperidide, which removes a proton from a terminal methyl of the trisubstituted alkene (C–H broken) to give the allylpotassium, which adopts the endo-Z configuration. Triisopropyl borate traps it at the primary carbon (C–B formed) to give the allyltriisopropoxyborate (or the allylboronic ester after loss of KOiPr). Hydrogen peroxide adds to boron to give the peroxyborate (B–O formed); the allyl group migrates from boron to oxygen with loss of hydroxide (C–B and O–O broken, C–O formed), and hydrolysis of the borate ester (B–O broken) releases (Z)-β-santalol with 97:3 Z/E.",
-          "source": {
-            "citation": "O. Iniutina, S. Ghosh, N. Tsuji, M. De, B. List. Catalytic Asymmetric Diels–Alder Reaction of β,β-Disubstituted Enals with Cyclopentadiene: Syntheses of (−)-Camphene, (−)-β-Santalene, and (−)-(Z)-β-Santalol. J. Am. Chem. Soc. 2026, 148.",
-            "doi": "10.1021/jacs.6c14863",
-            "context": "Final step of the five-step synthesis of (−)-(Z)-β-santalol (Figure 3; SI section 7.8, procedure adopted from Clanton et al.): KOtBu (3.0 equiv) in THF at −78 °C, n-BuLi (3.0 equiv, 15 min), 2,2,6,6-tetramethylpiperidine (3.0 equiv, 15 min), then (−)-β-santalene, 1 h at −78 °C; B(OiPr)₃ (3.0 equiv), warming to rt; 35% aq. H₂O₂ (6.0 equiv), 1 h; 48% (65% brsm), Z/E 97:3. One pot."
-          },
-          "verified": false,
-          "verificationNote": "Full text (PMC13761267) and SI (section 7.8, procedure and characterisation of 7) read; conditions are taken from the SI. The paper describes the step as a superbase deprotonation/borylation/oxidation sequence (citing Schlosser and Clanton) without drawing intermediates; the intermediates are the established ones for allylmetal borylation and borane oxidation. The allylpotassium is drawn with C–K bonds (the free allyl anion is the substrate for the structure key). Tetracoordinate borate ate complexes (allyltriisopropoxyborate, peroxyborate) cannot be read by the structure key and are named in the labels but not drawn; the neutral allylboronic ester and the borate ester are the intermediates to find. Structures to check: the allylboronic ester and the borate ester. Stereochemistry (endo, Z) omitted. PubChem (InChIKey connectivity layer): β-santalene CID 10889018, (Z)-β-santalol CID 11031396 (C15H24O, as in the paper's HRMS), triisopropyl borate CID 21531 and hydrogen peroxide CID 784 match; intermediates not checked.",
-          "substrate": {
-            "label": "(−)-β-Santalene",
-            "smiles": "C=C1C2CCC(C2)C1(C)CCC=C(C)C"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "specialized",
-              "reagents": [
-                {
-                  "text": "KOtBu (3.0 equiv)"
-                },
-                {
-                  "text": "n-BuLi (3.0 equiv, hexanes), added to the KOtBu at −78 °C, 15 min"
-                },
-                {
-                  "text": "2,2,6,6-Tetramethylpiperidine (3.0 equiv), 15 min, then the substrate"
-                }
-              ],
-              "conditions": "THF, −78 °C, 1 h",
-              "intermediates": [
-                {
-                  "label": "Allylpotassium: a proton of a terminal methyl group removed (C–H broken); drawn with the potassium on either terminus of the allyl unit",
-                  "forms": [
-                    "[K]CC(C)=CCCC1(C)C2CCC(C2)C1=C",
-                    "C=C(C)C([K])CCC1(C)C2CCC(C2)C1=C"
-                  ],
-                  "hint": [
-                    0,
-                    1
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "B(OiPr)₃ (3.0 equiv)",
-                  "smiles": "CC(C)OB(OC(C)C)OC(C)C"
-                }
-              ],
-              "conditions": "−78 °C to rt",
-              "intermediates": [
-                {
-                  "label": "Allylboronic ester: the primary allylic carbon added to boron (C–B formed, C–K broken) to give the allyltriisopropoxyborate, which loses KOiPr",
-                  "forms": [
-                    "CC(C)OB(CC(C)=CCCC1(C)C2CCC(C2)C1=C)OC(C)C"
-                  ],
-                  "hint": [
-                    4,
-                    5
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 3,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "35% aq. H₂O₂ (6.0 equiv)",
-                  "smiles": "OO"
-                }
-              ],
-              "conditions": "rt, 1 h; diluted with water, extracted with MTBE, washed with 1 M HCl and brine",
-              "intermediates": [
-                {
-                  "label": "Allyl borate ester: hydroperoxide added to boron (peroxyborate), then the allyl group migrated from boron to oxygen (C–B and O–O broken, C–O formed)",
-                  "forms": [
-                    "CC(C)OB(OCC(C)=CCCC1(C)C2CCC(C2)C1=C)OC(C)C"
-                  ],
-                  "hint": [
-                    4,
-                    5
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "(−)-(Z)-β-Santalol",
-            "smiles": "OCC(C)=CCCC1(C)C2CCC(C2)C1=C"
-          },
-          "byproducts": "2,2,6,6-tetramethylpiperidine, butane, tert-butanol, isopropanol, boric acid (as borates), water",
-          "mechanismRefs": [
-            "M. Schlosser, Pure Appl. Chem. 1988, 60, 1627–1634 (superbases; endo-Z preference of 2-alkenylpotassium species).",
-            "Clanton et al., direct deprotonation of unactivated allylic C–H bonds with KTMP and trapping with borates (ref. 36 of the paper; cited in the SI).",
-            "H. C. Brown, Organic Syntheses via Boranes (oxidation of organoboranes by alkaline H₂O₂: 1,2-migration with retention)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 13
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "reagent",
-              "step": 2,
-              "reagent": "B(OiPr)₃ (3.0 equiv)",
-              "atom": 4
-            }
-          ],
-          "difficulty": {
-            "steps": 3,
-            "intermediates": 3,
-            "sigmaBondEvents": 8,
-            "textbookLevel": "specialized",
-            "stepScores": [
-              4.5,
-              3.5,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 9
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-22",
       "problems": [
         {
@@ -15044,6 +14465,474 @@
             ],
             "uncommonReagents": 2,
             "score": 9.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "problems": [
+        {
+          "id": "os1961-robinson-annulation-wieland-miescher-ketone",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Robinson annulation (Michael addition followed by an amine-mediated intramolecular aldol condensation). Step 1: hydroxide removes the acidic proton between the two carbonyls of the dione; the enolate adds to the terminal CH2 of methyl vinyl ketone (C–C formed) and the new enolate takes up a proton, giving the triketone with a quaternary carbon. Step 2: pyrrolidine condenses with the unhindered methyl ketone of the side chain to the enamine (C–N formed, C–O broken); the terminal enamine carbon attacks one ring carbonyl (C–C formed), closing the new six-membered ring as the β-hydroxy iminium ion; loss of water (C–O broken) gives the conjugated iminium ion, and hydrolysis by the water released (C=N broken, C=O formed) gives the bicyclic enone (Wieland–Miescher ketone) and regenerates pyrrolidine.",
+          "source": {
+            "citation": "S. Ramachandran, M. S. Newman. 1,6-Dioxo-8a-methyl-1,2,3,4,6,7,8,8a-octahydronaphthalene. Org. Synth. 1961, 41, 38 (Coll. Vol. 5, 486).",
+            "doi": "10.15227/orgsyn.041.0038",
+            "context": "Organic Syntheses procedure for the racemic Wieland–Miescher ketone: 2-methylcyclohexane-1,3-dione and methyl vinyl ketone are heated in methanol with a catalytic amount of potassium hydroxide; the crude triketone is then heated in benzene with a small amount of pyrrolidine (water removed as it forms) and the bicyclic enone is distilled."
+          },
+          "verified": false,
+          "verificationNote": "The procedure page on orgsyn.org was not read (it refuses automated access); title, volume, page and year were checked on Crossref (DOI 10.15227/orgsyn.041.0038, Org. Synth. 1961, 41, 38). Reagents, solvents, times and the two-stage form (KOH/methanol, then pyrrolidine/benzene) are written from the standard form of this preparation and from memory: a chemist should check amounts and times against the procedure. The intermediates follow the textbook mechanism of the Robinson annulation (Clayden ch. 26; Klein ch. 21) with the enamine variant of the aldol step (Clayden ch. 26, enamines); the enolates of the dione and of the Michael adduct are not drawn, since they differ from the substrate and from the triketone only by a proton. PubChem could not be checked in this run (PUG-REST answered 'server busy'); no structure was compared with PubChem.",
+          "substrate": {
+            "label": "2-Methylcyclohexane-1,3-dione",
+            "smiles": "CC1C(=O)CCCC1=O"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Methyl vinyl ketone (but-3-en-2-one, about 1.3 equiv)",
+                  "smiles": "C=CC(C)=O"
+                },
+                {
+                  "text": "Potassium hydroxide (catalytic, methanolic)"
+                }
+              ],
+              "conditions": "Methanol, reflux, 3 h; solvent removed",
+              "intermediates": [
+                {
+                  "label": "Triketone 2-methyl-2-(3-oxobutyl)cyclohexane-1,3-dione: the enolate carbon between the two carbonyls bonded to the terminal CH2 of methyl vinyl ketone (C–C formed)",
+                  "forms": [
+                    "CC1(CCC(C)=O)C(=O)CCCC1=O"
+                  ],
+                  "hint": [
+                    4
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Pyrrolidine (catalytic)",
+                  "smiles": "C1CCNC1"
+                }
+              ],
+              "conditions": "Benzene, reflux, 3 h; then distillation",
+              "intermediates": [
+                {
+                  "label": "Enamine of the side-chain methyl ketone with pyrrolidine (C–N formed, C–O broken), with the C=C toward the terminal methyl carbon",
+                  "forms": [
+                    "C=C(CCC1(C)C(=O)CCCC1=O)N1CCCC1"
+                  ],
+                  "hint": [
+                    0,
+                    6
+                  ]
+                },
+                {
+                  "label": "β-Hydroxy iminium ion: the terminal enamine carbon bonded to a ring carbonyl carbon (C–C formed), closing the new six-membered ring",
+                  "forms": [
+                    "CC12CCC(=[N+]3CCCC3)CC1(O)CCCC2=O",
+                    "CC12CCC(=[N+]3CCCC3)CC1([O-])CCCC2=O"
+                  ],
+                  "hint": [
+                    11,
+                    12
+                  ]
+                },
+                {
+                  "label": "Conjugated iminium ion after loss of water (C–O broken); hydrolysis of the C=N bond then gives the enone",
+                  "forms": [
+                    "CC12CCC(=[N+]3CCCC3)C=C1CCCC2=O"
+                  ],
+                  "hint": [
+                    4
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "8a-Methyl-3,4,8,8a-tetrahydronaphthalene-1,6(2H,7H)-dione (Wieland–Miescher ketone)",
+            "smiles": "CC12CCC(=O)C=C1CCCC2=O"
+          },
+          "byproducts": "Water (pyrrolidine regenerated)",
+          "mechanismRefs": [
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, chapter 26 (Robinson annulation; enamines in aldol-type reactions).",
+            "D. Klein, Organic Chemistry, 4th ed., Wiley, 2021, chapter 21 (Michael addition and Robinson annulation)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Methyl vinyl ketone (but-3-en-2-one, about 1.3 equiv)",
+              "atom": 2
+            },
+            {
+              "transition": "step 2 int 2",
+              "mol": "substrate",
+              "atom": 2
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 4,
+            "sigmaBondEvents": 7,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 2
+          }
+        },
+        {
+          "id": "anie2026-pd-nhc-ketone-alpha-arylation-dracocephalone",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., chapter 11 (palladium-catalysed cross-coupling; α-arylation of ketone enolates); L. Kurti, B. Czako, Strategic Applications of Named Reactions, entry \"Buchwald-Hartwig cross-coupling\"",
+          "reaction": "Palladium-catalysed intramolecular α-arylation of a ketone (Buchwald–Hartwig-type enolate arylation). The palladium(0) N-heterocyclic carbene complex inserts into the aryl C–Br bond (oxidative addition: C–Br broken, C–Pd formed). Sodium tert-butoxide forms the ketone enolate on the side toward the tethered chain; the enolate displaces bromide on palladium and binds through carbon, giving a seven-membered palladacycle (C–Pd formed). Reductive elimination joins the aryl carbon and the α-carbon (C–C formed) and closes the new six-membered ring of the tricyclic ketone; arylation at the other α-carbon would need an eight-membered ring.",
+          "source": {
+            "citation": "Enantioselective Total Synthesis of (+)-Dracocephalone A, (+)-Dracocequinone A, and (-)-Dracocequinone B by Oxabridge Construction With Oxygen. Angew. Chem. Int. Ed. 2026 (published online 29 Aug 2026). DOI 10.1002/anie.3945602.",
+            "doi": "10.1002/anie.3945602",
+            "context": "Scheme 2 of the synthesis, step 3: the aryl bromide 22 is cyclised to the tricyclic ketone 24 (74%, 2:1 mixture of C10 diastereomers) with a Pd-NHC catalyst and sodium tert-butoxide in THF."
+          },
+          "verified": false,
+          "verificationNote": "Structures and conditions come from the details recorded on 2026-12-04 (SI read 2026-12-08) from the main text and the Scheme 2 image of the paper; the paper was not opened again in this run. The palladium intermediates are the established mechanism of enolate arylation (not drawn in the paper); the NHC ligand is left out of them. A chemist should check cyclohexanone 22 and ketone 24 (positions of the isopropyl and methoxy groups and of the gem-dimethyl group). PubChem could not be checked in this run (PUG-REST answered 'server busy'); the recorded details give no PubChem result for 22 and 24.",
+          "substrate": {
+            "label": "Aryl bromide 22 (C19H27BrO2)",
+            "smiles": "CC(C)c1cc(CCC2CC(=O)CCC2(C)C)c(Br)cc1OC"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Pd(II) N-heterocyclic carbene complex 23 (3 mol %)"
+                },
+                {
+                  "text": "NaOt-Bu (1.03 equiv)"
+                }
+              ],
+              "conditions": "THF, 63 °C, 6 h",
+              "intermediates": [
+                {
+                  "label": "Arylpalladium(II) bromide from oxidative addition into the C–Br bond (C–Br broken, C–Pd formed); ligand not drawn",
+                  "forms": [
+                    "CC(C)c1cc(CCC2CC(=O)CCC2(C)C)c([Pd]Br)cc1OC"
+                  ],
+                  "hint": [
+                    9,
+                    18,
+                    19
+                  ]
+                },
+                {
+                  "label": "Seven-membered palladacycle: the enolate α-carbon next to the side chain bound to palladium (C–Pd formed, Pd–Br broken); reductive elimination then forms the aryl–C bond",
+                  "forms": [
+                    "CC(C)c1cc2c(cc1OC)[Pd]C1C(=O)CCC(C)(C)C1CC2"
+                  ],
+                  "hint": [
+                    6,
+                    11,
+                    12
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Tricyclic ketone 24",
+            "smiles": "CC(C)c1cc2c(C3C(=O)CCC(C)(C)C3CC2)cc1OC"
+          },
+          "byproducts": "NaBr, tert-butanol",
+          "mechanismRefs": [
+            "Paper, Scheme 2 (step 3)",
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, chapter 11 (α-arylation of carbonyl compounds)",
+            "D. A. Culkin, J. F. Hartwig, Acc. Chem. Res. 2003, 36, 234 (mechanism of palladium-catalysed α-arylation)"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 17
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 18
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 9
+            }
+          ],
+          "layouts": {
+            "CC(C)c1cc(CCC2CC(=O)CCC2(C)C)c(Br)cc1OC": [
+              [
+                4.046,
+                0.232
+              ],
+              [
+                3.181,
+                -0.269
+              ],
+              [
+                3.181,
+                -1.269
+              ],
+              [
+                2.314,
+                0.231
+              ],
+              [
+                1.449,
+                -0.27
+              ],
+              [
+                0.582,
+                0.229
+              ],
+              [
+                -0.283,
+                -0.271
+              ],
+              [
+                -1.15,
+                0.228
+              ],
+              [
+                -2.015,
+                -0.273
+              ],
+              [
+                -2.882,
+                0.227
+              ],
+              [
+                -3.747,
+                -0.274
+              ],
+              [
+                -4.614,
+                0.225
+              ],
+              [
+                -3.747,
+                -1.274
+              ],
+              [
+                -2.88,
+                -1.773
+              ],
+              [
+                -2.015,
+                -1.273
+              ],
+              [
+                -1.03,
+                -1.098
+              ],
+              [
+                -1.672,
+                -2.212
+              ],
+              [
+                0.581,
+                1.229
+              ],
+              [
+                -0.285,
+                1.729
+              ],
+              [
+                1.447,
+                1.73
+              ],
+              [
+                2.313,
+                1.231
+              ],
+              [
+                3.179,
+                1.731
+              ],
+              [
+                4.045,
+                1.232
+              ]
+            ]
+          },
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 8,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              6
+            ],
+            "uncommonReagents": 0,
+            "score": 6
+          }
+        },
+        {
+          "id": "jacs2026-rh-carbene-ch-insertion-ueno-methylenation-neostenine",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Two sequential reactions of the route (separate operations; the acetyl lactone is carried on as a mixture with a ketone by-product). 1) Rhodium-catalysed intramolecular C–H insertion: the dirhodium catalyst takes up the diazo carbon and releases N2 (C–N broken) to give the acceptor/acceptor rhodium carbene; the carbene inserts into a C–H bond of the ring CH2 next to the carbinol carbon (C–H broken, C–C and C–H formed), closing the cis-fused γ-butyrolactone with the acetyl group on its α-carbon. 2) Ueno methylenation: LiHMDS forms the β-keto lactone enolate, which adds to formaldehyde (C–C formed) to give the alkoxide; the alkoxide attacks the acetyl carbonyl (C–O formed) through a four-membered cyclic tetrahedral intermediate, which collapses (C–C broken) to transfer the acetyl group to the oxygen and leave the lactone enolate; this enolate expels acetate (C–O broken) to give the α-methylene lactone.",
+          "source": {
+            "citation": "Asymmetric Total Synthesis of Neostenine, Neotuberostemonine, and the Putative Structure of Tuberostemonine L. J. Am. Chem. Soc. 2026 (published online 29 Oct 2026). DOI 10.1021/jacs.6c15915.",
+            "doi": "10.1021/jacs.6c15915",
+            "context": "Scheme 3: diazo ester 31 is converted with Rh2(esp)2 in benzene at 75 °C into the acetyl lactone 32 (obtained with ketone 6 as an inseparable mixture), which is treated with LiHMDS and paraformaldehyde to give the exo-methylene lactone 33 (44% over the two operations), the precursor of neostenine. These are two separate operations with their own work-up."
+          },
+          "verified": false,
+          "verificationNote": "Structures and conditions come from the details recorded on 2026-12-04 from the main text, the Scheme 3 image and SI pages S43-S44 of the paper; the paper was not opened again in this run. The rhodium carbene (one Rh drawn) and the three species of the methylenation (aldol alkoxide, cyclic tetrahedral intermediate, acetoxymethyl lactone/enolate) are the established mechanisms, not drawn in the paper. These are two separate operations. A chemist should check diazo ester 31, the site of C–H insertion (ring CH2 rather than the ethyl-bearing methine) in lactone 32, and lactone 33. PubChem could not be checked in this run (PUG-REST answered 'server busy'); the recorded details (2026-12-04) state that diazo ester 31 has no PubChem entry with this connectivity, that formaldehyde matched CID 712 and that the hydrogenation product of 33, neostenine, matched CID 14729185 by connectivity.",
+          "substrate": {
+            "label": "Diazo ester 31 (C18H27N3O3)",
+            "smiles": "CCC1C(OC(=O)C(=[N+]=[N-])C(C)=O)CC2CCN3CCCCC1C23"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Rh2(esp)2 (2.5 mol %)",
+                  "uncommon": true
+                }
+              ],
+              "conditions": "Benzene, 75 °C, substrate added over 15 min, then 1.5 h",
+              "intermediates": [
+                {
+                  "label": "Rhodium carbene after loss of N2 (C–N broken; one Rh drawn); it inserts into a C–H bond of the neighbouring ring CH2",
+                  "forms": [
+                    "CCC1C(OC(=O)C(=[Rh])C(C)=O)CC2CCN3CCCCC1C23"
+                  ],
+                  "hint": [
+                    7,
+                    12
+                  ]
+                },
+                {
+                  "label": "Acetyl lactone 32 (cis-fused γ-butyrolactone; C–C formed at the former ring CH2), the compound carried into the second operation",
+                  "forms": [
+                    "CCC1C2OC(=O)C(C(C)=O)C2C2CCN3CCCCC1C23"
+                  ],
+                  "hint": [
+                    7
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "LiHMDS (1.0 M in THF, 1.3 equiv)"
+                },
+                {
+                  "text": "Paraformaldehyde (19 equiv as CH2O)",
+                  "smiles": "C=O"
+                }
+              ],
+              "conditions": "THF, −80 °C, LiHMDS for 15 min; then paraformaldehyde added, warmed to room temperature, 19 h",
+              "intermediates": [
+                {
+                  "label": "Aldol adduct (alkoxide): the lactone α-carbon bonded to the formaldehyde carbon (C–C formed); the alkoxide then attacks the acetyl carbonyl",
+                  "forms": [
+                    "CCC1C2OC(=O)C(C[O-])(C(C)=O)C2C2CCN3CCCCC1C23",
+                    "CCC1C2OC(=O)C(CO)(C(C)=O)C2C2CCN3CCCCC1C23"
+                  ],
+                  "hint": [
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "label": "Four-membered cyclic tetrahedral intermediate (C–O formed); its collapse breaks the bond between the acetyl carbon and the lactone α-carbon",
+                  "forms": [
+                    "CCC1C2OC(=O)C4(COC4(C)[O-])C2C2CCN3CCCCC1C23"
+                  ],
+                  "hint": [
+                    7,
+                    10
+                  ]
+                },
+                {
+                  "label": "Acetoxymethyl lactone enolate after acetyl transfer (C–C broken); acetate then leaves (C–O broken)",
+                  "forms": [
+                    "CCC1C2OC([O-])=C(COC(C)=O)C2C2CCN3CCCCC1C23",
+                    "CCC1C2OC(=O)C(COC(C)=O)C2C2CCN3CCCCC1C23"
+                  ],
+                  "hint": [
+                    8,
+                    9
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "exo-Methylene lactone 33 (C17H25NO2)",
+            "smiles": "CCC1C2OC(=O)C(=C)C2C2CCN3CCCCC1C23"
+          },
+          "byproducts": "N2; lithium acetate",
+          "mechanismRefs": [
+            "Paper, Scheme 3 and SI S43-S44",
+            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry Part B, 5th ed., chapter 10 (rhodium carbenoid C–H insertion)",
+            "Ueno methylenation: Y. Ueno, H. Setoi, M. Okawara, Tetrahedron Lett. 1978, 19, 3753 (α-methylenation of β-keto lactones with formaldehyde via acyl transfer)"
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 7
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 13
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "reagent",
+              "step": 2,
+              "reagent": "Paraformaldehyde (19 equiv as CH2O)",
+              "atom": 0
+            },
+            {
+              "transition": "step 2 int 2",
+              "mol": "substrate",
+              "atom": 10
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 5,
+            "sigmaBondEvents": 8,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              4,
+              8
+            ],
+            "uncommonReagents": 1,
+            "score": 13
           }
         }
       ]

@@ -6804,6 +6804,134 @@
    "heavyAtomChange": 7,
    "ringChange": 1,
    "verified": false
+  },
+  {
+   "id": "anie2026-pd-nhc-ketone-alpha-arylation-dracocephalone",
+   "date": "2026-12-31",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Palladium-catalysed intramolecular α-arylation of a ketone (Buchwald–Hartwig-type enolate arylation). The palladium(0) N-heterocyclic carbene complex inserts into the aryl C–Br bond (oxidative addition: C–Br broken, C–Pd formed). Sodium tert-butoxide forms the ketone enolate on the side toward the tethered chain; the enolate displaces bromide on palladium and binds through carbon, giving a seven-membered palladacycle (C–Pd formed). Reductive elimination joins the aryl carbon and the α-carbon (C–C formed) and closes the new six-membered ring of the tricyclic ketone; arylation at the other α-carbon would need an eight-membered ring.",
+   "source": "anie",
+   "sourceYear": 2026,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "graduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 0,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 6,
+   "sigmaBondEvents": 8,
+   "substrate": {
+    "heavyAtoms": 23,
+    "rings": 2,
+    "aromaticRings": 1,
+    "heteroatoms": 3,
+    "stereocentres": 1,
+    "fsp3": 0.65,
+    "mw": 380.1
+   },
+   "product": {
+    "heavyAtoms": 22,
+    "rings": 3,
+    "aromaticRings": 1,
+    "heteroatoms": 2,
+    "stereocentres": 2,
+    "fsp3": 0.65,
+    "mw": 300.2
+   },
+   "heavyAtomChange": -1,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-rh-carbene-ch-insertion-ueno-methylenation-neostenine",
+   "date": "2026-12-31",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two sequential reactions of the route (separate operations; the acetyl lactone is carried on as a mixture with a ketone by-product). 1) Rhodium-catalysed intramolecular C–H insertion: the dirhodium catalyst takes up the diazo carbon and releases N2 (C–N broken) to give the acceptor/acceptor rhodium carbene; the carbene inserts into a C–H bond of the ring CH2 next to the carbinol carbon (C–H broken, C–C and C–H formed), closing the cis-fused γ-butyrolactone with the acetyl group on its α-carbon. 2) Ueno methylenation: LiHMDS forms the β-keto lactone enolate, which adds to formaldehyde (C–C formed) to give the alkoxide; the alkoxide attacks the acetyl carbonyl (C–O formed) through a four-membered cyclic tetrahedral intermediate, which collapses (C–C broken) to transfer the acetyl group to the oxygen and leave the lactone enolate; this enolate expels acetate (C–O broken) to give the α-methylene lactone.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 5,
+   "forms": 7,
+   "stepLevels": [
+    "graduate",
+    "specialized"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 1,
+   "hints": 4,
+   "difficultyScore": 13,
+   "sigmaBondEvents": 8,
+   "substrate": {
+    "heavyAtoms": 24,
+    "rings": 3,
+    "aromaticRings": 0,
+    "heteroatoms": 6,
+    "stereocentres": 5,
+    "fsp3": 0.83,
+    "mw": 333.2
+   },
+   "product": {
+    "heavyAtoms": 20,
+    "rings": 4,
+    "aromaticRings": 0,
+    "heteroatoms": 3,
+    "stereocentres": 6,
+    "fsp3": 0.82,
+    "mw": 275.2
+   },
+   "heavyAtomChange": -4,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "os1961-robinson-annulation-wieland-miescher-ketone",
+   "date": "2026-12-31",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Robinson annulation (Michael addition followed by an amine-mediated intramolecular aldol condensation). Step 1: hydroxide removes the acidic proton between the two carbonyls of the dione; the enolate adds to the terminal CH2 of methyl vinyl ketone (C–C formed) and the new enolate takes up a proton, giving the triketone with a quaternary carbon. Step 2: pyrrolidine condenses with the unhindered methyl ketone of the side chain to the enamine (C–N formed, C–O broken); the terminal enamine carbon attacks one ring carbonyl (C–C formed), closing the new six-membered ring as the β-hydroxy iminium ion; loss of water (C–O broken) gives the conjugated iminium ion, and hydrolysis by the water released (C=N broken, C=O formed) gives the bicyclic enone (Wieland–Miescher ketone) and regenerates pyrrolidine.",
+   "source": "os",
+   "sourceYear": 1961,
+   "steps": 2,
+   "intermediates": 4,
+   "forms": 5,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 7,
+   "substrate": {
+    "heavyAtoms": 9,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.71,
+    "mw": 126.1
+   },
+   "product": {
+    "heavyAtoms": 13,
+    "rings": 2,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 1,
+    "fsp3": 0.64,
+    "mw": 178.1
+   },
+   "heavyAtomChange": 4,
+   "ringChange": 1,
+   "verified": false
   }
  ]
 }

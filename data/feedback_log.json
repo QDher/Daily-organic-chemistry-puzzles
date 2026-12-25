@@ -1492,6 +1492,49 @@
         },
         "note": "src/discover.py --write ran without warnings (1115 candidates, 5 new). The last unscreened readable candidate (10.1126/science.aee2641) was screened 'other', which empties both screening lists. No advanced sequence published online within 31 days qualified: the sequences of 10.1002/anie.1058308 (species of the cyclization and ring expansion not drawable from the recorded details), 10.1021/jacs.6c20478 (enzymatic and hydrogenation steps without drawable intermediates, remaining steps below score 8) and 10.1021/jacs.6c19623 (only derivatization is a hydrogenation, no distinct intermediate) were set aside, and the sequences of 10.1021/jacs.6c21160, 10.1021/jacs.6c19425, 10.1002/anie.4156517 and 10.1002/anie.3685132 had already been set aside in earlier runs. The window was therefore widened to 183 days and the advanced problem comes from an open advanced sequence of 10.1021/jacs.6c15915 (published online 2026-10-29). The graduate and undergraduate problems use sequences of 10.1002/anie.5853261 and 10.1021/jacs.6c09322 recorded from institutional reads; all three used sequences are now recorded as used."
       }
+    },
+    {
+      "date": "2026-12-24",
+      "targetDate": "2026-12-31",
+      "store": "ok",
+      "results": 156,
+      "ratings": 38,
+      "remarks": 29,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "note": "Ratings, remarks and results are unchanged since the runs of 2026-12-15 to 2026-12-23 (38 ratings on problems in the data, 29 with a remark, newest 2026-12-15; 156 results). The evidence of all 9 observations was recounted from these unchanged data; none was added or promoted. difficulty_summary still shows at most 3 answers and 3 votes on one problem, so no calibration check was possible.",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 0
+      },
+      "published": true,
+      "search": {
+        "candidates": 1118,
+        "readable": 339,
+        "readableUnused": 313,
+        "readableMethod": 198,
+        "screened": 0,
+        "read": 0,
+        "open": {
+          "advanced": 70,
+          "graduate": 10,
+          "undergraduate": 0
+        },
+        "rejected": {
+          "used": 2,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 0,
+          "other": 0
+        },
+        "note": "src/discover.py --write added 14 candidates; it printed WARNING lines (Springer Nature: Nature, Nature Chemistry and Nature Synthesis time budget used up; Europe PMC full-text listing not refreshed), so both screening lists printed by --next were empty. The open advanced sequences published within 31 days had been set aside in earlier runs (species not drawable unambiguously, enzymatic or biosynthetic steps, or below the advanced shape), so the window was widened to 183 days; the advanced problem uses the open sequence Scheme 3 of 10.1021/jacs.6c15915 (published online 2026-10-29) up to lactone 33, from details recorded with institutional access. The graduate problem uses the open graduate sequence Scheme 2 step 3 of 10.1002/anie.3945602; the undergraduate problem is an Organic Syntheses procedure (no open undergraduate sequence)."
+      }
     }
   ]
 }
