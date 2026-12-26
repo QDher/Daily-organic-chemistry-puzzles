@@ -6932,6 +6932,134 @@
    "heavyAtomChange": 4,
    "ringChange": 1,
    "verified": false
+  },
+  {
+   "id": "anie2026-copper-perfluorobutyl-iodide-allyl-sulfone-cis-aminoglycosylation",
+   "date": "2027-01-01",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Copper-catalysed glycosylation with an allyl glycosyl sulfone donor. Copper(I) reduces nonafluorobutyl iodide to the perfluorobutyl radical, which adds to the terminal carbon of the 2-methylallyl group (C-C formed). The tertiary radical fragments by beta-scission of the allylic carbon-sulfur bond (C-S broken), releasing the alkene and the glycosylsulfonyl radical, which loses sulfur dioxide (C-S broken) to give the anomeric glycosyl radical. Iodine atom transfer from nonafluorobutyl iodide (C-I formed) gives the glycosyl iodide and carries the chain. The free 6-hydroxy group of the galactose displaces the iodide (C-O formed, C-I broken) under potassium carbonate; hydrogen bonding of the hydroxyl to the C2 benzophenone imine delivers it to the face cis to the imine, giving the 1,2-cis (alpha) disaccharide.",
+   "source": "anie",
+   "sourceYear": 2026,
+   "steps": 1,
+   "intermediates": 4,
+   "forms": 4,
+   "stepLevels": [
+    "specialized"
+   ],
+   "reagents": 6,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 1,
+   "hints": 3,
+   "difficultyScore": 11.5,
+   "sigmaBondEvents": 7,
+   "substrate": {
+    "heavyAtoms": 40,
+    "rings": 3,
+    "aromaticRings": 2,
+    "heteroatoms": 11,
+    "stereocentres": 5,
+    "fsp3": 0.38,
+    "mw": 571.2
+   },
+   "product": {
+    "heavyAtoms": 51,
+    "rings": 6,
+    "aromaticRings": 2,
+    "heteroatoms": 14,
+    "stereocentres": 10,
+    "fsp3": 0.57,
+    "mw": 711.3
+   },
+   "heavyAtomChange": 11,
+   "ringChange": 3,
+   "verified": false
+  },
+  {
+   "id": "os1926-cyanohydrin-nitrile-hydrolysis-benzaldehyde-mandelic-acid",
+   "date": "2027-01-01",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Cyanohydrin formation and acid hydrolysis of the nitrile. Cyanide adds to the aldehyde carbon (C-C formed) and the alkoxide is protonated to mandelonitrile. In cold concentrated hydrochloric acid the nitrile nitrogen is protonated and water adds to the nitrile carbon (C-O formed); the imidic acid tautomerises to mandelamide, where the reaction stops at room temperature. On heating, water adds to the protonated amide carbonyl (C-O formed) to give the tetrahedral intermediate, which expels ammonia (C-N broken; kept as ammonium chloride) to give mandelic acid.",
+   "source": "os",
+   "sourceYear": 1926,
+   "steps": 3,
+   "intermediates": 3,
+   "forms": 5,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 4,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 3,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 8,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 106
+   },
+   "product": {
+    "heavyAtoms": 11,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 3,
+    "stereocentres": 1,
+    "fsp3": 0.13,
+    "mw": 152
+   },
+   "heavyAtomChange": 3,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "os1936-paal-knorr-acetonylacetone-ammonium-carbonate-dimethylpyrrole",
+   "date": "2027-01-01",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Paal-Knorr pyrrole synthesis. Ammonia released from ammonium carbonate adds to one ketone carbon (C-N formed) to give the hemiaminal; its nitrogen then adds to the second ketone carbon (C-N formed), closing the 2,5-dihydroxypyrrolidine (Amarnath mechanism). Loss of water from one carbinolamine carbon (C-O broken) gives the 2-hydroxy-2,3-dihydropyrrole (or its 1-pyrroline tautomer), and a second dehydration (C-O broken) gives the aromatic 2,5-dimethylpyrrole.",
+   "source": "os",
+   "sourceYear": 1936,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 4,
+   "stepLevels": [
+    "graduate"
+   ],
+   "reagents": 1,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 4,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 8,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.67,
+    "mw": 114.1
+   },
+   "product": {
+    "heavyAtoms": 7,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.33,
+    "mw": 95.1
+   },
+   "heavyAtomChange": -1,
+   "ringChange": 1,
+   "verified": false
   }
  ]
 }

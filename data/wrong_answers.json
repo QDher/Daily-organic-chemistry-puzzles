@@ -352,14 +352,6 @@
    },
    "examples": []
   },
-  "os1932-claisen-schmidt-dibenzalacetone": {
-   "rejected": 1,
-   "visitors": 1,
-   "categories": {
-    "fragment_difference": 1
-   },
-   "examples": []
-  },
   "os1943-grignard-methyl-benzoate-triphenylcarbinol": {
    "rejected": 3,
    "visitors": 3,
