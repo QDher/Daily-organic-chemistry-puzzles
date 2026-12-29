@@ -1578,6 +1578,49 @@
         },
         "note": "src/discover.py --write added 4 candidates and printed WARNING lines (Springer Nature Meta API: HTTP 502 for Nature, Nature Chemistry and Nature Synthesis). The one unscreened readable candidate (10.1038/s41586-026-11169-0, biocatalytic aziridination) was screened 'other'. No paper was opened in this run. The advanced problem uses the open sequence of the methodology paper 10.1002/anie.8095920 (published online 2026-11-28, inside the 31-day window), from details recorded with institutional access, as one specialized step with four distinct intermediates (score 11.5); it is now recorded as used. The undergraduate and graduate problems are Organic Syntheses procedures (mandelic acid, Org. Synth. 1926, 6, 58; 2,5-dimethylpyrrole, Org. Synth. 1936, 16, 25), written from the standard form of the preparations because orgsyn.org refuses automated access."
       }
+    },
+    {
+      "date": "2026-12-28",
+      "targetDate": "2027-01-04",
+      "store": "ok",
+      "results": 156,
+      "ratings": 38,
+      "remarks": 29,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "note": "Ratings, remarks and results are unchanged since the previous runs (38 ratings on problems in the data, 29 with a remark, newest 2026-12-15; 156 results). Evidence of all 9 observations recounted from unchanged data; none added or promoted. difficulty_summary shows at most 3 answers and 3 votes on one problem, so no calibration check was possible.",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 0
+      },
+      "published": true,
+      "search": {
+        "candidates": 1114,
+        "readable": 332,
+        "readableUnused": 306,
+        "readableMethod": 193,
+        "screened": 0,
+        "read": 0,
+        "open": {
+          "advanced": 68,
+          "graduate": 9,
+          "undergraduate": 0
+        },
+        "rejected": {
+          "used": 2,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 0,
+          "other": 0
+        },
+        "note": "src/discover.py --write added 15 candidates and printed WARNING lines (Springer Nature Meta API: HTTP 502 for Nature, Nature Chemistry and Nature Synthesis). No unscreened readable candidate was listed, so none was screened; no paper was opened. The advanced problem uses the open sequence Scheme 1A of 10.1021/jacs.6c21160 (published online 2026-12-07, 31-day window) from details recorded with institutional access; the undergraduate problem uses part of the open sequence Figure 2 of 10.1021/jacs.6c04688."
+      }
     }
   ]
 }

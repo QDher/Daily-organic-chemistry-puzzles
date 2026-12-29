@@ -114,24 +114,6 @@
    },
    "examples": []
   },
-  "jacs2026-co-mhat-cycloisomerization-atph-reduction-sestermobaraene": {
-   "rejected": 25,
-   "visitors": 26,
-   "categories": {
-    "same_skeleton": 3,
-    "other": 5,
-    "fragment_difference": 18
-   },
-   "examples": [
-    {
-     "smiles": "CC(C)C1CCC2(C)CC3=C(CC12)C1(C)C2CCC(C)C21CC3=O",
-     "visitors": 2,
-     "category": "same_skeleton",
-     "nearest": "step 1 intermediate 2",
-     "similarity": 0.54
-    }
-   ]
-  },
   "jacs2026-dibal-hemiacetal-hwe-olefination-rhabdobranin": {
    "rejected": 1,
    "visitors": 1,
@@ -300,29 +282,20 @@
    },
    "examples": []
   },
-  "molecules2021-tmsn3-curtius-oxazolidinone-cytoxazone": {
-   "rejected": 11,
-   "visitors": 12,
-   "categories": {
-    "other": 9,
-    "same_skeleton": 2,
-    "fragment_difference": 1
-   },
-   "examples": [
-    {
-     "smiles": "COc1ccc(C(C(=O)N2C(=S)SCC2Cc2ccccc2)C(COCc2ccccc2)O[Si](C)(C)C)cc1",
-     "visitors": 2,
-     "category": "other",
-     "nearest": "substrate",
-     "similarity": 0.79
-    }
-   ]
-  },
   "os1923-diazotization-sandmeyer-o-chlorotoluene": {
    "rejected": 3,
    "visitors": 3,
    "categories": {
     "same_skeleton": 2,
+    "fragment_difference": 1
+   },
+   "examples": []
+  },
+  "os1925-pinacol-rearrangement-pinacolone": {
+   "rejected": 2,
+   "visitors": 2,
+   "categories": {
+    "other": 1,
     "fragment_difference": 1
    },
    "examples": []
