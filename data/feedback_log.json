@@ -1621,6 +1621,49 @@
         },
         "note": "src/discover.py --write added 15 candidates and printed WARNING lines (Springer Nature Meta API: HTTP 502 for Nature, Nature Chemistry and Nature Synthesis). No unscreened readable candidate was listed, so none was screened; no paper was opened. The advanced problem uses the open sequence Scheme 1A of 10.1021/jacs.6c21160 (published online 2026-12-07, 31-day window) from details recorded with institutional access; the undergraduate problem uses part of the open sequence Figure 2 of 10.1021/jacs.6c04688."
       }
+    },
+    {
+      "date": "2026-12-29",
+      "targetDate": "2027-01-05",
+      "store": "ok",
+      "results": 156,
+      "ratings": 38,
+      "remarks": 29,
+      "newObservations": [],
+      "updated": [],
+      "newProposals": [],
+      "note": "Ratings, remarks and results are unchanged since the previous runs (38 ratings on problems in the data, 29 with a remark, newest 2026-12-15; 156 results). Evidence of all 9 observations recounted from unchanged data; none added or promoted. difficulty_summary shows at most 3 answers and 3 votes on one problem, so no calibration check was possible.",
+      "tierA": {
+        "applied": [],
+        "skipped": 1
+      },
+      "verified": {
+        "added": [],
+        "removed": [],
+        "judged": 0
+      },
+      "published": true,
+      "search": {
+        "candidates": 1119,
+        "readable": 332,
+        "readableUnused": 306,
+        "readableMethod": 193,
+        "screened": 0,
+        "read": 0,
+        "open": {
+          "advanced": 67,
+          "graduate": 9,
+          "undergraduate": 0
+        },
+        "rejected": {
+          "used": 1,
+          "notReadable": 0,
+          "shape": 0,
+          "score": 0,
+          "other": 0
+        },
+        "note": "src/discover.py --write added 5 candidates and printed WARNING lines (Springer Nature Meta API: HTTP 503 for Nature, Nature Chemistry and Nature Synthesis). No unscreened readable candidate was listed, so none was screened. Within 31 days no open advanced sequence of a synthesis paper met the shape (Scheme 1A 12 to GB22 of 10.1021/jacs.6c21160 is a single hydrogenation; Figure 3, 19 to 20 of 10.1021/jacs.6c21646 is a single step built without the scheme), so the window was extended: the advanced problem uses the open sequence Scheme 2a, 15 to 14 of 10.1002/anie.2110292 (published online 2026-07-13) from the details recorded on 2026-12-08; Europe PMC refused its full text (HTTP 500, not open access) in this run. The undergraduate and graduate problems come from Organic Syntheses procedures (not read: orgsyn.org refuses automated access)."
+      }
     }
   ]
 }

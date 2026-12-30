@@ -7187,6 +7187,136 @@
    "heavyAtomChange": 6,
    "ringChange": 2,
    "verified": false
+  },
+  {
+   "id": "anie2026-propargylzinc-gold-n-oxide-dihydrofuranone-ineleganolide",
+   "date": "2027-01-05",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Silylation, propargylation and gold-catalysed alkyne oxidation (two sequential operations; the homopropargylic alcohol is isolated). 1) TBSOTf with 2,6-lutidine silylates the secondary allylic alcohol (O-Si formed). 2) Propargylzinc bromide (in equilibrium with its allenylzinc form) adds to the ketone carbonyl in the same flask (C-C formed), giving the tertiary homopropargylic alcohol 17 after work-up. 3) Gold(I) activates the terminal alkyne and the pyridine N-oxide oxygen adds to its internal carbon (C-O formed), giving an alkenylgold species; the N-O bond breaks to release 3,5-dichloropyridine and generate an alpha-oxo gold carbene at the former terminal carbon; the tertiary hydroxyl adds to that carbene carbon (C-O formed), closing the five-membered ring as an oxonium ion, and protodeauration (C-Au broken, C-H formed) releases the dihydrofuran-3(2H)-one 14.",
+   "source": "anie",
+   "sourceYear": 2026,
+   "steps": 3,
+   "intermediates": 5,
+   "forms": 8,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate",
+    "specialized"
+   ],
+   "reagents": 6,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 2,
+   "hints": 8,
+   "difficultyScore": 12.5,
+   "sigmaBondEvents": 9,
+   "substrate": {
+    "heavyAtoms": 8,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 1,
+    "fsp3": 0.5,
+    "mw": 114.1
+   },
+   "product": {
+    "heavyAtoms": 19,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 4,
+    "stereocentres": 2,
+    "fsp3": 0.8,
+    "mw": 284.2
+   },
+   "heavyAtomChange": 11,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "os1928-pinner-acetonitrile-ethanol-acetamidine",
+   "date": "2027-01-05",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Pinner reaction followed by conversion of the imidate to the amidine. 1) Dry hydrogen chloride protonates the nitrile nitrogen; ethanol adds to the nitrilium carbon (C-O formed) and, after proton transfer, the ethyl acetimidate hydrochloride (Pinner salt) crystallizes. 2) Ammonia adds to the imidate carbon (C-N formed) to give a tetrahedral intermediate, which loses ethanol (C-O broken) to give acetamidine, isolated as its hydrochloride; the ammonium chloride formed from the excess ammonia is filtered off.",
+   "source": "os",
+   "sourceYear": 1928,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 5,
+   "stepLevels": [
+    "graduate",
+    "graduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 5.5,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 3,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.5,
+    "mw": 41
+   },
+   "product": {
+    "heavyAtoms": 4,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.5,
+    "mw": 58.1
+   },
+   "heavyAtomChange": 1,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "os1943-haloform-mesityl-oxide-dimethylacrylic-acid",
+   "date": "2027-01-05",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Haloform reaction of a methyl ketone. Hydroxide removes a proton from the methyl group and the enolate takes chlorine from hypochlorite (C-Cl formed); the second and third chlorinations are faster because each chlorine makes the remaining protons more acidic, giving the trichloromethyl ketone. Hydroxide then adds to the carbonyl carbon (C-O formed) and the tetrahedral intermediate expels the trichloromethyl anion (C-C broken), which takes a proton to give chloroform; the carboxylic acid ends as its sodium salt, and acidification gives the free acid. The trisubstituted alkene is not touched.",
+   "source": "os",
+   "sourceYear": 1943,
+   "steps": 2,
+   "intermediates": 4,
+   "forms": 5,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.5,
+    "mw": 98.1
+   },
+   "product": {
+    "heavyAtoms": 7,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.4,
+    "mw": 100.1
+   },
+   "heavyAtomChange": 0,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }
