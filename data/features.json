@@ -7317,6 +7317,134 @@
    "heavyAtomChange": 0,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "chemsci2023-bischler-napieralski-dehydroreticuline",
+   "date": "2027-01-06",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Bischler-Napieralski cyclodehydration. The amide oxygen attacks phosphorus (O-P formed) to give the O-phosphorylated iminium; loss of the dichlorophosphate (C-O broken) with chloride delivery gives the chloro-iminium ion (C-Cl formed); the electron-rich guaiacol ring of the phenethylamine attacks that carbon (C-C formed) and the ring is restored by loss of a proton, giving the alpha-chloroamine, which ionizes (C-Cl broken) to the cyclic iminium. The product is 1,2-dehydroreticuline, isolated as its salt after treatment with aqueous HCl; the paper notes that the cyclization succeeds with both phenols unprotected.",
+   "source": "chemsci",
+   "sourceYear": 2023,
+   "steps": 1,
+   "intermediates": 3,
+   "forms": 3,
+   "stepLevels": [
+    "graduate"
+   ],
+   "reagents": 1,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 5,
+   "sigmaBondEvents": 6,
+   "substrate": {
+    "heavyAtoms": 25,
+    "rings": 2,
+    "aromaticRings": 2,
+    "heteroatoms": 6,
+    "stereocentres": 0,
+    "fsp3": 0.32,
+    "mw": 345.2
+   },
+   "product": {
+    "heavyAtoms": 24,
+    "rings": 3,
+    "aromaticRings": 2,
+    "heteroatoms": 5,
+    "stereocentres": 0,
+    "fsp3": 0.32,
+    "mw": 328.2
+   },
+   "heavyAtomChange": -1,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-deaminative-radical-arylation-ohioensin",
+   "date": "2027-01-06",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Hydrogenation, then deaminative radical arylation. 1) Hydrogen over Pd(OH)2/C saturates the styryl double bond and reduces the nitro group through the nitroso and the hydroxylamine to the primary amine. 2) The N-anomeric amide converts that amine into the monoalkyl diazene (N-N formed); the diazene fragments with loss of N2 (C-N broken) to the secondary carbon radical, which adds to the pendant 4-methoxyphenyl ring (C-C formed) to give the cyclohexadienyl radical; Fe(III) oxidizes that radical to the cyclohexadienyl cation, so that a proton rather than a hydrogen atom is lost and the arene is restored, closing the carbocycle of the ohioensin skeleton.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 8,
+   "forms": 8,
+   "stepLevels": [
+    "undergraduate",
+    "specialized"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 1,
+   "hints": 3,
+   "difficultyScore": 10.5,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 31,
+    "rings": 4,
+    "aromaticRings": 3,
+    "heteroatoms": 6,
+    "stereocentres": 3,
+    "fsp3": 0.2,
+    "mw": 417.2
+   },
+   "product": {
+    "heavyAtoms": 28,
+    "rings": 5,
+    "aromaticRings": 3,
+    "heteroatoms": 3,
+    "stereocentres": 3,
+    "fsp3": 0.28,
+    "mw": 372.2
+   },
+   "heavyAtomChange": -3,
+   "ringChange": 1,
+   "verified": false
+  },
+  {
+   "id": "os1926-cannizzaro-furfural-furoic-acid",
+   "date": "2027-01-06",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Cannizzaro reaction of furfural. Hydroxide adds to the aldehyde carbonyl (C-O formed) to give the tetrahedral alkoxide (gem-diolate in the excess of base); this adduct delivers its hydrogen with both bonding electrons to the carbonyl carbon of a second furfural (C-H broken, C-H formed), giving 2-furoate and the alkoxide of furfuryl alcohol. Acidification of the aqueous layer then precipitates 2-furancarboxylic acid, while furfuryl alcohol stays in the organic extract.",
+   "source": "os",
+   "sourceYear": 1926,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 5,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 96
+   },
+   "product": {
+    "heavyAtoms": 8,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 3,
+    "stereocentres": 0,
+    "fsp3": 0,
+    "mw": 112
+   },
+   "heavyAtomChange": 1,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }

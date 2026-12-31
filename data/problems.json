@@ -6,410 +6,6 @@
   },
   "sets": [
     {
-      "date": "2026-11-27",
-      "problems": [
-        {
-          "id": "anie2026-claisen-condensation-cyclodehydration-chromone-chaetosemin",
-          "level": "undergraduate",
-          "textbookLevel": "undergraduate",
-          "reaction": "Crossed Claisen condensation followed by acid-catalysed cyclodehydration (chromone synthesis). NaH deprotonates the phenol and the methyl ketone; the ketone enolate adds to the carbonyl carbon of ethyl acetate (C–C formed) to give a tetrahedral alkoxide, which expels ethoxide (C–O broken) to give the aryl 1,3-diketone (present as its enolate under the basic conditions). Concentrated HCl then protonates the acetyl ketone; the ortho phenol oxygen adds to it (C–O formed) to give the cyclic hemiketal (2-hydroxychroman-4-one); loss of water (C–O broken, via the oxocarbenium ion, which is the C3-protonated chromone) and loss of the C3 proton give the aromatic 4H-chromen-4-one.",
-          "source": {
-            "citation": "G. J. Villegas Rodríguez, E. O. Romero, J. C. Perkins, D. N. Rojas, M. S. Hrigora, A. R. H. Narayan. Synthesis of Six Natural Products Enabled by Selective Hydroxylation of Orcinaldehyde-Like Substrates With an Enzyme Library. Angew. Chem. Int. Ed. 2026, 65, e4567477.",
-            "doi": "10.1002/anie.4567477",
-            "context": "Supporting Information, preparation of 5,7-dimethoxy-2,6-dimethyl-4H-chromen-4-one (S11), the chromone used for the chemoenzymatic syntheses of chaetosemins A and B and chaetoquadrin D: 2-hydroxy-4,6-dimethoxy-5-methylacetophenone (S10) is treated with NaH and ethyl acetate in THF, then with concentrated HCl in the same flask (88% yield)."
-          },
-          "verified": false,
-          "verificationNote": "Full text (PubMed Central PMC13573132) and the Supporting Information (Europe PMC supplementary files) were read; substrate, reagents, amounts, conditions and the product name are taken from the SI procedure for S11, which does not discuss the mechanism. Intermediates follow the textbook mechanism of the Claisen condensation and of the acid-catalysed cyclization/dehydration of o-hydroxyaryl 1,3-diketones; a chemist should check them. PubChem (InChIKey connectivity layer, RDKit vs PubChem): S10 CID 11287272, S11 CID 123931458, ethyl acetate CID 8857: all match; product formula C13H14O4 agrees with the HRMS in the SI. The oxocarbenium ion formed on loss of water is the C-protonated product and is therefore not listed as a separate intermediate.",
-          "substrate": {
-            "label": "2'-Hydroxy-4',6'-dimethoxy-3'-methylacetophenone (S10, C₁₁H₁₄O₄)",
-            "smiles": "CC(=O)c1c(O)cc(OC)c(C)c1OC"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "NaH (60% dispersion, 4.0 equiv)"
-                },
-                {
-                  "text": "Ethyl acetate (3.0 equiv, added after 10 min)",
-                  "smiles": "CCOC(C)=O"
-                }
-              ],
-              "conditions": "THF, 0 °C, then room temperature, 19 h",
-              "intermediates": [
-                {
-                  "label": "Tetrahedral alkoxide from addition of the ketone enolate to ethyl acetate (C–C formed)",
-                  "forms": [
-                    "CCOC([O-])(C)CC(=O)c1c(O)cc(OC)c(C)c1OC",
-                    "CCOC(O)(C)CC(=O)c1c(O)cc(OC)c(C)c1OC"
-                  ],
-                  "hint": [
-                    2,
-                    3
-                  ]
-                },
-                {
-                  "label": "Aryl 1,3-diketone after loss of ethoxide (C–O broken); present as its enolate under the basic conditions",
-                  "forms": [
-                    "CC(=O)CC(=O)c1c(O)cc(OC)c(C)c1OC"
-                  ],
-                  "hint": [
-                    1,
-                    8
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "Concentrated HCl (6 equiv)"
-                }
-              ],
-              "conditions": "0 °C, then room temperature, at least 6 h; poured into ice water, extracted with EtOAc",
-              "intermediates": [
-                {
-                  "label": "Cyclic hemiketal, 2-hydroxy-2-methylchroman-4-one (phenol O added to the acetyl C=O; C–O formed)",
-                  "forms": [
-                    "CC1(O)CC(=O)c2c(OC)c(C)c(OC)cc2O1"
-                  ],
-                  "hint": [
-                    1,
-                    2
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "5,7-Dimethoxy-2,6-dimethyl-4H-chromen-4-one (S11, 88%)",
-            "smiles": "Cc1cc(=O)c2c(OC)c(C)c(OC)cc2o1"
-          },
-          "byproducts": "EtOH; H₂O; NaCl; H₂",
-          "mechanismRefs": [
-            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Oxford University Press, 2012, ch. 26 (Claisen condensation) and ch. 29 (heterocycle formation by condensation).",
-            "G. J. Villegas Rodríguez et al., Angew. Chem. Int. Ed. 2026, 65, e4567477, Supporting Information (procedure for S11)."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Ethyl acetate (3.0 equiv, added after 10 min)",
-              "atom": 2
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 5
-            }
-          ],
-          "difficulty": {
-            "steps": 2,
-            "intermediates": 3,
-            "sigmaBondEvents": 4,
-            "textbookLevel": "undergraduate",
-            "stepScores": [
-              1,
-              1
-            ],
-            "uncommonReagents": 0,
-            "score": 2
-          }
-        },
-        {
-          "id": "rscadv2024-johnson-claisen-arylcyclohexenol-mesembranol",
-          "level": "graduate",
-          "textbookLevel": "graduate",
-          "courseRef": "Kürti–Czakó, Strategic Applications of Named Reactions in Organic Synthesis (2005), entry \"Claisen rearrangement and its variants (Johnson–Claisen)\"; Carey–Sundberg, Advanced Organic Chemistry, Part B, 5th ed., ch. 6.4 ([3,3]-sigmatropic rearrangements: orthoester Claisen)",
-          "reaction": "Johnson (orthoester) Claisen rearrangement. The secondary allylic alcohol exchanges with triethyl orthoacetate (C–O formed, C–OEt broken, EtOH lost) to give the mixed orthoester; loss of a second molecule of ethanol (C–O and C–H broken) gives the ketene acetal (allyl vinyl ether). Its [3,3]-sigmatropic rearrangement breaks the allylic C–O bond and forms a C–C bond at the aryl-bearing alkene carbon, moving the ring alkene and creating the benzylic all-carbon quaternary centre: ethyl (1-aryl-cyclohex-2-enyl)acetate, a γ,δ-unsaturated ester.",
-          "source": {
-            "citation": "S. Majumder, A. Yadav, S. Pal, A. Mondal, A. Bisai. Total synthesis of (−)-2-oxo epimesembranol and (+)-dihydromaritidine via a key Johnson–Claisen rearrangement. RSC Adv. 2024, 14, 29395–29403.",
-            "doi": "10.1039/d4ra05275g",
-            "context": "Key step of the unified route to Sceletium and Amaryllidaceae alkaloids (Table 2, entry 9; SI p. S7): (+)-3-(3,4-dimethoxyphenyl)cyclohex-2-en-1-ol (9b) is heated with triethyl orthoacetate in DIPEA with Na₂SO₄ in a sealed tube, then stirred with 2 N HCl, giving ester 8b (73%, 97% ee) with the benzylic quaternary stereocentre; 8b is then oxidized to the enone and converted into (−)-2-oxo-epimesembranol and (+)-dihydromaritidine."
-          },
-          "verified": false,
-          "verificationNote": "Full text (Europe PMC full-text XML of PMC11403583) and the SI procedure (p. S7) were read; the scheme images were not viewed. Conditions are those of the SI procedure (152 °C oil bath, sealed tube, 48 h); Table 2 lists 220 °C for the same entry. The paper proposes the usual mechanism (Scheme 5: orthoester activation, mixed orthoester/ketene acetal intermediates 16b–18b, concerted [3,3] shift); under the basic conditions used the exchange is thermal. A chemist should check the intermediates. PubChem (InChIKey connectivity layer, RDKit vs PubChem): 9b CID 65177384 and triethyl orthoacetate CID 66221 match; ester 8b has no PubChem entry (formula C18H24O4).",
-          "substrate": {
-            "label": "3-(3,4-Dimethoxyphenyl)cyclohex-2-en-1-ol (9b, C₁₄H₁₈O₃)",
-            "smiles": "OC1CCCC(c2ccc(OC)c(OC)c2)=C1"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "graduate",
-              "reagents": [
-                {
-                  "text": "Triethyl orthoacetate (10 equiv)",
-                  "smiles": "CCOC(C)(OCC)OCC"
-                },
-                {
-                  "text": "DIPEA (10 equiv)"
-                },
-                {
-                  "text": "Anhydrous Na₂SO₄ (0.66 equiv)"
-                }
-              ],
-              "conditions": "sealed tube, 152 °C (oil bath), 48 h; cooled to room temperature, 2 N HCl, 30 min; extraction with EtOAc",
-              "intermediates": [
-                {
-                  "label": "Mixed orthoester: the allylic alcohol has replaced one ethoxy group (C–O formed, C–O broken, EtOH lost)",
-                  "forms": [
-                    "CCOC(C)(OCC)OC1CCCC(c2ccc(OC)c(OC)c2)=C1"
-                  ],
-                  "hint": [
-                    3,
-                    5
-                  ]
-                },
-                {
-                  "label": "Ketene acetal (allyl vinyl ether) after loss of a second EtOH (C–O and C–H broken)",
-                  "forms": [
-                    "C=C(OCC)OC1CCCC(c2ccc(OC)c(OC)c2)=C1"
-                  ],
-                  "hint": [
-                    0,
-                    5,
-                    6
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "Ethyl 2-(1-(3,4-dimethoxyphenyl)cyclohex-2-en-1-yl)acetate (8b, 73%, 97% ee)",
-            "smiles": "CCOC(=O)CC1(c2ccc(OC)c(OC)c2)C=CCCC1"
-          },
-          "byproducts": "EtOH (2 equiv)",
-          "mechanismRefs": [
-            "S. Majumder et al., RSC Adv. 2024, 14, 29395–29403 (Scheme 5, proposed mechanism).",
-            "W. S. Johnson, L. Werthemann, W. R. Bartlett, T. J. Brocksom, T.-T. Li, D. J. Faulkner, M. R. Petersen, J. Am. Chem. Soc. 1970, 92, 741–743.",
-            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, entry \"Claisen rearrangement\"."
-          ],
-          "hints": [
-            {
-              "transition": "step 1 int 1",
-              "mol": "substrate",
-              "atom": 0
-            },
-            {
-              "transition": "step 1 int 1",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Triethyl orthoacetate (10 equiv)",
-              "atom": 8
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Triethyl orthoacetate (10 equiv)",
-              "atom": 4
-            },
-            {
-              "transition": "step 1 int 2",
-              "mol": "reagent",
-              "step": 1,
-              "reagent": "Triethyl orthoacetate (10 equiv)",
-              "atom": 5
-            },
-            {
-              "transition": "product",
-              "mol": "substrate",
-              "atom": 5
-            }
-          ],
-          "difficulty": {
-            "steps": 1,
-            "intermediates": 2,
-            "sigmaBondEvents": 5,
-            "textbookLevel": "graduate",
-            "stepScores": [
-              4.5
-            ],
-            "uncommonReagents": 0,
-            "score": 4.5
-          }
-        },
-        {
-          "id": "jacs2026-nitrile-anion-cyclization-k-crown-decyanation-triquinane",
-          "level": "advanced",
-          "textbookLevel": "specialized",
-          "reaction": "Two consecutive operations of the route. 1) One pot: HMDS with catalytic iodine silylates the secondary alcohol (O–Si formed) to the TMS ether; KHMDS removes the proton α to the nitrile, and the nitrile-stabilized carbanion displaces the chloromethanesulfonate from the neopentyl CH₂ on the ring-fusion carbon (C–C formed, C–O broken), closing the third five-membered ring of the angular triquinane (3.6:1 at the nitrile carbon); aqueous HCl then cleaves the TMS ether (O–Si broken). 2) Reductive decyanation with potassium and 18-crown-6 in toluene: an electron is transferred to the nitrile, giving the radical anion; the C–CN bond breaks (cyanide released), giving the secondary ring radical; a second electron gives the carbanion, which is protonated (C–H formed) to the hydrocarbon skeleton of the triquinane alcohol.",
-          "source": {
-            "citation": "D. Ninomiya, Y. Kuriyama, S. Nagasawa, Y. Sasano, E. Kwon, Y. Iwabuchi. Skeletal Remodeling of a Clovane-Type Skeleton Enables Enantiocontrolled Unified Total Syntheses of Angular Triquinane Terpenoids. J. Am. Chem. Soc. 2026, 148, 47848–47855.",
-            "doi": "10.1021/jacs.6c11562",
-            "context": "Figure 4 (route to methyl cantabrenonate and congeners): chloromethanesulfonate 18 is treated with HMDS/I₂ (TMS ether 19, drawn in brackets), then KHMDS at −10 °C and aqueous HCl in the same flask, giving nitrile 20 (76%, dr 3.6:1); 20 is decyanated with potassium and 18-crown-6 in toluene to the angular triquinane alcohol 21 (96%), which is oxidized and elaborated to methyl cantabrenonate. These are two separate, consecutive operations of the same scheme (20 is isolated)."
-          },
-          "verified": false,
-          "verificationNote": "Full text (PubMed Central PMC13761206), Figure 4 (image from the Europe PMC supplementary files) and the SI procedures for 18, 20 and 21 (part 5) were read. Structures follow the SI names: 18 = ((1S,3aR,6aR)-4-((R)-1-cyanopropan-2-yl)-1-hydroxy-6a-methylhexahydropentalen-3a(1H)-yl)methyl chloromethanesulfonate; 20 = 6-hydroxy-3,5a-dimethyldecahydrocyclopenta[c]pentalene-2-carbonitrile; 21 = 3a,6-dimethyldecahydrocyclopenta[c]pentalen-3-ol; formulas agree with the SI HRMS (18 C15H24ClNO4S, 20 C14H21NO). The paper does not discuss the mechanisms; the nitrile-anion alkylation and the electron-transfer decyanation (radical anion, C–CN cleavage, radical reduction, protonation) are the accepted mechanisms of these reactions, and a chemist should check them. Two separate operations (20 is isolated and purified), not one pot. The quench of the decyanation (iPrOH, then aqueous HCl) is given in the conditions. PubChem (InChIKey connectivity layer, RDKit vs PubChem): product 21 matches CID 14039600 (5,9-dimethyltricyclo[6.3.0.0¹,⁵]undecan-4-ol, which confirms the angular triquinane connectivity), HMDS CID 13838 matches; 18 and 20 have no PubChem entry.",
-          "substrate": {
-            "label": "Chloromethanesulfonate 18 (C₁₅H₂₄ClNO₄S)",
-            "smiles": "OC1CCC2(COS(=O)(=O)CCl)C(C(C)CC#N)CCC12C"
-          },
-          "steps": [
-            {
-              "n": 1,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "HMDS (hexamethyldisilazane, 0.9 equiv)",
-                  "smiles": "C[Si](C)(C)N[Si](C)(C)C"
-                },
-                {
-                  "text": "I₂ (3 mol%, in CH₂Cl₂)"
-                }
-              ],
-              "conditions": "THF, room temperature, 30 min",
-              "intermediates": [
-                {
-                  "label": "TMS ether 19 (O–Si formed)",
-                  "forms": [
-                    "C[Si](C)(C)OC1CCC2(COS(=O)(=O)CCl)C(C(C)CC#N)CCC12C"
-                  ],
-                  "hint": [
-                    9,
-                    10,
-                    19
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 2,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "KHMDS (2.5 equiv, 0.5 M in toluene)"
-                }
-              ],
-              "conditions": "THF/toluene, −78 °C, then −10 °C, 15 min",
-              "intermediates": [
-                {
-                  "label": "Tricyclic nitrile, still as the TMS ether: the carbanion α to the nitrile has displaced the chloromethanesulfonate (C–C formed, C–O broken)",
-                  "forms": [
-                    "C[Si](C)(C)OC1CCC23CC(C#N)C(C)C2CCC13C"
-                  ],
-                  "hint": [
-                    1,
-                    4
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 3,
-              "stepLevel": "undergraduate",
-              "reagents": [
-                {
-                  "text": "3 M aqueous HCl"
-                }
-              ],
-              "conditions": "−10 °C to room temperature, 20 min; extraction, chromatography (nitrile 20 isolated, 76%, dr 3.6:1)",
-              "intermediates": [
-                {
-                  "label": "Hydroxy nitrile 20 after cleavage of the TMS ether (O–Si broken); isolated",
-                  "forms": [
-                    "OC1CCC23CC(C#N)C(C)C2CCC13C"
-                  ],
-                  "hint": [
-                    7
-                  ]
-                }
-              ]
-            },
-            {
-              "n": 4,
-              "stepLevel": "specialized",
-              "reagents": [
-                {
-                  "text": "Potassium metal (28 equiv)"
-                },
-                {
-                  "text": "18-Crown-6 (2.3 equiv)",
-                  "uncommon": true
-                }
-              ],
-              "conditions": "toluene, room temperature, 1 h; then 0 °C, iPrOH, 1 h; 0.5 M aqueous HCl",
-              "intermediates": [
-                {
-                  "label": "Nitrile radical anion after electron transfer",
-                  "forms": [
-                    "OC1CCC23CC([C]=[N-])C(C)C2CCC13C"
-                  ],
-                  "hint": [
-                    6,
-                    7
-                  ]
-                },
-                {
-                  "label": "Secondary ring radical after C–CN bond cleavage (cyanide released)",
-                  "forms": [
-                    "OC1CCC23C[CH]C(C)C2CCC13C"
-                  ]
-                }
-              ]
-            }
-          ],
-          "product": {
-            "label": "3a,6-Dimethyldecahydrocyclopenta[c]pentalen-3-ol (21, 96%)",
-            "smiles": "OC1CCC23CCC(C)C2CCC13C"
-          },
-          "byproducts": "ClCH₂SO₃K; HN(SiMe₃)₂; KCN; Me₃SiOH",
-          "mechanismRefs": [
-            "D. Ninomiya et al., J. Am. Chem. Soc. 2026, 148, 47848–47855 (Figure 4 and SI part 5).",
-            "T. Ohsawa, T. Kobayashi, Y. Mizuguchi, T. Saitoh, T. Oishi, Tetrahedron Lett. 1985, 26, 6103–6106 (reductive decyanation with K/18-crown-6 in toluene).",
-            "F. A. Carey, R. J. Sundberg, Advanced Organic Chemistry, Part B, 5th ed., Springer, 2007, ch. 1 (alkylation of nitrile-stabilized carbanions)."
-          ],
-          "hints": [
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 15
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 5
-            },
-            {
-              "transition": "step 2 int 1",
-              "mol": "substrate",
-              "atom": 6
-            },
-            {
-              "transition": "step 4 int 1",
-              "mol": "substrate",
-              "atom": 16
-            }
-          ],
-          "difficulty": {
-            "steps": 4,
-            "intermediates": 5,
-            "sigmaBondEvents": 6,
-            "textbookLevel": "specialized",
-            "stepScores": [
-              1,
-              1,
-              1,
-              5.5
-            ],
-            "uncommonReagents": 1,
-            "score": 9.5
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-11-30",
       "problems": [
         {
@@ -15643,6 +15239,375 @@
             ],
             "uncommonReagents": 2,
             "score": 12.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "problems": [
+        {
+          "id": "os1926-cannizzaro-furfural-furoic-acid",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Cannizzaro reaction of furfural. Hydroxide adds to the aldehyde carbonyl (C-O formed) to give the tetrahedral alkoxide (gem-diolate in the excess of base); this adduct delivers its hydrogen with both bonding electrons to the carbonyl carbon of a second furfural (C-H broken, C-H formed), giving 2-furoate and the alkoxide of furfuryl alcohol. Acidification of the aqueous layer then precipitates 2-furancarboxylic acid, while furfuryl alcohol stays in the organic extract.",
+          "source": {
+            "citation": "W. C. Wilson. 2-Furancarboxylic acid and 2-furylcarbinol. Org. Synth. 1926, 6, 44 (Coll. Vol. 1, 276).",
+            "doi": "10.15227/orgsyn.006.0044",
+            "context": "Organic Syntheses preparation (not a total synthesis paper): furfural is added to concentrated aqueous sodium hydroxide with cooling and stirring, the mixture is diluted with water and extracted with ether to recover 2-furylcarbinol (furfuryl alcohol), and the aqueous layer is acidified with hydrochloric acid, when 2-furancarboxylic acid separates as a solid."
+          },
+          "verified": false,
+          "verificationNote": "The procedure page on orgsyn.org was not read (it refuses automated access). DOI, title, volume, page and year were checked on Crossref (10.15227/orgsyn.006.0044, '2-FURANCARBOXYLIC ACID and 2-FURYLCARBINOL', volume 6, page 44, 1926). Amounts, concentration of the base, temperature and times are written from the standard form of this preparation and from memory, without figures where they are not certain: a chemist should check them against the procedure. The mechanism is the textbook Cannizzaro reaction (Clayden ch. 26; Klein ch. 20). Structures to check: the tetrahedral hydroxide adduct of furfural and the alkoxide of furfuryl alcohol. PubChem answered 'server busy' (PUGREST.ServerBusy) to every request of this run (2026-12-30), spaced out and not repeated further, so no structure was checked against PubChem in this run; all SMILES parse in RDKit 2026.09.1 and their formulas were checked.",
+          "substrate": {
+            "label": "Furfural",
+            "smiles": "O=Cc1ccco1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "NaOH (concentrated aqueous solution, excess)",
+                  "smiles": "[OH-]"
+                },
+                {
+                  "text": "Furfural (second equivalent)",
+                  "smiles": "O=Cc1ccco1"
+                }
+              ],
+              "conditions": "H2O, 8-15 °C, addition with stirring and cooling, then stirring at room temperature; the mixture is diluted with water and extracted with ether",
+              "intermediates": [
+                {
+                  "label": "Tetrahedral adduct of hydroxide and furfural (gem-diolate in the excess of base): hydroxide added to the carbonyl carbon (C-O formed)",
+                  "forms": [
+                    "[O-]C(O)c1ccco1",
+                    "OC(O)c1ccco1",
+                    "[O-]C([O-])c1ccco1"
+                  ],
+                  "hint": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "label": "Alkoxide of furfuryl alcohol: the adduct delivered its hydrogen with both bonding electrons to the carbonyl carbon of the second furfural (C-H formed), the adduct becoming 2-furoate",
+                  "forms": [
+                    "[O-]Cc1ccco1",
+                    "OCc1ccco1"
+                  ],
+                  "hint": [
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "HCl (aqueous, to acid reaction)",
+                  "smiles": "Cl"
+                }
+              ],
+              "conditions": "H2O, cooled; the solid that separates is filtered and dried",
+              "intermediates": []
+            }
+          ],
+          "product": {
+            "label": "2-Furancarboxylic acid (2-furoic acid)",
+            "smiles": "OC(=O)c1ccco1"
+          },
+          "byproducts": "2-Furylcarbinol (furfuryl alcohol), recovered from the ether extract; NaCl",
+          "mechanismRefs": [
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., ch. 26 (the Cannizzaro reaction: hydride transfer between two molecules of a non-enolisable aldehyde).",
+            "D. R. Klein, Organic Chemistry, ch. 20 (Cannizzaro reaction)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "NaOH (concentrated aqueous solution, excess)",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 3,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 2
+          }
+        },
+        {
+          "id": "chemsci2023-bischler-napieralski-dehydroreticuline",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, entry 'Bischler-Napieralski reaction' (cyclodehydration of beta-arylethylamides to 3,4-dihydroisoquinolines with POCl3).",
+          "reaction": "Bischler-Napieralski cyclodehydration. The amide oxygen attacks phosphorus (O-P formed) to give the O-phosphorylated iminium; loss of the dichlorophosphate (C-O broken) with chloride delivery gives the chloro-iminium ion (C-Cl formed); the electron-rich guaiacol ring of the phenethylamine attacks that carbon (C-C formed) and the ring is restored by loss of a proton, giving the alpha-chloroamine, which ionizes (C-Cl broken) to the cyclic iminium. The product is 1,2-dehydroreticuline, isolated as its salt after treatment with aqueous HCl; the paper notes that the cyclization succeeds with both phenols unprotected.",
+          "source": {
+            "citation": "E. Cigan, J. Pletz, S. A. Berger, B. Hierzberger, M. Grilec-Zlamal, A. Steiner, I. Oroz-Guinea, W. Kroutil. Concise synthesis of (R)-reticuline and (+)-salutaridine by combining early-stage organic synthesis and late-stage biocatalysis. Chem. Sci. 2023, 14, 9863-9871.",
+            "doi": "10.1039/d3sc02304d",
+            "context": "Chemo-enzymatic route to (R)-reticuline and (+)-salutaridine: the amide, obtained by coupling the eugenol-derived N-methylphenethylamine with homovanillic acid, is cyclized with POCl3 in acetonitrile under reflux (4 h, complete consumption of the starting material); after removal of the solvent and the excess reagent, chromatography and treatment with aqueous HCl, the salt is obtained in 78% yield and is then reduced enzymatically to (R)-reticuline."
+          },
+          "verified": false,
+          "verificationNote": "Full text read in this run through the PubMed Central record (PMC10510765); the schemes and the ESI were not opened, so the structures were built from the text (amide 25 from building blocks 26 and 27, product 2 = 1,2-dehydroreticuline) and from the known substitution pattern of reticuline. A chemist should check the substitution pattern of the substrate and of the product and the three drawn intermediates (O-phosphorylated iminium, chloro-iminium, alpha-chloroamine), which follow the established mechanism of the Bischler-Napieralski reaction and are not drawn in the paper. PubChem answered 'server busy' (PUGREST.ServerBusy) to every request of this run (2026-12-30), spaced out and not repeated further, so no structure was checked against PubChem in this run; all SMILES parse in RDKit 2026.09.1 and their formulas were checked.",
+          "substrate": {
+            "label": "2-(4-Hydroxy-3-methoxyphenyl)-N-[2-(4-hydroxy-3-methoxyphenyl)ethyl]-N-methylacetamide",
+            "smiles": "COc1cc(CC(=O)N(C)CCc2ccc(O)c(OC)c2)ccc1O"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "POCl3 (excess)",
+                  "smiles": "O=P(Cl)(Cl)Cl"
+                }
+              ],
+              "conditions": "MeCN, reflux, 4 h; the solvent and the excess reagent are evaporated and the residue is chromatographed",
+              "intermediates": [
+                {
+                  "label": "O-phosphorylated iminium: the amide oxygen attacked phosphorus (O-P formed)",
+                  "forms": [
+                    "COc1cc(CC(OP(=O)(Cl)Cl)=[N+](C)CCc2ccc(O)c(OC)c2)ccc1O"
+                  ],
+                  "hint": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "label": "Chloro-iminium ion: the dichlorophosphate left (C-O broken) and chloride was delivered to that carbon (C-Cl formed)",
+                  "forms": [
+                    "COc1cc(CC(Cl)=[N+](C)CCc2ccc(O)c(OC)c2)ccc1O"
+                  ],
+                  "hint": [
+                    6,
+                    13
+                  ]
+                },
+                {
+                  "label": "alpha-Chloroamine: the guaiacol ring attacked the chloro-iminium carbon (C-C formed) and the ring was restored by loss of a proton",
+                  "forms": [
+                    "COc1cc(CC2(Cl)N(C)CCc3cc(OC)c(O)cc32)ccc1O"
+                  ],
+                  "hint": [
+                    6,
+                    7
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "1,2-Dehydroreticuline (isolated as its chloride salt)",
+            "smiles": "COc1cc(CC2=[N+](C)CCc3cc(OC)c(O)cc32)ccc1O"
+          },
+          "byproducts": "Dichlorophosphoric acid and HCl (from the work-up of the phosphorus residues)",
+          "mechanismRefs": [
+            "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, entry 'Bischler-Napieralski reaction'.",
+            "E. Cigan et al., Chem. Sci. 2023, 14, 9863-9871, Scheme 4 (cyclization of the unprotected amide with POCl3 in MeCN).",
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., ch. 42 (electrophilic cyclization of amide-derived electrophiles onto electron-rich arenes)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 3",
+              "mol": "substrate",
+              "atom": 13
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 3,
+            "sigmaBondEvents": 6,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              5
+            ],
+            "uncommonReagents": 0,
+            "score": 5
+          }
+        },
+        {
+          "id": "jacs2026-deaminative-radical-arylation-ohioensin",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Hydrogenation, then deaminative radical arylation. 1) Hydrogen over Pd(OH)2/C saturates the styryl double bond and reduces the nitro group through the nitroso and the hydroxylamine to the primary amine. 2) The N-anomeric amide converts that amine into the monoalkyl diazene (N-N formed); the diazene fragments with loss of N2 (C-N broken) to the secondary carbon radical, which adds to the pendant 4-methoxyphenyl ring (C-C formed) to give the cyclohexadienyl radical; Fe(III) oxidizes that radical to the cyclohexadienyl cation, so that a proton rather than a hydrogen atom is lost and the arene is restored, closing the carbocycle of the ohioensin skeleton.",
+          "source": {
+            "citation": "A.-L. Gou, X.-M. Zhang, D.-Y. Zhu, Y. Zhang, S.-H. Wang. Concise Total Syntheses of (-)-Ohioensin A, Putative (+)-Ohioensin C, (+)-Myristinins A and B/C, and (+)-Caesalpinflavan A. J. Am. Chem. Soc. 2026, 148, 42209-42218.",
+            "doi": "10.1021/jacs.6c11735",
+            "context": "Total synthesis of (-)-ohioensin A: steps 3 and 4 of Scheme 4 are two separate operations carried out one after the other, not one pot. The nitrochroman is first hydrogenated over Pd(OH)2/C in methanol at 40 °C to the amine (74%); the amine is then heated with the N-anomeric amide and Fe(NO3)3 in 1,4-dioxane at 110 °C (67%). Conditions are given for each operation. Published online 2026-09-24."
+          },
+          "verified": false,
+          "verificationNote": "The paper was read on 2026-12-04 in a session with the user's institutional access (main text on the deaminative cyclization, and the image of Scheme 4 for steps 3 and 4; the SI was not read); the structures and conditions here come from those recorded details, not from a new reading in this run. These are two separate operations, with their own conditions. The substrate, the amine and the product are the structures of Scheme 4; the nitroso and hydroxylamine species of the nitro reduction, the diazene, the carbon radical, the cyclohexadienyl radical and the cyclohexadienyl cation are drawn from the established mechanisms and are not drawn in the paper. A chemist should check the substitution pattern of the two methoxyaryl groups, the regiochemistry of the ring closure and the drawn radical and cationic intermediates. PubChem answered 'server busy' (PUGREST.ServerBusy) to every request of this run (2026-12-30), spaced out and not repeated further, so no structure was checked against PubChem in this run; all SMILES parse in RDKit 2026.09.1 and their formulas were checked. The structures of the substrate, the amine and the final tetracycle reproduce the InChIKey connectivity layers recorded when the paper was read with institutional access (KNRCCEIZSQLFHT, JBOQDIKSKNSVSF, XHBNKVPKRGBPLM).",
+          "substrate": {
+            "label": "2-(3-Methoxyphenyl)-4-[2-(4-methoxyphenyl)ethenyl]-3-nitro-3,4-dihydro-2H-1-benzopyran",
+            "smiles": "COc1cccc(C2Oc3ccccc3C(C=Cc3ccc(OC)cc3)C2[N+](=O)[O-])c1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "H2 (balloon), Pd(OH)2/C",
+                  "smiles": "[H][H]"
+                }
+              ],
+              "conditions": "MeOH, 40 °C",
+              "intermediates": [
+                {
+                  "label": "Saturated nitro compound: the double bond of the side chain took up hydrogen (two C-H formed)",
+                  "forms": [
+                    "COc1cccc(C2Oc3ccccc3C(CCc3ccc(OC)cc3)C2[N+](=O)[O-])c1"
+                  ],
+                  "hint": [
+                    27,
+                    29
+                  ]
+                },
+                {
+                  "label": "Nitroso compound: the first oxygen was removed from nitrogen (N-O broken)",
+                  "forms": [
+                    "COc1cccc(C2Oc3ccccc3C(CCc3ccc(OC)cc3)C2N=O)c1"
+                  ],
+                  "hint": [
+                    27
+                  ]
+                },
+                {
+                  "label": "Hydroxylamine: hydrogen added to the nitroso group (N-H and O-H formed), before the second N-O bond is broken",
+                  "forms": [
+                    "COc1cccc(C2Oc3ccccc3C(CCc3ccc(OC)cc3)C2NO)c1"
+                  ],
+                  "hint": [
+                    27,
+                    28
+                  ]
+                },
+                {
+                  "label": "Primary amine: the second oxygen was removed from nitrogen (N-O broken)",
+                  "forms": [
+                    "COc1cccc(C2Oc3ccccc3C(CCc3ccc(OC)cc3)C2N)c1"
+                  ],
+                  "hint": [
+                    27
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "N-(Benzyloxy)-N-(2,2-dimethylpropanoyloxy)-4-(trifluoromethyl)benzamide",
+                  "smiles": "O=C(N(OCc1ccccc1)OC(=O)C(C)(C)C)c1ccc(C(F)(F)F)cc1",
+                  "uncommon": true
+                },
+                {
+                  "text": "Fe(NO3)3"
+                }
+              ],
+              "conditions": "1,4-Dioxane, 110 °C",
+              "intermediates": [
+                {
+                  "label": "Monoalkyl diazene: the nitrogen of the amine was joined to the nitrogen of the reagent (N-N formed) and the benzamide left",
+                  "forms": [
+                    "COc1cccc(C2Oc3ccccc3C(CCc3ccc(OC)cc3)C2N=N)c1"
+                  ],
+                  "hint": [
+                    26,
+                    27
+                  ]
+                },
+                {
+                  "label": "Secondary carbon radical: the diazene fragmented with loss of N2 (C-N broken)",
+                  "forms": [
+                    "COc1cccc(C2Oc3ccccc3C(CCc3ccc(OC)cc3)[CH]2)c1"
+                  ],
+                  "hint": [
+                    25,
+                    26
+                  ]
+                },
+                {
+                  "label": "Cyclohexadienyl radical: the carbon radical added to the methoxy-substituted ring (C-C formed)",
+                  "forms": [
+                    "COc1cccc(C2Oc3ccccc3C4CC[C]5C=CC(OC)=C[CH]5C42)c1"
+                  ]
+                },
+                {
+                  "label": "Cyclohexadienyl cation: iron(III) took the odd electron, so that a proton and not a hydrogen atom is lost in restoring the ring (C-H broken)",
+                  "forms": [
+                    "COc1cccc(C2Oc3ccccc3C4CC[C+]5C=CC(OC)=C[CH]5C42)c1"
+                  ],
+                  "hint": [
+                    18,
+                    19,
+                    21
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Tetracyclic chromene-fused tetralin (compound 17, the ohioensin tetracyclic core)",
+            "smiles": "COc1cccc(C2Oc3ccccc3C3CCc4ccc(OC)cc4C32)c1"
+          },
+          "byproducts": "H2O (nitro reduction), N2, 4-(trifluoromethyl)benzamide derivatives of the reagent, H+ taken up by the medium",
+          "mechanismRefs": [
+            "A.-L. Gou et al., J. Am. Chem. Soc. 2026, 148, 42209-42218, Scheme 4 and the accompanying discussion of the deaminative cyclization (loss of a hydrogen atom from the radical sigma-complex is disfavoured; oxidation by Fe(III) lets a proton leave instead).",
+            "S. H. Kennedy, B. D. Dherange, K. M. Berger, M. D. Levin, Nature 2021, 593, 223-227 (anomeric amides: conversion of amines into diazenes and nitrogen loss).",
+            "J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., ch. 37 (radical addition to arenes and oxidation of the resulting cyclohexadienyl radical)."
+          ],
+          "hints": [
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 27
+            },
+            {
+              "transition": "step 2 int 2",
+              "mol": "substrate",
+              "atom": 26
+            },
+            {
+              "transition": "step 2 int 3",
+              "mol": "substrate",
+              "atom": 25
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 8,
+            "sigmaBondEvents": 5,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              1,
+              8.5
+            ],
+            "uncommonReagents": 1,
+            "score": 10.5
           }
         }
       ]
