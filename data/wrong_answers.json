@@ -1,14 +1,6 @@
 {
  "version": 1,
  "problems": {
-  "anie2026-claisen-condensation-cyclodehydration-chromone-chaetosemin": {
-   "rejected": 4,
-   "visitors": 4,
-   "categories": {
-    "fragment_difference": 4
-   },
-   "examples": []
-  },
   "anie2026-luche-reduction-k2co3-methanolysis-penostatin-g": {
    "rejected": 5,
    "visitors": 5,
@@ -355,15 +347,6 @@
      "similarity": 0.54
     }
    ]
-  },
-  "rscadv2024-johnson-claisen-arylcyclohexenol-mesembranol": {
-   "rejected": 4,
-   "visitors": 4,
-   "categories": {
-    "fragment_difference": 3,
-    "other": 1
-   },
-   "examples": []
   }
  }
 }

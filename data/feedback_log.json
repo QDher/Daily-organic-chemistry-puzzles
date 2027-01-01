@@ -32,7 +32,7 @@
     }
    },
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-31",
    "status": "proposed",
    "proposal": "Add a rule for the undergraduate level: the problem covers one textbook transformation; a preliminary or follow-up operation (e.g. a saponification before the key step, or hydrolysis of the product of the key step) is left out unless it is part of the same named textbook reaction.",
    "proposedOn": "2026-11-06"
@@ -56,7 +56,7 @@
     }
    },
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-31",
    "status": "proposed",
    "proposal": "Add a rule for the advanced level: at least half of the difficulty score must come from specialized steps and uncommon reagents, and a problem whose specialized character rests on a deprotection or hydrolysis step is not used at that level.",
    "proposedOn": "2026-11-06"
@@ -78,7 +78,7 @@
     }
    },
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-31",
    "status": "observing"
   },
   {
@@ -98,7 +98,7 @@
     }
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-31",
    "status": "proposed",
    "proposal": "Add a rule for the advanced level: the product must differ from the substrate by at least two skeletal bonds (C–C or ring C–heteroatom bonds made or broken, protecting-group atoms not counted), so that a one-site reduction or deprotection cannot carry an advanced problem.",
    "proposedOn": "2026-11-10"
@@ -122,7 +122,7 @@
     }
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-31",
    "status": "proposed",
    "proposal": "Change the advanced-level shape rule: an undergraduate-level step (deprotection, hydrolysis, work-up) may be part of the sequence but does not count toward the minimum of 2 steps, and its intermediates are optional (shown after solving rather than required).",
    "proposedOn": "2026-11-10"
@@ -152,7 +152,7 @@
     }
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-31",
    "status": "proposed",
    "proposal": "For the advanced level, require that specialized steps and uncommon reagents provide at least two thirds of the difficulty score (undergraduate steps contributing at most one third), so that advanced problems rest on the specialized chemistry that was rated well (4 stars for the Pd-catalysed ring expansion).",
    "proposedOn": "2026-11-10"
@@ -196,7 +196,7 @@
     }
    },
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-31",
    "status": "proposed",
    "proposal": "Set an upper limit for the graduate difficulty score (for example 7) and no uncommon reagent at the graduate level, so that graduate problems stay below the advanced level in complexity.",
    "proposedOn": "2026-11-10"
@@ -226,7 +226,7 @@
     }
    },
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-31",
    "status": "proposed",
    "proposal": "Add to the selection rules of the procedure a preference for undergraduate problems consisting of one core textbook transformation whose intermediates all belong to that transformation (no preliminary deprotection, separate work-up step or further reaction of a reagent-derived fragment); this is the positive counterpart of the earlier proposal undergraduate-problems-include-extra-steps and could be decided together with it.",
    "proposedOn": "2026-11-12"
@@ -250,7 +250,7 @@
     }
    },
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-31",
    "status": "proposed",
    "proposal": "Treat a step whose key event is a silicon-specific process (beta-silicon effect, 1,2-silyl shift, halodesilylation) as at least \"graduate\" in the stepLevel guidance of this procedure, and avoid such a step in undergraduate problems; the remarks come from two different problems (one undergraduate, one graduate).",
    "proposedOn": "2026-11-26"
@@ -1706,6 +1706,49 @@
      "other": 0
     },
     "note": "src/discover.py --write added 4 candidates and printed WARNING lines (Springer Nature Meta API: HTTP 503 for Nature, Nature Chemistry and Nature Synthesis). No unscreened readable candidate was listed, so none was screened. Within 31 days no open advanced sequence of a synthesis paper met the shape (the two December synthesis sequences are single steps, set aside in earlier runs), so the window was extended to 183 days; the Diels-Alder/DDQ sequence of 10.1002/anie.6282262 was set aside because its steps are textbook pericyclic chemistry and would not reach a score of 8. The advanced problem uses the open sequence Scheme 4 steps 3-4 of 10.1021/jacs.6c11735 (published online 2026-09-24) from the details recorded on 2026-12-04 with institutional access. The graduate problem comes from 10.1039/d3sc02304d, read in full in this run through PubMed Central (PMC10510765) and added to the queue; Europe PMC fullTextXML answered HTTP 500 for every request of this run, so that route was not usable. The undergraduate problem comes from an Organic Syntheses procedure (not read: orgsyn.org refuses automated access)."
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "targetDate": "2027-01-07",
+   "store": "ok",
+   "results": 156,
+   "ratings": 38,
+   "remarks": 29,
+   "newObservations": [],
+   "updated": [],
+   "newProposals": [],
+   "note": "Results, ratings and remarks are unchanged since the previous runs (156 results, 38 ratings on problems in the data, 29 of them with a remark, newest 2026-12-15). Evidence of all 9 observations recounted from the same data; none added, changed or promoted. difficulty_summary shows at most 3 answers and 3 votes on a single problem, so no calibration check was possible.",
+   "tierA": {
+    "applied": [],
+    "skipped": 1
+   },
+   "verified": {
+    "added": [],
+    "removed": [],
+    "judged": 0
+   },
+   "published": true,
+   "search": {
+    "candidates": 1115,
+    "readable": 328,
+    "readableUnused": 301,
+    "readableMethod": 191,
+    "screened": 6,
+    "read": 1,
+    "open": {
+     "advanced": 65,
+     "graduate": 9,
+     "undergraduate": 0
+    },
+    "rejected": {
+     "used": 3,
+     "notReadable": 1,
+     "shape": 4,
+     "score": 1,
+     "other": 0
+    },
+    "note": "src/discover.py --write added 8 candidates and printed WARNING lines (Springer Nature Meta API: HTTP 503 for Nature, Nature Chemistry and Nature Synthesis). Six unscreened readable candidates were screened from their abstracts (2 total-synthesis or methodology, 3 other, 1 methodology with an enzymatic mechanism). The newest synthesis candidate, azadiraindin A (10.1021/jacs.6c20557, online 2026-12-07, inside the 31-day window), was read in full through PMC13926294, but its supplementary archive could not be unpacked (the Europe PMC download returned an incomplete zip and the inline scheme images are blocked), so the structures of its pentacyclic intermediates could not be built and no sequence was recorded; the window was therefore extended to 183 days. Within that window the open advanced sequences with recorded details were checked for the required shape: several are single operations (curcusone I oxa-Michael, the IBX oxa-Diels-Alder of the penostatin route) or chains of three or more operations, and the Mukaiyama-Michael/allylation pair of 10.1021/jacs.6c08709 was set aside because its second operation has no intermediate distinct from the silyl enol ether under the comparison key. The advanced problem uses the two last operations of 10.1021/jacs.6c09975 (online 2026-08-28) from the details recorded on 2026-12-09 with institutional access. The graduate problem uses the Negishi step of 10.1002/anie.5853261 (details of 2026-12-04) and the undergraduate problem the ozonolysis of eugenol of 10.1039/d3sc02304d, whose full text was read again in this run; its ESI could not be fetched (Europe PMC HTTP 429), so the ozonolysis conditions are the customary ones and are marked as not read in the problem's verificationNote."
    }
   }
  ]

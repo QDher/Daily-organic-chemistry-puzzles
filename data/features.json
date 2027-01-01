@@ -7445,6 +7445,134 @@
    "heavyAtomChange": 1,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "anie2026-negishi-propynylzinc-iodopentenol-enyne-penostatin",
+   "date": "2027-01-07",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Negishi cross-coupling of an (E)-1-iodoalkene with a propynylzinc reagent, the free primary alcohol left unprotected. Transmetalation of the Grignard reagent to zinc gives the propynylzinc species; palladium(0) inserts into the vinylic C-I bond (C-I broken, C-Pd formed), the alkynyl group is transferred from zinc to palladium (C-Pd formed), and reductive elimination joins the alkenyl and alkynyl carbons (C-C formed), returning palladium(0) and giving the conjugated enyne with the alkene geometry retained.",
+   "source": "anie",
+   "sourceYear": 2026,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "graduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 6.5,
+   "sigmaBondEvents": 9,
+   "substrate": {
+    "heavyAtoms": 7,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.6,
+    "mw": 212
+   },
+   "product": {
+    "heavyAtoms": 9,
+    "rings": 0,
+    "aromaticRings": 0,
+    "heteroatoms": 1,
+    "stereocentres": 0,
+    "fsp3": 0.5,
+    "mw": 124.1
+   },
+   "heavyAtomChange": 2,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "chemsci2023-ozonolysis-eugenol-homovanillin",
+   "date": "2027-01-07",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Ozonolysis of the terminal alkene of eugenol with a reductive work-up. Ozone adds across the C=C bond in a 1,3-dipolar cycloaddition (two C-O bonds formed) to the primary ozonide, which opens by retro-1,3-dipolar cycloaddition (C-C and O-O broken) into formaldehyde and the carbonyl oxide of the benzylic fragment; the two recombine to the 1,2,4-trioxolane. Dimethyl sulfide then attacks the peroxide oxygen (S-O formed, O-O broken), so the ozonide collapses to the aldehyde and dimethyl sulfoxide instead of the carboxylic acid.",
+   "source": "chemsci",
+   "sourceYear": 2023,
+   "steps": 2,
+   "intermediates": 3,
+   "forms": 3,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 2,
+   "uncommonReagents": 0,
+   "hints": 3,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 9,
+   "substrate": {
+    "heavyAtoms": 12,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.2,
+    "mw": 164.1
+   },
+   "product": {
+    "heavyAtoms": 12,
+    "rings": 1,
+    "aromaticRings": 1,
+    "heteroatoms": 3,
+    "stereocentres": 0,
+    "fsp3": 0.22,
+    "mw": 166.1
+   },
+   "heavyAtomChange": 0,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-selenocyanate-phosphine-periodate-methylenation-peduncularine",
+   "date": "2027-01-07",
+   "level": "advanced",
+   "textbookLevel": "graduate",
+   "reaction": "Two sequential reactions of the route (separate operations; the selenide is carried on without purification). 1) The phosphine attacks selenium of the selenocyanate and the alcohol oxygen then attacks phosphorus (O-P formed), turning the hydroxyl into a leaving group; the aryl selenide anion displaces it at the primary carbon (C-O broken, C-Se formed), the phosphine oxide being the driving force. The alkoxyphosphonium is not drawn here. 2) Periodate oxidizes selenium (Se-O formed); the selenoxide then takes a proton from the adjacent ring carbon through a five-membered cyclic transition state (C-H broken, C-Se broken, C=C formed), leaving the exocyclic methylene of the natural product and the selenenic acid.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "graduate",
+    "graduate"
+   ],
+   "reagents": 3,
+   "reagentsWithSmiles": 3,
+   "uncommonReagents": 2,
+   "hints": 2,
+   "difficultyScore": 8.5,
+   "sigmaBondEvents": 5,
+   "substrate": {
+    "heavyAtoms": 23,
+    "rings": 4,
+    "aromaticRings": 2,
+    "heteroatoms": 3,
+    "stereocentres": 4,
+    "fsp3": 0.5,
+    "mw": 310.2
+   },
+   "product": {
+    "heavyAtoms": 22,
+    "rings": 4,
+    "aromaticRings": 2,
+    "heteroatoms": 2,
+    "stereocentres": 3,
+    "fsp3": 0.4,
+    "mw": 292.2
+   },
+   "heavyAtomChange": -1,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }

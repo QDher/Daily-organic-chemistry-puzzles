@@ -756,7 +756,7 @@
               3.5
             ],
             "uncommonReagents": 0,
-            "score": 8
+            "score": 8.0
           }
         },
         {
@@ -2044,11 +2044,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               1
             ],
             "uncommonReagents": 1,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -2190,7 +2190,7 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               2.5,
               1,
               1
@@ -2543,10 +2543,10 @@
             "sigmaBondEvents": 2,
             "textbookLevel": "graduate",
             "stepScores": [
-              3
+              3.0
             ],
             "uncommonReagents": 0,
-            "score": 3
+            "score": 3.0
           }
         },
         {
@@ -2702,7 +2702,7 @@
               5.5
             ],
             "uncommonReagents": 0,
-            "score": 10
+            "score": 10.0
           }
         }
       ]
@@ -2941,10 +2941,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -3105,7 +3105,7 @@
               10.5
             ],
             "uncommonReagents": 1,
-            "score": 15
+            "score": 15.0
           }
         }
       ]
@@ -3843,7 +3843,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               3.5,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
             "score": 6.5
@@ -4018,11 +4018,11 @@
             "sigmaBondEvents": 8,
             "textbookLevel": "specialized",
             "stepScores": [
-              11,
+              11.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 12
+            "score": 12.0
           }
         }
       ]
@@ -4500,11 +4500,11 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "specialized",
             "stepScores": [
-              8,
+              8.0,
               1
             ],
             "uncommonReagents": 1,
-            "score": 10
+            "score": 10.0
           }
         }
       ]
@@ -4719,10 +4719,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 1,
-            "score": 5
+            "score": 5.0
           },
           "layouts": {
             "OC1CCC(C)(C)C2C=Cc3ccc(OC)cc3C12C": [
@@ -4979,7 +4979,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               9.5,
-              5
+              5.0
             ],
             "uncommonReagents": 3,
             "score": 16.5
@@ -5935,11 +5935,11 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "graduate",
             "stepScores": [
-              6,
+              6.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 7
+            "score": 7.0
           }
         },
         {
@@ -6631,11 +6631,11 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -7345,11 +7345,11 @@
             "sigmaBondEvents": 8,
             "textbookLevel": "specialized",
             "stepScores": [
-              7,
-              7
+              7.0,
+              7.0
             ],
             "uncommonReagents": 1,
-            "score": 15
+            "score": 15.0
           }
         }
       ]
@@ -8232,7 +8232,7 @@
               1
             ],
             "uncommonReagents": 1,
-            "score": 11
+            "score": 11.0
           }
         }
       ]
@@ -8580,7 +8580,7 @@
             "sigmaBondEvents": 9,
             "textbookLevel": "specialized",
             "stepScores": [
-              4,
+              4.0,
               9.5
             ],
             "uncommonReagents": 0,
@@ -8791,11 +8791,11 @@
             "sigmaBondEvents": 3,
             "textbookLevel": "graduate",
             "stepScores": [
-              3,
+              3.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -9079,10 +9079,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "specialized",
             "stepScores": [
-              8
+              8.0
             ],
             "uncommonReagents": 2,
-            "score": 10
+            "score": 10.0
           }
         }
       ]
@@ -9757,11 +9757,11 @@
             "sigmaBondEvents": 5,
             "textbookLevel": "graduate",
             "stepScores": [
-              4,
+              4.0,
               1
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -9964,7 +9964,7 @@
               5.5
             ],
             "uncommonReagents": 1,
-            "score": 11
+            "score": 11.0
           }
         }
       ]
@@ -10185,7 +10185,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              3,
+              3.0,
               2.5
             ],
             "uncommonReagents": 0,
@@ -10339,12 +10339,12 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              2,
-              6,
+              2.0,
+              6.0,
               1
             ],
             "uncommonReagents": 1,
-            "score": 11
+            "score": 11.0
           }
         }
       ]
@@ -10554,7 +10554,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               3.5,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
             "score": 6.5
@@ -10706,11 +10706,11 @@
             "sigmaBondEvents": 10,
             "textbookLevel": "specialized",
             "stepScores": [
-              5,
-              6
+              5.0,
+              6.0
             ],
             "uncommonReagents": 0,
-            "score": 11
+            "score": 11.0
           }
         }
       ]
@@ -11377,7 +11377,7 @@
                 -1.675
               ],
               [
-                -1,
+                -1.0,
                 -2.373
               ],
               [
@@ -11633,7 +11633,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               4.5,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
             "score": 7.5
@@ -11784,7 +11784,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               6.5,
-              8
+              8.0
             ],
             "uncommonReagents": 3,
             "score": 16.5
@@ -12019,10 +12019,10 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "graduate",
             "stepScores": [
-              5
+              5.0
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -12204,7 +12204,7 @@
             "textbookLevel": "specialized",
             "stepScores": [
               1,
-              3,
+              3.0,
               8.5
             ],
             "uncommonReagents": 1,
@@ -12435,10 +12435,10 @@
             "textbookLevel": "graduate",
             "stepScores": [
               1,
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -12889,10 +12889,10 @@
             "sigmaBondEvents": 8,
             "textbookLevel": "graduate",
             "stepScores": [
-              6
+              6.0
             ],
             "uncommonReagents": 0,
-            "score": 6
+            "score": 6.0
           }
         },
         {
@@ -13033,11 +13033,11 @@
             "sigmaBondEvents": 8,
             "textbookLevel": "specialized",
             "stepScores": [
-              4,
-              8
+              4.0,
+              8.0
             ],
             "uncommonReagents": 1,
-            "score": 13
+            "score": 13.0
           }
         }
       ]
@@ -13267,10 +13267,10 @@
             "sigmaBondEvents": 4,
             "textbookLevel": "graduate",
             "stepScores": [
-              4
+              4.0
             ],
             "uncommonReagents": 0,
-            "score": 4
+            "score": 4.0
           }
         },
         {
@@ -14658,10 +14658,10 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "graduate",
             "stepScores": [
-              5
+              5.0
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -14813,7 +14813,7 @@
             "sigmaBondEvents": 13,
             "textbookLevel": "specialized",
             "stepScores": [
-              6,
+              6.0,
               7.5
             ],
             "uncommonReagents": 1,
@@ -15039,7 +15039,7 @@
             "textbookLevel": "graduate",
             "stepScores": [
               2.5,
-              3
+              3.0
             ],
             "uncommonReagents": 0,
             "score": 5.5
@@ -15441,10 +15441,10 @@
             "sigmaBondEvents": 6,
             "textbookLevel": "graduate",
             "stepScores": [
-              5
+              5.0
             ],
             "uncommonReagents": 0,
-            "score": 5
+            "score": 5.0
           }
         },
         {
@@ -15608,6 +15608,786 @@
             ],
             "uncommonReagents": 1,
             "score": 10.5
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "problems": [
+        {
+          "id": "chemsci2023-ozonolysis-eugenol-homovanillin",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Ozonolysis of the terminal alkene of eugenol with a reductive work-up. Ozone adds across the C=C bond in a 1,3-dipolar cycloaddition (two C-O bonds formed) to the primary ozonide, which opens by retro-1,3-dipolar cycloaddition (C-C and O-O broken) into formaldehyde and the carbonyl oxide of the benzylic fragment; the two recombine to the 1,2,4-trioxolane. Dimethyl sulfide then attacks the peroxide oxygen (S-O formed, O-O broken), so the ozonide collapses to the aldehyde and dimethyl sulfoxide instead of the carboxylic acid.",
+          "source": {
+            "citation": "C. Grimm, M. Pompe, F. Rudroff, M. D. Mihovilovic et al. Concise synthesis of (R)-reticuline and (+)-salutaridine by combining early-stage organic synthesis and late-stage biocatalysis. Chem. Sci. 2023, 14, 9907-9917 (published online 21 June 2023).",
+            "doi": "10.1039/d3sc02304d",
+            "context": "Scheme 3: eugenol (24), a lignin-derived feedstock, is cleaved at the allyl double bond to homovanillin (28, 74%), the aldehyde used in the reductive amination that follows. The main text states only 'ozonolysis of eugenol followed by a reductive workup'; the dihydroxylation/periodate route was tried first and failed."
+          },
+          "verified": false,
+          "verificationNote": "Full text read through PubMed Central (PMC10510765) in this run; the ESI (procedures) could not be fetched (Europe PMC returned HTTP 429 and then an error page), so the solvent, the temperature and the reductant shown here are the customary conditions of an ozonolysis with reductive work-up and are NOT read from the paper, which gives only 'ozonolysis followed by a reductive workup' and the 74% yield. A chemist should check the conditions against the ESI, and check that eugenol and homovanillin carry the 4-hydroxy-3-methoxy pattern. The primary ozonide, the carbonyl oxide and the 1,2,4-trioxolane are drawn from the established mechanism (not drawn in the paper). PubChem answered 'server busy' (HTTP 503) to every request of this run, so no structure was checked against PubChem.",
+          "substrate": {
+            "label": "Eugenol (24)",
+            "smiles": "C=CCc1ccc(O)c(OC)c1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "O₃",
+                  "smiles": "[O-][O+]=O"
+                }
+              ],
+              "conditions": "CH₂Cl₂/MeOH, −78 °C (solvent and temperature not stated in the paper)",
+              "intermediates": [
+                {
+                  "label": "Primary ozonide (1,2,3-trioxolane) from the 1,3-dipolar cycloaddition of ozone across the alkene (two C-O formed)",
+                  "forms": [
+                    "C1(Cc2ccc(O)c(OC)c2)OOOC1"
+                  ],
+                  "hint": [
+                    0,
+                    12,
+                    13
+                  ]
+                },
+                {
+                  "label": "Carbonyl oxide of the benzylic fragment after retro-1,3-dipolar cycloaddition (C-C and O-O broken); formaldehyde is the other fragment",
+                  "forms": [
+                    "[O-][O+]=CCc1ccc(O)c(OC)c1"
+                  ],
+                  "hint": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "label": "1,2,4-Trioxolane (ozonide) from recombination of the carbonyl oxide with formaldehyde (C-O and O-O formed)",
+                  "forms": [
+                    "C1(Cc2ccc(O)c(OC)c2)OOCO1"
+                  ],
+                  "hint": [
+                    0,
+                    11,
+                    12
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Me₂S",
+                  "smiles": "CSC"
+                }
+              ],
+              "conditions": "−78 °C to rt; homovanillin (28) isolated (74%)",
+              "intermediates": []
+            }
+          ],
+          "product": {
+            "label": "Homovanillin (28)",
+            "smiles": "O=CCc1ccc(O)c(OC)c1"
+          },
+          "byproducts": "Formaldehyde (as the second fragment of the cleavage, carried into the ozonide) and dimethyl sulfoxide",
+          "mechanismRefs": "Criegee mechanism of ozonolysis: Clayden, Organic Chemistry, 2nd ed., Chapter 34 (electrocyclic and pericyclic reactions, ozonolysis); Carey & Sundberg, Part B, Chapter 12 (oxidative cleavage of carbon-carbon double bonds).",
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "O₃",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "O₃",
+              "atom": 1
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 3,
+            "sigmaBondEvents": 9,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 2
+          }
+        },
+        {
+          "id": "anie2026-negishi-propynylzinc-iodopentenol-enyne-penostatin",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "Kürti & Czakó, Strategic Applications of Named Reactions in Organic Synthesis: Negishi cross-coupling; Carey & Sundberg, Part B, Chapter 8 (palladium-catalysed cross-coupling with organozinc reagents).",
+          "reaction": "Negishi cross-coupling of an (E)-1-iodoalkene with a propynylzinc reagent, the free primary alcohol left unprotected. Transmetalation of the Grignard reagent to zinc gives the propynylzinc species; palladium(0) inserts into the vinylic C-I bond (C-I broken, C-Pd formed), the alkynyl group is transferred from zinc to palladium (C-Pd formed), and reductive elimination joins the alkenyl and alkynyl carbons (C-C formed), returning palladium(0) and giving the conjugated enyne with the alkene geometry retained.",
+          "source": {
+            "citation": "S. Zhang, W. Chen, H. Ding et al. Total Synthesis of (-)-Penostatins G, B and C Featuring an Intramolecular oxa-Diels-Alder Reaction. Angew. Chem. Int. Ed. 2026 (published online 28 September 2026).",
+            "doi": "10.1002/anie.5853261",
+            "context": "Scheme 4: (E)-5-iodopent-4-en-1-ol (19), made from pent-4-yn-1-ol, is coupled with 1-propynylmagnesium bromide (3 equiv) transmetalated with ZnCl2 (4 equiv) under Pd(PPh3)4 (5 mol %) to enyne 20 (90%). The enyne is then carried into the stannylcupration that builds the side chain of the penostatins; that step is not part of this problem."
+          },
+          "verified": false,
+          "verificationNote": "Structures and conditions come from the details recorded on 2026-12-04 in data/candidates.json from a reading with the user's institutional access (main text, Scheme 4 image and SI pages S10-S13 with the procedures and HRMS of 20, 21, 22 and 18); the paper was not opened again in this run. The paper draws 19 and 20 but no mechanism: the alkenyl-palladium(II) iodide and the alkenyl(propynyl)palladium(II) follow the textbook Negishi cycle and are drawn with the ligands left off. A chemist should check the alkene geometry (not encoded) and that the free hydroxyl is carried through unprotected. PubChem answered 'server busy' (HTTP 503) to every request of this run, so no structure was checked against PubChem; the recorded details of 2026-12-04 state that 19 matches PubChem (CID 78201060) and 1-propynylmagnesium bromide matches CID 3608069, while enyne 20 has no PubChem entry.",
+          "substrate": {
+            "label": "(E)-5-Iodopent-4-en-1-ol (19)",
+            "smiles": "OCCCC=CI"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "1-Propynylmagnesium bromide (0.5 M in THF, 3 equiv)",
+                  "smiles": "CC#C[Mg]Br"
+                },
+                {
+                  "text": "ZnCl₂ (4 equiv)"
+                },
+                {
+                  "text": "Pd(PPh₃)₄ (5 mol %)"
+                }
+              ],
+              "conditions": "THF, 0 °C to rt, 24 h; enyne 20 isolated (90%)",
+              "intermediates": [
+                {
+                  "label": "Alkenyl-palladium(II) iodide after oxidative addition of palladium(0) into the vinylic C-I bond (C-I broken, C-Pd formed)",
+                  "forms": [
+                    "OCCCC=C[Pd]I"
+                  ],
+                  "hint": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "label": "Alkenyl(propynyl)palladium(II) after transfer of the propynyl group from zinc (C-Pd formed); reductive elimination then forms the C-C bond of the enyne",
+                  "forms": [
+                    "OCCCC=C[Pd]C#CC"
+                  ],
+                  "hint": [
+                    5,
+                    6,
+                    7
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Enyne 20 (oct-4-en-6-yn-1-ol)",
+            "smiles": "OCCCC=CC#CC"
+          },
+          "byproducts": "Zinc halide salts and magnesium bromide salts",
+          "mechanismRefs": "Kürti & Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Negishi cross-coupling (oxidative addition, transmetalation, reductive elimination); paper: Scheme 4 and SI pages S10-S13.",
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 5
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "1-Propynylmagnesium bromide (0.5 M in THF, 3 equiv)",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "1-Propynylmagnesium bromide (0.5 M in THF, 3 equiv)",
+              "atom": 2
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "1-Propynylmagnesium bromide (0.5 M in THF, 3 equiv)",
+              "atom": 3
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 9,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              6.5
+            ],
+            "uncommonReagents": 0,
+            "score": 6.5
+          }
+        },
+        {
+          "id": "jacs2026-selenocyanate-phosphine-periodate-methylenation-peduncularine",
+          "level": "advanced",
+          "textbookLevel": "graduate",
+          "reaction": "Two sequential reactions of the route (separate operations; the selenide is carried on without purification). 1) The phosphine attacks selenium of the selenocyanate and the alcohol oxygen then attacks phosphorus (O-P formed), turning the hydroxyl into a leaving group; the aryl selenide anion displaces it at the primary carbon (C-O broken, C-Se formed), the phosphine oxide being the driving force. The alkoxyphosphonium is not drawn here. 2) Periodate oxidizes selenium (Se-O formed); the selenoxide then takes a proton from the adjacent ring carbon through a five-membered cyclic transition state (C-H broken, C-Se broken, C=C formed), leaving the exocyclic methylene of the natural product and the selenenic acid.",
+          "source": {
+            "citation": "Y. Liu, Z.-X. Wang, B. Tan et al. Enantioselective Organocatalytic Construction of N-Bridged Tricyclic Scaffolds and Total Synthesis of (+)-Peduncularine. J. Am. Chem. Soc. 2026 (published online 28 August 2026).",
+            "doi": "10.1021/jacs.6c09975",
+            "context": "Scheme 3, last two operations of the route: indole 29, made by Fischer indolization of the acetal-protected precursor 28 (81%), is treated with o-nitrophenyl selenocyanate and trioctylphosphine in THF and the crude selenide is oxidized with NaIO4 in THF/H2O/MeOH, giving (+)-peduncularine (30) in 79% over the two steps. These are two separate operations with one purification; the Fischer indolization is not part of this problem."
+          },
+          "verified": false,
+          "verificationNote": "Structures and conditions come from the details recorded on 2026-12-09 in data/candidates.json from a reading with the user's institutional access (main text and the Scheme 3 image; the SI was not read); the paper was not opened again in this run. Amounts, temperatures and reaction times are not recorded. The paper draws indole 29 and (+)-peduncularine but no mechanism for either operation: the aryl selenide and the selenoxide are drawn from the established mechanism of the Grieco-Sharpless elimination (the selenide is named in the scheme as an intermediate of the two-step sequence). A chemist should check the azabicyclic skeleton of 29 and of peduncularine, the position of the indol-3-ylmethyl group and the ring alkene, and the stereochemistry (not encoded). PubChem answered 'server busy' (HTTP 503) to every request of this run, so no structure was checked against PubChem.",
+          "substrate": {
+            "label": "Indole 29",
+            "smiles": "OCC1C2CC=CC1N(C(C)C)C2Cc1c[nH]c2ccccc12"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "2-Nitrophenyl selenocyanate",
+                  "smiles": "N#C[Se]c1ccccc1[N+](=O)[O-]",
+                  "uncommon": true
+                },
+                {
+                  "text": "Trioctylphosphine",
+                  "smiles": "CCCCCCCCP(CCCCCCCC)CCCCCCCC",
+                  "uncommon": true
+                }
+              ],
+              "conditions": "THF, rt",
+              "intermediates": [
+                {
+                  "label": "Aryl selenide after the phosphine and the selenocyanate turn the hydroxyl into a leaving group and the selenide displaces it (C-O broken, C-Se formed); carried on without purification",
+                  "forms": [
+                    "O=[N+]([O-])c1ccccc1[Se]CC1C2CC=CC1N(C(C)C)C2Cc1c[nH]c2ccccc12"
+                  ],
+                  "hint": [
+                    9
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "NaIO₄",
+                  "smiles": "O=[I](=O)(=O)[O-].[Na+]"
+                }
+              ],
+              "conditions": "THF/H₂O/MeOH, rt; (+)-peduncularine (30) isolated (79% over the two operations)",
+              "intermediates": [
+                {
+                  "label": "Selenoxide after oxidation at selenium (Se-O formed); its oxygen then reaches the neighbouring ring C-H",
+                  "forms": [
+                    "O=[Se](c1ccccc1[N+](=O)[O-])CC1C2CC=CC1N(C(C)C)C2Cc1c[nH]c2ccccc12"
+                  ],
+                  "hint": [
+                    1,
+                    11
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "(+)-Peduncularine (30)",
+            "smiles": "C1(=C)C2CC=CC1N(C(C)C)C2Cc1c[nH]c2ccccc12"
+          },
+          "byproducts": "Trioctylphosphine oxide, cyanide salt, 2-nitrobenzeneselenenic acid and iodate",
+          "mechanismRefs": "Grieco-Sharpless selenoxide elimination: Kürti & Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Grieco elimination; Carey & Sundberg, Part B, Chapter 6 (syn eliminations of selenoxides); paper: Scheme 3.",
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 0
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 1
+            }
+          ],
+          "layouts": {
+            "OCC1C2CC=CC1N(C(C)C)C2Cc1c[nH]c2ccccc12": [
+              [
+                2.351,
+                0.139
+              ],
+              [
+                2.317,
+                0.531
+              ],
+              [
+                1.779,
+                0.441
+              ],
+              [
+                1.284,
+                -0.089
+              ],
+              [
+                1.988,
+                -0.791
+              ],
+              [
+                3.057,
+                -0.143
+              ],
+              [
+                2.814,
+                1.1
+              ],
+              [
+                1.833,
+                1.154
+              ],
+              [
+                0.857,
+                1.395
+              ],
+              [
+                0.37,
+                2.318
+              ],
+              [
+                -0.641,
+                2.347
+              ],
+              [
+                0.884,
+                3.182
+              ],
+              [
+                0.448,
+                0.469
+              ],
+              [
+                -0.584,
+                0.294
+              ],
+              [
+                -0.935,
+                -0.566
+              ],
+              [
+                -0.348,
+                -1.373
+              ],
+              [
+                -0.939,
+                -2.183
+              ],
+              [
+                -1.889,
+                -1.871
+              ],
+              [
+                -2.757,
+                -2.372
+              ],
+              [
+                -3.621,
+                -1.87
+              ],
+              [
+                -3.622,
+                -0.87
+              ],
+              [
+                -2.754,
+                -0.372
+              ],
+              [
+                -1.89,
+                -0.871
+              ]
+            ],
+            "C1(=C)C2CC=CC1N(C(C)C)C2Cc1c[nH]c2ccccc12": [
+              [
+                -1.539,
+                1.223
+              ],
+              [
+                -2.099,
+                1.225
+              ],
+              [
+                -1.29,
+                0.536
+              ],
+              [
+                -2.129,
+                0.212
+              ],
+              [
+                -2.824,
+                1.229
+              ],
+              [
+                -2.119,
+                2.238
+              ],
+              [
+                -1.283,
+                1.906
+              ],
+              [
+                -0.296,
+                1.723
+              ],
+              [
+                0.517,
+                2.338
+              ],
+              [
+                0.418,
+                3.331
+              ],
+              [
+                1.441,
+                1.929
+              ],
+              [
+                -0.3,
+                0.711
+              ],
+              [
+                0.556,
+                0.098
+              ],
+              [
+                0.502,
+                -0.868
+              ],
+              [
+                -0.365,
+                -1.366
+              ],
+              [
+                -0.162,
+                -2.344
+              ],
+              [
+                0.834,
+                -2.455
+              ],
+              [
+                1.419,
+                -3.266
+              ],
+              [
+                2.414,
+                -3.166
+              ],
+              [
+                2.823,
+                -2.253
+              ],
+              [
+                2.239,
+                -1.441
+              ],
+              [
+                1.243,
+                -1.542
+              ]
+            ],
+            "O=[N+]([O-])c1ccccc1[Se]CC1C2CC=CC1N(C(C)C)C2Cc1c[nH]c2ccccc12": [
+              [
+                1.434,
+                -2.068
+              ],
+              [
+                2.347,
+                -2.476
+              ],
+              [
+                2.449,
+                -3.471
+              ],
+              [
+                3.158,
+                -1.891
+              ],
+              [
+                4.069,
+                -2.298
+              ],
+              [
+                4.881,
+                -1.713
+              ],
+              [
+                4.78,
+                -0.718
+              ],
+              [
+                3.87,
+                -0.311
+              ],
+              [
+                3.058,
+                -0.891
+              ],
+              [
+                2.184,
+                -0.331
+              ],
+              [
+                2.067,
+                0.909
+              ],
+              [
+                0.351,
+                1.179
+              ],
+              [
+                -0.239,
+                0.724
+              ],
+              [
+                0.288,
+                -0.015
+              ],
+              [
+                1.412,
+                0.439
+              ],
+              [
+                1.381,
+                1.691
+              ],
+              [
+                0.498,
+                1.875
+              ],
+              [
+                -0.444,
+                2.248
+              ],
+              [
+                -0.915,
+                3.156
+              ],
+              [
+                -1.952,
+                3.144
+              ],
+              [
+                -0.447,
+                4.01
+              ],
+              [
+                -0.978,
+                1.391
+              ],
+              [
+                -1.993,
+                1.182
+              ],
+              [
+                -2.326,
+                0.166
+              ],
+              [
+                -1.738,
+                -0.641
+              ],
+              [
+                -2.328,
+                -1.451
+              ],
+              [
+                -3.277,
+                -1.14
+              ],
+              [
+                -4.145,
+                -1.641
+              ],
+              [
+                -5.009,
+                -1.139
+              ],
+              [
+                -5.011,
+                -0.14
+              ],
+              [
+                -4.143,
+                0.359
+              ],
+              [
+                -3.279,
+                -0.14
+              ]
+            ],
+            "O=[Se](c1ccccc1[N+](=O)[O-])CC1C2CC=CC1N(C(C)C)C2Cc1c[nH]c2ccccc12": [
+              [
+                1.338,
+                -0.901
+              ],
+              [
+                2.153,
+                -0.339
+              ],
+              [
+                3.018,
+                -0.861
+              ],
+              [
+                3.829,
+                -0.281
+              ],
+              [
+                4.739,
+                -0.689
+              ],
+              [
+                4.84,
+                -1.684
+              ],
+              [
+                4.027,
+                -2.268
+              ],
+              [
+                3.116,
+                -1.861
+              ],
+              [
+                2.305,
+                -2.446
+              ],
+              [
+                1.392,
+                -2.038
+              ],
+              [
+                2.407,
+                -3.441
+              ],
+              [
+                2.031,
+                0.934
+              ],
+              [
+                0.31,
+                1.21
+              ],
+              [
+                -0.28,
+                0.753
+              ],
+              [
+                0.247,
+                0.015
+              ],
+              [
+                1.37,
+                0.469
+              ],
+              [
+                1.339,
+                1.722
+              ],
+              [
+                0.455,
+                1.906
+              ],
+              [
+                -0.487,
+                2.278
+              ],
+              [
+                -0.961,
+                3.185
+              ],
+              [
+                -1.999,
+                3.171
+              ],
+              [
+                -0.496,
+                4.038
+              ],
+              [
+                -1.02,
+                1.419
+              ],
+              [
+                -2.035,
+                1.21
+              ],
+              [
+                -2.368,
+                0.196
+              ],
+              [
+                -1.78,
+                -0.611
+              ],
+              [
+                -2.37,
+                -1.422
+              ],
+              [
+                -3.319,
+                -1.11
+              ],
+              [
+                -4.187,
+                -1.611
+              ],
+              [
+                -5.052,
+                -1.11
+              ],
+              [
+                -5.053,
+                -0.11
+              ],
+              [
+                -4.185,
+                0.388
+              ],
+              [
+                -3.321,
+                -0.11
+              ]
+            ]
+          },
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 5,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              3.5,
+              3.0
+            ],
+            "uncommonReagents": 2,
+            "score": 8.5
           }
         }
       ]
