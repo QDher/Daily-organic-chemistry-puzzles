@@ -7573,6 +7573,134 @@
    "heavyAtomChange": -1,
    "ringChange": 0,
    "verified": false
+  },
+  {
+   "id": "jacs1946-huang-minlon-wolff-kishner-phenoxybenzoylpropionic-acid",
+   "date": "2027-01-08",
+   "level": "undergraduate",
+   "textbookLevel": "undergraduate",
+   "reaction": "Wolff-Kishner reduction (Huang-Minlon modification). 1) Hydrazine adds to the ketone carbonyl (C-N formed) to give the carbinolamine, which loses water (C-O broken) to give the hydrazone; the acid is present as its potassium salt. 2) After water and excess hydrazine are distilled off, the hot alkaline glycol deprotonates the hydrazone NH2, the nitrogen anion is protonated on carbon (the alkyldiazene, a tautomer of the hydrazone under the page's comparison key, not drawn), and the diazene anion loses N2 (C-N broken) to give the benzylic carbanion, which takes a proton from the solvent (C-H formed) to give the CH2 group; the diazene and the carbanion are the same species as the hydrazone and the product under the page's comparison key, so this step shows no intermediate.",
+   "source": "jacs",
+   "sourceYear": 1946,
+   "steps": 2,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "undergraduate",
+    "undergraduate"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 2,
+   "difficultyScore": 2,
+   "sigmaBondEvents": 3,
+   "substrate": {
+    "heavyAtoms": 20,
+    "rings": 2,
+    "aromaticRings": 2,
+    "heteroatoms": 4,
+    "stereocentres": 0,
+    "fsp3": 0.13,
+    "mw": 270.1
+   },
+   "product": {
+    "heavyAtoms": 19,
+    "rings": 2,
+    "aromaticRings": 2,
+    "heteroatoms": 3,
+    "stereocentres": 0,
+    "fsp3": 0.19,
+    "mw": 256.1
+   },
+   "heavyAtomChange": -1,
+   "ringChange": 0,
+   "verified": false
+  },
+  {
+   "id": "jacs2026-tbaf-teoc-removal-copper-enyne-double-hydroamination-thelepogine",
+   "date": "2027-01-08",
+   "level": "advanced",
+   "textbookLevel": "specialized",
+   "reaction": "Two sequential reactions of the route (separate operations). 1) Fluoride removes the three silicon groups: the TIPS ether and the TIPS alkyne are cleaved at silicon (Si-O and Si-C broken), and the Teoc carbamate fragments after fluoride attacks its silicon (Si-C broken, C-O broken, ethylene released), giving the carbamate, which loses CO2 (C-N broken) to leave the free primary amine next to the 1,3-enyne (enyne 4). 2) The copper(I) N-heterocyclic carbene complex catalyses a twofold hydroamination, which the authors call a (4 + 1) cycloaddition of the amine to the enyne: the nitrogen first bonds to the alkene carbon (C-N formed), closing the pyrrolidine and leaving an amino allene (the intermediate of the authors' stepwise route to the same product), and then adds to the terminal allene carbon (second C-N formed), closing the 3-pyrroline of the pyrrolizidine of thelepogine.",
+   "source": "jacs",
+   "sourceYear": 2026,
+   "steps": 2,
+   "intermediates": 3,
+   "forms": 3,
+   "stepLevels": [
+    "graduate",
+    "specialized"
+   ],
+   "reagents": 2,
+   "reagentsWithSmiles": 0,
+   "uncommonReagents": 1,
+   "hints": 7,
+   "difficultyScore": 10,
+   "sigmaBondEvents": 6,
+   "substrate": {
+    "heavyAtoms": 51,
+    "rings": 2,
+    "aromaticRings": 0,
+    "heteroatoms": 7,
+    "stereocentres": 4,
+    "fsp3": 0.84,
+    "mw": 757.6
+   },
+   "product": {
+    "heavyAtoms": 22,
+    "rings": 4,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 5,
+    "fsp3": 0.8,
+    "mw": 301.2
+   },
+   "heavyAtomChange": -29,
+   "ringChange": 2,
+   "verified": false
+  },
+  {
+   "id": "os1959-favorskii-chlorocyclohexanone-methyl-cyclopentanecarboxylate",
+   "date": "2027-01-08",
+   "level": "graduate",
+   "textbookLevel": "graduate",
+   "reaction": "Favorskii rearrangement. Methoxide removes a proton from the alpha' carbon (the enolate is the deprotonated ketone and is not drawn); the enolate carbon displaces chloride at the other alpha carbon (C-C formed, C-Cl broken) to give the bicyclic cyclopropanone. Methoxide adds to the cyclopropanone carbonyl (C-O formed) and the tetrahedral alkoxide collapses, breaking a ring bond of the three-membered ring (C-C broken) to give the cyclopentyl carbanion on the carbon next to the ester-bearing carbon, which is protonated (C-H formed); that carbanion is the deprotonated product under the page's comparison key and is not drawn. The six-membered ring is contracted to a five-membered ring.",
+   "source": "os",
+   "sourceYear": 1959,
+   "steps": 1,
+   "intermediates": 2,
+   "forms": 2,
+   "stepLevels": [
+    "graduate"
+   ],
+   "reagents": 1,
+   "reagentsWithSmiles": 1,
+   "uncommonReagents": 0,
+   "hints": 5,
+   "difficultyScore": 4,
+   "sigmaBondEvents": 4,
+   "substrate": {
+    "heavyAtoms": 8,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 1,
+    "fsp3": 0.83,
+    "mw": 132
+   },
+   "product": {
+    "heavyAtoms": 9,
+    "rings": 1,
+    "aromaticRings": 0,
+    "heteroatoms": 2,
+    "stereocentres": 0,
+    "fsp3": 0.86,
+    "mw": 128.1
+   },
+   "heavyAtomChange": 1,
+   "ringChange": 0,
+   "verified": false
   }
  ]
 }

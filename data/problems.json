@@ -16391,6 +16391,331 @@
           }
         }
       ]
+    },
+    {
+      "date": "2027-01-08",
+      "problems": [
+        {
+          "id": "jacs1946-huang-minlon-wolff-kishner-phenoxybenzoylpropionic-acid",
+          "level": "undergraduate",
+          "textbookLevel": "undergraduate",
+          "reaction": "Wolff-Kishner reduction (Huang-Minlon modification). 1) Hydrazine adds to the ketone carbonyl (C-N formed) to give the carbinolamine, which loses water (C-O broken) to give the hydrazone; the acid is present as its potassium salt. 2) After water and excess hydrazine are distilled off, the hot alkaline glycol deprotonates the hydrazone NH2, the nitrogen anion is protonated on carbon (the alkyldiazene, a tautomer of the hydrazone under the page's comparison key, not drawn), and the diazene anion loses N2 (C-N broken) to give the benzylic carbanion, which takes a proton from the solvent (C-H formed) to give the CH2 group; the diazene and the carbanion are the same species as the hydrazone and the product under the page's comparison key, so this step shows no intermediate.",
+          "source": {
+            "citation": "Huang-Minlon. A Simple Modification of the Wolff-Kishner Reduction. J. Am. Chem. Soc. 1946, 68, 2487-2488.",
+            "doi": "10.1021/ja01216a013",
+            "context": "The paper introduces the one-flask procedure: the keto acid is heated with hydrazine hydrate and potassium hydroxide in diethylene glycol, water and excess hydrazine are then distilled off until the temperature reaches about 200 °C, and heating is continued; acidification gives the butyric acid. The reduction of beta-(p-phenoxybenzoyl)propionic acid is the example of the paper used here."
+          },
+          "verified": false,
+          "verificationNote": "The paper was not read in this run: title, journal, volume, pages and year were checked on Crossref (DOI 10.1021/ja01216a013). The substrate (beta-(p-phenoxybenzoyl)propionic acid), the conditions and the two-temperature form of the procedure are written from the standard account of the Huang-Minlon modification and from memory, without exact amounts or times: a chemist should check the substrate and the conditions against the paper. The intermediates follow the textbook mechanism of the Wolff-Kishner reduction (Clayden; Klein). PubChem answered 'server busy' to every request of this run (2027-01-01), which were not repeated, so no structure was checked against PubChem in this run.",
+          "substrate": {
+            "label": "3-(4-Phenoxybenzoyl)propanoic acid",
+            "smiles": "OC(=O)CCC(=O)c1ccc(Oc2ccccc2)cc1"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "undergraduate",
+              "reagents": [
+                {
+                  "text": "Hydrazine hydrate (85 %, excess)",
+                  "smiles": "NN"
+                },
+                {
+                  "text": "KOH (excess)"
+                }
+              ],
+              "conditions": "Diethylene glycol, reflux (about 130 °C), 1.5 h",
+              "intermediates": [
+                {
+                  "label": "Carbinolamine: hydrazine adds to the ketone carbon (C-N formed)",
+                  "forms": [
+                    "OC(=O)CCC(O)(NN)c1ccc(Oc2ccccc2)cc1"
+                  ],
+                  "hint": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "label": "Hydrazone after loss of water (C-O broken, C=N formed)",
+                  "forms": [
+                    "OC(=O)CCC(=NN)c1ccc(Oc2ccccc2)cc1"
+                  ],
+                  "hint": [
+                    5
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "undergraduate",
+              "reagents": [],
+              "conditions": "Water and excess hydrazine distilled off until the mixture reaches 195-200 °C, then reflux 3-4 h; cooled, diluted with water and acidified with HCl",
+              "intermediates": []
+            }
+          ],
+          "product": {
+            "label": "4-(4-Phenoxyphenyl)butanoic acid",
+            "smiles": "OC(=O)CCCc1ccc(Oc2ccccc2)cc1"
+          },
+          "byproducts": "N2, water",
+          "mechanismRefs": "Wolff-Kishner reduction: J. Clayden, N. Greeves, S. Warren, Organic Chemistry, 2nd ed., Chapter 23 (hydrazones and their reduction); D. R. Klein, Organic Chemistry, Chapter 20 (Wolff-Kishner reduction); Huang-Minlon, J. Am. Chem. Soc. 1946, 68, 2487.",
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 5
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Hydrazine hydrate (85 %, excess)",
+              "atom": 0
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 2,
+            "sigmaBondEvents": 3,
+            "textbookLevel": "undergraduate",
+            "stepScores": [
+              1,
+              1
+            ],
+            "uncommonReagents": 0,
+            "score": 2
+          }
+        },
+        {
+          "id": "os1959-favorskii-chlorocyclohexanone-methyl-cyclopentanecarboxylate",
+          "level": "graduate",
+          "textbookLevel": "graduate",
+          "courseRef": "L. Kürti, B. Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Elsevier, 2005, entry 'Favorskii and homo-Favorskii rearrangement'; J. Clayden et al., Organic Chemistry, 2nd ed., Chapter 36 (the Favorskii rearrangement).",
+          "reaction": "Favorskii rearrangement. Methoxide removes a proton from the alpha' carbon (the enolate is the deprotonated ketone and is not drawn); the enolate carbon displaces chloride at the other alpha carbon (C-C formed, C-Cl broken) to give the bicyclic cyclopropanone. Methoxide adds to the cyclopropanone carbonyl (C-O formed) and the tetrahedral alkoxide collapses, breaking a ring bond of the three-membered ring (C-C broken) to give the cyclopentyl carbanion on the carbon next to the ester-bearing carbon, which is protonated (C-H formed); that carbanion is the deprotonated product under the page's comparison key and is not drawn. The six-membered ring is contracted to a five-membered ring.",
+          "source": {
+            "citation": "D. W. Goheen, W. R. Vaughan. Methyl cyclopentanecarboxylate. Org. Synth. 1959, 39, 37 (Coll. Vol. 4, 594).",
+            "doi": "10.15227/orgsyn.039.0037",
+            "context": "Organic Syntheses procedure: 2-chlorocyclohexanone is added to a stirred suspension of sodium methoxide in anhydrous ether, the mixture is heated under reflux, and water is then added; the ether layer is washed, dried and distilled to give methyl cyclopentanecarboxylate."
+          },
+          "verified": false,
+          "verificationNote": "The procedure page on orgsyn.org was not read (it refuses automated access). Title, volume, page and year were checked on Crossref (DOI 10.15227/orgsyn.039.0037, 'METHYL CYCLOPENTANECARBOXYLATE', 1959) and the authors on the Crossref record of the collected reprint (10.1002/0471264180.os039.13: D. W. Goheen, W. R. Vaughan). Reagents and conditions are written from the standard form of this preparation and from memory, without amounts or times: a chemist should check them against the procedure. The intermediates follow the cyclopropanone mechanism of the Favorskii rearrangement (Kürti-Czakó); the enolate is not drawn because it is the same species as the substrate under the page's comparison key. PubChem answered 'server busy' to every request of this run (2027-01-01), which were not repeated, so no structure was checked against PubChem in this run.",
+          "substrate": {
+            "label": "2-Chlorocyclohexanone",
+            "smiles": "O=C1CCCCC1Cl"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "Sodium methoxide (about 1.1 equiv, dry powder)",
+                  "smiles": "C[O-].[Na+]"
+                }
+              ],
+              "conditions": "Anhydrous diethyl ether, ketone added dropwise to the stirred suspension, then reflux 2 h; water added, ether layer washed with dilute HCl and NaHCO₃ solution, dried and distilled",
+              "intermediates": [
+                {
+                  "label": "Bicyclic cyclopropanone (bicyclo[3.1.0]hexan-6-one): the enolate carbon displaces chloride (C-C formed, C-Cl broken)",
+                  "forms": [
+                    "O=C1C2CCCC12"
+                  ],
+                  "hint": [
+                    1
+                  ]
+                },
+                {
+                  "label": "Tetrahedral alkoxide: methoxide adds to the cyclopropanone carbonyl (C-O formed)",
+                  "forms": [
+                    "COC1([O-])C2CCCC12"
+                  ],
+                  "hint": [
+                    2,
+                    8
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Methyl cyclopentanecarboxylate",
+            "smiles": "COC(=O)C1CCCC1"
+          },
+          "byproducts": "NaCl, methanol",
+          "mechanismRefs": "Favorskii rearrangement: Kürti & Czakó, Strategic Applications of Named Reactions in Organic Synthesis, Favorskii rearrangement; Carey & Sundberg, Part B, Chapter 10 (rearrangements of alpha-halo ketones); Clayden, Chapter 36.",
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 2
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 6
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 7
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 1
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "reagent",
+              "step": 1,
+              "reagent": "Sodium methoxide (about 1.1 equiv, dry powder)",
+              "atom": 1
+            }
+          ],
+          "difficulty": {
+            "steps": 1,
+            "intermediates": 2,
+            "sigmaBondEvents": 4,
+            "textbookLevel": "graduate",
+            "stepScores": [
+              4.0
+            ],
+            "uncommonReagents": 0,
+            "score": 4.0
+          }
+        },
+        {
+          "id": "jacs2026-tbaf-teoc-removal-copper-enyne-double-hydroamination-thelepogine",
+          "level": "advanced",
+          "textbookLevel": "specialized",
+          "reaction": "Two sequential reactions of the route (separate operations). 1) Fluoride removes the three silicon groups: the TIPS ether and the TIPS alkyne are cleaved at silicon (Si-O and Si-C broken), and the Teoc carbamate fragments after fluoride attacks its silicon (Si-C broken, C-O broken, ethylene released), giving the carbamate, which loses CO2 (C-N broken) to leave the free primary amine next to the 1,3-enyne (enyne 4). 2) The copper(I) N-heterocyclic carbene complex catalyses a twofold hydroamination, which the authors call a (4 + 1) cycloaddition of the amine to the enyne: the nitrogen first bonds to the alkene carbon (C-N formed), closing the pyrrolidine and leaving an amino allene (the intermediate of the authors' stepwise route to the same product), and then adds to the terminal allene carbon (second C-N formed), closing the 3-pyrroline of the pyrrolizidine of thelepogine.",
+          "source": {
+            "citation": "C. Etling, M. DiCairano, D. H. Trauner. Total Synthesis of the Diterpene Alkaloid Thelepogine through Enyne Hydroamination. J. Am. Chem. Soc. 2026, 148, 31663-31667 (published online 22 July 2026).",
+            "doi": "10.1021/jacs.6c09322",
+            "context": "Scheme 3, last two operations of the route: the TIPS-protected Teoc carbamate 26 is treated with TBAF in THF at room temperature to give the free enyne amine 4 (91%), which is cyclized with 11 mol % of the copper(I) IMes complex 27 in HFIP/water (1:1) at 30 °C to thelepogine (1) (58%). These are two separate operations, each with its own work-up."
+          },
+          "verified": false,
+          "verificationNote": "Structures and conditions come from the details recorded on 2026-12-08 in data/candidates.json from a reading with the user's institutional access (main text, Scheme 1a and Scheme 3 images, SI entries of enyne 4, thelepogine and epi-thelepogine); the paper was not opened again in this run. Amounts of TBAF and reaction times are not recorded. The paper draws 26, 4 and thelepogine; it gives no mechanism for the TBAF step, and for the copper step it names the reaction a twofold hydroamination and reaches the same product through an amino allene (compound 32) in a stepwise route. The carbamic acid (drawn after all silicon groups are removed; the order of the desilylations is not known) and the amino allene are drawn from these statements and from the established fragmentation of Teoc carbamates; the structure of the amino allene was built here and not read from the paper. A chemist should check the tricyclic diterpene skeleton of 26 and thelepogine, the position of the amine and of the enyne side chain, the amino allene, and the stereochemistry (not encoded). PubChem answered 'server busy' to every request of this run (2027-01-01), which were not repeated, so no structure was checked against PubChem in this run. The details of 2026-12-08 record a PubChem connectivity match for thelepogine (CID 162919656) and no PubChem entry for 26; enyne 4 and the amino allene are not in those records.",
+          "substrate": {
+            "label": "Enyne 26 (TIPS ether, TIPS alkyne, Teoc carbamate)",
+            "smiles": "CC(C)[Si](C(C)C)(C(C)C)OCC12CCC(C)(NC(=O)OCC[Si](C)(C)C)C(CC=C(C)C#C[Si](C(C)C)(C(C)C)C(C)C)C1(C)CCC=C2C"
+          },
+          "steps": [
+            {
+              "n": 1,
+              "stepLevel": "graduate",
+              "reagents": [
+                {
+                  "text": "TBAF (tetrabutylammonium fluoride, THF solution, excess)"
+                }
+              ],
+              "conditions": "THF, rt; enyne amine 4 isolated (91%)",
+              "intermediates": [
+                {
+                  "label": "Carbamic acid (carbamate) after fluoride has removed the three silicon groups and the Teoc group has fragmented (Si-O, Si-C and C-O broken, ethylene released); it then loses CO2 (C-N broken)",
+                  "forms": [
+                    "OCC12CCC(C)(NC(=O)O)C(CC=C(C)C#C)C1(C)CCC=C2C"
+                  ],
+                  "hint": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "label": "Free amino enyne 4 (isolated): the primary amine next to the 1,3-enyne; its nitrogen will bond to both ends of the enyne",
+                  "forms": [
+                    "OCC12CCC(C)(N)C(CC=C(C)C#C)C1(C)CCC=C2C"
+                  ],
+                  "hint": [
+                    7,
+                    10
+                  ]
+                }
+              ]
+            },
+            {
+              "n": 2,
+              "stepLevel": "specialized",
+              "reagents": [
+                {
+                  "text": "IMes copper(I) complex 27 (IMes: N,N'-dimesityl imidazole carbene; 11 mol %)",
+                  "uncommon": true
+                }
+              ],
+              "conditions": "HFIP/H₂O (1:1), 30 °C; thelepogine isolated (58%)",
+              "intermediates": [
+                {
+                  "label": "Amino allene: the nitrogen has bonded to the alkene carbon of the enyne (C-N formed), closing the pyrrolidine; it next adds to the terminal allene carbon",
+                  "forms": [
+                    "OCC12CCC3(C)NC(C(C)=C=C)CC3C1(C)CCC=C2C"
+                  ],
+                  "hint": [
+                    7,
+                    12
+                  ]
+                }
+              ]
+            }
+          ],
+          "product": {
+            "label": "Thelepogine (1)",
+            "smiles": "OCC12CCC3(C)N4CC=C(C)C4CC3C1(C)CCC=C2C"
+          },
+          "byproducts": "Step 1: fluorotrimethylsilane and TIPS fluoride (or silanolates), ethylene, CO2; step 2: none",
+          "mechanismRefs": "Teoc removal by fluoride: P. G. M. Wuts, Greene's Protective Groups in Organic Synthesis, carbamates (2-(trimethylsilyl)ethyl carbamate); copper-catalysed hydroamination of enyne and allenes: paper, main text on the (4 + 1) cycloaddition and Scheme 4a (stepwise route through amino allene 32).",
+          "hints": [
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 10
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 3
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 33
+            },
+            {
+              "transition": "step 1 int 1",
+              "mol": "substrate",
+              "atom": 34
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 17
+            },
+            {
+              "transition": "step 1 int 2",
+              "mol": "substrate",
+              "atom": 18
+            },
+            {
+              "transition": "step 2 int 1",
+              "mol": "substrate",
+              "atom": 29
+            }
+          ],
+          "difficulty": {
+            "steps": 2,
+            "intermediates": 3,
+            "sigmaBondEvents": 6,
+            "textbookLevel": "specialized",
+            "stepScores": [
+              4.0,
+              5.0
+            ],
+            "uncommonReagents": 1,
+            "score": 10.0
+          }
+        }
+      ]
     }
   ]
 }
